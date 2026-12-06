@@ -31,7 +31,9 @@ Link direto para uma folha: `index.html?folha=36006&lista=repo`.
 
 `valores/index.html` mostra, para cada grupo de consumo da lista do Repositório, a prevalência (% das famílias com
 gasto), o % do gasto da categoria, o % do consumo (com e sem aluguel) e o gasto médio mensal em R$ de jan/2018, nas
-cinco edições, para o Brasil (2002 em diante) e as regiões metropolitanas. Duas visões: por edição e por métrica.
+seis edições, para o Brasil (2002 em diante) e as regiões metropolitanas. Despesa monetária (padrão, comparável
+nas seis edições: 1987 e 1995 não registram aquisição não monetária) ou total (com a não monetária e o aluguel
+estimado, como o IBGE; em 2024 inclui o que é fornecido pelo governo, como escola pública e SUS).
 Inspirada na ferramenta [Produtos da POF](https://talesalonso1996-ops.github.io/pof-produtos/), de Tales Alonso.
 
 Os números vêm de `data/valores/valores.json` (e `valores.csv`), gerados a partir dos microdados harmonizados locais:

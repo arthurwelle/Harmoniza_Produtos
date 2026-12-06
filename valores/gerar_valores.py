@@ -7,6 +7,8 @@ da POF e recorte, calcula:
   - % do consumo e % do consumo sem aluguel (31001);
   - gasto médio mensal por UC (inclui quem não comprou), em R$ de janeiro de 2018 (IPCA).
 Recortes: Brasil (2002 em diante) e regiões metropolitanas (RGMT preenchido; as seis edições).
+Despesa: monetária (padrão do site; única comparável nas seis edições, porque 1987 e 1995 não
+registram aquisição não monetária) e total (monetária e não monetária, como o IBGE).
 
 Entrada: os bancos de despesa harmonizados (GZ) e de moradores (MORADORES_H.RDS, que é CSV) de cada
 edição, gerados pelos Rmd 1-3 de cada ano. Uso, da raiz do repositório:
@@ -37,6 +39,16 @@ IPCA_REF = 4930.72
 # níveis 1 de consumo: alimentos (1-16) e não alimentos (31-40)
 N1_CONSUMO = set(range(1, 17)) | set(range(31, 41))
 ALUGUEL = "31001"
+# formas de aquisição não monetárias (V9002) por edição. 1987 não tem a variável e 1995 não
+# registra aquisição não monetária. 2002 e 2008 deduzidos dos itens de cada código (o layout do
+# IBGE não os lista): 2002 5 doação, 6 retirada do negócio, 7 troca, 8 produção própria, 9 outra;
+# 2008 e 2017 7 doação, 8 retirada, 9 troca, 10 produção própria, 11 outra; 2024 7 doado pelo
+# governo, 8 doado por outros, 9 retirada, 10 troca, 11 produção própria, 12 outra. Código 0
+# (contas de luz, água e telefone em 2002 e 2008) e vazio são monetários.
+NAO_MON = {"2002": range(5, 10), "2008": range(7, 12), "2017": range(7, 12), "2024": range(7, 13)}
+# aluguel estimado (não monetário) por edição; 1995 não tem o item
+ALUG_EST = {"1987": "998", "2002": "10090", "2008": "10090", "2017": "1", "2024": "102001"}
+MODOS = ["mon", "tot"]
 
 
 def n1_num(s):
@@ -74,9 +86,14 @@ def main():
     linhas, totais, checagem = [], [], {}
     for a in ANOS:
         u = ucs(a)
-        cols = ["Codigo", "id_uc", "Valor_Mensal"] + (["Tipo"] if a != "1987" else [])
+        cols = ["Codigo", "id_uc", "Valor_Mensal"] + (["Tipo"] if a != "1987" else []) +             (["FormaAquis"] if a in NAO_MON else [])
         d = pd.read_csv(DESPESAS[a], usecols=cols, dtype={"Codigo": str})
         d["g"] = d.Codigo.str.lstrip("0").map(mapa[a])
+        d["mon"] = True
+        if a in NAO_MON:
+            d.loc[d.FormaAquis.isin(list(NAO_MON[a])), "mon"] = False
+        if a in ALUG_EST:
+            d.loc[d.Codigo.str.lstrip("0") == ALUG_EST[a], "mon"] = False
         checagem[a] = {"sem_grupo_%valor": round(100 * d.loc[d.g.isna(), "Valor_Mensal"].abs().sum()
                                                   / d.Valor_Mensal.abs().sum(), 4)}
         if "Tipo" in d:  # como pofanalise: INSS de doméstico e deduções não são consumo
@@ -86,40 +103,42 @@ def main():
         codigos_micro = set(d.Codigo.str.lstrip("0"))
         tem_registro = {g for g in cons_set
                         if set(mapa[a][mapa[a] == g].index) & codigos_micro}
-        uc_g = d.groupby(["id_uc", "g"]).Valor_Mensal.sum().unstack(fill_value=0.0)
-        uc_g = uc_g.reindex(u.index, fill_value=0.0)
         fator = IPCA_REF / IPCA[a] if a in IPCA else np.nan
-        for rec, dom in (("Brasil", pd.Series(True, index=u.index)), ("Regiões metropolitanas", u.rm)):
-            if rec == "Brasil" and a in ("1987", "1995"):
-                continue
-            w = u.w[dom]
-            x = uc_g[dom]
-            gasto = x.mul(w, axis=0).sum()
-            prev = (x > 0).mul(w, axis=0).sum() / w.sum() * 100
-            total = gasto.sum()
-            total_sa = total - gasto.get(ALUGUEL, 0.0)
-            n1 = cons.set_index("Cod_harmo").n1n
-            tot_n1 = gasto.groupby(n1.reindex(gasto.index)).sum()
-            totais.append({"ano": a, "recorte": rec, "n_uc": int(dom.sum()),
-                           "consumo_medio_2018": None if np.isnan(fator) else round(total / w.sum() * fator, 2)})
-            for g in cons.Cod_harmo:
-                if g not in no_depara[a]:
-                    st = "ausente"
-                elif g not in tem_registro:
-                    st = "sem_registro"
-                elif gasto.get(g, 0.0) == 0:
-                    st = "sem_compra"
-                else:
-                    st = "ok"
-                v = gasto.get(g, 0.0)
-                tn = tot_n1.get(n1[g], 0.0)
-                linhas.append({
-                    "ano": a, "recorte": rec, "cod": g, "status": st,
-                    "prev": None if st == "ausente" else round(float(prev.get(g, 0.0)), 4),
-                    "cat": None if st == "ausente" or tn == 0 else round(100 * v / tn, 4),
-                    "tot": None if st == "ausente" else round(100 * v / total, 5),
-                    "tot_sa": None if st == "ausente" or g == ALUGUEL else round(100 * v / total_sa, 5),
-                    "gasto": None if st == "ausente" or np.isnan(fator) else round(v / w.sum() * fator, 4)})
+        for modo in MODOS:
+            dm = d[d.mon] if modo == "mon" else d
+            uc_g = dm.groupby(["id_uc", "g"]).Valor_Mensal.sum().unstack(fill_value=0.0)
+            uc_g = uc_g.reindex(u.index, fill_value=0.0)
+            for rec, dom in (("Brasil", pd.Series(True, index=u.index)), ("Regiões metropolitanas", u.rm)):
+                if rec == "Brasil" and a in ("1987", "1995"):
+                    continue
+                w = u.w[dom]
+                x = uc_g[dom]
+                gasto = x.mul(w, axis=0).sum()
+                prev = (x > 0).mul(w, axis=0).sum() / w.sum() * 100
+                total = gasto.sum()
+                total_sa = total - gasto.get(ALUGUEL, 0.0)
+                n1 = cons.set_index("Cod_harmo").n1n
+                tot_n1 = gasto.groupby(n1.reindex(gasto.index)).sum()
+                totais.append({"ano": a, "recorte": rec, "modo": modo, "n_uc": int(dom.sum()),
+                               "consumo_medio_2018": None if np.isnan(fator) else round(total / w.sum() * fator, 2)})
+                for g in cons.Cod_harmo:
+                    if g not in no_depara[a]:
+                        st = "ausente"
+                    elif g not in tem_registro:
+                        st = "sem_registro"
+                    elif gasto.get(g, 0.0) == 0:
+                        st = "sem_compra"
+                    else:
+                        st = "ok"
+                    v = gasto.get(g, 0.0)
+                    tn = tot_n1.get(n1[g], 0.0)
+                    linhas.append({
+                        "ano": a, "recorte": rec, "modo": modo, "cod": g, "status": st,
+                        "prev": None if st == "ausente" else round(float(prev.get(g, 0.0)), 4),
+                        "cat": None if st == "ausente" or tn == 0 else round(100 * v / tn, 4),
+                        "tot": None if st == "ausente" else round(100 * v / total, 5),
+                        "tot_sa": None if st == "ausente" or g == ALUGUEL else round(100 * v / total_sa, 5),
+                        "gasto": None if st == "ausente" or np.isnan(fator) else round(v / w.sum() * fator, 4)})
         print(a, "ok", checagem[a])
 
     regras = pd.read_csv(RAIZ / "harmonizacao/estado/regras.csv", dtype=str, keep_default_na=False)
@@ -134,13 +153,13 @@ def main():
     ST = {"ok": 0, "ausente": 1, "sem_registro": 3, "sem_compra": 4}
     REC = {"Brasil": 0, "Regiões metropolitanas": 1}
     valores = [[idx[l["cod"]], ANOS.index(l["ano"]), REC[l["recorte"]], l["prev"], l["cat"], l["tot"],
-                l["tot_sa"], l["gasto"], ST[l["status"]]] for l in linhas]
+                l["tot_sa"], l["gasto"], ST[l["status"]], MODOS.index(l["modo"])] for l in linhas]
     try:
         commit = subprocess.run(["git", "log", "-1", "--format=%h %ad %s", "--date=short"], cwd=RAIZ,
                                 capture_output=True, text=True, encoding="utf-8").stdout.strip()
     except OSError:
         commit = ""
-    out = {"gerado": date.today().isoformat(), "commit": commit, "edicoes": [EDICAO[a] for a in ANOS],
+    out = {"gerado": date.today().isoformat(), "commit": commit, "edicoes": [EDICAO[a] for a in ANOS], "modos": MODOS,
            "produtos": produtos, "valores": valores, "totais": totais, "checagem": checagem}
     dest = RAIZ / "data" / "valores"
     dest.mkdir(parents=True, exist_ok=True)

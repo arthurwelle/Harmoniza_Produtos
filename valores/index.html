@@ -83,6 +83,7 @@
       <option value="tot_sa">% do consumo sem aluguel</option>
       <option value="gasto">Gasto médio mensal (R$ de jan/2018)</option></select></div>
     <div class="field"><span class="label" id="l-rec">Recorte</span><div class="seg" role="group" aria-labelledby="l-rec" id="recs"></div></div>
+    <div class="field"><span class="label" id="l-modo">Despesa</span><div class="seg" role="group" aria-labelledby="l-modo" id="modos"></div></div>
     <div class="field"><label class="label" for="cat">Categoria</label><select id="cat"></select></div>
     <div class="field"><label class="label" for="busca">Buscar</label><input type="search" id="busca" placeholder="ex.: arroz, gasolina, 31002"></div>
   </div>
@@ -107,7 +108,8 @@
     <p><b>Cuidados</b>: desde a v4, <span class="code">16201 Alimentação fora do domicílio</span> recebe todo o quadro de
       comida fora de casa; os grupos de produto (cerveja, refrigerante, salgados…) medem só o consumo no domicílio. Desde a ADR 0010, <span class="code">32001</span> junta pequenos reparos e construção/reforma de imóvel em todas as edições (o IBGE põe a reforma em aumento do ativo), porque 1987 e 1995 não separam as duas coisas. O
       INSS de empregado doméstico e as deduções de rendimento não entram no consumo.</p>
-    <p><b>2024-2025</b> (ADR 0011, primeira divulgação dos microdados; reais de maio de 2025 levados a jan/2018 pelo IPCA): os serviços adquiridos de forma <b>não monetária</b> (ex.: plano de saúde pago pelo empregador, consulta doada) estão no registro de despesa e entram aqui; em 2017-2018 ficavam num arquivo à parte e não entram. Por isso grupos como <span class="code">36002 Plano/seguro saúde</span> sobem mais do que o gasto monetário. <span class="code">40007 Apostas on-line</span> é grupo novo (ADR 0012), com dados só em 2017 e 2024.</p>
+    <p><b>Despesa</b>: <b>monetária</b> (padrão) conta só o que foi pago em dinheiro, cheque ou cartão, à vista ou a prazo. É a única comparável nas seis edições: as POFs de 1987-1988 e 1995-1996 não registram aquisição não monetária. <b>Total</b> soma a aquisição não monetária (doação, inclusive do governo, retirada do negócio, troca, produção própria) e o aluguel estimado, como nas tabelas do IBGE; em 1987 e 1995 ela continua só monetária (mais o aluguel estimado de 1987). Formas de aquisição não monetárias: códigos 5 a 9 em 2002, 7 a 11 em 2008 e 2017, 7 a 12 em 2024.</p>
+    <p><b>2024-2025</b> (ADR 0011, primeira divulgação dos microdados; reais de maio de 2025 levados a jan/2018 pelo IPCA): a forma de aquisição ganhou o código "doado ou fornecido pelo governo" (escola pública, SUS, remédios, livros didáticos), com valor imputado; ele soma 6,5% da despesa total de 2024. Os serviços não monetários pagos por terceiros (ex.: plano de saúde pago pelo empregador) também estão no registro de despesa; em 2017-2018 ficavam num arquivo à parte. Na despesa total, por isso, educação e saúde de 2024 sobem muito mais que o gasto das famílias (ex.: <span class="code">37001 Cursos regulares</span>, <span class="code">36002 Plano/seguro saúde</span>). Na despesa monetária nada disso entra. <span class="code">40007 Apostas on-line</span> é grupo novo (ADR 0012), com dados só em 2017 e 2024.</p>
     <p class="code">Fonte: IBGE, POF 1987-2025, microdados harmonizados (2024-2025: primeira divulgação dos microdados). Cálculo: <span class="code">valores/gerar_valores.py</span>
       (gerado em <span id="gerado"></span>). Métricas e desenho da tabela inspirados na ferramenta
       <a href="https://talesalonso1996-ops.github.io/pof-produtos/">Produtos da POF</a>, de Tales Alonso.</p>
@@ -119,8 +121,10 @@
   if (!resp.ok) { document.getElementById("hstats").textContent = "erro ao ler data/valores/valores.json"; return; }
   const D = await resp.json();
   const ED = D.edicoes, REC = ["Brasil", "Regiões metropolitanas"], P = D.produtos;
-  // linha: [produto, edição, recorte, prev, cat, tot, tot_sa, gasto, status]; status 0 ok, 1 ausente, 3 sem registro, 4 sem compra
-  const byKey = new Map(); D.valores.forEach(r => byKey.set(r[0] + "|" + r[1] + "|" + r[2], r));
+  // linha: [produto, edição, recorte, prev, cat, tot, tot_sa, gasto, status, modo]; status 0 ok, 1 ausente,
+  // 3 sem registro, 4 sem compra; modo 0 despesa monetária, 1 total (monetária e não monetária)
+  const MODOS = [["Monetária", "mon"], ["Total (com não monetária)", "tot"]];
+  const byKey = new Map(); D.valores.forEach(r => byKey.set(r[0] + "|" + r[1] + "|" + r[2] + "|" + (r[9] || 0), r));
   const MET = {
     prev:   { nome: "Prevalência (% das famílias)", i: 3, d: 1, cls: "" },
     cat:    { nome: "% do gasto da categoria", i: 4, d: 2, cls: "b2" },
@@ -135,18 +139,22 @@
   const n1nome = s => s.replace(/^\d+\.\s*/, "").replace(/_/g, " ");
 
   const ULT = ED.length - 1;  // última edição (índice)
-  const st = { met: "prev", rec: 0, cat: "", q: "", sort: "e" + ULT, dir: -1 };
+  const st = { met: "prev", rec: 0, modo: 0, cat: "", q: "", sort: "e" + ULT, dir: -1 };
   try { Object.assign(st, JSON.parse(localStorage.getItem("hp-valores2") || "{}"), { q: "" }); } catch (e) {}
   if (!MET[st.met]) st.met = "prev";
   if (/^e\d$/.test(st.sort) && +st.sort[1] > ULT) st.sort = "e" + ULT;
   if (![0, 1].includes(st.rec)) st.rec = 0;
-  const salvar = () => { try { localStorage.setItem("hp-valores2", JSON.stringify({ met: st.met, rec: st.rec, cat: st.cat, sort: st.sort, dir: st.dir })); } catch (e) {} };
+  if (![0, 1].includes(st.modo)) st.modo = 0;
+  const salvar = () => { try { localStorage.setItem("hp-valores2", JSON.stringify({ met: st.met, rec: st.rec, modo: st.modo, cat: st.cat, sort: st.sort, dir: st.dir })); } catch (e) {} };
 
   document.getElementById("hstats").textContent = P.length + " grupos de consumo · " + ED[0] + " a " + ED[ULT];
   document.getElementById("commit").textContent = D.commit;
   document.getElementById("gerado").textContent = D.gerado;
   const recs = document.getElementById("recs");
   REC.forEach((r, i) => { const b = document.createElement("button"); b.type = "button"; b.textContent = r; b.dataset.i = i; recs.append(b); });
+  const modos = document.getElementById("modos");
+  MODOS.forEach(([r], i) => { const b = document.createElement("button"); b.type = "button"; b.textContent = r; b.dataset.i = i; modos.append(b); });
+  modos.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; st.modo = +b.dataset.i; render(); });
   const selCat = document.getElementById("cat"), selMet = document.getElementById("met"), busca = document.getElementById("busca");
   const cats = [...new Map(P.map(p => [p.n1, p.n1n])).entries()].sort((a, b) => a[1] - b[1]);
   selCat.append(new Option("Todas as categorias", ""));
@@ -175,7 +183,7 @@
     `<small>${esc(n1nome(p.n1))} · <span class="code">${p.cod}</span></small></td>`;
 
   function linhaMet(pi) { const m = MET[st.met], o = { pi }; let algum = false;
-    edsVis().forEach(e => { const r = byKey.get(pi + "|" + e + "|" + st.rec);
+    edsVis().forEach(e => { const r = byKey.get(pi + "|" + e + "|" + st.rec + "|" + st.modo);
       o["e" + e] = r ? r[m.i] : null; o["s" + e] = r ? r[8] : 1; if (r) algum = true; });
     const ev = edsVis().filter(e => o["e" + e] != null && o["s" + e] !== 3);
     o.var = ev.length >= 2 ? o["e" + ev[ev.length - 1]] - o["e" + ev[0]] : null;
@@ -184,6 +192,7 @@
 
   function render() {
     recs.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.i === st.rec)));
+    modos.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.i === st.modo)));
     selMet.value = st.met; selCat.value = st.cat;
     const q = norm(st.q.trim());
     const pis = P.map((p, i) => i).filter(i => (!st.cat || P[i].n1 === st.cat) && (!q || norm(P[i].nome).includes(q) || P[i].cod.includes(q)));
@@ -204,11 +213,12 @@
     if (!rows.length) corpo.innerHTML = `<tr><td colspan="9" class="vazio">Nenhum grupo com esse filtro.</td></tr>`;
     let aviso = "";
     if (st.met === "gasto" && st.rec === 1) aviso = "1987-1988 está em cruzados: sem gasto em reais. A variação começa em 1995-1996.";
-    if (st.met === "tot" && st.rec === 1) aviso = "1995-1996 não tem aluguel estimado: o % do consumo de 1995 não é comparável com as outras edições. Use “% do consumo sem aluguel”.";
+    if (st.met === "tot" && st.rec === 1 && st.modo === 1) aviso = "1995-1996 não tem aluguel estimado: o % do consumo de 1995 não é comparável com as outras edições. Use “% do consumo sem aluguel”.";
+    if (st.modo === 1) aviso = (aviso ? aviso + " " : "") + "Despesa total: inclui aquisição não monetária a partir de 2002-2003 (em 2024-2025, também o que é fornecido pelo governo, como escola pública e SUS); 1987-1988 e 1995-1996 só registram despesa monetária.";
     if (st.rec === 0) aviso = (aviso ? aviso + " " : "") + "Brasil começa em 2002-2003; 1987-1988 e 1995-1996 só cobrem as regiões metropolitanas.";
     const a = document.getElementById("aviso"); a.hidden = !aviso; a.textContent = aviso;
-    const nucs = ev.map(e => D.totais.find(t => t.ano === ED[e].slice(0, 4) && t.recorte === REC[st.rec])).filter(Boolean);
-    document.getElementById("resumo").textContent = rows.length + " grupos · " + m.nome + " · " + REC[st.rec] + " · famílias na amostra: " +
+    const nucs = ev.map(e => D.totais.find(t => t.ano === ED[e].slice(0, 4) && t.recorte === REC[st.rec] && (t.modo || "mon") === MODOS[st.modo][1])).filter(Boolean);
+    document.getElementById("resumo").textContent = rows.length + " grupos · " + m.nome + " · " + REC[st.rec] + " · despesa " + MODOS[st.modo][0].toLowerCase() + " · famílias na amostra: " +
       nucs.map(t => t.ano + " " + t.n_uc.toLocaleString("pt-BR")).join(", ");
     salvar();
   }
