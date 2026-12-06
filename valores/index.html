@@ -47,7 +47,14 @@
   .prod{min-width:250px}
   .prod a{font-weight:600;color:var(--ink);text-decoration:none;display:block}
   .prod a:hover{color:var(--accent);text-decoration:underline}
-  .prod small{color:var(--mut);font-size:11px}
+  .prod small{color:var(--mut);font-size:11px;display:block}
+  .no{display:flex;align-items:flex-start;gap:4px}
+  .tog{font:inherit;font-size:12px;width:18px;height:18px;line-height:16px;padding:0;border:1px solid var(--line);border-radius:4px;background:var(--panel);color:var(--mut);cursor:pointer;flex:0 0 auto;margin-top:1px}
+  .tog:hover{color:var(--ink);border-color:var(--mut)}
+  .tog-vazio{width:18px;flex:0 0 auto}
+  .agr{font-weight:700;cursor:pointer}
+  tr.agreg{background:#fafbfc}
+  tr.raiz{background:var(--line-soft)}
   .code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px}
   .cel{display:grid;grid-template-columns:52px 1fr;gap:6px;align-items:center;min-width:110px}
   
@@ -69,23 +76,25 @@
   <nav class="abas" aria-label="Seções">
     <a href="../index.html">Explorador</a>
     <a href="./" aria-current="page">Valores ao longo do tempo</a>
+    <a href="../composicao/">Composição do gasto</a>
   </nav>
   <span class="stats" id="hstats">carregando…</span>
 </header>
 <div class="wrap">
-  <p class="lede">Para cada grupo de consumo da lista do repositório, a proporção das famílias que gastou nele,
-    o peso no gasto da sua categoria, o peso no consumo total e o gasto médio mensal, nas seis edições da POF (1987-1988 a 2024-2025).</p>
+  <p class="lede">Para cada grupo de consumo da lista do repositório, e para cada nível da hierarquia que os reúne, a proporção das famílias que gastou nele,
+    o peso no nível acima, o peso no consumo total e o gasto médio mensal, nas seis edições da POF (1987-1988 a 2024-2025). Clique em ▸ para abrir um nível.</p>
   <div class="controls" role="region" aria-label="Filtros">
     <div class="field" id="f-met"><label class="label" for="met">Variável</label><select id="met">
       <option value="prev">Prevalência (% das famílias)</option>
-      <option value="cat">% do gasto da categoria</option>
+      <option value="cat">% do nível acima</option>
       <option value="tot">% do consumo</option>
       <option value="tot_sa">% do consumo sem aluguel</option>
       <option value="gasto">Gasto médio mensal (R$ de jan/2018)</option></select></div>
     <div class="field"><span class="label" id="l-rec">Recorte</span><div class="seg" role="group" aria-labelledby="l-rec" id="recs"></div></div>
     <div class="field"><span class="label" id="l-modo">Despesa</span><div class="seg" role="group" aria-labelledby="l-modo" id="modos"></div></div>
-    <div class="field"><label class="label" for="cat">Categoria</label><select id="cat"></select></div>
+    <div class="field"><label class="label" for="cat">Grupo</label><select id="cat"></select></div>
     <div class="field"><label class="label" for="busca">Buscar</label><input type="search" id="busca" placeholder="ex.: arroz, gasolina, 31002"></div>
+    <div class="field"><span class="label">Níveis</span><div class="seg"><button type="button" id="abre">Abrir tudo</button><button type="button" id="fecha">Fechar tudo</button></div></div>
   </div>
   <p class="aviso" id="aviso" hidden></p>
   <p class="resumo" id="resumo"></p>
@@ -94,10 +103,14 @@
     <p><b>Grupos</b>: os grupos de consumo da lista do <b>Repositório</b> (níveis 1 a 16 e 31 a 40), com a
       classificação de <span class="code" id="commit"></span>. O nome leva ao grupo no Explorador. Ficam de fora outras despesas
       correntes, aumento do ativo, diminuição do passivo, rendimentos, inventário e valores de memória.</p>
+    <p><b>Hierarquia</b>: a mesma da aba Composição do gasto (<span class="code">valores/hierarquia.py</span>). Grupos de consumo como na POF 2017 do IBGE
+      (Serviços e taxas dentro de Habitação, Fumo como grupo próprio, Viagens em Transporte); na Alimentação, no domicílio (grupo e subgrupo de alimentos)
+      e fora do domicílio. Um nível com um só grupo dentro é omitido. Num nível, o gasto é a soma dos grupos dele e a prevalência é a % das famílias com gasto
+      em algum deles.</p>
     <p><b>Prevalência</b>: % das famílias (unidades de consumo) com gasto no grupo no período de referência do
       questionário, que muda por item (7 dias na caderneta de alimentos, 30 ou 90 dias para serviços, 12 meses para
       bens duráveis). Compare o mesmo grupo entre edições, não grupos de períodos diferentes.
-      <b>% do gasto da categoria</b>: participação no gasto do nível 1 do grupo. <b>% do consumo</b>: participação na
+      <b>% do nível acima</b>: participação no gasto do nível que contém a linha. <b>% do consumo</b>: participação na
       despesa de consumo. <b>Gasto médio mensal</b>: média entre todas as famílias, inclusive as que não gastaram, em
       reais de janeiro de 2018 pelo IPCA; a POF 1987-1988 está em cruzados e fica sem valor.</p>
     <p><b>n/d</b>: o grupo não tem item no de-para da edição (passe o cursor para ver a regra de ausência, quando há).
@@ -120,97 +133,138 @@
   const resp = await fetch("../data/valores/valores.json");
   if (!resp.ok) { document.getElementById("hstats").textContent = "erro ao ler data/valores/valores.json"; return; }
   const D = await resp.json();
-  const ED = D.edicoes, REC = ["Brasil", "Regiões metropolitanas"], P = D.produtos;
-  // linha: [produto, edição, recorte, prev, cat, tot, tot_sa, gasto, status, modo]; status 0 ok, 1 ausente,
+  const ED = D.edicoes, REC = ["Brasil", "Regiões metropolitanas"];
+  // nós da árvore: 0 = Despesas de consumo; agregados da hierarquia (cod vazio) e grupos (folhas, com cod)
+  const N = D.nos;
+  const FIL = N.map(() => []); N.forEach((n, i) => { if (n.pai >= 0) FIL[n.pai].push(i); });
+  const PROF = N.map(n => 0); N.forEach((n, i) => { PROF[i] = n.pai >= 0 ? PROF[n.pai] + 1 : 0; });
+  // chave estável do nó (sobrevive à regeração do JSON): código do grupo ou caminho de nomes
+  const CHAVE = []; N.forEach((n, i) => { CHAVE[i] = n.cod || ((n.pai >= 0 ? CHAVE[n.pai] + "/" : "") + n.nome); });
+  const porChave = new Map(CHAVE.map((k, i) => [k, i]));
+  const nGrupos = i => FIL[i].length ? FIL[i].reduce((s, f) => s + nGrupos(f), 0) : 1;
+  // linha: [nó, edição, recorte, prev, cat, tot, tot_sa, gasto, status, modo]; status 0 ok, 1 ausente,
   // 3 sem registro, 4 sem compra; modo 0 despesa monetária, 1 total (monetária e não monetária)
   const MODOS = [["Monetária", "mon"], ["Total (com não monetária)", "tot"]];
   const byKey = new Map(); D.valores.forEach(r => byKey.set(r[0] + "|" + r[1] + "|" + r[2] + "|" + (r[9] || 0), r));
   const MET = {
     prev:   { nome: "Prevalência (% das famílias)", i: 3, d: 1, cls: "" },
-    cat:    { nome: "% do gasto da categoria", i: 4, d: 2, cls: "b2" },
-    tot:    { nome: "% do consumo", i: 5, d: 3, cls: "b3" },
-    tot_sa: { nome: "% do consumo sem aluguel", i: 6, d: 3, cls: "b3" },
+    cat:    { nome: "% do nível acima", i: 4, d: 1, cls: "b2" },
+    tot:    { nome: "% do consumo", i: 5, d: 2, cls: "b3" },
+    tot_sa: { nome: "% do consumo sem aluguel", i: 6, d: 2, cls: "b3" },
     gasto:  { nome: "Gasto médio mensal (R$ de jan/2018)", i: 7, d: 2, cls: "" }
   };
   const nf = (x, d) => x.toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d });
   const fmt = (v, d) => v == null ? "–" : (v > 0 && v < 0.5 * 10 ** -d) ? "<" + nf(10 ** -d, d) : nf(v, d);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-  const n1nome = s => s.replace(/^\d+\.\s*/, "").replace(/_/g, " ");
 
   const ULT = ED.length - 1;  // última edição (índice)
-  const st = { met: "prev", rec: 0, modo: 0, cat: "", q: "", sort: "e" + ULT, dir: -1 };
-  try { Object.assign(st, JSON.parse(localStorage.getItem("hp-valores2") || "{}"), { q: "" }); } catch (e) {}
+  const st = { met: "prev", rec: 0, modo: 0, cat: "", q: "", sort: "e" + ULT, dir: -1, abertos: [CHAVE[0]] };
+  try { Object.assign(st, JSON.parse(localStorage.getItem("hp-valores3") || "{}"), { q: "" }); } catch (e) {}
   if (!MET[st.met]) st.met = "prev";
   if (/^e\d$/.test(st.sort) && +st.sort[1] > ULT) st.sort = "e" + ULT;
   if (![0, 1].includes(st.rec)) st.rec = 0;
   if (![0, 1].includes(st.modo)) st.modo = 0;
-  const salvar = () => { try { localStorage.setItem("hp-valores2", JSON.stringify({ met: st.met, rec: st.rec, modo: st.modo, cat: st.cat, sort: st.sort, dir: st.dir })); } catch (e) {} };
+  if (!Array.isArray(st.abertos)) st.abertos = [CHAVE[0]];
+  if (st.cat && !porChave.has(st.cat)) st.cat = "";
+  let abertos = new Set(st.abertos.filter(k => porChave.has(k)).map(k => porChave.get(k)));
+  const salvar = () => { try { localStorage.setItem("hp-valores3", JSON.stringify({ met: st.met, rec: st.rec, modo: st.modo, cat: st.cat,
+    sort: st.sort, dir: st.dir, abertos: [...abertos].map(i => CHAVE[i]) })); } catch (e) {} };
 
-  document.getElementById("hstats").textContent = P.length + " grupos de consumo · " + ED[0] + " a " + ED[ULT];
+  document.getElementById("hstats").textContent = N.filter(n => n.cod).length + " grupos de consumo · " + ED[0] + " a " + ED[ULT];
   document.getElementById("commit").textContent = D.commit;
   document.getElementById("gerado").textContent = D.gerado;
   const recs = document.getElementById("recs");
   REC.forEach((r, i) => { const b = document.createElement("button"); b.type = "button"; b.textContent = r; b.dataset.i = i; recs.append(b); });
   const modos = document.getElementById("modos");
   MODOS.forEach(([r], i) => { const b = document.createElement("button"); b.type = "button"; b.textContent = r; b.dataset.i = i; modos.append(b); });
-  modos.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; st.modo = +b.dataset.i; render(); });
   const selCat = document.getElementById("cat"), selMet = document.getElementById("met"), busca = document.getElementById("busca");
-  const cats = [...new Map(P.map(p => [p.n1, p.n1n])).entries()].sort((a, b) => a[1] - b[1]);
-  selCat.append(new Option("Todas as categorias", ""));
-  cats.forEach(([c]) => selCat.append(new Option(c.replace(/_/g, " "), c)));
-  if (st.cat && !cats.some(c => c[0] === st.cat)) st.cat = "";
+  selCat.append(new Option("Todo o consumo", ""));
+  FIL[0].forEach(i => { if (FIL[i].length) selCat.append(new Option(N[i].nome, CHAVE[i])); });
 
   recs.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; st.rec = +b.dataset.i;
     if (/^e\d$/.test(st.sort) && !edsVis().includes(+st.sort[1])) st.sort = "e" + ULT; render(); });
+  modos.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; st.modo = +b.dataset.i; render(); });
   selMet.addEventListener("change", () => { st.met = selMet.value; render(); });
-  selCat.addEventListener("change", () => { st.cat = selCat.value; render(); });
+  selCat.addEventListener("change", () => { st.cat = selCat.value; if (st.cat) abertos.add(porChave.get(st.cat)); render(); });
   busca.addEventListener("input", () => { st.q = busca.value; render(); });
+  document.getElementById("abre").addEventListener("click", () => { abertos = new Set(N.map((n, i) => i).filter(i => FIL[i].length)); render(); });
+  document.getElementById("fecha").addEventListener("click", () => { abertos = new Set([0]); render(); });
   document.getElementById("cab").addEventListener("click", e => { const th = e.target.closest("th[data-k]"); if (!th) return;
     const k = th.dataset.k; if (st.sort === k) st.dir = -st.dir; else { st.sort = k; st.dir = k === "produto" ? 1 : -1; } render(); });
+  const corpo = document.getElementById("corpo");
+  corpo.addEventListener("click", e => { const b = e.target.closest("[data-tog]"); if (!b) return;
+    const i = +b.dataset.tog; if (abertos.has(i)) abertos.delete(i); else abertos.add(i); render(); });
 
   // Brasil começa em 2002-2003 (índice 2); RMs têm todas as edições
   const edsVis = () => ED.map((_, i) => i).filter(i => st.rec === 1 || i >= 2);
-  const motivoND = (p, e) => { const a = ED[e].slice(0, 4), r = p.ausencia && p.ausencia[a];
+  const motivoND = (n, e) => { const a = ED[e].slice(0, 4), r = n.ausencia && n.ausencia[a];
     return r ? "Ausência estrutural: " + r : "Nenhum item deste grupo no de-para da edição " + ED[e] + "."; };
-  const cel = (v, max, cls, d, sts, p, e) => {
-    if (sts === 1) return `<div class="cel"><span class="nd" title="${esc(motivoND(p, e))}">n/d</span><div></div></div>`;
+  const cel = (v, max, cls, d, sts, n, e) => {
+    if (sts === 1) return `<div class="cel"><span class="nd" title="${esc(motivoND(n, e))}">n/d</span><div></div></div>`;
     const q = sts === 3 ? `<span class="susp" title="O código do de-para não aparece nos microdados desta edição: o zero pode ser erro de código.">?</span>` : "";
-    const w = v == null || !max ? 0 : Math.max(0.5, 100 * Math.max(v, 0) / max);
+    const w = v == null || !max ? 0 : Math.min(100, Math.max(0.5, 100 * Math.max(v, 0) / max));
     return `<div class="cel"><span>${fmt(v, d)}${q}</span><div class="bar ${cls}" style="width:${w}%"></div></div>`;
   };
-  const celProd = p => `<td class="prod"><a href="../index.html?folha=${p.cod}&lista=repo" title="Abrir no Explorador">${esc(p.nome)}</a>` +
-    `<small>${esc(n1nome(p.n1))} · <span class="code">${p.cod}</span></small></td>`;
+  function celNo(i, prof, aberto, busca) {
+    const n = N[i], tem = FIL[i].length > 0;
+    const tog = tem && !busca ? `<button type="button" class="tog" data-tog="${i}" aria-expanded="${aberto}" aria-label="${aberto ? "Fechar" : "Abrir"} ${esc(n.nome)}">${aberto ? "▾" : "▸"}</button>`
+      : `<span class="tog-vazio"></span>`;
+    const nome = n.cod ? `<a href="../index.html?folha=${n.cod}&lista=repo" title="Abrir no Explorador">${esc(n.nome)}</a>`
+      : `<span class="agr"${tem && !busca ? ` data-tog="${i}"` : ""}>${esc(n.nome)}</span>`;
+    const sub = n.cod ? `<span class="code">${n.cod}</span>` : `${nGrupos(i)} grupos`;
+    return `<td class="prod" style="padding-left:${8 + 18 * prof}px"><div class="no">${tog}<div>${nome}<small>${sub}</small></div></div></td>`;
+  }
 
-  function linhaMet(pi) { const m = MET[st.met], o = { pi }; let algum = false;
-    edsVis().forEach(e => { const r = byKey.get(pi + "|" + e + "|" + st.rec + "|" + st.modo);
+  function valores(i) { const m = MET[st.met], o = { i }; let algum = false;
+    edsVis().forEach(e => { const r = byKey.get(i + "|" + e + "|" + st.rec + "|" + st.modo);
       o["e" + e] = r ? r[m.i] : null; o["s" + e] = r ? r[8] : 1; if (r) algum = true; });
     const ev = edsVis().filter(e => o["e" + e] != null && o["s" + e] !== 3);
     o.var = ev.length >= 2 ? o["e" + ev[ev.length - 1]] - o["e" + ev[0]] : null;
     o.varDe = ev.length >= 2 ? ED[ev[0]] : "";
-    return algum ? o : null; }
+    o.algum = algum;
+    return o; }
 
   function render() {
     recs.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.i === st.rec)));
     modos.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.i === st.modo)));
     selMet.value = st.met; selCat.value = st.cat;
+    const raiz = st.cat ? porChave.get(st.cat) : 0;
     const q = norm(st.q.trim());
-    const pis = P.map((p, i) => i).filter(i => (!st.cat || P[i].n1 === st.cat) && (!q || norm(P[i].nome).includes(q) || P[i].cod.includes(q)));
-    const rows = pis.map(linhaMet).filter(Boolean);
-    const val = (r, k) => k === "produto" ? norm(P[r.pi].nome) : r[k];
-    rows.sort((a, b) => { const x = val(a, st.sort), y = val(b, st.sort);
+    // busca: nós que casam e seus ancestrais, tudo aberto
+    let mostra = null;
+    if (q) {
+      mostra = new Set();
+      N.forEach((n, i) => { if (norm(n.nome).includes(q) || (n.cod && n.cod.includes(q))) {
+        for (let j = i; j >= 0; j = N[j].pai) mostra.add(j); } });
+    }
+    const V = new Map();
+    const val = i => { if (!V.has(i)) V.set(i, valores(i)); return V.get(i); };
+    const chave = (i, k) => k === "produto" ? norm(N[i].nome) : val(i)[k];
+    const ordena = ids => [...ids].sort((a, b) => { const x = chave(a, st.sort), y = chave(b, st.sort);
       if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
       return (x < y ? -1 : x > y ? 1 : 0) * st.dir; });
-    const cab = document.getElementById("cab"), corpo = document.getElementById("corpo");
+    const linhas = [];
+    const desce = (i, prof) => {
+      if (mostra && !mostra.has(i)) return;
+      if (!val(i).algum) return;
+      const aberto = mostra ? true : abertos.has(i);
+      linhas.push({ i, prof, aberto });
+      if (aberto) ordena(FIL[i]).forEach(f => desce(f, prof + 1));
+    };
+    desce(raiz, 0);
+    const cab = document.getElementById("cab");
     const th = (k, t, tip) => `<th data-k="${k}"${tip ? ` title="${esc(tip)}"` : ""}${st.sort === k ? ` aria-sort="${st.dir < 0 ? "descending" : "ascending"}"` : ""}>${t}</th>`;
     const m = MET[st.met], ev = edsVis();
     cab.innerHTML = th("produto", "Grupo") + ev.map(e => th("e" + e, ED[e])).join("") + th("var", "Variação", "Última menos primeira edição com valor");
-    const mx = Math.max(...rows.flatMap(r => ev.map(e => r["e" + e] || 0)), 0);
-    corpo.innerHTML = rows.map(r => {
-      const v = r.var, cls = v == null ? "" : v > 0 ? "sobe" : v < 0 ? "desce" : "";
-      return `<tr>${celProd(P[r.pi])}${ev.map(e => `<td>${cel(r["e" + e], mx, m.cls, m.d, r["s" + e], P[r.pi], e)}</td>`).join("")}` +
+    // escala das barras: linhas visíveis, sem a raiz (que é 100% ou o total)
+    const mx = Math.max(...linhas.filter(l => l.prof > 0).flatMap(l => ev.map(e => val(l.i)["e" + e] || 0)), 0);
+    corpo.innerHTML = linhas.map(({ i, prof, aberto }) => {
+      const r = val(i), v = r.var, cls = v == null ? "" : v > 0 ? "sobe" : v < 0 ? "desce" : "";
+      return `<tr class="${N[i].cod ? "" : "agreg"}${prof === 0 ? " raiz" : ""}">${celNo(i, prof, aberto, !!mostra)}` +
+        `${ev.map(e => `<td>${cel(r["e" + e], mx, m.cls, m.d, r["s" + e], N[i], e)}</td>`).join("")}` +
         `<td class="var ${cls}" title="${r.varDe ? "desde " + r.varDe : ""}">${v == null ? "–" : (v > 0 ? "+" : "") + fmt(v, m.d)}</td></tr>`; }).join("");
-    if (!rows.length) corpo.innerHTML = `<tr><td colspan="9" class="vazio">Nenhum grupo com esse filtro.</td></tr>`;
+    if (!linhas.length) corpo.innerHTML = `<tr><td colspan="9" class="vazio">Nenhum grupo com esse filtro.</td></tr>`;
     let aviso = "";
     if (st.met === "gasto" && st.rec === 1) aviso = "1987-1988 está em cruzados: sem gasto em reais. A variação começa em 1995-1996.";
     if (st.met === "tot" && st.rec === 1 && st.modo === 1) aviso = "1995-1996 não tem aluguel estimado: o % do consumo de 1995 não é comparável com as outras edições. Use “% do consumo sem aluguel”.";
@@ -218,7 +272,7 @@
     if (st.rec === 0) aviso = (aviso ? aviso + " " : "") + "Brasil começa em 2002-2003; 1987-1988 e 1995-1996 só cobrem as regiões metropolitanas.";
     const a = document.getElementById("aviso"); a.hidden = !aviso; a.textContent = aviso;
     const nucs = ev.map(e => D.totais.find(t => t.ano === ED[e].slice(0, 4) && t.recorte === REC[st.rec] && (t.modo || "mon") === MODOS[st.modo][1])).filter(Boolean);
-    document.getElementById("resumo").textContent = rows.length + " grupos · " + m.nome + " · " + REC[st.rec] + " · despesa " + MODOS[st.modo][0].toLowerCase() + " · famílias na amostra: " +
+    document.getElementById("resumo").textContent = linhas.length + " linhas · " + m.nome + " · " + REC[st.rec] + " · despesa " + MODOS[st.modo][0].toLowerCase() + " · famílias na amostra: " +
       nucs.map(t => t.ano + " " + t.n_uc.toLocaleString("pt-BR")).join(", ");
     salvar();
   }
