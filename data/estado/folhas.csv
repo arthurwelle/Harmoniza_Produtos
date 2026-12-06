@@ -275,12 +275,12 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 37003,37. Educacao,Educacao,Outros cursos,ativo,323,236,6,,,outros
 37004,37. Educacao,Educacao,Livros e revistas tecnicas,ativo,61,20,6,,,outros
 37005,37. Educacao,Educacao,Artigos escolares,ativo,427,219,6,,,outros
-37006,37. Educacao,Educacao,Outras educacao,ativo,242,132,6,,,outros
-38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,327,112,6,,,outros
+37006,37. Educacao,Educacao,Outras educacao,ativo,240,130,6,,,outros
+38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,328,113,6,,,outros
 38002,38. Recreacao_e_cultura,Recreacao_e_cultura,Celular e acessorios,ativo,50,20,5,1987,2026-10-16_claude-v4_recreacao-e-telefonia#r1 (ausencia_estrutural),outros
 38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,139,97,6,,,outros
 38004,38. Recreacao_e_cultura,Recreacao_e_cultura,Diversoes e esportes,ativo,556,291,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
-38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreacao etc,ativo,549,406,6,,,outros
+38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreacao etc,ativo,550,407,6,,,outros
 38006,38. Recreacao_e_cultura,Recreacao_e_cultura,Gastos com viagens,ativo,333,234,6,,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
 39001,39. Servicos_pessoais,Servicos_pessoais,Fumo,ativo,167,152,6,,,outros
 39002,39. Servicos_pessoais,Servicos_pessoais,Cabeleireiro,ativo,75,28,6,,,outros

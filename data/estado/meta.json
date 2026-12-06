@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-11-27",
-  "commit": "d6a189a 2026-11-27 site: valores e explorador com número de edições dinâmico (inclui 2024-2025)",
+  "gerado_em": "2026-12-06",
+  "commit": "a752a01 2026-11-27 site: explorador conta os anos a partir de ANOS",
   "folhas": 325,
   "produtos": 53758,
   "celulas": 25683,
@@ -218,6 +218,11 @@
     },
     {
       "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "tipo": "global",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-06_arthurwelle_auditoria-2024",
       "tipo": "global",
       "autor": "arthurwelle"
     }
