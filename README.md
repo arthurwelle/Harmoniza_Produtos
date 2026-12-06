@@ -44,6 +44,17 @@ python valores/gerar_valores.py C:/Users/arthur/Desktop/POF   # pasta com POF<an
 
 Rodar de novo depois de cada onda que mude o de-para (depois do `hp_site.py`).
 
+A tabela é uma árvore colapsável: grupos de consumo reunidos pela hierarquia de `valores/hierarquia.py`
+(grupos da POF 2017 do IBGE; na Alimentação, no domicílio por grupo e subgrupo de alimentos, e fora do domicílio).
+O mesmo script grava `data/valores/hierarquia.csv`, que a aba Composição do gasto também usa.
+
+## Aba Composição do gasto
+
+`composicao/index.html` mostra a despesa média mensal por UC como mapa de áreas (treemap) aninhado, de 1987 a 2024,
+para todas as UCs e para os 10% mais pobres e mais ricos, com o gráfico de evolução de cada caixa entre as edições.
+O arquivo é gerado fora do repositório, pela pasta `Treemap` ao lado do clone (`R/01_prepara_dados.R` e
+`R/02_monta_html.R`), a partir dos microdados harmonizados e de `data/valores/hierarquia.csv`.
+
 ## Regenerar os dados da lista do repositório
 
 ```bash
