@@ -49,6 +49,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2026-11-21_arthurwelle_valor-imovel-2017 | familia | 1 | 1 |  |
 | 2026-11-27_arthurwelle_entrada-2024 | entrada-de-ano | 5538 | 5538 |  |
 | 2026-11-27_arthurwelle_entrada-2024-estruturais | global | 8 | 8 |  |
+| 2026-12-06_arthurwelle_auditoria-2024 | global | 5 | 5 |  |
 
 ## Regras ativas
 | id | tipo | enunciado | grupos | anos |
@@ -5870,6 +5871,7 @@ Células por ano: 1987: 48 · 1995: 44 · 2002: 54 · 2008: 73 · 2017: 54 · 20
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a4480 ATRIBUIR **aceita** ( → 33004). IA: [sugestão aceita] aceita a sugestão do passo 2 (sem descrição correspondente em 2017; sugestão = grupo mais pesado com o mesmo nivel4 IBGE; possível produto novo (CRIAR) ou ausência estrutural (R5)) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a4481 ATRIBUIR **aceita** ( → 33004). IA: [regra frete] FRETE (item novo de 2024): grupo dominante do quadro 417 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a4482 ATRIBUIR **aceita** ( → 33004). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 33004 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-12-06_arthurwelle_auditoria-2024#p03 MANTER **aceita**. IA: Seguir o análogo de 2017 (quadro de equipamentos esportivos). A classificação do IBGE mudou, mas a R8 manda manter o grupo. Humano (arthur): Arthur (2026-12-06), via conversa: aceitou as duas mudanças e os três MANTER como propostos.
 
 #### 33005 — Joias e bijuterias
 Vestuario · status **ativo** · criado em base
@@ -6588,6 +6590,7 @@ Células por ano: 1987: 15 · 1995: 15 · 2002: 13 · 2008: 13 · 2017: 12 · 20
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5003 ATRIBUIR **aceita** ( → 36010). IA: [sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.45); candidatos próximos em grupos diferentes; sugestão pelo nivel4 IBGE) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5014 ATRIBUIR **aceita** ( → 36010). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 36010 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5021 ATRIBUIR **aceita** ( → 36010). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 36010 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-12-06_arthurwelle_auditoria-2024#p05 MANTER **aceita**. IA: Seguem o análogo de 2017. Humano (arthur): Arthur (2026-12-06), via conversa: aceitou as duas mudanças e os três MANTER como propostos.
 
 ### 37. Educacao
 
@@ -6736,6 +6739,7 @@ Células por ano: 1987: 3 · 1995: 15 · 2002: 15 · 2008: 52 · 2017: 87 · 202
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5285 ATRIBUIR **aceita** ( → 37003). IA: [sugestão conferida uma a uma pela IA] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.45); candidatos próximos em grupos diferentes; sugestão pelo nivel4 IBGE) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5286 ATRIBUIR **aceita** ( → 37003). IA: [sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.60); candidatos próximos em grupos diferentes) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5287 ATRIBUIR **aceita** ( → 37003). IA: [sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.60)) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-12-06_arthurwelle_auditoria-2024#p04 MANTER **aceita**. IA: Mudar o grupo só em 2024 quebraria a série de 37003; mudar em todos os anos é decisão de taxonomia, fora desta onda. Humano (arthur): Arthur (2026-12-06), via conversa: aceitou as duas mudanças e os três MANTER como propostos.
 
 #### 37004 — Livros e revistas tecnicas
 Educacao · status **ativo** · criado em base
@@ -6851,7 +6855,7 @@ Células por ano: 1987: 12 · 1995: 24 · 2002: 24 · 2008: 12 · 2017: 74 · 20
 
 #### 37006 — Outras educacao
 Educacao · status **ativo** · criado em base
-Células por ano: 1987: 15 · 1995: 14 · 2002: 23 · 2008: 23 · 2017: 27 · 2024: 30 (padrão 111111)
+Células por ano: 1987: 15 · 1995: 14 · 2002: 23 · 2008: 23 · 2017: 27 · 2024: 28 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_educacao-despesas-diversas#p01 MOVER **aceita** (34007 → 37006). IA: Outlier pontual: os mesmos produtos estão em 37006 em todas as outras edições em que aparecem (pelo menos 4); só em 1987 a célula está em 34007, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 37006) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_educacao-despesas-diversas#p02 MOVER **aceita** (37001 → 37006). IA: Outlier pontual: os mesmos produtos estão em 37006 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 37001, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 37006) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_educacao-despesas-diversas#p04 MOVER **aceita** (37006 → 37005). IA: Outlier pontual: os mesmos produtos estão em 37005 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 37006, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 37005) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005. Humano (claude-ia (ADR 0005)): —
@@ -6896,12 +6900,13 @@ Células por ano: 1987: 15 · 1995: 14 · 2002: 23 · 2008: 23 · 2017: 27 · 20
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5279 ATRIBUIR **aceita** ( → 37006). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 37006 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5288 ATRIBUIR **aceita** ( → 37006). IA: [sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.60)) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5290 ATRIBUIR **aceita** ( → 37006). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 37006 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-12-06_arthurwelle_auditoria-2024#p02 MOVER **aceita** (37006 → 38001). IA: Segue a célula análoga de 2017 (R7). O nome do grupo 38001 não descreve bem software, mas a série fica comparável; renomear é outra discussão. Humano (arthur): Arthur (2026-12-06), via conversa: aceitou as duas mudanças e os três MANTER como propostos.
 
 ### 38. Recreacao_e_cultura
 
 #### 38001 — Brinquedos e jogos
 Recreacao_e_cultura · status **ativo** · criado em base
-Células por ano: 1987: 8 · 1995: 9 · 2002: 8 · 2008: 8 · 2017: 36 · 2024: 43 (padrão 111111)
+Células por ano: 1987: 8 · 1995: 9 · 2002: 8 · 2008: 8 · 2017: 36 · 2024: 44 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_cynthia-folha-38#p04 REVISAR **aceita**. IA: A revisão manual aponta outlier pontual, mas o detector não o confirmou: a célula tem itens sem histórico ou de outro conceito, ou o histórico não é unânime (R1). Precisa olhar a célula inteira. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_cynthia-folha-38#p05 REVISAR **aceita**. IA: A revisão manual aponta outlier pontual, mas o detector não o confirmou: a célula tem itens sem histórico ou de outro conceito, ou o histórico não é unânime (R1). Precisa olhar a célula inteira. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_cynthia-folha-38#p06 REVISAR **aceita**. IA: A revisão manual aponta outlier pontual, mas o detector não o confirmou: a célula tem itens sem histórico ou de outro conceito, ou o histórico não é unânime (R1). Precisa olhar a célula inteira. Humano (claude-ia (ADR 0005)): —
@@ -6962,6 +6967,12 @@ Células por ano: 1987: 8 · 1995: 9 · 2002: 8 · 2008: 8 · 2017: 36 · 2024: 
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5079 ATRIBUIR **aceita** ( → 38001). IA: [sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.63)) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5080 ATRIBUIR **aceita** ( → 38001). IA: [regra frete] FRETE (item novo de 2024): grupo dominante do quadro 424 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5081 ATRIBUIR **aceita** ( → 38001). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38001 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-11-27_arthurwelle_entrada-2024#a5253 ATRIBUIR **aceita** ( → 37006). IA: [decisão explícita] software (aquisição): mesmo grupo da assinatura (430047); sem análogo direto em 2017 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-11-27_arthurwelle_entrada-2024#a5254 ATRIBUIR **aceita** ( → 37006). IA: [sugestão conferida uma a uma pela IA] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.23); nível 3 IBGE difere do melhor candidato) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-12-06_arthurwelle_auditoria-2024#p01 MOVER **aceita** (38001 → 38005). IA: Mesmo produto, mesmo quadro (424 = 43 de 2017); a diferença é só de grafia. Humano (arthur): Arthur (2026-12-06), via conversa: aceitou as duas mudanças e os três MANTER como propostos.
+- Decisão 2026-12-06_arthurwelle_auditoria-2024#p02 MOVER **aceita** (37006 → 38001). IA: Segue a célula análoga de 2017 (R7). O nome do grupo 38001 não descreve bem software, mas a série fica comparável; renomear é outra discussão. Humano (arthur): Arthur (2026-12-06), via conversa: aceitou as duas mudanças e os três MANTER como propostos.
+- Decisão 2026-12-06_arthurwelle_auditoria-2024#p03 MANTER **aceita**. IA: Seguir o análogo de 2017 (quadro de equipamentos esportivos). A classificação do IBGE mudou, mas a R8 manda manter o grupo. Humano (arthur): Arthur (2026-12-06), via conversa: aceitou as duas mudanças e os três MANTER como propostos.
+- Decisão 2026-12-06_arthurwelle_auditoria-2024#p05 MANTER **aceita**. IA: Seguem o análogo de 2017. Humano (arthur): Arthur (2026-12-06), via conversa: aceitou as duas mudanças e os três MANTER como propostos.
 
 #### 38002 — Celular e acessorios
 Recreacao_e_cultura · status **ativo** · criado em base
@@ -7127,7 +7138,7 @@ Células por ano: 1987: 34 · 1995: 54 · 2002: 57 · 2008: 51 · 2017: 34 · 20
 
 #### 38005 — Outras recreacao etc
 Recreacao_e_cultura · status **ativo** · criado em base
-Células por ano: 1987: 29 · 1995: 29 · 2002: 43 · 2008: 71 · 2017: 84 · 2024: 150 (padrão 111111)
+Células por ano: 1987: 29 · 1995: 29 · 2002: 43 · 2008: 71 · 2017: 84 · 2024: 151 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_1995-copia-de-1987#p01 MANTER **aceita**. IA: A coincidência de grupo com 1987 não é erro quando as edições seguintes confirmam. Nada a mudar. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_2017-quadros-deslocados#p01 MOVER **aceita** (38005 → 32004). IA: Utensílio doméstico em recreação só em 2017, no bloco do quadro 16 que a aba de 2017 deslocou. Outras edições e IBGE concordam no grupo: duas fontes ⇒ ALTA (ADR 0005). Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_2017-quadros-deslocados#p02 MOVER **aceita** (38005 → 32003). IA: Mesmo padrão do quadro 16 de 2017; outras edições e IBGE concordam em 32003. Humano (claude-ia (ADR 0005)): —
@@ -7322,6 +7333,7 @@ Células por ano: 1987: 29 · 1995: 29 · 2002: 43 · 2008: 71 · 2017: 84 · 20
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5033 ATRIBUIR **aceita** ( → 38005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5036 ATRIBUIR **aceita** ( → 38005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5037 ATRIBUIR **aceita** ( → 38005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-11-27_arthurwelle_entrada-2024#a5038 ATRIBUIR **aceita** ( → 38001). IA: [sugestão aceita] aceita a sugestão do passo 2 (sem descrição correspondente em 2017; sugestão = grupo mais pesado com o mesmo nivel4 IBGE; possível produto novo (CRIAR) ou ausência estrutural (R5)) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5039 ATRIBUIR **aceita** ( → 38005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5040 ATRIBUIR **aceita** ( → 38005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5041 ATRIBUIR **aceita** ( → 38005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
@@ -7333,6 +7345,7 @@ Células por ano: 1987: 29 · 1995: 29 · 2002: 43 · 2008: 71 · 2017: 84 · 20
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5059 ATRIBUIR **aceita** ( → 38005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5071 ATRIBUIR **aceita** ( → 38005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5073 ATRIBUIR **aceita** ( → 38005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-12-06_arthurwelle_auditoria-2024#p01 MOVER **aceita** (38001 → 38005). IA: Mesmo produto, mesmo quadro (424 = 43 de 2017); a diferença é só de grafia. Humano (arthur): Arthur (2026-12-06), via conversa: aceitou as duas mudanças e os três MANTER como propostos.
 
 #### 38006 — Gastos com viagens
 Recreacao_e_cultura · status **ativo** · criado em base
