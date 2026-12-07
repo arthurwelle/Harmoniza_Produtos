@@ -6,57 +6,45 @@
 <title>Harmonização POF 1987–2024 · Composição do gasto</title>
 <style>
 .viz-root {
+  /* mesmos tokens do Explorador e de Valores (só tema claro) */
   color-scheme: light;
-  --surface-0: #f6f6f4;
+  --surface-0: #f6f7f9;
   --surface-1: #ffffff;
-  --border: #dcdcd8;
-  --text-primary: #191919;
-  --text-secondary: #666666;
+  --border: #e2e6ea;
+  --text-primary: #1d2733;
+  --text-secondary: #6b7785;
   --text-on-fill: #ffffff;
   --gap: #ffffff;
   --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600;
   --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
   --s9: #8d2661; --s10: #8d92e7; --s11: #7d460b; --s12: #c841a5;
-  --other: #9a9a96;
-  --grid: #e6e6e2;
-  --accent: #257de0;
-}
-@media (prefers-color-scheme: dark) {
-  .viz-root {
-    color-scheme: dark;
-    --surface-0: #111111;
-    --surface-1: #191919;
-    --border: #333333;
-    --text-primary: #efefef;
-    --text-secondary: #9c9c9c;
-    --gap: #191919;
-    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
-    --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
-    --s9: #8632b6; --s10: #995a1b; --s11: #635ce5; --s12: #ae1173;
-    --other: #6b6b68;
-    --grid: #2c2c2c;
-    --accent: #338ced;
-  }
+  --other: #9aa1a9;
+  --grid: #eef1f4;
+  --accent: #2563eb;
 }
 * { box-sizing: border-box; }
 body { margin: 0; }
+html, body { background: var(--surface-0, #f6f7f9); }
 .viz-root {
-  font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font: 14px/1.45 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   background: var(--surface-0); color: var(--text-primary);
-  min-height: 100vh; padding: 20px 24px 40px;
+  max-width: 1240px; margin: 0 auto; padding: 14px 16px 48px;
 }
-h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
-.sub { color: var(--text-secondary); margin: 0 0 16px; max-width: 980px; }
-.filtros { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: flex-end; margin-bottom: 14px; }
-.filtro label.t { display: block; font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
-.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--surface-1); }
+h1 { font-size: 16px; font-weight: 700; margin: 0 0 4px; }
+.sub { color: var(--text-secondary); margin: 0 0 4px; max-width: 90ch; }
+.filtros { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: flex-end; padding: 12px 0; margin-bottom: 12px;
+  border-bottom: 1px solid var(--border); }
+.filtro label.t { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;
+  color: var(--text-secondary); margin-bottom: 3px; }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--border); border-radius: 7px; overflow: hidden; background: var(--surface-1); }
 .seg button {
-  font: inherit; font-size: 13px; border: 0; background: transparent; color: var(--text-primary);
-  padding: 6px 11px; cursor: pointer; border-right: 1px solid var(--border);
+  font: inherit; font-size: 12.5px; font-weight: 600; border: 0; background: transparent; color: var(--text-secondary);
+  padding: 6px 10px; cursor: pointer; border-right: 1px solid var(--border);
 }
 .seg button:last-child { border-right: 0; }
-.seg button[aria-pressed="true"] { background: var(--accent); color: #fff; }
-.seg button:disabled { color: var(--text-secondary); opacity: .45; cursor: not-allowed; }
+.seg button[aria-pressed="true"] { background: var(--text-primary); color: #fff; }
+.seg button:disabled { opacity: .4; cursor: not-allowed; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .migalhas { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; min-height: 28px; margin-bottom: 8px; font-size: 13px; }
 .migalhas button { font: inherit; border: 0; background: none; color: var(--accent); cursor: pointer; padding: 2px 4px; border-radius: 4px; }
 .migalhas button:hover { background: var(--surface-1); }
@@ -64,7 +52,7 @@ h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
 .migalhas .sep { color: var(--text-secondary); }
 .paineis { display: grid; gap: 16px; }
 .paineis.dois { grid-template-columns: 1fr 1fr; }
-.painel { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 12px; min-width: 0; }
+.painel { background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 12px; min-width: 0; }
 .painel .cab { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 8px; flex-wrap: wrap; }
 .painel .cab .nome { font-weight: 600; }
 .painel .cab .info { color: var(--text-secondary); font-size: 12px; }
@@ -98,7 +86,7 @@ h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
 .tabela tr.clic { cursor: pointer; }
 .tabela tr.clic:hover td { background: var(--surface-0); }
 .tile.sel rect.fundo, g.neto.sel rect.neto { stroke: var(--text-primary); stroke-width: 3px; }
-.evol { margin-top: 16px; background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+.evol { margin-top: 16px; background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 12px; }
 .evol .cab { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
 .evol .titulo { font-weight: 600; }
 .evol .info { color: var(--text-secondary); font-size: 12px; }
@@ -483,7 +471,7 @@ details.notas li { margin: 4px 0; }
   // linhas do gráfico de evolução: identidade fixa por grupo de renda
   const LINHAS = [["todos", "Todas as UCs", "--text-secondary"], ["p10", "10% mais pobres", "--s2"], ["d10", "10% mais ricos", "--s1"]];
 
-  const st = { ano: "2024", rec: "brasil", grupo: "todos", desp: "mon", alug: "com", medida: "rs", caminho: [], sel: null };
+  const st = { ano: "2024", rec: "rm", grupo: "todos", desp: "mon", alug: "com", medida: "rs", caminho: [], sel: null };
 
   // cor segue a caixa, não a posição: ordem fixa por nível, atribuída pelo ranking de 2017.
   // Itens originais mudam de redação e código entre edições; casam pela chave do nome
