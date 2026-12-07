@@ -148,7 +148,7 @@ details.notas li { margin: 4px 0; }
       <li>1987: os valores da POF estão em cruzados de 15/10/1987. A conversão segue Corseuil e Foguel (Ipea, TD 897, 2002): IPCA de outubro de 1987 a maio de 2025, divisão por 2,75 bilhões (trocas de moeda de 1989, 1993 e 1994) e acréscimo de 22,2% referente a julho de 1994, quando o índice em URV deixou de registrar a inflação em cruzeiro real de junho. Fator: 0,2953 (a tabela do TD 897, com INPC, daria 0,2879). Com inflação mensal acima de 10% no período da pesquisa, o nível de 1987 é menos preciso que o dos outros anos; as participações não dependem do deflator.</li>
       <li>Base: todos os registros dos arquivos <code>Despesas_POF_&lt;ano&gt;.gz</code> (consumo, outras despesas correntes, aumento do ativo e diminuição do passivo). Ficam fora o inventário de bens (88888) e o valor declarado de imóvel adquirido (89001).</li>
       <li>Classificação: produtos harmonizados do repositório Harmoniza_Produtos (<code>harmonizacao/estado</code>), os mesmos em todas as edições. A hierarquia vem de <code>valores/hierarquia.py</code> do repositório, a mesma da aba Valores ao longo do tempo. Níveis: macrogrupo; grupo de consumo como na POF 2017 do IBGE (Serviços e taxas dentro de Habitação, Fumo como grupo, Viagens em Transporte); na Alimentação, no domicílio (grupo, subgrupo) e fora do domicílio; produto harmonizado; item original do ano. Aluguel abre em monetário e estimado. As deduções do rendimento (IR, previdência) ficam no de-para com o código do rendimento; aqui vão para Impostos (41001), Contribuições trabalhistas (41002) ou Outras despesas (41006).</li>
-      <li>Evolução: ao clicar numa caixa, o gráfico abaixo do mapa mostra o mesmo nó em todas as edições, para todas as UCs, os 10% mais pobres e os 10% mais ricos. Até o produto harmonizado os nós são comparáveis entre anos; um nó ausente numa edição conta como zero. Os itens originais mudam de nome e de código entre edições, e aparecem só nos anos em que existem com o mesmo nome.</li>
+      <li>Evolução: ao clicar numa caixa, o gráfico abaixo do mapa mostra o mesmo nó em todas as edições, para todas as UCs, os 10% mais pobres e os 10% mais ricos. Até o produto harmonizado os nós são comparáveis entre anos; um nó ausente numa edição conta como zero. Os itens originais mudam de código entre edições; casam pelo nome (sem código e sem acento) dentro do mesmo produto harmonizado, e aparecem só nos anos em que existe item com o mesmo nome.</li>
       <li>Grupos de renda: décimos de renda per capita da UC, com pessoas ordenadas e ponderadas. Empregados domésticos e seus parentes ficam fora da conta. De 2002 a 2024 a renda é a <code>RENDA_TOTAL</code> do IBGE (monetária e não monetária). Em 1987 é a soma da renda familiar do arquivo de moradores (V2260), que reproduz as tabelas de recebimento publicadas pelo IBGE. Em 1995 é a soma dos rendimentos do arquivo de rendas.</li>
       <li>Abrangência: 1987 e 1995 cobrem só as 11 áreas metropolitanas. Para comparar com elas, escolha "Regiões metropolitanas" nos outros anos.</li>
       <li>Despesa monetária (padrão): só aquisições pagas em dinheiro, cheque ou cartão, à vista ou a prazo, para a própria UC ou para outra. Ficam fora as aquisições não monetárias (doação, inclusive bens e serviços fornecidos pelo governo, retirada do negócio, troca, produção própria) e o aluguel estimado. É a única despesa comparável em toda a série: as POFs de 1987 e 1995 não registram aquisição não monetária. Em 2024 o IBGE passou a registrar separadamente o que é "doado ou fornecido pelo governo" (escola pública, SUS, remédios, livros didáticos), com valor imputado, cerca de 6,5% da despesa total. Isso eleva a despesa total de educação e saúde de 2024 sem mudança equivalente no gasto das famílias.</li>
@@ -786,10 +786,18 @@ details.notas li { margin: 4px 0; }
 
   // ---------- evolução entre edições ----------
   // valor do nó (caminho de nomes) numa árvore; null = não comparável / ausente
+  // item original: o código muda entre edições, então casa pelo nome sem código e sem acento
+  // (soma os itens de mesmo nome no mesmo nó)
   function valorNo(raiz, nomes) {
     let n = raiz;
     for (let i = 0; i < nomes.length; i++) {
-      const f = (n.children || []).find(c => c.data[0] === nomes[i]);
+      const nm = nomes[i];
+      if (i === nomes.length - 1 && / \[\d+\]$/.test(nm)) {
+        const k = chaveNome(nm);
+        const fs = (n.children || []).filter(c => !c.children && chaveNome(c.data[0]) === k);
+        return fs.length ? fs.reduce((s, c) => s + c.value, 0) : null;
+      }
+      const f = (n.children || []).find(c => c.data[0] === nm);
       if (!f) return eItem(nomes[nomes.length - 1]) ? null : 0;
       n = f;
     }
@@ -821,7 +829,7 @@ details.notas li { margin: 4px 0; }
     const esq = document.createElement("div");
     const aviso = [];
     if (st.rec === "brasil") aviso.push("Brasil: só a partir de 2002; para 1987 e 1995, escolha Regiões metropolitanas");
-    if (eItem(nome)) aviso.push("item original: aparece só nas edições em que existe com o mesmo nome e código");
+    if (eItem(nome)) aviso.push("item original: casa entre edições pelo nome, sem o código");
     if (st.desp === "tot") {
       aviso.push("1987 e 1995 só registram despesa monetária");
       if (st.alug === "com") aviso.push("1995 não tem aluguel estimado");
@@ -899,12 +907,13 @@ details.notas li { margin: 4px 0; }
     if (DESPS.some(x => x[0] === p.get("desp"))) st.desp = p.get("desp");
     if (ALUGS.some(x => x[0] === p.get("alug"))) st.alug = p.get("alug");
     if (MEDIDAS.some(x => x[0] === p.get("m"))) st.medida = p.get("m");
-    if (p.get("c")) st.caminho = p.get("c").split("/").filter(Boolean);
+    const dec = s => { try { return decodeURIComponent(s); } catch (e) { return s; } };
+    if (p.get("c")) st.caminho = p.get("c").split("/").filter(Boolean).map(dec);
     if (p.get("s")) st.sel = p.get("s");
   }
   function gravaHash() {
     const p = new URLSearchParams({ ano: st.ano, rec: st.rec, grupo: st.grupo, desp: st.desp, alug: st.alug, m: st.medida });
-    if (st.caminho.length) p.set("c", st.caminho.join("/"));
+    if (st.caminho.length) p.set("c", st.caminho.map(encodeURIComponent).join("/"));
     if (st.sel) p.set("s", st.sel);
     history.replaceState(null, "", "#" + p.toString());
   }
@@ -925,7 +934,13 @@ details.notas li { margin: 4px 0; }
     // folha marcada que não existe nesta edição: some
     if (st.sel && ref) {
       const { n, prof } = noAtual(ref);
-      if (prof !== st.caminho.length || !(n.children || []).some(c => c.data[0] === st.sel)) st.sel = null;
+      const fs = n.children || [];
+      if (prof !== st.caminho.length) st.sel = null;
+      else if (!fs.some(c => c.data[0] === st.sel)) {
+        // item com outro código nesta edição: segue pelo nome
+        const k = chaveNome(st.sel), f = eItem(st.sel) && fs.find(c => !c.children && chaveNome(c.data[0]) === k);
+        st.sel = f ? f.data[0] : null;
+      }
     }
     gravaHash();
     migalhas(ref);
