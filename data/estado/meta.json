@@ -1,10 +1,10 @@
 {
   "gerado_em": "2026-12-07",
-  "commit": "942a8cb 2026-12-06 composicao: evolução abre em % da despesa por padrão",
+  "commit": "76520af 2026-12-07 onda 2026-12-07_arthurwelle_correcoes-2008-alimentos: linguiça, leite integral industrializado e achocolatado em pó 2008-2024 voltam aos grupos de 1987-2002; vísceras como subgrupo de Carnes",
   "folhas": 325,
   "produtos": 53758,
   "celulas": 25683,
-  "decisoes_aplicadas": 7212,
+  "decisoes_aplicadas": 7216,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -228,6 +228,11 @@
     },
     {
       "onda": "2026-12-07_arthurwelle_correcoes-2008-alimentos",
+      "tipo": "familia",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-07_arthurwelle_frutas-secas-flan-2008",
       "tipo": "familia",
       "autor": "arthurwelle"
     }

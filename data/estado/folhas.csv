@@ -162,12 +162,12 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 12102,12. Açúcares e produtos de confeitaria,"12.1 Açúcares, doces e produtos de confeitaria",Açúcar refinado; Açúcar não especificado; Açúcar demerara,ativo,56,19,6,,,food
 12103,12. Açúcares e produtos de confeitaria,"12.1 Açúcares, doces e produtos de confeitaria",Outros,ativo,194,75,6,,,food
 12201,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce a base de leite,ativo,285,100,6,,,food
-12202,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce de fruta,ativo,388,63,6,,,food
+12202,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce de fruta,ativo,431,66,6,,,food
 12203,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Sorvete,ativo,107,34,6,,,food
-12204,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,ativo,826,294,6,,,food
+12204,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,ativo,853,297,6,,,food
 12205,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Pamonha,ativo,6,6,6,,,food
 12301,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Chocolate em pó,ativo,134,9,6,,,food
-12302,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Outros; Polpa de fruta; Gelatina; Mel de abelha,ativo,129,52,6,,,food
+12302,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Outros; Polpa de fruta; Gelatina; Mel de abelha,ativo,59,46,6,,,food
 12303,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Mel de abelha,ativo,42,9,6,,,food
 12304,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Melado de cana,ativo,9,6,6,,,food
 12305,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Gelatina,ativo,32,12,6,,,food
