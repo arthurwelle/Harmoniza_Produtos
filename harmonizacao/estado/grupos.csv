@@ -122,10 +122,10 @@ Cod_harmo,nome,nivel1,nivel2,status,criado_em,extinto_em,substituido_por,nome_or
 07506,Outras; Cane salgada não especificada; Costela de porco salgada; Paio; Pé de porco salgado; Salame,7. Carnes,7.5 Carnes suínas outras,ativo,base,,,x.x.xx Outrasx.x.x Cane salgada não especificadax.x.x Costela de porco salgadax.x.x Paiox.x.x Pé de porco salgadox.x.x Salame
 07601,Linguiça,7. Carnes,7.6 Carnes de outros animais,ativo,base,,,x.x.x Linguiça
 07602,Outras; Carne de cabrito; Carne de carneiro,7. Carnes,7.6 Carnes de outros animais,ativo,base,,,x.x.x Outrasx.x.x Carne de cabritox.x.x Carne de carneiro
-08101,Bovina Fígado,8. Vísceras,8.1 Vísceras,ativo,base,,,x.x.x Bovina Fígado
-08102,Bovina Outras; Bucho; Língua,8. Vísceras,8.1 Vísceras,ativo,base,,,x.x.x Bovina Outrasx.x.x Buchox.x.x Língua
-08103,Vísceras suínas,8. Vísceras,8.1 Vísceras,ativo,base,,,x.x.x Vísceras suínasx.x Vísceras suínas
-08104,Outras vísceras,8. Vísceras,8.1 Vísceras,ativo,base,,,x.x.x Outras víscerasx.x Outras vísceras
+08101,Bovina Fígado,7. Carnes,7.7 Vísceras,ativo,base,,,x.x.x Bovina Fígado
+08102,Bovina Outras; Bucho; Língua,7. Carnes,7.7 Vísceras,ativo,base,,,x.x.x Bovina Outrasx.x.x Buchox.x.x Língua
+08103,Vísceras suínas,7. Carnes,7.7 Vísceras,ativo,base,,,x.x.x Vísceras suínasx.x Vísceras suínas
+08104,Outras vísceras,7. Carnes,7.7 Vísceras,ativo,base,,,x.x.x Outras víscerasx.x Outras vísceras
 09101,Bacalhau,9. Pescados,9.1 Pescados de água salgada,ativo,base,,,x.x.x Bacalhau
 09102,Camarão fresco,9. Pescados,9.1 Pescados de água salgada,ativo,base,,,x.x.x Camarão fresco
 09103,Corvina fresca,9. Pescados,9.1 Pescados de água salgada,ativo,base,,,x.x.x Corvina fresca

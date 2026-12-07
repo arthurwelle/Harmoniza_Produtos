@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-06",
-  "commit": "a752a01 2026-11-27 site: explorador conta os anos a partir de ANOS",
+  "gerado_em": "2026-12-07",
+  "commit": "942a8cb 2026-12-06 composicao: evolução abre em % da despesa por padrão",
   "folhas": 325,
   "produtos": 53758,
   "celulas": 25683,
-  "decisoes_aplicadas": 7202,
+  "decisoes_aplicadas": 7212,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -224,6 +224,11 @@
     {
       "onda": "2026-12-06_arthurwelle_auditoria-2024",
       "tipo": "global",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-07_arthurwelle_correcoes-2008-alimentos",
+      "tipo": "familia",
       "autor": "arthurwelle"
     }
   ]
