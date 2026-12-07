@@ -122,10 +122,10 @@ Cod_harmo,nome,n1,h0,h1,h2,h3,h4,h5
 07506,Outras,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes suínas outras,07506 Outras
 07601,Linguiça,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes de outros animais,07601 Linguiça
 07602,Outras,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes de outros animais,07602 Outras
-08101,Bovina Fígado,8,Despesas de consumo,Alimentação,No domicílio,Vísceras,,08101 Bovina Fígado
-08102,Bovina Outras,8,Despesas de consumo,Alimentação,No domicílio,Vísceras,,08102 Bovina Outras
-08103,Vísceras suínas,8,Despesas de consumo,Alimentação,No domicílio,Vísceras,,08103 Vísceras suínas
-08104,Outras vísceras,8,Despesas de consumo,Alimentação,No domicílio,Vísceras,,08104 Outras vísceras
+08101,Bovina Fígado,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Vísceras,08101 Bovina Fígado
+08102,Bovina Outras,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Vísceras,08102 Bovina Outras
+08103,Vísceras suínas,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Vísceras,08103 Vísceras suínas
+08104,Outras vísceras,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Vísceras,08104 Outras vísceras
 09101,Bacalhau,9,Despesas de consumo,Alimentação,No domicílio,Pescados,Pescados de água salgada,09101 Bacalhau
 09102,Camarão fresco,9,Despesas de consumo,Alimentação,No domicílio,Pescados,Pescados de água salgada,09102 Camarão fresco
 09103,Corvina fresca,9,Despesas de consumo,Alimentação,No domicílio,Pescados,Pescados de água salgada,09103 Corvina fresca

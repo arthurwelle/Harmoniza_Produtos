@@ -1,0 +1,73 @@
+{
+ "onda": "2026-12-07_arthurwelle_frutas-secas-flan-2008",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Aplica as duas propostas adiadas da onda correcoes-2008-alimentos (p07, p08): frutas secas e pó para flan de 2008-2024 voltam aos grupos de 1987-2002.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "Frutas secas/desidratadas 2008-2024 (69024) para Doce de fruta, como em 1987-2002",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:69024",
+      "2017:69024",
+      "2024:369024"
+     ],
+     "para": "12202"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a1362"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6",
+    "R7"
+   ],
+   "evidencia": "2002:67024 (ABACAXI SECO OU DESIDRATADO, AMEIXA SECA ... 10 itens), 1987:6724 AMEIXA SECA|PASSA e 1995:6724 FRUTA SECA OU DESIDRATADA estão em 12202. 2008/2017:69024 (21 itens, mesmos nomes) e 2024:369024 FRUTA SECA OU DESIDRATADA estão em 12302 Outros.",
+   "motivo_ia": "Mesmo produto e mesmo sufixo de código (quadro 67/69, 024); parte do salto de 12302 de 1% para 23% em 2008.",
+   "conflito": {
+    "decisao_anterior": "2026-11-27_arthurwelle_entrada-2024#a1362",
+    "nova_evidencia": "a célula 2017 de origem estava no grupo errado (herança da base); 2024 só copiou 2017 pela R7",
+    "solucao": "mover as três edições juntas"
+   },
+   "impacto": "12302 perde 3 células; 12202 ganha 3."
+  },
+  {
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "Pó para flan/base de sorvete 2008-2024 (69028) para Outros; Rapadura, como em 1987-2002",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:69028",
+      "2017:69028",
+      "2024:369028"
+     ],
+     "para": "12204"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a1366"
+   ],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6",
+    "R7"
+   ],
+   "evidencia": "1987:6728 FLAN (MISTURA INDUSTRIAL)|PO PARA FLAN e 2002:67028 FLAN|PO DE FLAN estão em 12204. 2008/2017:69028 (BASE PARA SORVETE, FLAN EM PO, PO DE FLAN ... 13 itens) e 2024:369028 MISTURA INDUSTRIAL DE DOCE, SORVETE E PUDIM estão em 12302.",
+   "motivo_ia": "Mesmo produto e mesmo sufixo de código; outra parte do salto de 12302.",
+   "conflito": {
+    "decisao_anterior": "2026-11-27_arthurwelle_entrada-2024#a1366",
+    "nova_evidencia": "a célula 2017 de origem estava no grupo errado (herança da base); 2024 só copiou 2017 pela R7",
+    "solucao": "mover as três edições juntas"
+   },
+   "impacto": "12302 perde 3 células; 12204 ganha 3."
+  }
+ ]
+}

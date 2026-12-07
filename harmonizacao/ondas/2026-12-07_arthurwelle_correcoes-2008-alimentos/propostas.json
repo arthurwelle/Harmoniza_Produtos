@@ -1,0 +1,324 @@
+{
+ "onda": "2026-12-07_arthurwelle_correcoes-2008-alimentos",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Erros de atribuição herdados da base em 2008/2017 e copiados para 2024: linguiça em carne bovina e em salsicha, leite integral industrializado em leite fresco, achocolatado em laticínios, frutas secas e pó de flan em Outros. Mais vísceras como subgrupo de Carnes.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "Linguiça 2008-2024 (81022) para Linguiça",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:81022",
+      "2017:81022",
+      "2024:381022"
+     ],
+     "para": "07601"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a2933"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1",
+    "R6"
+   ],
+   "evidencia": "2008/2017:81022 reúne LINGUICA BOVINA, CALABRESA, DE FRANGO, SUINA, TOSCANA etc. (14-17 itens) e está em 07208 Outros (bovinas de segunda). Em 1987-2002 as linguiças estão em 07601 (1987: LINGUIÇA PACOTE/VAREJO; 2002: 11 itens LINGUICA ...). 2024:381022 LINGUICA NO VAREJO herdou 07208 de 2017.",
+   "motivo_ia": "Mesmo produto em todas as edições; 07601 cai de ~95% para ~28% do subgrupo em 2008 só por causa da atribuição.",
+   "conflito": {
+    "decisao_anterior": "2026-11-27_arthurwelle_entrada-2024#a2933",
+    "nova_evidencia": "a célula 2017 de origem estava no grupo errado (herança da base); 2024 só copiou 2017 pela R7",
+    "solucao": "mover as três edições juntas"
+   },
+   "impacto": "07208 perde 3 células; 07601 ganha 3."
+  },
+  {
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "Linguiça light 2008-2024 (81053) para Linguiça",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:81053",
+      "2017:81053",
+      "2024:381053"
+     ],
+     "para": "07601"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a2964"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1",
+    "R6"
+   ],
+   "evidencia": "2008/2017:81053 = LINGUICA ... LIGHT (11 itens), hoje em 07503 Salsicha. 2024:381053 LINGUICA NO VAREJO LIGHT herdou de 2017.",
+   "motivo_ia": "Variante light do mesmo produto; salsicha é outro produto (R1).",
+   "conflito": {
+    "decisao_anterior": "2026-11-27_arthurwelle_entrada-2024#a2964",
+    "nova_evidencia": "a célula 2017 de origem estava no grupo errado (herança da base); 2024 só copiou 2017 pela R7",
+    "solucao": "mover as três edições juntas"
+   },
+   "impacto": "07503 perde 3 células; 07601 ganha 3."
+  },
+  {
+   "id": "p03",
+   "tipo": "MOVER",
+   "titulo": "Leite integral industrializado (79001) para Leite pasteurizado",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:79001",
+      "2017:79001",
+      "2024:379001"
+     ],
+     "para": "11104"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a2634"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1",
+    "R6"
+   ],
+   "evidencia": "2008/2017:79001 = LEITE INTEGRAL, PASTEURIZADO INTEGRAL, LONGA VIDA INTEGRAL, TIPO A/B/C, ESTERILIZADO; está em 11103 Leite de vaca fresco. Em 1987-2002, 11103 tem só LEITE DE VACA FRESCO (IN NATURA)/LEITE DA ROCA e 11104 tem pasteurizado, longa vida, tipo A/B/C e integral. Entre itens de mesmo nome 2002×2008, LEITE INTEGRAL passa de 11104 para 11103.",
+   "motivo_ia": "O critério de 1987-2002 é fresco (in natura) × industrializado; 2008 passou a separar integral × desnatado. Fresco sobe de 2% para 58% do subgrupo em 2008 só por isso.",
+   "conflito": {
+    "decisao_anterior": "2026-11-27_arthurwelle_entrada-2024#a2634",
+    "nova_evidencia": "a célula 2017 de origem estava no grupo errado (herança da base); 2024 só copiou 2017 pela R7",
+    "solucao": "mover as três edições juntas"
+   },
+   "impacto": "11103 perde 3 células; 11104 ganha 3."
+  },
+  {
+   "id": "p04",
+   "tipo": "MOVER",
+   "titulo": "Leite integral orgânico industrializado (79043) para Leite pasteurizado",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:79043",
+      "2017:79043",
+      "2024:379043"
+     ],
+     "para": "11104"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a2676"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1",
+    "R6"
+   ],
+   "evidencia": "2008/2017:79043 = versões ORGANICO de 79001 (pasteurizado, longa vida, tipo A/B/C), em 11103. 2024:379043 herdou de 2017.",
+   "motivo_ia": "Mesmo critério de p03.",
+   "conflito": {
+    "decisao_anterior": "2026-11-27_arthurwelle_entrada-2024#a2676",
+    "nova_evidencia": "a célula 2017 de origem estava no grupo errado (herança da base); 2024 só copiou 2017 pela R7",
+    "solucao": "mover as três edições juntas"
+   },
+   "impacto": "11103 perde 3 células; 11104 ganha 3."
+  },
+  {
+   "id": "p05",
+   "tipo": "MANTER",
+   "titulo": "Leite fresco/da roça (79002, 79044) fica em Leite de vaca fresco",
+   "movimentos": [],
+   "celulas_analisadas": [
+    "2008:79002",
+    "2017:79002",
+    "2024:379002",
+    "2008:79044",
+    "2017:79044",
+    "2024:379044"
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "79002 = LEITE DA ROCA, DE VACA FRESCO, IN NATURA; 79044 = versões orgânicas. Iguais a 1987-2002:11103.",
+   "motivo_ia": "Já está no grupo certo; com p03/p04, 11103 fica só com leite in natura em todas as edições.",
+   "conflito": null,
+   "impacto": "nenhum"
+  },
+  {
+   "id": "p06",
+   "tipo": "MOVER",
+   "titulo": "Chocolate em pó/achocolatado 2008-2024 (69008) para Chocolate em pó",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:69008",
+      "2017:69008",
+      "2024:369008"
+     ],
+     "para": "12301"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a1346"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1",
+    "R6"
+   ],
+   "evidencia": "2008/2017:69008 = ACHOCOLATADO EM PO, NESCAU, TODDY, CHOCOLATE EM PO DE QUALQUER MARCA (23 itens), hoje em 11106 Outros (laticínios). Em 2008+ 12301 ficou só com a versão LIGHT (69102). Em 1987-2002 os mesmos itens estão em 12301; 11106 tem o achocolatado líquido (LEITE ACHOCOLATADO, TODDYNHO).",
+   "motivo_ia": "Mesmo produto; 12301 cai de ~68% para ~1% do subgrupo em 2008 só por causa da atribuição.",
+   "conflito": {
+    "decisao_anterior": "2026-11-27_arthurwelle_entrada-2024#a1346",
+    "nova_evidencia": "a célula 2017 de origem estava no grupo errado (herança da base); 2024 só copiou 2017 pela R7",
+    "solucao": "mover as três edições juntas"
+   },
+   "impacto": "11106 perde 3 células; 12301 ganha 3."
+  },
+  {
+   "id": "p07",
+   "tipo": "MOVER",
+   "titulo": "Frutas secas/desidratadas 2008-2024 (69024) para Doce de fruta, como em 1987-2002",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:69024",
+      "2017:69024",
+      "2024:369024"
+     ],
+     "para": "12202"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a1362"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6",
+    "R7"
+   ],
+   "evidencia": "2002:67024 (ABACAXI SECO OU DESIDRATADO, AMEIXA SECA ... 10 itens), 1987:6724 AMEIXA SECA|PASSA e 1995:6724 FRUTA SECA OU DESIDRATADA estão em 12202. 2008/2017:69024 (21 itens, mesmos nomes) e 2024:369024 FRUTA SECA OU DESIDRATADA estão em 12302 Outros.",
+   "motivo_ia": "Mesmo produto e mesmo sufixo de código (quadro 67/69, 024); parte do salto de 12302 de 1% para 23% em 2008.",
+   "conflito": {
+    "decisao_anterior": "2026-11-27_arthurwelle_entrada-2024#a1362",
+    "nova_evidencia": "a célula 2017 de origem estava no grupo errado (herança da base); 2024 só copiou 2017 pela R7",
+    "solucao": "mover as três edições juntas"
+   },
+   "impacto": "12302 perde 3 células; 12202 ganha 3."
+  },
+  {
+   "id": "p08",
+   "tipo": "MOVER",
+   "titulo": "Pó para flan/base de sorvete 2008-2024 (69028) para Outros; Rapadura, como em 1987-2002",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:69028",
+      "2017:69028",
+      "2024:369028"
+     ],
+     "para": "12204"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a1366"
+   ],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6",
+    "R7"
+   ],
+   "evidencia": "1987:6728 FLAN (MISTURA INDUSTRIAL)|PO PARA FLAN e 2002:67028 FLAN|PO DE FLAN estão em 12204. 2008/2017:69028 (BASE PARA SORVETE, FLAN EM PO, PO DE FLAN ... 13 itens) e 2024:369028 MISTURA INDUSTRIAL DE DOCE, SORVETE E PUDIM estão em 12302.",
+   "motivo_ia": "Mesmo produto e mesmo sufixo de código; outra parte do salto de 12302.",
+   "conflito": {
+    "decisao_anterior": "2026-11-27_arthurwelle_entrada-2024#a1366",
+    "nova_evidencia": "a célula 2017 de origem estava no grupo errado (herança da base); 2024 só copiou 2017 pela R7",
+    "solucao": "mover as três edições juntas"
+   },
+   "impacto": "12302 perde 3 células; 12204 ganha 3."
+  },
+  {
+   "id": "p09",
+   "tipo": "MANTER",
+   "titulo": "Gelatina (69017 e variantes) fica em Gelatina",
+   "movimentos": [],
+   "celulas_analisadas": [
+    "2008:69017",
+    "2017:69017",
+    "2024:369017"
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "12305 tem GELATINA, EM PO, EM FOLHA, DIETETICA em todas as edições (1987: 5 itens; 2002: 5; 2008: 9). Não há gelatina para consumo no domicílio fora de 12305 (2017:24016 é fora do domicílio).",
+   "motivo_ia": "O salto de Gelatina no % do subgrupo vem do denominador: o chocolate em pó saiu de 12301 em 2008 (p06) e 12302 inchou (p07, p08).",
+   "conflito": null,
+   "impacto": "nenhum"
+  },
+  {
+   "id": "p10",
+   "tipo": "RENOMEAR",
+   "titulo": "Vísceras passam a subgrupo de Carnes",
+   "movimentos": [],
+   "renomear": {
+    "08101": {
+     "nome": "Bovina Fígado",
+     "nivel1": "7. Carnes",
+     "nivel2": "7.7 Vísceras"
+    },
+    "08102": {
+     "nome": "Bovina Outras; Bucho; Língua",
+     "nivel1": "7. Carnes",
+     "nivel2": "7.7 Vísceras"
+    },
+    "08103": {
+     "nome": "Vísceras suínas",
+     "nivel1": "7. Carnes",
+     "nivel2": "7.7 Vísceras"
+    },
+    "08104": {
+     "nome": "Outras vísceras",
+     "nivel1": "7. Carnes",
+     "nivel2": "7.7 Vísceras"
+    }
+   },
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2"
+   ],
+   "evidencia": "Na POF 2017 do IBGE, vísceras ficam dentro de 'Carnes, vísceras e pescados'. Hoje 08101-08104 formam o nível 1 '8. Vísceras' à parte.",
+   "motivo_ia": "Só hierarquia: nenhum item muda de grupo; os códigos 081xx ficam.",
+   "conflito": null,
+   "impacto": "O nível 1 '8. Vísceras' deixa de existir; Carnes ganha o subgrupo 7.7 Vísceras."
+  }
+ ]
+}

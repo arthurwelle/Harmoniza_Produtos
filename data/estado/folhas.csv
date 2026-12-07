@@ -109,7 +109,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 07205,7. Carnes,7.2 Carnes bovinas de segunda,Músculo,ativo,70,14,6,,,food
 07206,7. Carnes,7.2 Carnes bovinas de segunda,Pá,ativo,40,6,6,,,food
 07207,7. Carnes,7.2 Carnes bovinas de segunda,Peito,ativo,12,6,6,,,food
-07208,7. Carnes,7.2 Carnes bovinas de segunda,Outros Capa de filé; Carne não especificada; Carne de hambúrger; Carne de sol; Carne moída não especificada; Mocotó; Outras; Carne-seca,ativo,327,147,6,,,food
+07208,7. Carnes,7.2 Carnes bovinas de segunda,Outros Capa de filé; Carne não especificada; Carne de hambúrger; Carne de sol; Carne moída não especificada; Mocotó; Outras; Carne-seca,ativo,294,144,6,,,food
 07401,7. Carnes,7.4 Carnes suínas com osso e sem osso,Carré,ativo,24,6,6,,,food
 07402,7. Carnes,7.4 Carnes suínas com osso e sem osso,Costela,ativo,30,22,6,,,food
 07403,7. Carnes,7.4 Carnes suínas com osso e sem osso,Lombo,ativo,40,20,6,,,food
@@ -117,15 +117,15 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 07405,7. Carnes,7.4 Carnes suínas com osso e sem osso,Porco eviscerado; Outras,ativo,40,26,6,,,food
 07501,7. Carnes,7.5 Carnes suínas outras,Mortadela,ativo,48,14,6,,,food
 07502,7. Carnes,7.5 Carnes suínas outras,Presunto,ativo,55,30,6,,,food
-07503,7. Carnes,7.5 Carnes suínas outras,Salsicha; Salsicha comum,ativo,54,18,6,,,food
+07503,7. Carnes,7.5 Carnes suínas outras,Salsicha; Salsicha comum,ativo,31,15,6,,,food
 07504,7. Carnes,7.5 Carnes suínas outras,Toucinho fresco; Toucinho defumado; Toucinho,ativo,56,18,6,,,food
 07506,7. Carnes,7.5 Carnes suínas outras,Outras; Cane salgada não especificada; Costela de porco salgada; Paio; Pé de porco salgado; Salame,ativo,242,165,6,,,food
-07601,7. Carnes,7.6 Carnes de outros animais,Linguiça,ativo,50,19,6,,,food
+07601,7. Carnes,7.6 Carnes de outros animais,Linguiça,ativo,106,25,6,,,food
 07602,7. Carnes,7.6 Carnes de outros animais,Outras; Carne de cabrito; Carne de carneiro,ativo,255,102,6,,,food
-08101,8. Vísceras,8.1 Vísceras,Bovina Fígado,ativo,30,20,6,,,food
-08102,8. Vísceras,8.1 Vísceras,Bovina Outras; Bucho; Língua,ativo,191,95,6,,,food
-08103,8. Vísceras,8.1 Vísceras,Vísceras suínas,ativo,177,107,6,,,food
-08104,8. Vísceras,8.1 Vísceras,Outras vísceras,ativo,119,70,6,,,food
+08101,7. Carnes,7.7 Vísceras,Bovina Fígado,ativo,30,20,6,,,food
+08102,7. Carnes,7.7 Vísceras,Bovina Outras; Bucho; Língua,ativo,191,95,6,,,food
+08103,7. Carnes,7.7 Vísceras,Vísceras suínas,ativo,177,107,6,,,food
+08104,7. Carnes,7.7 Vísceras,Outras vísceras,ativo,119,70,6,,,food
 09101,9. Pescados,9.1 Pescados de água salgada,Bacalhau,ativo,6,6,6,,,food
 09102,9. Pescados,9.1 Pescados de água salgada,Camarão fresco,ativo,133,37,6,,,food
 09103,9. Pescados,9.1 Pescados de água salgada,Corvina fresca,ativo,86,35,6,,,food
@@ -145,10 +145,10 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 10202,10. Aves e ovos,10.2 Ovos,Outros,ativo,34,34,6,,,food
 11101,11. Laticínios,11.1 Leite e creme de leite,Creme de leite; Creme de leite em conserva,ativo,35,24,6,,,food
 11102,11. Laticínios,11.1 Leite e creme de leite,Leite condensado,ativo,45,14,6,,,food
-11103,11. Laticínios,11.1 Leite e creme de leite,Leite de vaca fresco,ativo,70,15,6,,,food
-11104,11. Laticínios,11.1 Leite e creme de leite,Leite de vaca pasteurizado,ativo,65,21,6,,,food
+11103,11. Laticínios,11.1 Leite e creme de leite,Leite de vaca fresco,ativo,22,9,6,,,food
+11104,11. Laticínios,11.1 Leite e creme de leite,Leite de vaca pasteurizado,ativo,113,27,6,,,food
 11105,11. Laticínios,11.1 Leite e creme de leite,Leite em pó integral; Leite em pó desengordurado; Leite em pó não especificado,ativo,101,38,6,,,food
-11106,11. Laticínios,11.1 Leite e creme de leite,Outros,ativo,287,56,6,,,food
+11106,11. Laticínios,11.1 Leite e creme de leite,Outros,ativo,240,53,6,,,food
 11201,11. Laticínios,11.2 Queijos e requeijão,Queijo minas,ativo,94,15,6,,,food
 11202,11. Laticínios,11.2 Queijos e requeijão,Queijo mozarela,ativo,57,13,6,,,food
 11203,11. Laticínios,11.2 Queijos e requeijão,Queijo prato,ativo,29,12,6,,,food
@@ -162,12 +162,12 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 12102,12. Açúcares e produtos de confeitaria,"12.1 Açúcares, doces e produtos de confeitaria",Açúcar refinado; Açúcar não especificado; Açúcar demerara,ativo,56,19,6,,,food
 12103,12. Açúcares e produtos de confeitaria,"12.1 Açúcares, doces e produtos de confeitaria",Outros,ativo,194,75,6,,,food
 12201,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce a base de leite,ativo,285,100,6,,,food
-12202,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce de fruta,ativo,388,63,6,,,food
+12202,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce de fruta,ativo,431,66,6,,,food
 12203,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Sorvete,ativo,107,34,6,,,food
-12204,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,ativo,826,294,6,,,food
+12204,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,ativo,853,297,6,,,food
 12205,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Pamonha,ativo,6,6,6,,,food
-12301,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Chocolate em pó,ativo,87,6,6,,,food
-12302,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Outros; Polpa de fruta; Gelatina; Mel de abelha,ativo,129,52,6,,,food
+12301,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Chocolate em pó,ativo,134,9,6,,,food
+12302,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Outros; Polpa de fruta; Gelatina; Mel de abelha,ativo,59,46,6,,,food
 12303,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Mel de abelha,ativo,42,9,6,,,food
 12304,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Melado de cana,ativo,9,6,6,,,food
 12305,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Gelatina,ativo,32,12,6,,,food
