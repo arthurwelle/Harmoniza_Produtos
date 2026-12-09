@@ -94,6 +94,58 @@ peso final.
 | 38002 Celular e acessorios | 10,1 | 17,6 | 10,1 | 10,5 | 3,21 | 0,02 | 2,97 |
 | 35001 Perfume | 9,8 | 10,1 | 14,3 | 11,2 | 3,00 | 0,03 | 2,85 |
 
+## 3. Pendência #q1: refeições recebidas sem pagar (16201), conferida em 2026-12-08
+
+Valor de 16201 em R$ de janeiro de 2018 por UC ao mês:
+
+| Edição | Total | Monetário | Recebido sem pagar | % recebido |
+|---|---:|---:|---:|---:|
+| 2002 | 157,48 | 139,51 | 17,97 | 11,4 |
+| 2008 | 203,48 | 167,44 | 36,03 | 17,7 |
+| 2017 | 184,99 | 126,83 | 58,16 | 31,4 |
+| 2024 | 216,34 | 172,63 | 43,71 | 20,2 |
+
+Recebido sem pagar por local de aquisição (2002-2017, pelo Cadastro de Locais da POF 2017; 2024 só separa governo e outros):
+
+| Local | 2002 | 2008 | 2017 | 2024 |
+|---|---:|---:|---:|---:|
+| Casa ou pessoa ("particular/terceiro") | 4,69 | 17,21 | 32,97 | — |
+| Empresa ou refeitório | 0,46 | 6,03 | 6,49 | — |
+| Escola ou creche | 1,56 | 5,14 | 6,41 | — |
+| Restaurante, bar, lanchonete | 4,31 | 5,23 | 6,92 | — |
+| Outros (igreja, ONG, órgão público) | 6,66 | 2,42 | 5,38 | — |
+| Doado pelo governo (2024) | | | | 9,73 |
+| Doado por outros (2024) | | | | 30,66 |
+
+O que os manuais dizem (Manual do Agente de Pesquisa de cada edição, Quadro 24 do POF 4 em 2008 e 2017, Quadro 02 em 2024):
+
+- 2008: manda registrar as refeições "fornecidas ao informante pela escola", sempre como 07 - doação. Não fala de
+  refeição dada pelo empregador nem por parentes.
+- 2017: "todas as refeições adquiridas na escola, inclusive as fornecidas de forma não monetária". Passa a dizer que
+  doações entre moradores da mesma UC não se registram.
+- 2024: "todas as refeições (café, lanche, almoço e jantar) adquiridas, inclusive as fornecidas de forma não monetária,
+  como na escola ou no trabalho", e separa 07 governo de 08 outros.
+
+Leitura:
+
+1. O pico de 2017 vem quase todo da refeição dada por particular: R$ 17,21 em 2008, R$ 32,97 em 2017; 8,2% das
+   famílias em 2008, 12,2% em 2017. A regra escrita não mudou entre 2008 e 2017.
+2. Em 2017, a família que recebe tem 5 a 6 registros de refeição recebida, contra 1,5 a 2,7 em 2002, 2008 e 2024, em
+   todos os tipos de local. É a primeira POF coletada no dispositivo eletrônico (DMC); a de 2008 tinha questionário em
+   papel. A hipótese mais provável é que o DMC tenha levado a registrar cada refeição recebida, inclusive as feitas
+   na casa de parentes, que antes ficavam de fora.
+3. No mesmo ano, a parte monetária cai de R$ 167 para R$ 127. O total (pago + recebido) é mais estável: 203, 185, 216.
+   Parte da queda monetária de 2017 parece ser reclassificação, não queda de consumo.
+4. 2024 escreve "no trabalho" pela primeira vez; mesmo assim, o recebido volta a 20% do grupo.
+
+Sugestão para o site e para as análises: manter 16201 como está no de-para, mas marcar 2017 como quebra de
+instrumento na série de alimentação fora (monetária e total). A comparação mais segura é 2008 × 2024, com registro por
+família parecido. Mostrar sempre as duas séries (só monetária e monetária + recebida) quando o tema for comer fora.
+
+Reproduz: `python harmonizacao/fonte/inspecao/nao_monetarios/refeicoes_recebidas.py C:/caminho/POF "C:/caminho/Cadastro de Locais de Aquisição.xls"`
+(usa os arquivos soltos `POF{ano}__GZ__Despesas_POF_{ano}.gz`; saídas `refeicoes_recebidas_por_local.csv` e
+`alimentacao_fora_resumo.csv`).
+
 ## Como reproduzir
 
 ```
