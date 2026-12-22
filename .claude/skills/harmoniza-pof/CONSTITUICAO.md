@@ -78,6 +78,13 @@ Extra — **código nunca reusado.** Código de grupo extinto não volta com out
 
 Fontes discordantes ⇒ registrar divergência explicitamente na `evidencia`.
 
+**Exceção: oficial decisivo (ADR 0013).** Cadastro ou tradutor oficial do IBGE (despesa ou rendimento) que traga
+faixa de código nomeada ou linha explícita para a célula prevalece sobre os níveis 2 a 6, inclusive sobre a maioria
+das edições. Escolhe o grupo dentro do que a R1 permite; nunca desfaz uma junção do IBGE. Vizinhança de código em
+cadastro plano, nome do item e o sinal G/L do `hp_ibge.py auditar` sozinhos não são decisivos. Despesa e renda são
+documentos separados em 2008 e 2017: "sem cobertura oficial" só vale depois de conferir os dois. A decisão que
+contraria a série por esse motivo cita o arquivo e a linha ou faixa na `evidencia` (R7).
+
 ## Tipos de decisão
 
 | Tipo | Significado | Estrutural? |

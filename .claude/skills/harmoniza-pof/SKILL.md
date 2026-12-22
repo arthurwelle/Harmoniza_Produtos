@@ -28,7 +28,9 @@ Página de revisão: [REVISAO_WEB.md](REVISAO_WEB.md). Grupo/git: [COLABORACAO.m
    (regex → conceito, com nota), rodar `--quadros`/`--grupos`, ler componentes, ligações e células-ponte, e usar
    `--simular "ANO:COD#conceito;..."` para medir cada exceção antes de propor (ADR 0003). Examinar a família nos 5 anos:
    células com itens de conceitos distintos (R1), distinções só observáveis em alguns anos (R3), vazios (R4/R5),
-   decisões e regras anteriores (R7). Escrever `propostas.json` (schema LEDGER.md), com MANTER explícito
+   decisões e regras anteriores (R7). **Conferir o oficial do IBGE** (`fonte/ibge/tradutor_ibge.csv` e os documentos
+   de despesa e de renda) antes de aceitar a maioria das edições; oficial decisivo vence a maioria, nunca a R1
+   (ADR 0013). Escrever `propostas.json` (schema LEDGER.md), com MANTER explícito
    para o que foi examinado e está bom. `hp_onda.py propostas ONDA` até zerar ERRO.
 3. **Decidir.** Poucas questões estruturais de alto impacto → AskUserQuestion; o motivo dado vai para
    `decisoes.json`. Volume → página (REVISAO_WEB.md): publicar, passar link, esperar o humano avisar que
@@ -51,6 +53,7 @@ Ondas pequenas (≤ 40 propostas). A cada ~3 ondas locais, uma global (`status` 
 - Célula `Ano:Codigo` é indivisível. Código de grupo nunca é reusado.
 - Conflito com decisão/regra anterior ⇒ campo `conflito` + `revoga`. Nunca silencioso.
 - Confiança BAIXA ⇒ REVISAR, nunca mudança.
+- Oficial decisivo (ADR 0013) vence a maioria das edições, mas nunca a R1; despesa e renda são documentos separados.
 - Registrar o próprio raciocínio: `plano.md` (por que a onda), `motivo_ia`/`evidencia` (por que a mudança),
   ADR (por que a estrutura). Motivo bom cita célula, ano e regra; não "parece melhor".
 
