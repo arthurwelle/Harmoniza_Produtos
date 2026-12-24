@@ -957,7 +957,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1987,36010,Outras assistencia saude,CHUPETAS OU BICOS,2904,29,2026-09-11_arthurwelle_cirurgia#p21,2026-09-11_arthurwelle_cirurgia,"Mesmos produtos, mesmo grupo dos anos intermediários. Observação para uma onda futura: 36010 (outras assistências à saúde) é um destino estranho para produtos de bebê, mas mudá-lo exige rever os cinco anos."
 1987,36009,Material de tratamento,TERMOMETRO,2905,29,2026-09-11_arthurwelle_cirurgia#p20,2026-09-11_arthurwelle_cirurgia,"São produtos de farmácia, não serviço de cirurgia. O destino é o grupo em que os mesmos itens estão nos anos intermediários."
 1987,36009,Material de tratamento,SERINGA,2906,29,2026-09-11_arthurwelle_cirurgia#p20,2026-09-11_arthurwelle_cirurgia,"São produtos de farmácia, não serviço de cirurgia. O destino é o grupo em que os mesmos itens estão nos anos intermediários."
-1987,36009,Material de tratamento,VASELINA,2907,29,,,
+1987,36001,Remedios,VASELINA,2907,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p03,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Remédios: o oficial classifica VASELINA em Remédios em 2008 (cód. 29026, '6.1 - Remédios') e em 2017 (cód. 29019, Nivel_4 'Remedios'). Em 1987, 1995 e 2002 os 3 estão em 36009 (Material de tratamento)."
 1987,36010,Outras assistencia saude,ANTICONCEPCIONAL DE QUALQUER TIPO,2908,29,,,
 1987,36010,Outras assistencia saude,DIU (ANTICONCEPCIONAL),2908,29,,,
 1987,36010,Outras assistencia saude,PRESERVATIVO,2908,29,,,
@@ -971,9 +971,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1987,36010,Outras assistencia saude,BORRACHA PARA MORDER,2913,29,2026-09-11_arthurwelle_cirurgia#p21,2026-09-11_arthurwelle_cirurgia,"Mesmos produtos, mesmo grupo dos anos intermediários. Observação para uma onda futura: 36010 (outras assistências à saúde) é um destino estranho para produtos de bebê, mas mudá-lo exige rever os cinco anos."
 1987,36010,Outras assistencia saude,MORDEDOR PARA BEBE,2913,29,2026-09-11_arthurwelle_cirurgia#p21,2026-09-11_arthurwelle_cirurgia,"Mesmos produtos, mesmo grupo dos anos intermediários. Observação para uma onda futura: 36010 (outras assistências à saúde) é um destino estranho para produtos de bebê, mas mudá-lo exige rever os cinco anos."
 1987,36010,Outras assistencia saude,MORDEDOR PARA DENTIÇÃO DE BEBE,2913,29,2026-09-11_arthurwelle_cirurgia#p21,2026-09-11_arthurwelle_cirurgia,"Mesmos produtos, mesmo grupo dos anos intermediários. Observação para uma onda futura: 36010 (outras assistências à saúde) é um destino estranho para produtos de bebê, mas mudá-lo exige rever os cinco anos."
-1987,36001,Remedios,SABONETE ANTI-ALERGICO,2914,29,,,
-1987,36001,Remedios,SABONETE MEDICINAL,2914,29,,,
-1987,36001,Remedios,SABONETE PARA PIOLHOS,2914,29,,,
+1987,36009,Material de tratamento,SABONETE ANTI-ALERGICO,2914,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p01,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: o oficial classifica o mesmo produto nessa faixa em 2008 (cód. 29307, '6.9 - Material de tratamento') e em 2017 (cód. 29034, Nivel_4 'Material de tratamento'). 1987:2914 e 2017:29034 estão em 36001 (Remedios), em desacordo com o oficial. A célula inteira muda, pois o código é indivisível."
+1987,36009,Material de tratamento,SABONETE MEDICINAL,2914,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p01,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: o oficial classifica o mesmo produto nessa faixa em 2008 (cód. 29307, '6.9 - Material de tratamento') e em 2017 (cód. 29034, Nivel_4 'Material de tratamento'). 1987:2914 e 2017:29034 estão em 36001 (Remedios), em desacordo com o oficial. A célula inteira muda, pois o código é indivisível."
+1987,36009,Material de tratamento,SABONETE PARA PIOLHOS,2914,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p01,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: o oficial classifica o mesmo produto nessa faixa em 2008 (cód. 29307, '6.9 - Material de tratamento') e em 2017 (cód. 29034, Nivel_4 'Material de tratamento'). 1987:2914 e 2017:29034 estão em 36001 (Remedios), em desacordo com o oficial. A célula inteira muda, pois o código é indivisível."
 1987,36009,Material de tratamento,TESTE DE GRAVIDEZ,2915,29,2026-10-16_claude-v3_vestuario-transporte-higiene-saude#p02,2026-10-16_claude-v3_vestuario-transporte-higiene-saude,"Outlier pontual: os mesmos produtos estão em 36009 em todas as outras edições em que aparecem (pelo menos 4); só em 1987 a célula está em 36010, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 36009) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
 1987,36001,Remedios,CANFORA,2916,29,,,
 1987,36009,Material de tratamento,UTENSILIOS PARA COLETAR FEZES E URINA,2917,29,,,
@@ -1825,7 +1825,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1987,36008,Exames diversos,EXAME DE PRESSÃO ARTERIAL (EM POSTOS OU PROFISSIONAIS VOLANTES),4221,42,,,
 1987,36008,Exames diversos,EXAMES EM POSTOS OU PROFISSIONAIS VOLANTES,4221,42,,,
 1987,36008,Exames diversos,PRESSÃO ARTERIAL (EM POSTOS OU PROFISSIONAIS VOLANTES),4221,42,,,
-1987,36010,Outras assistencia saude,SANGUE HUMANO,4222,42,,,
+1987,36005,Tratamento ambulatorial,SANGUE HUMANO,4222,42,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p07,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Tratamento ambulatorial: o oficial 2008 classifica o código 42021 na faixa nomeada '6.5 - Tratamento médico e ambulatorial', que corresponde a 36005. As células de SANGUE HUMANO em 1987, 1995, 2002 e 2008 estão em 36010 (Outras)."
 1987,36006,Servicos de cirurgia,FOTOGRAFIA RELATIVA A CIRURGIA,4223,42,2026-09-11_arthurwelle_cirurgia#p07,2026-09-11_arthurwelle_cirurgia,"Mesma situação do laser: em 2008 não dá para separar fotografia de cirurgia, então a distinção não pode existir na harmonização. Em 2017 o item deixa de aparecer."
 1987,36010,Outras assistencia saude,AGREGADO,4298,42,,,
 1987,36010,Outras assistencia saude,DESPESAS COM EDUCAÇÃO,4300,43,,,
@@ -8091,7 +8091,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1995,36010,Outras assistencia saude,MAMADEIRA,2953,29,,,
 1995,36009,Material de tratamento,SERINGA,2954,29,,,
 1995,36009,Material de tratamento,TERMOMETRO,2955,29,,,
-1995,36009,Material de tratamento,VASELINA,2956,29,,,
+1995,36001,Remedios,VASELINA,2956,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p03,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Remédios: o oficial classifica VASELINA em Remédios em 2008 (cód. 29026, '6.1 - Remédios') e em 2017 (cód. 29019, Nivel_4 'Remedios'). Em 1987, 1995 e 2002 os 3 estão em 36009 (Material de tratamento)."
 1995,36009,Material de tratamento,SOLUÇÃO DE LENTE DE CONTACTO,2957,29,,,
 1995,36009,Material de tratamento,SHAMPÚ MEDICINAL,2958,29,,,
 1995,35004,Produtos de uso pessoal,COREGA,2959,29,,,
@@ -8099,10 +8099,10 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1995,36010,Outras assistencia saude,MORDEDOR DE BEBE,2961,29,,,
 1995,36009,Material de tratamento,SABONETE MEDICINAL,2962,29,,,
 1995,36009,Material de tratamento,TESTE DE GRAVIDEZ,2963,29,,,
-1995,36009,Material de tratamento,CANFORA,2964,29,,,
+1995,36001,Remedios,CANFORA,2964,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p05,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,Remédios: o oficial classifica CANFORA em Remédios em 2008 (cód. 29044) e 2017 (cód. 29059). Em 1995 e 2002 está em 36009.
 1995,36009,Material de tratamento,UTENSILIO PARA COLETAR FEZES E URINA,2965,29,,,
 1995,36009,Material de tratamento,BOLSA DE ÁGUA QUENTE,2966,29,,,
-1995,36009,Material de tratamento,ENXOFRE,2967,29,,,
+1995,36001,Remedios,ENXOFRE,2967,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p06,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,Remédios: o oficial classifica ENXOFRE em Remédios em 2008 (cód. 29300). Em 1995 e 2002 está em 36009; 2008 já está correto.
 1995,36010,Outras assistencia saude,APLICAÇÃO DE INJEÇÃO,2968,29,,,
 1995,36009,Material de tratamento,GARROTE DE BORRACHA,2969,29,,,
 1995,36009,Material de tratamento,BOMBA DE TIRAR LEITE HUMANO,2970,29,,,
@@ -8565,7 +8565,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1995,36010,Outras assistencia saude,AMBULANCIA (REMOÇÃO),4219,42,,,
 1995,36006,Servicos de cirurgia,RAIO LASER (APLICAÇÃO),4220,42,2026-09-11_arthurwelle_cirurgia#p06,2026-09-11_arthurwelle_cirurgia,"A distinção laser x cirurgia não é observável em 2008 nem em 2017, então não pode existir na harmonização (R1). Diferente das quatro exceções, esta junção se repete em duas edições: é como a POF passou a medir, não um acidente de 2002."
 1995,36008,Exames diversos,EXAMES EM POSTOS OU PROFISSIONAIS VOLANTES,4221,42,,,
-1995,36010,Outras assistencia saude,SANGUE HUMANO,4222,42,,,
+1995,36005,Tratamento ambulatorial,SANGUE HUMANO,4222,42,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p07,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Tratamento ambulatorial: o oficial 2008 classifica o código 42021 na faixa nomeada '6.5 - Tratamento médico e ambulatorial', que corresponde a 36005. As células de SANGUE HUMANO em 1987, 1995, 2002 e 2008 estão em 36010 (Outras)."
 1995,36006,Servicos de cirurgia,FOTOGRAFIA RELATIVA A CIRURGIA,4223,42,2026-09-11_arthurwelle_cirurgia#p07,2026-09-11_arthurwelle_cirurgia,"Mesma situação do laser: em 2008 não dá para separar fotografia de cirurgia, então a distinção não pode existir na harmonização. Em 2017 o item deixa de aparecer."
 1995,36002,Plano Seguro saude,MENSALIDADE DE CLINICA,4225,42,,,
 1995,36002,Plano Seguro saude,PLANO DE SAÚDE,4226,42,,,
@@ -12753,7 +12753,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2002,36010,Outras assistencia saude,MAMADEIRA,29053,29,,,
 2002,36009,Material de tratamento,SERINGA,29054,29,,,
 2002,36009,Material de tratamento,TERMOMETRO,29055,29,,,
-2002,36009,Material de tratamento,VASELINA,29056,29,,,
+2002,36001,Remedios,VASELINA,29056,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p03,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Remédios: o oficial classifica VASELINA em Remédios em 2008 (cód. 29026, '6.1 - Remédios') e em 2017 (cód. 29019, Nivel_4 'Remedios'). Em 1987, 1995 e 2002 os 3 estão em 36009 (Material de tratamento)."
 2002,36009,Material de tratamento,AGUA BORICADA,29057,29,,,
 2002,36009,Material de tratamento,LIQUIDO DE LIMPEZA DE LENTES DE CONTATO,29057,29,,,
 2002,36009,Material de tratamento,LIQUIDO PARA LENTES DE CONTATO,29057,29,,,
@@ -12775,12 +12775,12 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2002,36009,Material de tratamento,SABONETE ANTIALERGICO,29062,29,,,
 2002,36009,Material de tratamento,SABONETE MEDICINAL,29062,29,,,
 2002,36009,Material de tratamento,TESTE DE GRAVIDEZ,29063,29,,,
-2002,36009,Material de tratamento,CANFORA,29064,29,,,
+2002,36001,Remedios,CANFORA,29064,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p05,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,Remédios: o oficial classifica CANFORA em Remédios em 2008 (cód. 29044) e 2017 (cód. 29059). Em 1995 e 2002 está em 36009.
 2002,36009,Material de tratamento,RECIPIENTE PARA COLETAR FEZES E URINA,29065,29,,,
 2002,36009,Material de tratamento,UTENSILIO PARA COLETAR FEZES E URINA,29065,29,,,
 2002,36009,Material de tratamento,BOLSA DE AGUA QUENTE,29066,29,,,
 2002,36009,Material de tratamento,BOLSA TERMICA,29066,29,,,
-2002,36009,Material de tratamento,ENXOFRE,29067,29,,,
+2002,36001,Remedios,ENXOFRE,29067,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p06,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,Remédios: o oficial classifica ENXOFRE em Remédios em 2008 (cód. 29300). Em 1995 e 2002 está em 36009; 2008 já está correto.
 2002,36010,Outras assistencia saude,APLICACAO DE INJECAO,29068,29,,,
 2002,36009,Material de tratamento,GARROTE DE BORRACHA,29069,29,,,
 2002,36009,Material de tratamento,BOMBA DE TIRAR LEITE HUMANO,29070,29,,,
@@ -12807,9 +12807,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2002,36009,Material de tratamento,DUCHA DE BORRACHA (LAVAGEM DE CRIANCA),29078,29,,,
 2002,36009,Material de tratamento,DUCHA DE BORRACHA (PRODUTO FARMACEUTICO),29078,29,,,
 2002,36010,Outras assistencia saude,NENE DENTE (MEDICAMENTO PARA GENGIVA),29079,29,,,
-2002,36009,Material de tratamento,CREME PARA ASSADURA,29080,29,,,
-2002,36009,Material de tratamento,OLEO PARA ASSADURA,29080,29,,,
-2002,36009,Material de tratamento,PARA ASSADURA,29080,29,,,
+2002,36001,Remedios,CREME PARA ASSADURA,29080,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p04,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Remédios: o produto está no mesmo conjunto de VASELINA (2008 cód. 29026; 2017 cód. 29019), classificado pelo oficial em Remédios. Em 2002 a célula estava em 36009."
+2002,36001,Remedios,OLEO PARA ASSADURA,29080,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p04,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Remédios: o produto está no mesmo conjunto de VASELINA (2008 cód. 29026; 2017 cód. 29019), classificado pelo oficial em Remédios. Em 2002 a célula estava em 36009."
+2002,36001,Remedios,PARA ASSADURA,29080,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p04,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Remédios: o produto está no mesmo conjunto de VASELINA (2008 cód. 29026; 2017 cód. 29019), classificado pelo oficial em Remédios. Em 2002 a célula estava em 36009."
 2002,36009,Material de tratamento,LIQUIDO PARA CONTRASTE (EXAME),29081,29,,,
 2002,36009,Material de tratamento,LIQUIDO PARA UROGRAFIA (EXAME),29081,29,,,
 2002,36009,Material de tratamento,MANTEIGA DE CACAU,29082,29,,,
@@ -14217,7 +14217,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2002,36008,Exames diversos,PESAGEM (PROFISSIONAIS VOLANTES),42021,42,,,
 2002,36008,Exames diversos,PRESSAO ARTERIAL (EM POSTOS OU PROFISSIONAIS VOLANTES),42021,42,,,
 2002,36008,Exames diversos,VIGILANTES DO PESO (PROFISSIONAIS VOLANTES),42021,42,,,
-2002,36010,Outras assistencia saude,SANGUE HUMANO,42022,42,,,
+2002,36005,Tratamento ambulatorial,SANGUE HUMANO,42022,42,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p07,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Tratamento ambulatorial: o oficial 2008 classifica o código 42021 na faixa nomeada '6.5 - Tratamento médico e ambulatorial', que corresponde a 36005. As células de SANGUE HUMANO em 1987, 1995, 2002 e 2008 estão em 36010 (Outras)."
 2002,36006,Servicos de cirurgia,FOTOGRAFIA RELATIVA A CIRURGIA,42023,42,2026-09-11_arthurwelle_cirurgia#p07,2026-09-11_arthurwelle_cirurgia,"Mesma situação do laser: em 2008 não dá para separar fotografia de cirurgia, então a distinção não pode existir na harmonização. Em 2017 o item deixa de aparecer."
 2002,36002,Plano Seguro saude,MENSALIDADE DE CLINICA,42025,42,,,
 2002,36009,Material de tratamento,LENTE DE OCULOS (DE GRAU),42027,42,,,
@@ -25135,8 +25135,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2008,36008,Exames diversos,ENDOSCOPIA,42019,42,,,
 2008,36005,Tratamento ambulatorial,QUIMIOTERAPIA,42020,42,,,
 2008,36005,Tratamento ambulatorial,TRATAMENTO QUIMIOTERAPICO,42020,42,,,
-2008,36010,Outras assistencia saude,SANGUE HUMANO,42021,42,2026-09-11_arthurwelle_cirurgia#p15,2026-09-11_arthurwelle_cirurgia,"Três anos contra dois, e a mudança não vem de mudança na POF: o item de 2008 ainda traz SANGUE HUMANO. Mover os dois anos recentes custa menos do que mover três anos (R8)."
-2008,36010,Outras assistencia saude,SERVICO DE HEMOTERAPIA (TRANSFUSAO),42021,42,2026-09-11_arthurwelle_cirurgia#p15,2026-09-11_arthurwelle_cirurgia,"Três anos contra dois, e a mudança não vem de mudança na POF: o item de 2008 ainda traz SANGUE HUMANO. Mover os dois anos recentes custa menos do que mover três anos (R8)."
+2008,36005,Tratamento ambulatorial,SANGUE HUMANO,42021,42,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p07,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Tratamento ambulatorial: o oficial 2008 classifica o código 42021 na faixa nomeada '6.5 - Tratamento médico e ambulatorial', que corresponde a 36005. As células de SANGUE HUMANO em 1987, 1995, 2002 e 2008 estão em 36010 (Outras)."
+2008,36005,Tratamento ambulatorial,SERVICO DE HEMOTERAPIA (TRANSFUSAO),42021,42,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p07,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Tratamento ambulatorial: o oficial 2008 classifica o código 42021 na faixa nomeada '6.5 - Tratamento médico e ambulatorial', que corresponde a 36005. As células de SANGUE HUMANO em 1987, 1995, 2002 e 2008 estão em 36010 (Outras)."
 2008,36005,Tratamento ambulatorial,DIALISE,42022,42,,,
 2008,36005,Tratamento ambulatorial,HEMODIALISE,42022,42,,,
 2008,36003,Consulta e tratamento dentario,APARELHO ORTODONTICO,42023,42,,,
@@ -36963,12 +36963,12 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2017,36009,Material de tratamento,"MATERIAL DE INJECAO (AGULHA, SERINGA, ETC.)",29032,29,,,
 2017,36009,Material de tratamento,SERINGA DE INJECAO,29032,29,,,
 2017,36010,Outras assistencia saude,APLICACAO DE INJECAO,29033,29,2026-10-16_claude-v3_vestuario-transporte-higiene-saude#p17,2026-10-16_claude-v3_vestuario-transporte-higiene-saude,"Outlier pontual: os mesmos produtos estão em 36010 em todas as outras edições em que aparecem (pelo menos 3); só em 2017 a célula está em 36009, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 36010) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
-2017,36001,Remedios,REMEDIO PARA CABELOS (SHAMPOO E OUTROS),29034,29,,,
-2017,36001,Remedios,"REMEDIO PARA QUEDA DE CABELOS (SHAMPOO, CREME E OUTROS)",29034,29,,,
-2017,36001,Remedios,SABONETE MEDICINAL,29034,29,,,
-2017,36001,Remedios,SHAMPOO ANTI-CASPA,29034,29,,,
-2017,36001,Remedios,SHAMPOO E SABONETE MEDICINAL,29034,29,,,
-2017,36001,Remedios,SHAMPOO MEDICINAL,29034,29,,,
+2017,36009,Material de tratamento,REMEDIO PARA CABELOS (SHAMPOO E OUTROS),29034,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p01,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: o oficial classifica o mesmo produto nessa faixa em 2008 (cód. 29307, '6.9 - Material de tratamento') e em 2017 (cód. 29034, Nivel_4 'Material de tratamento'). 1987:2914 e 2017:29034 estão em 36001 (Remedios), em desacordo com o oficial. A célula inteira muda, pois o código é indivisível."
+2017,36009,Material de tratamento,"REMEDIO PARA QUEDA DE CABELOS (SHAMPOO, CREME E OUTROS)",29034,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p01,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: o oficial classifica o mesmo produto nessa faixa em 2008 (cód. 29307, '6.9 - Material de tratamento') e em 2017 (cód. 29034, Nivel_4 'Material de tratamento'). 1987:2914 e 2017:29034 estão em 36001 (Remedios), em desacordo com o oficial. A célula inteira muda, pois o código é indivisível."
+2017,36009,Material de tratamento,SABONETE MEDICINAL,29034,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p01,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: o oficial classifica o mesmo produto nessa faixa em 2008 (cód. 29307, '6.9 - Material de tratamento') e em 2017 (cód. 29034, Nivel_4 'Material de tratamento'). 1987:2914 e 2017:29034 estão em 36001 (Remedios), em desacordo com o oficial. A célula inteira muda, pois o código é indivisível."
+2017,36009,Material de tratamento,SHAMPOO ANTI-CASPA,29034,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p01,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: o oficial classifica o mesmo produto nessa faixa em 2008 (cód. 29307, '6.9 - Material de tratamento') e em 2017 (cód. 29034, Nivel_4 'Material de tratamento'). 1987:2914 e 2017:29034 estão em 36001 (Remedios), em desacordo com o oficial. A célula inteira muda, pois o código é indivisível."
+2017,36009,Material de tratamento,SHAMPOO E SABONETE MEDICINAL,29034,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p01,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: o oficial classifica o mesmo produto nessa faixa em 2008 (cód. 29307, '6.9 - Material de tratamento') e em 2017 (cód. 29034, Nivel_4 'Material de tratamento'). 1987:2914 e 2017:29034 estão em 36001 (Remedios), em desacordo com o oficial. A célula inteira muda, pois o código é indivisível."
+2017,36009,Material de tratamento,SHAMPOO MEDICINAL,29034,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p01,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: o oficial classifica o mesmo produto nessa faixa em 2008 (cód. 29307, '6.9 - Material de tratamento') e em 2017 (cód. 29034, Nivel_4 'Material de tratamento'). 1987:2914 e 2017:29034 estão em 36001 (Remedios), em desacordo com o oficial. A célula inteira muda, pois o código é indivisível."
 2017,36001,Remedios,CREME DENTAL MEDICINAL,29035,29,,,
 2017,36010,Outras assistencia saude,CAMISINHA (PRESERVATIVO MASCULINO),29036,29,,,
 2017,36010,Outras assistencia saude,DIU,29036,29,,,
@@ -36989,14 +36989,14 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2017,36009,Material de tratamento,MATERIAL PARA HIGIENE DE LENTE DE CONTATO,29038,29,,,
 2017,36009,Material de tratamento,SOLUCAO PARA LENTE DE CONTATO,29038,29,,,
 2017,36009,Material de tratamento,SORO FISIOLOGICO PARA LENTE DE CONTATO,29038,29,,,
-2017,36001,Remedios,GEL MASSAGEADOR,29039,29,,,
-2017,36001,Remedios,GEL REDUTOR DE CELULITE,29039,29,,,
-2017,36001,Remedios,GEL REDUTOR DE GORDURA,29039,29,,,
-2017,36001,Remedios,"IODO, SALICILATO (PARA MASSAGEM)",29039,29,,,
-2017,36001,Remedios,OLEO PARA MASSAGEM,29039,29,,,
-2017,36001,Remedios,PRODUTOS PARA MASSAGEM E ESTETICA,29039,29,,,
-2017,36001,Remedios,REDUTOR DE CELULITE (GEL),29039,29,,,
-2017,36001,Remedios,REDUTOR DE GORDURA (GEL),29039,29,,,
+2017,36009,Material de tratamento,GEL MASSAGEADOR,29039,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p02,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: em 2008 o mesmo conjunto (cód. 29311) está na faixa '6.9 - Material de tratamento' e o Tradutor 2017 classifica o cód. 29039 com Nivel_4 'Material de tratamento'. Em 2017 a célula estava em 36001 (Remedios). Os 5 slides do deck tratam a mesma célula, que muda uma vez."
+2017,36009,Material de tratamento,GEL REDUTOR DE CELULITE,29039,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p02,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: em 2008 o mesmo conjunto (cód. 29311) está na faixa '6.9 - Material de tratamento' e o Tradutor 2017 classifica o cód. 29039 com Nivel_4 'Material de tratamento'. Em 2017 a célula estava em 36001 (Remedios). Os 5 slides do deck tratam a mesma célula, que muda uma vez."
+2017,36009,Material de tratamento,GEL REDUTOR DE GORDURA,29039,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p02,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: em 2008 o mesmo conjunto (cód. 29311) está na faixa '6.9 - Material de tratamento' e o Tradutor 2017 classifica o cód. 29039 com Nivel_4 'Material de tratamento'. Em 2017 a célula estava em 36001 (Remedios). Os 5 slides do deck tratam a mesma célula, que muda uma vez."
+2017,36009,Material de tratamento,"IODO, SALICILATO (PARA MASSAGEM)",29039,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p02,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: em 2008 o mesmo conjunto (cód. 29311) está na faixa '6.9 - Material de tratamento' e o Tradutor 2017 classifica o cód. 29039 com Nivel_4 'Material de tratamento'. Em 2017 a célula estava em 36001 (Remedios). Os 5 slides do deck tratam a mesma célula, que muda uma vez."
+2017,36009,Material de tratamento,OLEO PARA MASSAGEM,29039,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p02,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: em 2008 o mesmo conjunto (cód. 29311) está na faixa '6.9 - Material de tratamento' e o Tradutor 2017 classifica o cód. 29039 com Nivel_4 'Material de tratamento'. Em 2017 a célula estava em 36001 (Remedios). Os 5 slides do deck tratam a mesma célula, que muda uma vez."
+2017,36009,Material de tratamento,PRODUTOS PARA MASSAGEM E ESTETICA,29039,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p02,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: em 2008 o mesmo conjunto (cód. 29311) está na faixa '6.9 - Material de tratamento' e o Tradutor 2017 classifica o cód. 29039 com Nivel_4 'Material de tratamento'. Em 2017 a célula estava em 36001 (Remedios). Os 5 slides do deck tratam a mesma célula, que muda uma vez."
+2017,36009,Material de tratamento,REDUTOR DE CELULITE (GEL),29039,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p02,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: em 2008 o mesmo conjunto (cód. 29311) está na faixa '6.9 - Material de tratamento' e o Tradutor 2017 classifica o cód. 29039 com Nivel_4 'Material de tratamento'. Em 2017 a célula estava em 36001 (Remedios). Os 5 slides do deck tratam a mesma célula, que muda uma vez."
+2017,36009,Material de tratamento,REDUTOR DE GORDURA (GEL),29039,29,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p02,2026-12-24_cinthya-beneducci_saude-materiais-e-remedios,"Material de tratamento: em 2008 o mesmo conjunto (cód. 29311) está na faixa '6.9 - Material de tratamento' e o Tradutor 2017 classifica o cód. 29039 com Nivel_4 'Material de tratamento'. Em 2017 a célula estava em 36001 (Remedios). Os 5 slides do deck tratam a mesma célula, que muda uma vez."
 2017,36009,Material de tratamento,MANTEIGA DE CACAU,29040,29,,,
 2017,36009,Material de tratamento,BALA DE GENGIBRE,29041,29,,,
 2017,35004,Produtos de uso pessoal,FIXADOR DE DENTADURA,29042,29,,,

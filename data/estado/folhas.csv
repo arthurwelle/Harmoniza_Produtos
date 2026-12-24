@@ -260,16 +260,16 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 35004,35. Higiene_e_cuidados_pessoais,Higiene_e_cuidados_pessoais,Produtos de uso pessoal,ativo,538,215,6,,,outros
 35005,35. Higiene_e_cuidados_pessoais,Higiene_e_cuidados_pessoais,Creme dental e fio dental,ativo,24,8,6,,,outros
 35006,35. Higiene_e_cuidados_pessoais,Higiene_e_cuidados_pessoais,Fralda descartável infantil,ativo,7,6,6,,,outros
-36001,36. Assistencia_a_saude,Assistencia_a_saude,Remedios,ativo,882,327,6,,,outros
+36001,36. Assistencia_a_saude,Assistencia_a_saude,Remedios,ativo,875,332,6,,,outros
 36002,36. Assistencia_a_saude,Assistencia_a_saude,Plano Seguro saude,ativo,44,23,6,,,outros
 36003,36. Assistencia_a_saude,Assistencia_a_saude,Consulta e tratamento dentario,ativo,52,13,6,,,outros
 36004,36. Assistencia_a_saude,Assistencia_a_saude,Consulta medica,ativo,158,102,6,,2026-09-11_arthurwelle_cirurgia#r3 (excecao_r1);2026-09-11_arthurwelle_cirurgia#r4 (excecao_r1),outros
-36005,36. Assistencia_a_saude,Assistencia_a_saude,Tratamento ambulatorial,ativo,114,57,6,,2026-09-11_arthurwelle_cirurgia#r1 (excecao_r1);2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1);2026-09-11_arthurwelle_cirurgia#r3 (excecao_r1),outros
+36005,36. Assistencia_a_saude,Assistencia_a_saude,Tratamento ambulatorial,ativo,119,61,6,,2026-09-11_arthurwelle_cirurgia#r1 (excecao_r1);2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1);2026-09-11_arthurwelle_cirurgia#r3 (excecao_r1),outros
 36006,36. Assistencia_a_saude,Assistencia_a_saude,Servicos de cirurgia,ativo,40,12,6,,2026-09-11_arthurwelle_cirurgia#r1 (excecao_r1);2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1),outros
 36007,36. Assistencia_a_saude,Assistencia_a_saude,Hospitalizacao,ativo,18,6,6,,,outros
 36008,36. Assistencia_a_saude,Assistencia_a_saude,Exames diversos,ativo,157,73,6,,2026-09-11_arthurwelle_cirurgia#r4 (excecao_r1),outros
-36009,36. Assistencia_a_saude,Assistencia_a_saude,Material de tratamento,ativo,398,158,6,,,outros
-36010,36. Assistencia_a_saude,Assistencia_a_saude,Outras assistencia saude,ativo,149,82,6,,2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1),outros
+36009,36. Assistencia_a_saude,Assistencia_a_saude,Material de tratamento,ativo,405,153,6,,,outros
+36010,36. Assistencia_a_saude,Assistencia_a_saude,Outras assistencia saude,ativo,144,78,6,,2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1),outros
 37001,37. Educacao,Educacao,Cursos regulares,ativo,54,35,6,,,outros
 37002,37. Educacao,Educacao,Curso superior,ativo,62,29,6,,,outros
 37003,37. Educacao,Educacao,Outros cursos,ativo,323,236,6,,,outros

@@ -52,6 +52,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2026-12-06_arthurwelle_auditoria-2024 | global | 5 | 5 |  |
 | 2026-12-07_arthurwelle_correcoes-2008-alimentos | familia | 10 | 8 |  |
 | 2026-12-07_arthurwelle_frutas-secas-flan-2008 | familia | 2 | 2 |  |
+| 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios | familia | 7 | 7 |  |
 
 ## Regras ativas
 | id | tipo | enunciado | grupos | anos |
@@ -6280,13 +6281,15 @@ Células por ano: 1987: 1 · 1995: 1 · 2002: 1 · 2008: 1 · 2017: 1 · 2024: 1
 
 #### 36001 — Remedios
 Assistencia_a_saude · status **ativo** · criado em base
-Células por ano: 1987: 4 · 1995: 37 · 2002: 90 · 2008: 48 · 2017: 74 · 2024: 74 (padrão 111111)
+Células por ano: 1987: 4 · 1995: 40 · 2002: 94 · 2008: 48 · 2017: 72 · 2024: 74 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_1995-copia-de-1987#p01 MANTER **aceita**. IA: A coincidência de grupo com 1987 não é erro quando as edições seguintes confirmam. Nada a mudar. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_1995-copia-de-1987#p02 REVISAR **aceita**. IA: O padrão confirma a suspeita da pendência q3. O histórico dessas células vem de palavra-chave (descrições diferem), o que não basta para mover pela ADR 0005. Recomendação da IA: revisar a lista com o questionário de 1995 aberto; os casos evidentes acima podem ir para o grupo das edições seguintes. Humano (claude-ia (ADR 0005)): —
+- Decisão 2026-10-16_claude-v3_pendencias-validacao-e-criar#p01 REVISAR **aceita**. IA: As outras edições não confirmam com clareza nem o grupo atual nem o da planilha antiga. Recomendação da IA: 36009 Material de tratamento, o grupo mais frequente nas outras edições. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_vestuario-transporte-higiene-saude#p16 MOVER **aceita** (36001 → 36009). IA: Outlier pontual: os mesmos produtos estão em 36009 em todas as outras edições em que aparecem (pelo menos 3); só em 2017 a célula está em 36001, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 36009) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_vestuario-transporte-higiene-saude#p25 REVISAR **aceita**. IA: Os mesmos produtos estão em 35004 nas duas outras edições em que aparecem; em 2002 estão em 36001. Duas edições contra uma, sem segunda fonte (IBGE neutro ou ausente, sem revisão manual): pela ADR 0005 não é óbvio. Recomendação da IA: mover, salvo razão de conceito. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_vestuario-transporte-higiene-saude#p26 REVISAR **aceita**. IA: Os mesmos produtos estão em 36009 nas duas outras edições em que aparecem; em 2002 estão em 36001. Duas edições contra uma, sem segunda fonte (IBGE neutro ou ausente, sem revisão manual): pela ADR 0005 não é óbvio. Recomendação da IA: mover, salvo razão de conceito. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_vestuario-transporte-higiene-saude#p36 REVISAR **aceita**. IA: As outras edições põem os mesmos produtos em 36009, mas o tradutor do IBGE confirma o grupo atual (36001) em 2008. Fontes discordantes (CONSTITUICAO, hierarquia de evidência): decidir qual convenção vale para a série. Humano (claude-ia (ADR 0005)): —
+- Decisão 2026-10-16_claude-v4_alimentos-vazios-e-grupos#p14 MANTER **aceita**. IA: Estado atual confirmado: Colírio, soro, material de curativo: 36009 é o grupo das outras edições. A planilha antiga não traz evidência melhor (R8). Humano (claude-ia (ADR 0007)): —
 - Decisão 2026-10-16_claude-v4_vestuario-transporte-saude#p02 MOVER **aceita** (36001 → 35004). IA: As outras edições põem os mesmos produtos em 35004, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte. Humano (claude-ia (ADR 0007)): —
 - Decisão 2026-10-16_claude-v4_vestuario-transporte-saude#p03 MOVER **aceita** (36001 → 36009). IA: As outras edições põem os mesmos produtos em 36009, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte. Humano (claude-ia (ADR 0007)): —
 - Decisão 2026-10-16_claude-v4_vestuario-transporte-saude#p10 MOVER **aceita** (36001 → 36009). IA: As outras edições põem os mesmos produtos em 36009, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte. Humano (claude-ia (ADR 0007)): —
@@ -6365,6 +6368,12 @@ Células por ano: 1987: 4 · 1995: 37 · 2002: 90 · 2008: 48 · 2017: 74 · 202
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a4033 ATRIBUIR **aceita** ( → 36001). IA: [regra frete] FRETE (item novo de 2024): grupo dominante do quadro 408 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a4034 ATRIBUIR **aceita** ( → 36001). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 36001 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024-estruturais#p02 MOVER **aceita** (35004 → 36001). IA: Alinha 2008 ao IBGE e a 2017; era a maior divergência harmonização × IBGE em saúde. Humano (arthurwelle): Arthur: 'e o anterior também achado' (2008:29999, achado na análise de saúde).
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p01 MOVER **aceita** (36001 → 36009). IA: Material de tratamento: o oficial classifica o mesmo produto nessa faixa em 2008 (cód. 29307, '6.9 - Material de tratamento') e em 2017 (cód. 29034, Nivel_4 'Material de tratamento'). 1987:2914 e 2017:29034 estão em 36001 (Remedios), em desacordo com o oficial. A célula inteira muda, pois o código é indivisível. Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p02 MOVER **aceita** (36001 → 36009). IA: Material de tratamento: em 2008 o mesmo conjunto (cód. 29311) está na faixa '6.9 - Material de tratamento' e o Tradutor 2017 classifica o cód. 29039 com Nivel_4 'Material de tratamento'. Em 2017 a célula estava em 36001 (Remedios). Os 5 slides do deck tratam a mesma célula, que muda uma vez. Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p03 MOVER **aceita** (36009 → 36001). IA: Remédios: o oficial classifica VASELINA em Remédios em 2008 (cód. 29026, '6.1 - Remédios') e em 2017 (cód. 29019, Nivel_4 'Remedios'). Em 1987, 1995 e 2002 os 3 estão em 36009 (Material de tratamento). Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p04 MOVER **aceita** (36009 → 36001). IA: Remédios: o produto está no mesmo conjunto de VASELINA (2008 cód. 29026; 2017 cód. 29019), classificado pelo oficial em Remédios. Em 2002 a célula estava em 36009. Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p05 MOVER **aceita** (36009 → 36001). IA: Remédios: o oficial classifica CANFORA em Remédios em 2008 (cód. 29044) e 2017 (cód. 29059). Em 1995 e 2002 está em 36009. Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p06 MOVER **aceita** (36009 → 36001). IA: Remédios: o oficial classifica ENXOFRE em Remédios em 2008 (cód. 29300). Em 1995 e 2002 está em 36009; 2008 já está correto. Humano (cinthya beneducci): —
 
 #### 36002 — Plano Seguro saude
 Assistencia_a_saude · status **ativo** · criado em base
@@ -6439,7 +6448,7 @@ Células por ano: 1987: 1 · 1995: 2 · 2002: 14 · 2008: 4 · 2017: 39 · 2024:
 
 #### 36005 — Tratamento ambulatorial
 Assistencia_a_saude · status **ativo** · criado em base
-Células por ano: 1987: 3 · 1995: 3 · 2002: 8 · 2008: 13 · 2017: 15 · 2024: 15 (padrão 111111)
+Células por ano: 1987: 4 · 1995: 4 · 2002: 9 · 2008: 14 · 2017: 15 · 2024: 15 (padrão 111111)
 - Regra 2026-09-11_arthurwelle_cirurgia#r1 (excecao_r1, ativa): Em 2002:42015 o item implante de cabelo não propaga a R1: a célula segue o conceito dominante (outros tratamentos) e o implante fica registrado como contaminação.
 - Regra 2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1, ativa): Em 2002:42016 o item instrumentador cirúrgico não propaga a R1: a célula segue o conceito dominante (enfermagem) e o instrumentador fica registrado como contaminação.
 - Regra 2026-09-11_arthurwelle_cirurgia#r3 (excecao_r1, ativa): Em 2002:42046 o item consulta médica nutricionista não propaga a R1: a célula segue o conceito dominante (consulta médica) e o nutricionista fica registrado como contaminação.
@@ -6469,6 +6478,7 @@ Células por ano: 1987: 3 · 1995: 3 · 2002: 8 · 2008: 13 · 2017: 15 · 2024:
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a4990 ATRIBUIR **aceita** ( → 36005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 36005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5004 ATRIBUIR **aceita** ( → 36005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 36005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5010 ATRIBUIR **aceita** ( → 36005). IA: [sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.45); candidatos próximos em grupos diferentes; sugestão pelo nivel4 IBGE) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p07 MOVER **aceita** (36010 → 36005). IA: Tratamento ambulatorial: o oficial 2008 classifica o código 42021 na faixa nomeada '6.5 - Tratamento médico e ambulatorial', que corresponde a 36005. As células de SANGUE HUMANO em 1987, 1995, 2002 e 2008 estão em 36010 (Outras). Humano (cinthya beneducci): —
 
 #### 36006 — Servicos de cirurgia
 Assistencia_a_saude · status **ativo** · criado em base
@@ -6523,7 +6533,7 @@ Células por ano: 1987: 4 · 1995: 6 · 2002: 6 · 2008: 9 · 2017: 24 · 2024: 
 
 #### 36009 — Material de tratamento
 Assistencia_a_saude · status **ativo** · criado em base
-Células por ano: 1987: 11 · 1995: 32 · 2002: 39 · 2008: 15 · 2017: 22 · 2024: 39 (padrão 111111)
+Células por ano: 1987: 11 · 1995: 29 · 2002: 35 · 2008: 15 · 2017: 24 · 2024: 39 (padrão 111111)
 - Decisão 2026-09-11_arthurwelle_cirurgia#p07 MOVER **aceita** (36009 → 36006). IA: Mesma situação do laser: em 2008 não dá para separar fotografia de cirurgia, então a distinção não pode existir na harmonização. Em 2017 o item deixa de aparecer. Humano (arthur): —
 - Decisão 2026-09-11_arthurwelle_cirurgia#p10 MOVER **aceita** (36005;36010 → 36009). IA: Mesmo produto, mesmo grupo nos quatro anos anteriores; a mudança em 2017 não tem justificativa nas classificações originais. Humano (arthur): —
 - Decisão 2026-09-11_arthurwelle_cirurgia#p11 MOVER **aceita** (36010 → 36009). IA: Mesma lista de produtos dos anos anteriores, em outro grupo só em 2017. Humano (arthur): —
@@ -6583,10 +6593,16 @@ Células por ano: 1987: 11 · 1995: 32 · 2002: 39 · 2008: 15 · 2017: 22 · 20
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a4993 ATRIBUIR **aceita** ( → 36009). IA: [sugestão aceita] aceita a sugestão do passo 2 (sem descrição correspondente em 2017; sugestão = grupo mais pesado com o mesmo nivel4 IBGE; possível produto novo (CRIAR) ou ausência estrutural (R5)) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5001 ATRIBUIR **aceita** ( → 36009). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 36009 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5012 ATRIBUIR **aceita** ( → 36009). IA: [sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.30); candidatos próximos em grupos diferentes; sugestão pelo nivel4 IBGE) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p01 MOVER **aceita** (36001 → 36009). IA: Material de tratamento: o oficial classifica o mesmo produto nessa faixa em 2008 (cód. 29307, '6.9 - Material de tratamento') e em 2017 (cód. 29034, Nivel_4 'Material de tratamento'). 1987:2914 e 2017:29034 estão em 36001 (Remedios), em desacordo com o oficial. A célula inteira muda, pois o código é indivisível. Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p02 MOVER **aceita** (36001 → 36009). IA: Material de tratamento: em 2008 o mesmo conjunto (cód. 29311) está na faixa '6.9 - Material de tratamento' e o Tradutor 2017 classifica o cód. 29039 com Nivel_4 'Material de tratamento'. Em 2017 a célula estava em 36001 (Remedios). Os 5 slides do deck tratam a mesma célula, que muda uma vez. Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p03 MOVER **aceita** (36009 → 36001). IA: Remédios: o oficial classifica VASELINA em Remédios em 2008 (cód. 29026, '6.1 - Remédios') e em 2017 (cód. 29019, Nivel_4 'Remedios'). Em 1987, 1995 e 2002 os 3 estão em 36009 (Material de tratamento). Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p04 MOVER **aceita** (36009 → 36001). IA: Remédios: o produto está no mesmo conjunto de VASELINA (2008 cód. 29026; 2017 cód. 29019), classificado pelo oficial em Remédios. Em 2002 a célula estava em 36009. Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p05 MOVER **aceita** (36009 → 36001). IA: Remédios: o oficial classifica CANFORA em Remédios em 2008 (cód. 29044) e 2017 (cód. 29059). Em 1995 e 2002 está em 36009. Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p06 MOVER **aceita** (36009 → 36001). IA: Remédios: o oficial classifica ENXOFRE em Remédios em 2008 (cód. 29300). Em 1995 e 2002 está em 36009; 2008 já está correto. Humano (cinthya beneducci): —
 
 #### 36010 — Outras assistencia saude
 Assistencia_a_saude · status **ativo** · criado em base
-Células por ano: 1987: 15 · 1995: 15 · 2002: 13 · 2008: 13 · 2017: 12 · 2024: 14 (padrão 111111)
+Células por ano: 1987: 14 · 1995: 14 · 2002: 12 · 2008: 12 · 2017: 12 · 2024: 14 (padrão 111111)
 - Regra 2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1, ativa): Em 2002:42016 o item instrumentador cirúrgico não propaga a R1: a célula segue o conceito dominante (enfermagem) e o instrumentador fica registrado como contaminação.
 - Decisão 2026-09-11_arthurwelle_cirurgia#p08 MOVER **aceita** (36010 → 36005). IA: Enfermeira e tratamento de enfermagem são inseparáveis em 2008, então a harmonização não pode separá-los (R1). O grupo de destino é o dos tratamentos, onde o conceito já está na maior parte dos anos. Humano (arthur): —
 - Decisão 2026-09-11_arthurwelle_cirurgia#p10 MOVER **aceita** (36005;36010 → 36009). IA: Mesmo produto, mesmo grupo nos quatro anos anteriores; a mudança em 2017 não tem justificativa nas classificações originais. Humano (arthur): —
@@ -6618,6 +6634,7 @@ Células por ano: 1987: 15 · 1995: 15 · 2002: 13 · 2008: 13 · 2017: 12 · 20
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5014 ATRIBUIR **aceita** ( → 36010). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 36010 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5021 ATRIBUIR **aceita** ( → 36010). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 36010 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-12-06_arthurwelle_auditoria-2024#p05 MANTER **aceita**. IA: Seguem o análogo de 2017. Humano (arthur): Arthur (2026-12-06), via conversa: aceitou as duas mudanças e os três MANTER como propostos.
+- Decisão 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios#p07 MOVER **aceita** (36010 → 36005). IA: Tratamento ambulatorial: o oficial 2008 classifica o código 42021 na faixa nomeada '6.5 - Tratamento médico e ambulatorial', que corresponde a 36005. As células de SANGUE HUMANO em 1987, 1995, 2002 e 2008 estão em 36010 (Outras). Humano (cinthya beneducci): —
 
 ### 37. Educacao
 

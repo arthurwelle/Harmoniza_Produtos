@@ -1,0 +1,202 @@
+{
+ "onda": "2026-12-24_cinthya-beneducci_saude-materiais-e-remedios",
+ "autor_ia": "claude-sonnet-5-5",
+ "resumo": "Material de tratamento e remédios: 7 ajustes de células de 1987 a 2017 alinhados ao cadastro e ao tradutor oficial de 2008 e 2017.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "Sabonete medicinal e shampoos medicinais para Material de tratamento",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:2914",
+      "2017:29034"
+     ],
+     "para": "36009"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Despesa total 2008-2009.doc: faixa 6.9, cód. 29307. Tradutor_Despesa_Geral.xls (2017): cód. 29034, Nivel_4 = Material de tratamento.",
+   "motivo_ia": "Material de tratamento: o oficial classifica o mesmo produto nessa faixa em 2008 (cód. 29307, '6.9 - Material de tratamento') e em 2017 (cód. 29034, Nivel_4 'Material de tratamento'). 1987:2914 e 2017:29034 estão em 36001 (Remedios), em desacordo com o oficial. A célula inteira muda, pois o código é indivisível.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "Gel redutor, óleo de massagem e iodo/salicilato para Material de tratamento",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:29039"
+     ],
+     "para": "36009"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Despesa total 2008-2009.doc: faixa 6.9, cód. 29311. Tradutor_Despesa_Geral.xls (2017): cód. 29039, Nivel_4 = Material de tratamento.",
+   "motivo_ia": "Material de tratamento: em 2008 o mesmo conjunto (cód. 29311) está na faixa '6.9 - Material de tratamento' e o Tradutor 2017 classifica o cód. 29039 com Nivel_4 'Material de tratamento'. Em 2017 a célula estava em 36001 (Remedios). Os 5 slides do deck tratam a mesma célula, que muda uma vez.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p03",
+   "tipo": "MOVER",
+   "titulo": "Vaselina para Remédios (1987, 1995, 2002)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:2907",
+      "1995:2956",
+      "2002:29056"
+     ],
+     "para": "36001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-10-16_claude-v4_alimentos-vazios-e-grupos#p14"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Despesa total 2008-2009.doc: faixa 6.1, cód. 29026. Tradutor_Despesa_Geral.xls (2017): cód. 29019, Nivel_4 = Remedios.",
+   "motivo_ia": "Remédios: o oficial classifica VASELINA em Remédios em 2008 (cód. 29026, '6.1 - Remédios') e em 2017 (cód. 29019, Nivel_4 'Remedios'). Em 1987, 1995 e 2002 os 3 estão em 36009 (Material de tratamento).",
+   "conflito": {
+    "decisao_anterior": "2026-10-16_claude-v4_alimentos-vazios-e-grupos#p14",
+    "nova_evidencia": "O cadastro oficial de 2008 (cód. 29026, faixa 6.1 Remédios) e o tradutor de 2017 (cód. 29019, Nivel_4 Remedios) classificam VASELINA em Remédios; a decisão anterior manteve 1987:2907 em 36009 sem evidência oficial.",
+    "solucao": "Oficial decisivo vence: 1987:2907 passa para 36001 com as demais células de VASELINA. As outras 18 células daquela decisão seguem como estão."
+   },
+   "impacto": ""
+  },
+  {
+   "id": "p04",
+   "tipo": "MOVER",
+   "titulo": "Pomada para assadura 2002 para Remédios",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:29080"
+     ],
+     "para": "36001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Despesa total 2008-2009.doc: faixa 6.1, cód. 29026. Tradutor_Despesa_Geral.xls (2017): cód. 29019.",
+   "motivo_ia": "Remédios: o produto está no mesmo conjunto de VASELINA (2008 cód. 29026; 2017 cód. 29019), classificado pelo oficial em Remédios. Em 2002 a célula estava em 36009.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p05",
+   "tipo": "MOVER",
+   "titulo": "Cânfora para Remédios (1995, 2002)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:2964",
+      "2002:29064"
+     ],
+     "para": "36001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Despesa total 2008-2009.doc: faixa 6.1, cód. 29044. Tradutor_Despesa_Geral.xls (2017): cód. 29059.",
+   "motivo_ia": "Remédios: o oficial classifica CANFORA em Remédios em 2008 (cód. 29044) e 2017 (cód. 29059). Em 1995 e 2002 está em 36009.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p06",
+   "tipo": "MOVER",
+   "titulo": "Enxofre para Remédios (1995, 2002)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:2967",
+      "2002:29067"
+     ],
+     "para": "36001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Despesa total 2008-2009.doc: faixa 6.1, cód. 29300.",
+   "motivo_ia": "Remédios: o oficial classifica ENXOFRE em Remédios em 2008 (cód. 29300). Em 1995 e 2002 está em 36009; 2008 já está correto.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p07",
+   "tipo": "MOVER",
+   "titulo": "Sangue humano para Tratamento ambulatorial (1987 a 2008)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:4222",
+      "1995:4222",
+      "2002:42022",
+      "2008:42021"
+     ],
+     "para": "36005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-09-11_arthurwelle_cirurgia#p15"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Despesa total 2008-2009.doc: faixa 6.5, cód. 42021.",
+   "motivo_ia": "Tratamento ambulatorial: o oficial 2008 classifica o código 42021 na faixa nomeada '6.5 - Tratamento médico e ambulatorial', que corresponde a 36005. As células de SANGUE HUMANO em 1987, 1995, 2002 e 2008 estão em 36010 (Outras).",
+   "conflito": {
+    "decisao_anterior": "2026-09-11_arthurwelle_cirurgia#p15",
+    "nova_evidencia": "O cadastro oficial de 2008 classifica o cód. 42021 na faixa nomeada 6.5 Tratamento médico e ambulatorial, o que corresponde a 36005.",
+    "solucao": "Oficial decisivo vence: SANGUE HUMANO volta a 36005 nas 4 células. A decisão anterior mantém 2017:42058 (hemoterapia) em 36010, que não é alterada por esta onda."
+   },
+   "impacto": ""
+  }
+ ]
+}
