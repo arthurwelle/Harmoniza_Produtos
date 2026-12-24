@@ -236,11 +236,11 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 32002,32. Habitacao,Habitacao,Artigos de limpeza,ativo,822,337,6,,,outros
 32003,32. Habitacao,Habitacao,Mobiliarios e artigos do lar,ativo,3388,2113,6,,,outros
 32004,32. Habitacao,Habitacao,Eletrodomesticos,ativo,1130,847,6,,,outros
-32005,32. Habitacao,Habitacao,Consertos de artigos do lar,ativo,895,837,6,,,outros
+32005,32. Habitacao,Habitacao,Consertos de artigos do lar,ativo,898,840,6,,,outros
 33001,33. Vestuario,Vestuario,Roupa de homem,ativo,321,209,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r2 (excecao_r1),outros
 33002,33. Vestuario,Vestuario,Roupa de mulher,ativo,480,319,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r2 (excecao_r1),outros
 33003,33. Vestuario,Vestuario,Roupa de crianca,ativo,480,297,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r2 (excecao_r1),outros
-33004,33. Vestuario,Vestuario,Calcados e apetrechos,ativo,438,332,6,,,outros
+33004,33. Vestuario,Vestuario,Calcados e apetrechos,ativo,444,338,6,,,outros
 33005,33. Vestuario,Vestuario,Joias e bijuterias,ativo,123,74,6,,,outros
 33006,33. Vestuario,Vestuario,Tecidos e armarinhos,ativo,235,109,6,,,outros
 34001,34. Transporte,Transporte,Urbano,ativo,202,121,6,,,outros
@@ -274,7 +274,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 37002,37. Educacao,Educacao,Curso superior,ativo,62,29,6,,,outros
 37003,37. Educacao,Educacao,Outros cursos,ativo,323,236,6,,,outros
 37004,37. Educacao,Educacao,Livros e revistas tecnicas,ativo,61,20,6,,,outros
-37005,37. Educacao,Educacao,Artigos escolares,ativo,425,217,6,,,outros
+37005,37. Educacao,Educacao,Artigos escolares,ativo,433,222,6,,,outros
 37006,37. Educacao,Educacao,Outras educacao,ativo,238,128,6,,,outros
 38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,328,113,6,,,outros
 38002,38. Recreacao_e_cultura,Recreacao_e_cultura,Celular e acessorios,ativo,50,20,5,1987,2026-10-16_claude-v4_recreacao-e-telefonia#r1 (ausencia_estrutural),outros
@@ -292,7 +292,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 40003,40. Despesas_diversas,Despesas_diversas,Cerimonias e festas,ativo,266,140,6,,,outros
 40004,40. Despesas_diversas,Despesas_diversas,Servicos profissionais,ativo,187,115,6,,,outros
 40005,40. Despesas_diversas,Despesas_diversas,Imoveis de uso ocasional,ativo,190,103,6,,,outros
-40006,40. Despesas_diversas,Despesas_diversas,Outras despesas diversas,ativo,122,101,6,,,outros
+40006,40. Despesas_diversas,Despesas_diversas,Outras despesas diversas,ativo,103,85,6,,,outros
 40007,40. Despesas_diversas,Despesas_diversas,Apostas on-line (bets e jogos de azar on-line),ativo,3,3,2,1987;1995;2002;2008,2026-11-27_arthurwelle_entrada-2024-estruturais#r1 (ausencia_estrutural),outros
 41001,41. Outras_despesas_correntes,Outras_despesas_correntes,Impostos,ativo,201,151,6,,,outros
 41002,41. Outras_despesas_correntes,Outras_despesas_correntes,Contribuicoes trabalhistas,ativo,200,136,6,,,outros
@@ -321,6 +321,6 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 47003,47. Outros_rendimentos,Outros_rendimentos,Aplicacoes de capital,ativo,96,68,6,,,outros
 47004,47. Outros_rendimentos,Outros_rendimentos,Outros renda,ativo,266,214,6,,,outros
 48001,40. Despesas_diversas,Despesas_diversas,Bens para animais,ativo,245,72,6,,,outros
-48002,40. Despesas_diversas,Despesas_diversas,Serviços para animais,ativo,47,16,6,,,outros
+48002,40. Despesas_diversas,Despesas_diversas,Serviços para animais,ativo,49,18,6,,,outros
 88888,88. Inventário,Inventário,Inventário,ativo,194,158,5,2024,2026-11-27_arthurwelle_entrada-2024-estruturais#r4 (ausencia_estrutural),outros
 89001,42. Aumento_do_ativo,Aumento_do_ativo,Valor declarado do imovel adquirido (nao somar a aquisicao),ativo,30,22,4,2017;2024,2026-11-21_arthurwelle_valor-imovel-2017#r1 (ausencia_estrutural);2026-11-27_arthurwelle_entrada-2024-estruturais#r5 (ausencia_estrutural),outros

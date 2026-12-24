@@ -1,10 +1,10 @@
 {
   "gerado_em": "2026-12-24",
-  "commit": "b806dda 2026-12-24 onda/2026-12-24-cinthyabeneducci-despesas-e-rendas-diversas",
+  "commit": "beb914d 2026-12-24 onda/2026-12-24_cinthyabeneducci_educacao",
   "folhas": 325,
   "produtos": 53758,
   "celulas": 25683,
-  "decisoes_aplicadas": 7258,
+  "decisoes_aplicadas": 7271,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -238,6 +238,11 @@
     },
     {
       "onda": "2026-12-24_cinthya-beneducci_despesas",
+      "tipo": "familia",
+      "autor": "cinthya-beneducci"
+    },
+    {
+      "onda": "2026-12-24_cinthya-beneducci_despesas-diversas",
       "tipo": "familia",
       "autor": "cinthya-beneducci"
     },

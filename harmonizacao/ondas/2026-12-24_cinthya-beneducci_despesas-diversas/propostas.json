@@ -1,0 +1,131 @@
+{
+ "onda": "2026-12-24_cinthya-beneducci_despesas-diversas",
+ "autor_ia": "claude-sonnet-5-5",
+ "resumo": "Itens de 40006 (Outras despesas diversas) que ainda não tinham ido para o grupo certo: serviços para animais, papelaria, aluguel de aparelhos e apetrechos pessoais.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "Transporte e funeral de animal doméstico para Serviços para animais",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:40002",
+      "2017:13009"
+     ],
+     "para": "48002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-10-16_claude-v4_cynthia-habitacao#p19"
+   ],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: 2017:13004 (transporte) e 2017:13008 (hospedagem) em 48002; 2008:16025 a 16027 (banho e tosa, veterinário, adestramento) em 48002. Sem fonte oficial própria consultada nesta onda.",
+   "motivo_ia": "Serviços para animais: transporte e funeral de animal doméstico são serviços para animais, como veterinário, banho e tosa, adestramento e hospedagem, que já estão em 48002. TRANSPORTE DE ANIMAIS de 2008 é o precursor genérico de 'transporte de animal doméstico' (2017, cód. 13004). As duas células ainda estavam em 40006.",
+   "conflito": {
+    "decisao_anterior": "2026-10-16_claude-v4_cynthia-habitacao#p19",
+    "nova_evidencia": "Os demais serviços para animais (veterinário, banho e tosa, adestramento, hospedagem, transporte de 2017) estão em 48002.",
+    "solucao": "A célula 2008:40002 passa para 48002 e deixa de ser mantida em 40006."
+   },
+   "impacto": ""
+  },
+  {
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "Fotocópia, pasta suspensa e cartões para Artigos escolares",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:3206",
+      "1995:3211",
+      "2002:32011",
+      "2017:32038",
+      "2024:412038"
+     ],
+     "para": "37005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: o mesmo tipo de item está em 37005 na maioria das outras edições. Sem fonte oficial própria consultada nesta onda.",
+   "motivo_ia": "Artigos escolares: fotocópia, pasta suspensa e cartão de aniversário, natal e postal são papelaria e material de escritório, do mesmo tipo dos itens que as outras edições já têm em 37005. As 5 células (1995, 2002, 2017 e 2024) ainda estavam em 40006.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p03",
+   "tipo": "MOVER",
+   "titulo": "Aluguel de botijão de gás e de cortador de grama para Consertos de artigos do lar",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:13008",
+      "2002:13021",
+      "2008:13016"
+     ],
+     "para": "32005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Analogia com os demais aluguéis de aparelhos já em 32005; sem correspondência textual em 2017. Sem fonte oficial própria consultada nesta onda.",
+   "motivo_ia": "Consertos de artigos do lar: aluguel de botijão de gás e de cortador de grama é aluguel de aparelho de uso doméstico, o grupo em que os demais aluguéis de aparelhos (ar-condicionado, máquina de costura, geladeira, vídeo-cassete) já estão. Por analogia: esses itens não têm sucessor em 2017. As 3 células ainda estavam em 40006.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p04",
+   "tipo": "MOVER",
+   "titulo": "Porta-óculos, chapéu e lente de contato colorida para Calçados e apetrechos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:4036",
+      "1987:4003",
+      "2002:40006",
+      "2008:40004",
+      "2017:38034",
+      "2024:417034"
+     ],
+     "para": "33004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-10-16_claude-v4_educacao#p02"
+   ],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: boné e viseira, guarda-chuva e sombrinha em 33001 a 33003 e 33004 nas outras edições. Sem fonte oficial própria consultada nesta onda.",
+   "motivo_ia": "Calçados e apetrechos: porta-óculos, chapéu e lente de contato colorida são apetrechos de uso pessoal, como boné, viseira e guarda-chuva, que as outras edições já têm em 33004. As 6 células ainda estavam em 40006; a 2017:38034 tinha sido posta em 40006 por uma decisão anterior, que esta revoga.",
+   "conflito": {
+    "decisao_anterior": "2026-10-16_claude-v4_educacao#p02",
+    "nova_evidencia": "Itens do mesmo tipo (boné, viseira, guarda-chuva) estão em 33004 nas outras edições.",
+    "solucao": "A célula 2017:38034 passa de 40006 para 33004, com as demais lentes de contato coloridas."
+   },
+   "impacto": ""
+  }
+ ]
+}
