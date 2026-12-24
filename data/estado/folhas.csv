@@ -232,10 +232,10 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 31005,31. Servicos_e_taxas,Servicos_e_taxas,Gas domestico,ativo,21,14,6,,,outros
 31006,31. Servicos_e_taxas,Servicos_e_taxas,Agua e esgoto,ativo,10,8,6,,,outros
 31007,31. Servicos_e_taxas,Servicos_e_taxas,Outros servicos etc,ativo,295,187,6,,,outros
-32001,32. Habitacao,Habitacao,"Manutencao do lar, reparos e reforma",ativo,1853,1005,6,,,outros
-32002,32. Habitacao,Habitacao,Artigos de limpeza,ativo,822,337,6,,,outros
-32003,32. Habitacao,Habitacao,Mobiliarios e artigos do lar,ativo,3388,2113,6,,,outros
-32004,32. Habitacao,Habitacao,Eletrodomesticos,ativo,1130,847,6,,,outros
+32001,32. Habitacao,Habitacao,"Manutencao do lar, reparos e reforma",ativo,1835,1006,6,,,outros
+32002,32. Habitacao,Habitacao,Artigos de limpeza,ativo,834,334,6,,,outros
+32003,32. Habitacao,Habitacao,Mobiliarios e artigos do lar,ativo,3394,2115,6,,,outros
+32004,32. Habitacao,Habitacao,Eletrodomesticos,ativo,1128,846,6,,,outros
 32005,32. Habitacao,Habitacao,Consertos de artigos do lar,ativo,898,840,6,,,outros
 33001,33. Vestuario,Vestuario,Roupa de homem,ativo,321,209,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r2 (excecao_r1),outros
 33002,33. Vestuario,Vestuario,Roupa de mulher,ativo,480,319,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r2 (excecao_r1),outros
@@ -279,7 +279,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,328,113,6,,,outros
 38002,38. Recreacao_e_cultura,Recreacao_e_cultura,Celular e acessorios,ativo,50,20,5,1987,2026-10-16_claude-v4_recreacao-e-telefonia#r1 (ausencia_estrutural),outros
 38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,139,97,6,,,outros
-38004,38. Recreacao_e_cultura,Recreacao_e_cultura,Diversoes e esportes,ativo,556,291,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
+38004,38. Recreacao_e_cultura,Recreacao_e_cultura,Diversoes e esportes,ativo,558,292,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
 38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreacao etc,ativo,550,407,6,,,outros
 38006,38. Recreacao_e_cultura,Recreacao_e_cultura,Gastos com viagens,ativo,333,234,6,,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
 39001,39. Servicos_pessoais,Servicos_pessoais,Fumo,ativo,167,152,6,,,outros

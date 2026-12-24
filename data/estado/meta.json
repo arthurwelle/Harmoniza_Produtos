@@ -1,10 +1,10 @@
 {
   "gerado_em": "2026-12-24",
-  "commit": "beb914d 2026-12-24 onda/2026-12-24_cinthyabeneducci_educacao",
+  "commit": "761cd4a 2026-12-24 onda/2026-12-24_cinthyabeneducci_outras-despesas-diversas",
   "folhas": 325,
   "produtos": 53758,
   "celulas": 25683,
-  "decisoes_aplicadas": 7271,
+  "decisoes_aplicadas": 7291,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -248,6 +248,11 @@
     },
     {
       "onda": "2026-12-24_cinthya-beneducci_educacao",
+      "tipo": "familia",
+      "autor": "cinthya-beneducci"
+    },
+    {
+      "onda": "2026-12-24_cinthya-beneducci_habitacao-limpeza-e-mobiliario",
       "tipo": "familia",
       "autor": "cinthya-beneducci"
     },

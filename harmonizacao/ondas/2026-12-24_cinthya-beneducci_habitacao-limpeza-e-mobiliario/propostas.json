@@ -1,0 +1,216 @@
+{
+ "onda": "2026-12-24_cinthya-beneducci_habitacao-limpeza-e-mobiliario",
+ "autor_ia": "claude-sonnet-5-5",
+ "resumo": "Artigos de limpeza, mobiliário, manutenção do lar e fita de videocassete: 6 ajustes de série em Habitação alinhados ao cadastro e ao tradutor oficial de 2008 e 2017.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "Polidores de metal e limpa/brilha alumínio para Artigos de limpeza (1987, 2002, 2008, 2017, 2024)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9533",
+      "2002:95033",
+      "2008:86033",
+      "2017:86033",
+      "2024:386033"
+     ],
+     "para": "32002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-10-16_claude-v4_cynthia-habitacao#p01",
+    "2026-11-27_arthurwelle_entrada-2024#a3428"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Oficial: Despesa total 2008-2009 (cód. 86033, faixa 2.5 Artigos de limpeza) e Tradutor_Despesa_Geral 2017 (cód. 86033, Artigos de limpeza). Série: 1995:9533 já em 32002.",
+   "motivo_ia": "Artigos de limpeza: BRASSO, SILVO, KAOL, LAVINOX, pasta de brilho, polidor de metais e limpa/brilha alumínio são produtos de limpeza e brilho. O cadastro de 2008 (cód. 86033, faixa 2.5 Artigos de limpeza) e o tradutor de 2017 confirmam; 1995 já está em 32002. As 5 células estavam em 32001.",
+   "conflito": {
+    "decisao_anterior": "2026-10-16_claude-v4_cynthia-habitacao#p01",
+    "nova_evidencia": "O cadastro oficial de 2008 (cód. 86033, faixa 2.5 Artigos de limpeza) e o tradutor de 2017 (cód. 86033, Nivel_4 Artigos de limpeza) classificam estes itens em Artigos de limpeza; 1995 já está em 32002.",
+    "solucao": "Oficial decisivo vence: as 5 células passam para 32002, inclusive 1987:9533, antes movida para 32001."
+   },
+   "impacto": ""
+  },
+  {
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "Inseticida elétrico e repelente (Fuminsect, Protector, vaporizador) para Mobiliário e artigos do lar (1987, 2002, 2008, 2017)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9568",
+      "2002:95068",
+      "2008:86068",
+      "2017:86068"
+     ],
+     "para": "32003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-10-16_claude-v4_cynthia-habitacao#p02"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Oficial: Despesa total 2008-2009 (cód. 86068, faixa 2.6 Mobiliários e artigos do lar) e Tradutor_Despesa_Geral 2017 (cód. 86068, Mobiliario e artigos do lar). Série: 1995:9568 já em 32003.",
+   "motivo_ia": "Mobiliário e artigos do lar: Fuminsect, Protector, repelente elétrico e vaporizador elétrico contra insetos. O cadastro de 2008 (cód. 86068, faixa 2.6) e o tradutor de 2017 classificam o código em Mobiliário e artigos do lar, como 1995 já faz. As 4 células estavam em 32002.",
+   "conflito": {
+    "decisao_anterior": "2026-10-16_claude-v4_cynthia-habitacao#p02",
+    "nova_evidencia": "O cadastro oficial de 2008 (cód. 86068, faixa 2.6 Mobiliários e artigos do lar) e o tradutor de 2017 (cód. 86068, Mobiliario e artigos do lar) classificam estes itens em Mobiliário e artigos do lar; 1995:9568 já está em 32003.",
+    "solucao": "Oficial decisivo vence: as 4 células passam para 32003, inclusive 1987:9568, antes movida para 32002. A célula 1987:9513 da mesma decisão não é alterada."
+   },
+   "impacto": ""
+  },
+  {
+   "id": "p03",
+   "tipo": "MOVER",
+   "titulo": "Bomba de inseticida e vela de aniversário para Mobiliário e artigos do lar (1995 a 2024)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:9528",
+      "1995:9567",
+      "2002:95028",
+      "2002:95067",
+      "2008:86028",
+      "2008:86067",
+      "2017:86028",
+      "2017:86067",
+      "2024:386067"
+     ],
+     "para": "32003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-10-16_claude-v3_habitacao-servicos#p03",
+    "2026-11-27_arthurwelle_entrada-2024#a3455"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Oficial: Despesa total 2008-2009 (cód. 86028 e 86067, faixa 2.6 Mobiliários e artigos do lar) e Tradutor_Despesa_Geral 2017 (mesmos códigos, Mobiliario e artigos do lar).",
+   "motivo_ia": "Mobiliário e artigos do lar: bomba de inseticida e vela de aniversário. O cadastro de 2008 (cód. 86028 e 86067, faixa 2.6) e o tradutor de 2017 os classificam em Mobiliário e artigos do lar. As 9 células (1995 a 2024) estavam em 32002.",
+   "conflito": {
+    "decisao_anterior": "2026-10-16_claude-v3_habitacao-servicos#p03",
+    "nova_evidencia": "O cadastro oficial de 2008 (cód. 86028 e 86067, faixa 2.6 Mobiliários e artigos do lar) e o tradutor de 2017 (mesmos códigos, Mobiliario e artigos do lar) classificam estes itens em Mobiliário e artigos do lar.",
+    "solucao": "Oficial decisivo vence: as 9 células passam para 32003, inclusive 1995:9528 e 1995:9567, antes movidas para 32002."
+   },
+   "impacto": ""
+  },
+  {
+   "id": "p04",
+   "tipo": "MOVER",
+   "titulo": "Carvão vegetal para Manutenção do lar (1987 a 2024)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9557",
+      "1995:9557",
+      "2002:95057",
+      "2008:86057",
+      "2017:86057",
+      "2024:386057"
+     ],
+     "para": "32001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-10-16_claude-v3_habitacao-servicos#p05",
+    "2026-11-27_arthurwelle_entrada-2024#a3447"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Oficial: Despesa total 2008-2009 (cód. 86057, faixa 2.4 Manutenção do lar) e Tradutor_Despesa_Geral 2017 (cód. 86057, Manutencao do lar). 1987:710 (carvão combustível) já está em 32001.",
+   "motivo_ia": "Manutenção do lar: carvão vegetal. O cadastro de 2008 (cód. 86057, faixa 2.4 Manutenção do lar) e o tradutor de 2017 o classificam em Manutenção do lar; nenhuma edição estava no destino certo. As 6 células (1987 a 2024) estavam em 32003.",
+   "conflito": {
+    "decisao_anterior": "2026-10-16_claude-v3_habitacao-servicos#p05",
+    "nova_evidencia": "O cadastro oficial de 2008 (cód. 86057, faixa 2.4 Manutenção do lar) e o tradutor de 2017 (cód. 86057, Manutencao do lar) classificam o carvão vegetal em Manutenção do lar.",
+    "solucao": "Oficial decisivo vence: as 6 células passam para 32001, inclusive 2002:95057, antes movida para 32003. A célula 2002:95041 da mesma decisão não é alterada."
+   },
+   "impacto": ""
+  },
+  {
+   "id": "p05",
+   "tipo": "MOVER",
+   "titulo": "Fita de videocassete virgem de 2002 para Diversões e esportes",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:28045"
+     ],
+     "para": "38004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-19_claude-v4_edicoes-drive-cynthia#p08"
+   ],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: 2008:28045 e 2017:28031 (fita de videocassete virgem) em 38004; 1995:2845 também. Oficial: Despesa total 2008-2009 (cód. 28045, faixa 8.5 Outras) e Tradutor 2017 (cód. 28031, Recreação e cultura).",
+   "motivo_ia": "Diversões e esportes: fita de videocassete virgem e fita de filmadora de 2002 são mídia de gravação, que 1995, 2008 e 2017 já têm em 38004 e que o cadastro oficial classifica em Recreação e cultura. A célula 2002:28045 estava em 32004 (Eletrodomésticos).",
+   "conflito": {
+    "decisao_anterior": "2026-11-19_claude-v4_edicoes-drive-cynthia#p08",
+    "nova_evidencia": "A fita de videocassete virgem está em 38004 em 2008 (cód. 28045) e 2017 (cód. 28031); 2008 e 2017 classificam o código em Recreação e cultura (faixa 8.5 Outras e Nivel_3 Recreação e cultura).",
+    "solucao": "A célula 2002:28045 passa de 32004 para 38004. As demais 6 células da decisão anterior não são alteradas."
+   },
+   "impacto": ""
+  },
+  {
+   "id": "p06",
+   "tipo": "MOVER",
+   "titulo": "Secador e sabão para máquina de lavar louça para Artigos de limpeza (1987, 1995, 2008, 2017, 2024)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9577",
+      "1995:9577",
+      "2008:86077",
+      "2017:86077",
+      "2024:386077"
+     ],
+     "para": "32002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a3464"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Oficial: Despesa total 2008-2009 (cód. 86077, faixa 2.5 Artigos de limpeza, fora da faixa de Mobiliários que pula de 86076 para 86078) e Tradutor_Despesa_Geral 2017 (cód. 86077, Artigos de limpeza). Série: 2002:95077 já em 32002.",
+   "motivo_ia": "Artigos de limpeza: secador de louça e sabão em pó para máquina de lavar louça são produtos de limpeza. O cadastro de 2008 (cód. 86077, faixa 2.5) e o tradutor de 2017 os classificam em Artigos de limpeza, como 2002 já faz. As 5 células estavam em 32003.",
+   "conflito": null,
+   "impacto": ""
+  }
+ ]
+}
