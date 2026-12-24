@@ -3708,7 +3708,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1987,12204,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,BEIJU,6745,67,,,
 1987,12204,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,SAROLHO,6745,67,,,
 1987,12204,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,TAPIOCA (BEIJU),6745,67,,,
-1987,12201,Doce a base de leite,"SCHIMIER DE FRUTAS (QUALQUER, EXCETO DE CANA)",6746,67,,,
+1987,12202,Doce de fruta,"SCHIMIER DE FRUTAS (QUALQUER, EXCETO DE CANA)",6746,67,2026-12-24_cinthya-beneducci_alimentacao#p11,2026-12-24_cinthya-beneducci_alimentacao,"Doce de fruta: schmier é doce de fruta (exceto o de cana), como doce de abóbora e abacaxi em calda. 2008 e 2017 já o têm em 12202. 1987 e 1995 estavam em 12201 (doce à base de leite) e 2002 em 12204 (outros doces)."
 1987,12201,Doce a base de leite,BEIJO AFRICANO,6747,67,,,
 1987,12201,Doce a base de leite,BEIJO DE MOÇA,6747,67,,,
 1987,12203,Sorvete,DINDIM (PICOLE ENSACADO),6748,67,,,
@@ -3861,10 +3861,10 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1987,02301,Alho,ALHO PORRO,6851,68,,,
 1987,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,COMINHO EM PO,6852,68,,,
 1987,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,CUMINHO EM PO,6852,68,,,
-1987,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA DO REINO E ALHO EM PO (TEMPERO MISTO),6853,68,,,
-1987,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA DO REINO EM GRÃO E ALHO (TEMPERO MISTO),6853,68,,,
-1987,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,TEMPERO MISTO EM GRÃO,6853,68,,,
-1987,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,TEMPERO MISTO EM PO,6853,68,,,
+1987,13207,Tempero misto,PIMENTA DO REINO E ALHO EM PO (TEMPERO MISTO),6853,68,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+1987,13207,Tempero misto,PIMENTA DO REINO EM GRÃO E ALHO (TEMPERO MISTO),6853,68,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+1987,13207,Tempero misto,TEMPERO MISTO EM GRÃO,6853,68,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+1987,13207,Tempero misto,TEMPERO MISTO EM PO,6853,68,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
 1987,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,CALDO DE LEGUMES,6854,68,,,
 1987,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,KATSUOBUSHI (PEIXE EM PO),6855,68,,,
 1987,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PEIXE EM PO,6855,68,,,
@@ -6029,10 +6029,10 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1987,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA DE CHEIRO EM CONSERVA,9017,90,,,
 1987,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,MOLHO DE PIMENTA (NÃO ESPECIFICADO),9018,90,2026-10-16_claude-v3_alimentos-cereais-hortalicas-frutas#p02,2026-10-16_claude-v3_alimentos-cereais-hortalicas-frutas,"Outlier pontual: os mesmos produtos estão em 02212 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 13210, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 02212) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
 1987,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,PIMENTA EM CONSERVA (NÃO ESPECIFICADA),9018,90,2026-10-16_claude-v3_alimentos-cereais-hortalicas-frutas#p02,2026-10-16_claude-v3_alimentos-cereais-hortalicas-frutas,"Outlier pontual: os mesmos produtos estão em 02212 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 13210, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 02212) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
-1987,16103,Outros produtos,FEIJOADA COMPLETA EM LATA,9019,90,,,
-1987,16103,Outros produtos,FEIJOADA EM LATA,9019,90,,,
-1987,16103,Outros produtos,DOBRADINHA COM FEIJÃO BRANCO EM LATA,9020,90,,,
-1987,16103,Outros produtos,FEIJÃO BRANCO COM DOBRADINHA EM LATA,9020,90,,,
+1987,16104,Refeição; Refeição pronta,FEIJOADA COMPLETA EM LATA,9019,90,2026-12-24_cinthya-beneducci_alimentacao#p13,2026-12-24_cinthya-beneducci_alimentacao,"Refeição: feijoada completa em conserva é refeição pronta, como farofa, mingau e risoto para viagem que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas)."
+1987,16104,Refeição; Refeição pronta,FEIJOADA EM LATA,9019,90,2026-12-24_cinthya-beneducci_alimentacao#p13,2026-12-24_cinthya-beneducci_alimentacao,"Refeição: feijoada completa em conserva é refeição pronta, como farofa, mingau e risoto para viagem que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas)."
+1987,16104,Refeição; Refeição pronta,DOBRADINHA COM FEIJÃO BRANCO EM LATA,9020,90,2026-12-24_cinthya-beneducci_alimentacao#p14,2026-12-24_cinthya-beneducci_alimentacao,"Refeição: dobradinha com feijão branco em conserva é refeição pronta, como a feijoada em conserva, que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas)."
+1987,16104,Refeição; Refeição pronta,FEIJÃO BRANCO COM DOBRADINHA EM LATA,9020,90,2026-12-24_cinthya-beneducci_alimentacao#p14,2026-12-24_cinthya-beneducci_alimentacao,"Refeição: dobradinha com feijão branco em conserva é refeição pronta, como a feijoada em conserva, que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas)."
 1987,16103,Outros produtos,COSIDO EM LATA,9021,90,,,
 1987,08101,Bovina Fígado,PASTA DE FIGADO EM LATA OU VIDRO,9022,90,,,
 1987,08101,Bovina Fígado,PATE DE FIGADO EM LATA OU VIDRO,9022,90,,,
@@ -7186,8 +7186,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1987,15402,Outros; Chá preto,MULTIERVAS (CHA),9717,97,,,
 1987,15206,Outros refrigerantes; Refrigerante não especificado; Refrigerante de maçã; Refrigerante de uva; Bebida energética,REAL (REFRIGERANTE),9718,97,,,
 1987,15206,Outros refrigerantes; Refrigerante não especificado; Refrigerante de maçã; Refrigerante de uva; Bebida energética,REFRIGERANTE REAL,9718,97,,,
-1987,15206,Outros refrigerantes; Refrigerante não especificado; Refrigerante de maçã; Refrigerante de uva; Bebida energética,FRATELLY VITA (REFRIGERANTE),9719,97,,,
-1987,15206,Outros refrigerantes; Refrigerante não especificado; Refrigerante de maçã; Refrigerante de uva; Bebida energética,REFRIGERANTE FRATELLY VITA,9719,97,,,
+1987,15203,Refrigerante de guaraná,FRATELLY VITA (REFRIGERANTE),9719,97,2026-12-24_cinthya-beneducci_alimentacao#p12,2026-12-24_cinthya-beneducci_alimentacao,"Refrigerante de guaraná: Fratelly Vita é refrigerante de guaraná, e 2002, 2008 e 2017 já o têm em 15203, com o Fratelly Vita light. 1987 estava em 15206 (outros refrigerantes) e 1995 em 15104 (bebidas alcoólicas)."
+1987,15203,Refrigerante de guaraná,REFRIGERANTE FRATELLY VITA,9719,97,2026-12-24_cinthya-beneducci_alimentacao#p12,2026-12-24_cinthya-beneducci_alimentacao,"Refrigerante de guaraná: Fratelly Vita é refrigerante de guaraná, e 2002, 2008 e 2017 já o têm em 15203, com o Fratelly Vita light. 1987 estava em 15206 (outros refrigerantes) e 1995 em 15104 (bebidas alcoólicas)."
 1987,15402,Outros; Chá preto,AMOR CRESCIDO (CHA),9720,97,,,
 1987,15402,Outros; Chá preto,CHA DE AMOR CRESCIDO,9720,97,,,
 1987,15402,Outros; Chá preto,ARNICA (CHA),9721,97,,,
@@ -8992,7 +8992,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1995,02309,Outras; Cará,AÇAFRÃO,6366,63,,,
 1995,05206,Flocos de cereal; Flocos de aveia; Flocos de outros cereais; Outras,CREME DE ARROZ,6401,64,,,
 1995,05206,Flocos de cereal; Flocos de aveia; Flocos de outros cereais; Outras,FLOCOS DE ARROZ,6402,64,,,
-1995,05105,Outras,FARINHA DE ARROZ,6403,64,,,
+1995,05206,Flocos de cereal; Flocos de aveia; Flocos de outros cereais; Outras,FARINHA DE ARROZ,6403,64,2026-12-24_cinthya-beneducci_alimentacao#p08,2026-12-24_cinthya-beneducci_alimentacao,"Flocos de cereal: farinha de arroz está em 05206 em 2002, junto de aveia em flocos e farinha de aveia. A célula de 1995 estava em 05105 (outras farinhas)."
 1995,05206,Flocos de cereal; Flocos de aveia; Flocos de outros cereais; Outras,AVEIA EM FLOCOS,6404,64,,,
 1995,05105,Outras,FARINHA DE CENTEIO,6405,64,,,
 1995,05202,Fubá de milho; Creme de milho,FUBA DE MILHO,6406,64,,,
@@ -9029,7 +9029,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1995,05105,Outras,OUTRAS FARINHAS,6437,64,,,
 1995,05105,Outras,MANDIOPÂ,6439,64,,,
 1995,05303,Massa de pizza; Outras; Massa de lasanha,MASSA DE COXINHA,6442,64,,,
-1995,05105,Outras,MASSA DE ROTOLONE (SEMIPRONTA),6443,64,,,
+1995,05303,Massa de pizza; Outras; Massa de lasanha,MASSA DE ROTOLONE (SEMIPRONTA),6443,64,2026-12-24_cinthya-beneducci_alimentacao#p06,2026-12-24_cinthya-beneducci_alimentacao,"Massa de pizza: calzone e massa de rotolone semiprontos são massa pronta para assar, como as massas de pizza, de raviole e de pão que 05303 reúne. 2008 e 2017 já os têm nesse grupo. 1995 estava em 05105 (outras farinhas) e 2002 em 16102 (massa)."
 1995,05105,Outras,GRANOLA (FLOCOS DE CEREAL),6444,64,,,
 1995,04103,Coco-da-baía,COCO DA BAHIA (SECO OU VERDE),6451,64,,,
 1995,04104,Outros,COCO RALADO INDUSTRIALIZADO,6452,64,,,
@@ -9246,7 +9246,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1995,12201,Doce a base de leite,DOCE DE LEITE,6743,67,,,
 1995,12201,Doce a base de leite,CANUDINHO RECHEADO,6744,67,,,
 1995,12204,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,SAROLHO,6745,67,,,
-1995,12201,Doce a base de leite,SCHIMIER DE FRUTAS QUALQUER (MENOS DE CANA),6746,67,,,
+1995,12202,Doce de fruta,SCHIMIER DE FRUTAS QUALQUER (MENOS DE CANA),6746,67,2026-12-24_cinthya-beneducci_alimentacao#p11,2026-12-24_cinthya-beneducci_alimentacao,"Doce de fruta: schmier é doce de fruta (exceto o de cana), como doce de abóbora e abacaxi em calda. 2008 e 2017 já o têm em 12202. 1987 e 1995 estavam em 12201 (doce à base de leite) e 2002 em 12204 (outros doces)."
 1995,12201,Doce a base de leite,BEIJO DE MOÇA,6747,67,,,
 1995,12203,Sorvete,PICOLÉ ENSACADO,6748,67,,,
 1995,12203,Sorvete,DOCE CONFEITADO DE QUALQUER TIPO,6749,67,,,
@@ -9318,7 +9318,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1995,02301,Alho,ALHO,6850,68,,,
 1995,02301,Alho,ALHO PORRÓ,6851,68,,,
 1995,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,COMINHO EM PÓ,6852,68,,,
-1995,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA DO REINO E ALHO EM PÓ (TEMPERO MISTO),6853,68,,,
+1995,13207,Tempero misto,PIMENTA DO REINO E ALHO EM PÓ (TEMPERO MISTO),6853,68,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
 1995,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,CALDO DE LEGUMES,6854,68,,,
 1995,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PEIXE EM PÓ,6855,68,,,
 1995,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PURÊ DE CEBOLA,6856,68,,,
@@ -10089,8 +10089,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1995,16103,Outros produtos,PIMENTA MALAGUETA EM CONSERVA,9016,90,,,
 1995,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA DE CHEIRO EM CONSERVA,9017,90,,,
 1995,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,PIMENTA (NÃO ESPECIFICADA) EM CONSERVA,9018,90,2026-10-16_claude-v3_alimentos-cereais-hortalicas-frutas#p05,2026-10-16_claude-v3_alimentos-cereais-hortalicas-frutas,"Outlier pontual: os mesmos produtos estão em 02212 em todas as outras edições em que aparecem (pelo menos 3); só em 1995 a célula está em 13210, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 02212) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
-1995,16103,Outros produtos,FEIJOADA EM CONSERVA,9019,90,,,
-1995,16103,Outros produtos,FEIJÃO BRANCO COM DOBRADINHA EM CONSERVA,9020,90,,,
+1995,16104,Refeição; Refeição pronta,FEIJOADA EM CONSERVA,9019,90,2026-12-24_cinthya-beneducci_alimentacao#p13,2026-12-24_cinthya-beneducci_alimentacao,"Refeição: feijoada completa em conserva é refeição pronta, como farofa, mingau e risoto para viagem que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas)."
+1995,16104,Refeição; Refeição pronta,FEIJÃO BRANCO COM DOBRADINHA EM CONSERVA,9020,90,2026-12-24_cinthya-beneducci_alimentacao#p14,2026-12-24_cinthya-beneducci_alimentacao,"Refeição: dobradinha com feijão branco em conserva é refeição pronta, como a feijoada em conserva, que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas)."
 1995,16103,Outros produtos,COSIDO EM CONSERVA,9021,90,,,
 1995,08101,Bovina Fígado,PATÊ DE FÍGADO EM CONSERVA,9022,90,,,
 1995,07208,Outros Capa de filé; Carne não especificada; Carne de hambúrger; Carne de sol; Carne moída não especificada; Mocotó; Outras; Carne-seca,PATÊ DE CARNE EM CONSERVA,9023,90,,,
@@ -10159,7 +10159,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1995,10107,Outras; Dorso de frango; Miúdos de frango; Outras carnes de frango; Pato inteiro ou em cortes; Peru abatido; Peru em cortes,"CABEÇA DE GALINHA, PATO, PERÚ, MARRECO, GALINHA D´ANGOLA",9140,91,,,
 1995,10107,Outras; Dorso de frango; Miúdos de frango; Outras carnes de frango; Pato inteiro ou em cortes; Peru abatido; Peru em cortes,PESCOÇO DE PERU,9141,91,,,
 1995,10107,Outras; Dorso de frango; Miúdos de frango; Outras carnes de frango; Pato inteiro ou em cortes; Peru abatido; Peru em cortes,"SANGUE DE GALINHA, PATO, PERU",9142,91,,,
-1995,11106,Outros,OVO DE MARRECA,9143,91,,,
+1995,10202,Outros,OVO DE MARRECA,9143,91,2026-12-24_cinthya-beneducci_alimentacao#p01,2026-12-24_cinthya-beneducci_alimentacao,"Outros (Ovos): ovo de marreca é ovo de ave, como ovo de pata, de codorna e de peru, que já estão em 10202. 2008 e 2017 já o têm nesse grupo, e o cadastro oficial o classifica em Outros de Aves e ovos. 1995 estava em 11106 (leite) e 2002 em 10107 (aves)."
 1995,11104,Leite de vaca pasteurizado,LEITE DE VACA PASTEURIZADO,9151,91,,,
 1995,11103,Leite de vaca fresco,LEITE DE VACA FRESCO (IN NATURA),9152,91,,,
 1995,11106,Outros,LEITE DE CABRA,9153,91,,,
@@ -10333,13 +10333,13 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1995,15206,Outros refrigerantes; Refrigerante não especificado; Refrigerante de maçã; Refrigerante de uva; Bebida energética,REFRIGERANTE GOIANINHA,9355,93,2026-10-16_claude-v3_alimentos-bebidas-outros#p06,2026-10-16_claude-v3_alimentos-bebidas-outros,"Outlier pontual: os mesmos produtos estão em 15206 em todas as outras edições em que aparecem (pelo menos 4); só em 1995 a célula está em 15101, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 15206) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
 1995,15402,Outros; Chá preto,MULTIERVAS (CHA),9356,93,2026-10-16_claude-v3_alimentos-bebidas-outros#p12,2026-10-16_claude-v3_alimentos-bebidas-outros,"Outlier pontual: os mesmos produtos estão em 15402 em todas as outras edições em que aparecem (pelo menos 4); só em 1995 a célula está em 15104, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 15402) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
 1995,15206,Outros refrigerantes; Refrigerante não especificado; Refrigerante de maçã; Refrigerante de uva; Bebida energética,REFRIGERANTE REAL,9357,93,2026-10-16_claude-v3_alimentos-bebidas-outros#p10,2026-10-16_claude-v3_alimentos-bebidas-outros,"Outlier pontual: os mesmos produtos estão em 15206 em todas as outras edições em que aparecem (pelo menos 3); só em 1995 a célula está em 15104, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 15206) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
-1995,15104,Outras,REFRIGERANTE FRATELLY VITA,9358,93,,,
+1995,15203,Refrigerante de guaraná,REFRIGERANTE FRATELLY VITA,9358,93,2026-12-24_cinthya-beneducci_alimentacao#p12,2026-12-24_cinthya-beneducci_alimentacao,"Refrigerante de guaraná: Fratelly Vita é refrigerante de guaraná, e 2002, 2008 e 2017 já o têm em 15203, com o Fratelly Vita light. 1987 estava em 15206 (outros refrigerantes) e 1995 em 15104 (bebidas alcoólicas)."
 1995,15104,Outras,TAFFMAN E.,9359,93,,,
 1995,15104,Outras,REFRIGERANTE DIETÉTICO,9360,93,,,
 1995,15104,Outras,OUTROS CHAS,9361,93,,,
 1995,15104,Outras,GATORATE,9362,93,,,
 1995,15206,Outros refrigerantes; Refrigerante não especificado; Refrigerante de maçã; Refrigerante de uva; Bebida energética,SNAPPLE,9363,93,2026-10-16_claude-v3_alimentos-bebidas-outros#p10,2026-10-16_claude-v3_alimentos-bebidas-outros,"Outlier pontual: os mesmos produtos estão em 15206 em todas as outras edições em que aparecem (pelo menos 3); só em 1995 a célula está em 15104, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 15206) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
-1995,15104,Outras,CAFÉ CAPUCCINO (SOLÚVEL),9364,93,,,
+1995,15302,Café solúvel,CAFÉ CAPUCCINO (SOLÚVEL),9364,93,2026-12-24_cinthya-beneducci_alimentacao#p09,2026-12-24_cinthya-beneducci_alimentacao,"Café solúvel: café capuccino solúvel é café solúvel, como o café descafeinado e o café com leite em pó que 15302 reúne. 2008 e 2017 já o têm nesse grupo. 1995 estava em 15104 (bebidas alcoólicas) e 2002 em 15402 (chás)."
 1995,15402,Outros; Chá preto,ARRUDA (CHA),9365,93,2026-10-16_claude-v3_alimentos-bebidas-outros#p12,2026-10-16_claude-v3_alimentos-bebidas-outros,"Outlier pontual: os mesmos produtos estão em 15402 em todas as outras edições em que aparecem (pelo menos 4); só em 1995 a célula está em 15104, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 15402) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
 1995,14101,Azeite de oliva,AZEITE DE OLIVA,9401,94,,,
 1995,14104,Óleo não especificado; Óleo de girassol; Óleo de canola x. xOutros,AZEITE DE DENDÊ,9402,94,,,
@@ -15662,9 +15662,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2002,05105,Outras,OUTRAS FARINHAS,64037,64,,,
 2002,05303,Massa de pizza; Outras; Massa de lasanha,COXINHA DE FRITAR (MASSA),64042,64,2026-10-16_claude-v3_alimentos-cocos-farinhas-panif-carnes#p14,2026-10-16_claude-v3_alimentos-cocos-farinhas-panif-carnes,"Outlier pontual: os mesmos produtos estão em 05303 em todas as outras edições em que aparecem (pelo menos 3); só em 2002 a célula está em 16102, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 05303) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
 2002,05303,Massa de pizza; Outras; Massa de lasanha,MASSA DE COXINHA,64042,64,2026-10-16_claude-v3_alimentos-cocos-farinhas-panif-carnes#p14,2026-10-16_claude-v3_alimentos-cocos-farinhas-panif-carnes,"Outlier pontual: os mesmos produtos estão em 05303 em todas as outras edições em que aparecem (pelo menos 3); só em 2002 a célula está em 16102, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 05303) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
-2002,16102,Massa; Massa preparada,CALZONE (SEMIPRONTO),64043,64,,,
-2002,16102,Massa; Massa preparada,MASSA DE ROTOLONE (SEMIPRONTA),64043,64,,,
-2002,16102,Massa; Massa preparada,ROTOLONE (MASSA SEMIPRONTA),64043,64,,,
+2002,05303,Massa de pizza; Outras; Massa de lasanha,CALZONE (SEMIPRONTO),64043,64,2026-12-24_cinthya-beneducci_alimentacao#p06,2026-12-24_cinthya-beneducci_alimentacao,"Massa de pizza: calzone e massa de rotolone semiprontos são massa pronta para assar, como as massas de pizza, de raviole e de pão que 05303 reúne. 2008 e 2017 já os têm nesse grupo. 1995 estava em 05105 (outras farinhas) e 2002 em 16102 (massa)."
+2002,05303,Massa de pizza; Outras; Massa de lasanha,MASSA DE ROTOLONE (SEMIPRONTA),64043,64,2026-12-24_cinthya-beneducci_alimentacao#p06,2026-12-24_cinthya-beneducci_alimentacao,"Massa de pizza: calzone e massa de rotolone semiprontos são massa pronta para assar, como as massas de pizza, de raviole e de pão que 05303 reúne. 2008 e 2017 já os têm nesse grupo. 1995 estava em 05105 (outras farinhas) e 2002 em 16102 (massa)."
+2002,05303,Massa de pizza; Outras; Massa de lasanha,ROTOLONE (MASSA SEMIPRONTA),64043,64,2026-12-24_cinthya-beneducci_alimentacao#p06,2026-12-24_cinthya-beneducci_alimentacao,"Massa de pizza: calzone e massa de rotolone semiprontos são massa pronta para assar, como as massas de pizza, de raviole e de pão que 05303 reúne. 2008 e 2017 já os têm nesse grupo. 1995 estava em 05105 (outras farinhas) e 2002 em 16102 (massa)."
 2002,16102,Massa; Massa preparada,GRANOLA (FLOCOS DE CEREAL),64044,64,,,
 2002,04103,Coco-da-baía,COCO DA BAHIA (SECO OU VERDE),64051,64,,,
 2002,04103,Coco-da-baía,COCO DA INDIA,64051,64,,,
@@ -16844,7 +16844,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2002,12204,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,MASSA DE BEIJU,67045,67,,,
 2002,12204,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,SAROLHO,67045,67,,,
 2002,12204,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,TAPIOCA (BEIJU),67045,67,,,
-2002,12204,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,SCHIMIER DE FRUTAS QUALQUER (EXCETO DE CANA),67046,67,,,
+2002,12202,Doce de fruta,SCHIMIER DE FRUTAS QUALQUER (EXCETO DE CANA),67046,67,2026-12-24_cinthya-beneducci_alimentacao#p11,2026-12-24_cinthya-beneducci_alimentacao,"Doce de fruta: schmier é doce de fruta (exceto o de cana), como doce de abóbora e abacaxi em calda. 2008 e 2017 já o têm em 12202. 1987 e 1995 estavam em 12201 (doce à base de leite) e 2002 em 12204 (outros doces)."
 2002,12204,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,BEIJO AFRICANO,67047,67,,,
 2002,12204,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,BEIJO DE MOCA,67047,67,,,
 2002,12203,Sorvete,CHUP-CHUP (SACOLE ENSACADO),67048,67,,,
@@ -17043,10 +17043,10 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,ALHO PORRO,68051,68,,,
 2002,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,COMINHO EM PO,68052,68,,,
 2002,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,CUMINHO EM PO,68052,68,,,
-2002,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA DO REINO E ALHO EM PO (TEMPERO MISTO),68053,68,2026-10-16_claude-v3_alimentos-visceras-a-oleos#p15,2026-10-16_claude-v3_alimentos-visceras-a-oleos,"Outlier pontual: os mesmos produtos estão em 13210 em todas as outras edições em que aparecem (pelo menos 4); só em 2002 a célula está em 13207, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 13210) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
-2002,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA DO REINO EM GRAO E ALHO (TEMPERO MISTO),68053,68,2026-10-16_claude-v3_alimentos-visceras-a-oleos#p15,2026-10-16_claude-v3_alimentos-visceras-a-oleos,"Outlier pontual: os mesmos produtos estão em 13210 em todas as outras edições em que aparecem (pelo menos 4); só em 2002 a célula está em 13207, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 13210) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
-2002,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,TEMPERO MISTO EM GRAO,68053,68,2026-10-16_claude-v3_alimentos-visceras-a-oleos#p15,2026-10-16_claude-v3_alimentos-visceras-a-oleos,"Outlier pontual: os mesmos produtos estão em 13210 em todas as outras edições em que aparecem (pelo menos 4); só em 2002 a célula está em 13207, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 13210) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
-2002,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,TEMPERO MISTO EM PO,68053,68,2026-10-16_claude-v3_alimentos-visceras-a-oleos#p15,2026-10-16_claude-v3_alimentos-visceras-a-oleos,"Outlier pontual: os mesmos produtos estão em 13210 em todas as outras edições em que aparecem (pelo menos 4); só em 2002 a célula está em 13207, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 13210) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
+2002,13207,Tempero misto,PIMENTA DO REINO E ALHO EM PO (TEMPERO MISTO),68053,68,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+2002,13207,Tempero misto,PIMENTA DO REINO EM GRAO E ALHO (TEMPERO MISTO),68053,68,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+2002,13207,Tempero misto,TEMPERO MISTO EM GRAO,68053,68,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+2002,13207,Tempero misto,TEMPERO MISTO EM PO,68053,68,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
 2002,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,CALDO DE LEGUMES,68054,68,,,
 2002,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,KATSUOBUSHI (PEIXE EM PO),68055,68,,,
 2002,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PEIXE EM PO,68055,68,,,
@@ -17389,7 +17389,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2002,07602,Outras; Carne de cabrito; Carne de carneiro,BOFE (NAO ESPECIFICADO),69095,69,,,
 2002,07402,Costela,COSTELA NAO ESPECIFICADA,69096,69,2026-10-16_claude-v4_alimentos-series#p18,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 07402, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte."
 2002,07506,Outras; Cane salgada não especificada; Costela de porco salgada; Paio; Pé de porco salgado; Salame,JOELHO DE PORCO,69097,69,2026-10-16_claude-v4_alimentos-series#p22,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 07506, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte."
-2002,08103,Vísceras suínas,BOFE DE CAPRINOS,69098,69,,,
+2002,07602,Outras; Carne de cabrito; Carne de carneiro,BOFE DE CAPRINOS,69098,69,2026-12-24_cinthya-beneducci_alimentacao#p02,2026-12-24_cinthya-beneducci_alimentacao,"Outras (Carnes de outros animais): bofe de caprino é víscera de outro animal que não boi, porco ou frango, como carneiro e bode, que estão em 07602. 2008 e 2017 já o têm nesse grupo. A célula de 2002 estava em 08103 (vísceras suínas)."
 2002,07103,Carne não especificada,CHULETA NAO ESPECIFICADA,69099,69,2026-10-16_claude-v4_alimentos-series#p21,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 07103, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte."
 2002,07208,Outros Capa de filé; Carne não especificada; Carne de hambúrger; Carne de sol; Carne moída não especificada; Mocotó; Outras; Carne-seca,CARNE EM BIFE,69100,69,,,
 2002,07208,Outros Capa de filé; Carne não especificada; Carne de hambúrger; Carne de sol; Carne moída não especificada; Mocotó; Outras; Carne-seca,CARNE COM OSSO NAO ESPECIFICADA,69101,69,,,
@@ -19336,11 +19336,11 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,PIMENTA DE CHEIRO EM CONSERVA,90017,90,,,
 2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,MOLHO DE PIMENTA (NAO ESPECIFICADO),90018,90,,,
 2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,PIMENTA (NAO ESPECIFICADA) EM CONSERVA,90018,90,,,
-2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,FEIJOADA COMPLETA EM CONSERVA,90019,90,,,
-2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,FEIJOADA EM CONSERVA,90019,90,,,
-2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,FEIJOADA PRONTA,90019,90,,,
-2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,DOBRADINHA COM FEIJAO BRANCO EM CONSERVA,90020,90,,,
-2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,FEIJAO BRANCO COM DOBRADINHA EM CONSERVA,90020,90,,,
+2002,16104,Refeição; Refeição pronta,FEIJOADA COMPLETA EM CONSERVA,90019,90,2026-12-24_cinthya-beneducci_alimentacao#p13,2026-12-24_cinthya-beneducci_alimentacao,"Refeição: feijoada completa em conserva é refeição pronta, como farofa, mingau e risoto para viagem que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas)."
+2002,16104,Refeição; Refeição pronta,FEIJOADA EM CONSERVA,90019,90,2026-12-24_cinthya-beneducci_alimentacao#p13,2026-12-24_cinthya-beneducci_alimentacao,"Refeição: feijoada completa em conserva é refeição pronta, como farofa, mingau e risoto para viagem que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas)."
+2002,16104,Refeição; Refeição pronta,FEIJOADA PRONTA,90019,90,2026-12-24_cinthya-beneducci_alimentacao#p13,2026-12-24_cinthya-beneducci_alimentacao,"Refeição: feijoada completa em conserva é refeição pronta, como farofa, mingau e risoto para viagem que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas)."
+2002,16104,Refeição; Refeição pronta,DOBRADINHA COM FEIJAO BRANCO EM CONSERVA,90020,90,2026-12-24_cinthya-beneducci_alimentacao#p14,2026-12-24_cinthya-beneducci_alimentacao,"Refeição: dobradinha com feijão branco em conserva é refeição pronta, como a feijoada em conserva, que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas)."
+2002,16104,Refeição; Refeição pronta,FEIJAO BRANCO COM DOBRADINHA EM CONSERVA,90020,90,2026-12-24_cinthya-beneducci_alimentacao#p14,2026-12-24_cinthya-beneducci_alimentacao,"Refeição: dobradinha com feijão branco em conserva é refeição pronta, como a feijoada em conserva, que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas)."
 2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,COSIDO EM CONSERVA,90021,90,,,
 2002,08101,Bovina Fígado,PASTA DE FIGADO EM CONSERVA,90022,90,,,
 2002,08101,Bovina Fígado,PATE DE FIGADO EM CONSERVA,90022,90,,,
@@ -19512,7 +19512,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2002,10107,Outras; Dorso de frango; Miúdos de frango; Outras carnes de frango; Pato inteiro ou em cortes; Peru abatido; Peru em cortes,"CABECA DE GALINHA,PATO,PERU,MARRECO,GALINHA DE ANGOLA",91040,91,,,
 2002,10107,Outras; Dorso de frango; Miúdos de frango; Outras carnes de frango; Pato inteiro ou em cortes; Peru abatido; Peru em cortes,PESCOCO DE PERU,91041,91,,,
 2002,10102,Carne de frango não especificada; Carne não especificada de galinha,SOBRECOXA NAO ESPECIFICADA,91042,91,2026-10-16_claude-v4_alimentos-series#p33,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 10102, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte."
-2002,10107,Outras; Dorso de frango; Miúdos de frango; Outras carnes de frango; Pato inteiro ou em cortes; Peru abatido; Peru em cortes,OVO DE MARRECA,91043,91,,,
+2002,10202,Outros,OVO DE MARRECA,91043,91,2026-12-24_cinthya-beneducci_alimentacao#p01,2026-12-24_cinthya-beneducci_alimentacao,"Outros (Ovos): ovo de marreca é ovo de ave, como ovo de pata, de codorna e de peru, que já estão em 10202. 2008 e 2017 já o têm nesse grupo, e o cadastro oficial o classifica em Outros de Aves e ovos. 1995 estava em 11106 (leite) e 2002 em 10107 (aves)."
 2002,10202,Outros,OVO DE TRACAJA,91044,91,2026-10-16_claude-v4_alimentos-series#p34,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 10202, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte."
 2002,10202,Outros,OVO DE PERU,91045,91,2026-10-16_claude-v4_alimentos-series#p34,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 10202, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte."
 2002,10107,Outras; Dorso de frango; Miúdos de frango; Outras carnes de frango; Pato inteiro ou em cortes; Peru abatido; Peru em cortes,OSSO DE PERU,91046,91,,,
@@ -20306,7 +20306,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2002,15402,Outros; Chá preto,OUTROS CHAS,93061,93,,,
 2002,15208,Suco de fruta envasado,SUCO DE FRUTAS OU VEGETAIS NAO ESPECIFICADO,93062,93,,,
 2002,15402,Outros; Chá preto,CHA NAO ESPECIFICADO,93063,93,,,
-2002,15402,Outros; Chá preto,CAFE CAPUCCINO (SOLUVEL),93064,93,,,
+2002,15302,Café solúvel,CAFE CAPUCCINO (SOLUVEL),93064,93,2026-12-24_cinthya-beneducci_alimentacao#p09,2026-12-24_cinthya-beneducci_alimentacao,"Café solúvel: café capuccino solúvel é café solúvel, como o café descafeinado e o café com leite em pó que 15302 reúne. 2008 e 2017 já o têm nesse grupo. 1995 estava em 15104 (bebidas alcoólicas) e 2002 em 15402 (chás)."
 2002,15402,Outros; Chá preto,ARRUDA (CHA),93065,93,,,
 2002,15402,Outros; Chá preto,ARRUDA (FOLHA),93065,93,,,
 2002,15402,Outros; Chá preto,FOLHA DE ARRUDA,93065,93,,,
@@ -27587,8 +27587,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2008,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,PIMENTA JAPONESA,67087,67,,,
 2008,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,PIMENTA CAMBUCI,67088,67,,,
 2008,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,COLONIA (CAPIM),67089,67,,,
-2008,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,SALSA ORGANICA,67090,67,,,
-2008,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,ALMEIRAO ORGANICO,67091,67,,,
+2008,02103,Cheiro-verde,SALSA ORGANICA,67090,67,2026-12-24_cinthya-beneducci_alimentacao#p07,2026-12-24_cinthya-beneducci_alimentacao,"Cheiro-verde: salsa está em 02103 junto de cheiro-verde e cebolinha de 1987 a 2002, e a versão orgânica de 2008, 2017 e 2024 acompanha. Estava em 02212 (hortaliças frutosas)."
+2008,02107,Outras; Acelga,ALMEIRAO ORGANICO,67091,67,2026-12-24_cinthya-beneducci_alimentacao#p04,2026-12-24_cinthya-beneducci_alimentacao,"Outras (Hortaliças folhosas e florais): almeirão é hortaliça folhosa, e em 1987, 1995 e 2002 já está em 02107. A versão orgânica de 2008, 2017 e 2024 estava em 02212 (hortaliças frutosas)."
 2008,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,ALFAVACA (MOLHO),67092,67,,,
 2008,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,FOLHA DE CENOURA,67093,67,,,
 2008,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,MANGERICAO,67094,67,,,
@@ -29122,10 +29122,10 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2008,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,MOLHO XADREZ,70051,70,,,
 2008,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,COMINHO EM PO,70052,70,,,
 2008,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,CUMINHO EM PO,70052,70,,,
-2008,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA DO REINO E ALHO EM PO (TEMPERO MISTO EM PO OU EM GRAO),70053,70,,,
-2008,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA DO REINO EM GRAO E ALHO (TEMPERO MISTO EM PO OU EM GRAO),70053,70,,,
-2008,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,TEMPERO MISTO EM GRAO,70053,70,,,
-2008,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,TEMPERO MISTO EM PO,70053,70,,,
+2008,13207,Tempero misto,PIMENTA DO REINO E ALHO EM PO (TEMPERO MISTO EM PO OU EM GRAO),70053,70,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+2008,13207,Tempero misto,PIMENTA DO REINO EM GRAO E ALHO (TEMPERO MISTO EM PO OU EM GRAO),70053,70,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+2008,13207,Tempero misto,TEMPERO MISTO EM GRAO,70053,70,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+2008,13207,Tempero misto,TEMPERO MISTO EM PO,70053,70,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
 2008,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,CALDO DE LEGUMES,70054,70,,,
 2008,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,KATSUOBUSHI (PEIXE EM PO),70055,70,,,
 2008,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PEIXE EM PO,70055,70,,,
@@ -29641,8 +29641,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2008,07107,Lagarto comum,LAGARTO PLANO ORGANICO,71119,71,,,
 2008,07107,Lagarto comum,PAULISTA PLANO ORGANICO,71119,71,,,
 2008,07107,Lagarto comum,POSTA VERMELHA ORGANICA,71119,71,,,
-2008,07405,Porco eviscerado; Outras,CARNE BOVINA DE PRIMEIRA COM OSSO ORGANICA,71120,71,,,
-2008,07405,Porco eviscerado; Outras,CARNE BOVINA DE PRIMEIRA ORGANICA,71120,71,,,
+2008,07103,Carne não especificada,CARNE BOVINA DE PRIMEIRA COM OSSO ORGANICA,71120,71,2026-12-24_cinthya-beneducci_alimentacao#p03,2026-12-24_cinthya-beneducci_alimentacao,"Carne não especificada: carne bovina de primeira orgânica, com e sem osso, é carne bovina de primeira sem corte especificado, que 07103 reúne. O cadastro de 2008 a classifica em carne de boi de primeira. As 3 células estavam em 07405 (porco eviscerado)."
+2008,07103,Carne não especificada,CARNE BOVINA DE PRIMEIRA ORGANICA,71120,71,2026-12-24_cinthya-beneducci_alimentacao#p03,2026-12-24_cinthya-beneducci_alimentacao,"Carne não especificada: carne bovina de primeira orgânica, com e sem osso, é carne bovina de primeira sem corte especificado, que 07103 reúne. O cadastro de 2008 a classifica em carne de boi de primeira. As 3 células estavam em 07405 (porco eviscerado)."
 2008,07506,Outras; Cane salgada não especificada; Costela de porco salgada; Paio; Pé de porco salgado; Salame,PANCETA SUINA,71121,71,,,
 2008,07107,Lagarto comum,PEIXINHO (LAGARTO DO BRACO),71122,71,,,
 2008,08102,Bovina Outras; Bucho; Língua,SANGUE BOVINO,71123,71,,,
@@ -33656,7 +33656,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2008,15301,Café moído,PO DE CAFE ORGANICO,82106,82,,,
 2008,15302,Café solúvel,CAFE SOLUVEL ORGANICO,82107,82,,,
 2008,15302,Café solúvel,NESCAFE ORGANICO,82107,82,,,
-2008,15301,Café moído,CAFE EM GRAO ORGANICO,82108,82,,,
+2008,15304,Café em grão,CAFE EM GRAO ORGANICO,82108,82,2026-12-24_cinthya-beneducci_alimentacao#p10,2026-12-24_cinthya-beneducci_alimentacao,"Café em grão: café em grão orgânico é café em grão, que 15304 reúne. As 3 células estavam em 15301 (café moído)."
 2008,15302,Café solúvel,CAFE DESCAFEINADO ORGANICO,82109,82,,,
 2008,15207,Suco de fruta em pó,CONCENTRADO DE REFRESCO EM PO LIGHT,82110,82,,,
 2008,15207,Suco de fruta em pó,PO DE REFRESCO LIGHT,82110,82,,,
@@ -40770,8 +40770,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2017,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,PIMENTA JAPONESA,67087,67,,,
 2017,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,PIMENTA CAMBUCI,67088,67,,,
 2017,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,COLONIA (CAPIM),67089,67,,,
-2017,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,SALSA ORGANICA,67090,67,,,
-2017,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,ALMEIRAO ORGANICO,67091,67,,,
+2017,02103,Cheiro-verde,SALSA ORGANICA,67090,67,2026-12-24_cinthya-beneducci_alimentacao#p07,2026-12-24_cinthya-beneducci_alimentacao,"Cheiro-verde: salsa está em 02103 junto de cheiro-verde e cebolinha de 1987 a 2002, e a versão orgânica de 2008, 2017 e 2024 acompanha. Estava em 02212 (hortaliças frutosas)."
+2017,02107,Outras; Acelga,ALMEIRAO ORGANICO,67091,67,2026-12-24_cinthya-beneducci_alimentacao#p04,2026-12-24_cinthya-beneducci_alimentacao,"Outras (Hortaliças folhosas e florais): almeirão é hortaliça folhosa, e em 1987, 1995 e 2002 já está em 02107. A versão orgânica de 2008, 2017 e 2024 estava em 02212 (hortaliças frutosas)."
 2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,ALFAVACA (MOLHO),67092,67,,,
 2017,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,FOLHA DE CENOURA,67093,67,,,
 2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,MANGERICAO,67094,67,,,
@@ -40796,7 +40796,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2017,02107,Outras; Acelga,CARQUEJA (EM FOLHA),67109,67,,,
 2017,02202,Abobrinha,ABOBRINHA ORGANICA,67110,67,,,
 2017,02107,Outras; Acelga,ACELGA ORGANICA,67111,67,,,
-2017,02309,Outras; Cará,ALCACHOFRA ORGANICA,67112,67,,,
+2017,02107,Outras; Acelga,ALCACHOFRA ORGANICA,67112,67,2026-12-24_cinthya-beneducci_alimentacao#p05,2026-12-24_cinthya-beneducci_alimentacao,"Outras (Hortaliças folhosas e florais): alcachofra está em 02107 de 1987 a 2008, e a versão orgânica de 2017 e 2024 acompanha. Estava em 02309 (hortaliças tuberosas)."
 2017,02203,Berinjela,BERINJELA ORGANICA,67113,67,,,
 2017,02103,Cheiro-verde,CEBOLINHA ORGANICA,67114,67,,,
 2017,02107,Outras; Acelga,HORTELA ORGANICA EM FOLHA,67115,67,,,
@@ -42418,11 +42418,11 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,MOLHO XADREZ,70051,70,,,
 2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,COMINHO EM PO,70052,70,,,
 2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,CUMINHO EM PO,70052,70,,,
-2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA DO REINO E ALHO EM PO (TEMPERO MISTO EM PO OU EM GRAO),70053,70,,,
-2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA DO REINO EM GRAO E ALHO (TEMPERO MISTO EM PO OU EM GRAO),70053,70,,,
-2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA SIRIA,70053,70,,,
-2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,TEMPERO MISTO EM GRAO,70053,70,,,
-2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,TEMPERO MISTO EM PO,70053,70,,,
+2017,13207,Tempero misto,PIMENTA DO REINO E ALHO EM PO (TEMPERO MISTO EM PO OU EM GRAO),70053,70,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+2017,13207,Tempero misto,PIMENTA DO REINO EM GRAO E ALHO (TEMPERO MISTO EM PO OU EM GRAO),70053,70,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+2017,13207,Tempero misto,PIMENTA SIRIA,70053,70,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+2017,13207,Tempero misto,TEMPERO MISTO EM GRAO,70053,70,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
+2017,13207,Tempero misto,TEMPERO MISTO EM PO,70053,70,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
 2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,CALDO DE LEGUMES,70054,70,,,
 2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,KATSUOBUSHI (PEIXE EM PO),70055,70,,,
 2017,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PEIXE EM PO,70055,70,,,
@@ -42968,8 +42968,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2017,07107,Lagarto comum,LAGARTO PLANO ORGANICO,71119,71,,,
 2017,07107,Lagarto comum,PAULISTA PLANO ORGANICO,71119,71,,,
 2017,07107,Lagarto comum,POSTA VERMELHA ORGANICA,71119,71,,,
-2017,07405,Porco eviscerado; Outras,CARNE BOVINA DE PRIMEIRA COM OSSO ORGANICA,71120,71,,,
-2017,07405,Porco eviscerado; Outras,CARNE BOVINA DE PRIMEIRA ORGANICA,71120,71,,,
+2017,07103,Carne não especificada,CARNE BOVINA DE PRIMEIRA COM OSSO ORGANICA,71120,71,2026-12-24_cinthya-beneducci_alimentacao#p03,2026-12-24_cinthya-beneducci_alimentacao,"Carne não especificada: carne bovina de primeira orgânica, com e sem osso, é carne bovina de primeira sem corte especificado, que 07103 reúne. O cadastro de 2008 a classifica em carne de boi de primeira. As 3 células estavam em 07405 (porco eviscerado)."
+2017,07103,Carne não especificada,CARNE BOVINA DE PRIMEIRA ORGANICA,71120,71,2026-12-24_cinthya-beneducci_alimentacao#p03,2026-12-24_cinthya-beneducci_alimentacao,"Carne não especificada: carne bovina de primeira orgânica, com e sem osso, é carne bovina de primeira sem corte especificado, que 07103 reúne. O cadastro de 2008 a classifica em carne de boi de primeira. As 3 células estavam em 07405 (porco eviscerado)."
 2017,07506,Outras; Cane salgada não especificada; Costela de porco salgada; Paio; Pé de porco salgado; Salame,PANCETA SUINA,71121,71,,,
 2017,07107,Lagarto comum,PEIXINHO (LAGARTO DO BRACO),71122,71,,,
 2017,08102,Bovina Outras; Bucho; Língua,SANGUE BOVINO,71123,71,,,
@@ -47150,7 +47150,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2017,15301,Café moído,PO DE CAFE ORGANICO,82106,82,,,
 2017,15302,Café solúvel,CAFE SOLUVEL ORGANICO,82107,82,,,
 2017,15302,Café solúvel,NESCAFE ORGANICO,82107,82,,,
-2017,15301,Café moído,CAFE EM GRAO ORGANICO,82108,82,,,
+2017,15304,Café em grão,CAFE EM GRAO ORGANICO,82108,82,2026-12-24_cinthya-beneducci_alimentacao#p10,2026-12-24_cinthya-beneducci_alimentacao,"Café em grão: café em grão orgânico é café em grão, que 15304 reúne. As 3 células estavam em 15301 (café moído)."
 2017,15302,Café solúvel,CAFE DESCAFEINADO ORGANICO,82109,82,,,
 2017,15207,Suco de fruta em pó,CONCENTRADO DE REFRESCO EM PO LIGHT,82110,82,,,
 2017,15207,Suco de fruta em pó,PO DE REFRESCO LIGHT,82110,82,,,
@@ -49378,8 +49378,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2024,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,PIMENTA JAPONESA,367087,367,2026-11-27_arthurwelle_entrada-2024#a1157,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02212
 2024,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,PIMENTA CAMBUCI,367088,367,2026-11-27_arthurwelle_entrada-2024#a1158,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02212
 2024,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,COLONIA (CAPIM),367089,367,2026-11-27_arthurwelle_entrada-2024#a1159,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02212
-2024,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,SALSA ORGANICA,367090,367,2026-11-27_arthurwelle_entrada-2024#a1160,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02212
-2024,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,ALMEIRAO ORGANICO,367091,367,2026-11-27_arthurwelle_entrada-2024#a1161,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02212
+2024,02103,Cheiro-verde,SALSA ORGANICA,367090,367,2026-12-24_cinthya-beneducci_alimentacao#p07,2026-12-24_cinthya-beneducci_alimentacao,"Cheiro-verde: salsa está em 02103 junto de cheiro-verde e cebolinha de 1987 a 2002, e a versão orgânica de 2008, 2017 e 2024 acompanha. Estava em 02212 (hortaliças frutosas)."
+2024,02107,Outras; Acelga,ALMEIRAO ORGANICO,367091,367,2026-12-24_cinthya-beneducci_alimentacao#p04,2026-12-24_cinthya-beneducci_alimentacao,"Outras (Hortaliças folhosas e florais): almeirão é hortaliça folhosa, e em 1987, 1995 e 2002 já está em 02107. A versão orgânica de 2008, 2017 e 2024 estava em 02212 (hortaliças frutosas)."
 2024,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,ALFAVACA (MOLHO),367092,367,2026-11-27_arthurwelle_entrada-2024#a1162,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 13210
 2024,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,FOLHA DE CENOURA,367093,367,2026-11-27_arthurwelle_entrada-2024#a1163,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02212
 2024,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,MANGERICAO,367094,367,2026-11-27_arthurwelle_entrada-2024#a1164,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 13210
@@ -49400,7 +49400,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2024,02107,Outras; Acelga,CARQUEJA (EM FOLHA),367109,367,2026-11-27_arthurwelle_entrada-2024#a1179,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02107
 2024,02202,Abobrinha,ABOBRINHA ORGANICA,367110,367,2026-11-27_arthurwelle_entrada-2024#a1180,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02202
 2024,02107,Outras; Acelga,ACELGA ORGANICA,367111,367,2026-11-27_arthurwelle_entrada-2024#a1181,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02107
-2024,02309,Outras; Cará,ALCACHOFRA ORGANICA,367112,367,2026-11-27_arthurwelle_entrada-2024#a1182,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02309
+2024,02107,Outras; Acelga,ALCACHOFRA ORGANICA,367112,367,2026-12-24_cinthya-beneducci_alimentacao#p05,2026-12-24_cinthya-beneducci_alimentacao,"Outras (Hortaliças folhosas e florais): alcachofra está em 02107 de 1987 a 2008, e a versão orgânica de 2017 e 2024 acompanha. Estava em 02309 (hortaliças tuberosas)."
 2024,02203,Berinjela,BERINJELA ORGANICA,367113,367,2026-11-27_arthurwelle_entrada-2024#a1183,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02203
 2024,02103,Cheiro-verde,CEBOLINHA ORGANICA,367114,367,2026-11-27_arthurwelle_entrada-2024#a1184,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02103
 2024,02107,Outras; Acelga,HORTELA ORGANICA EM FOLHA,367115,367,2026-11-27_arthurwelle_entrada-2024#a1185,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02107
@@ -49786,7 +49786,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2024,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,MOLHO VEGETAL,370050,370,2026-11-27_arthurwelle_entrada-2024#a1565,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 13210
 2024,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,MOLHO XADREZ,370051,370,2026-11-27_arthurwelle_entrada-2024#a1566,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 13210
 2024,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,COMINHO EM PO,370052,370,2026-11-27_arthurwelle_entrada-2024#a1567,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 13210
-2024,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PIMENTA DO REINO E ALHO EM PO (TEMPERO MISTO EM PO OU EM GRAO),370053,370,2026-11-27_arthurwelle_entrada-2024#a1568,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 13210
+2024,13207,Tempero misto,PIMENTA DO REINO E ALHO EM PO (TEMPERO MISTO EM PO OU EM GRAO),370053,370,2026-12-24_cinthya-beneducci_alimentacao#p15,2026-12-24_cinthya-beneducci_alimentacao,"Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior."
 2024,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,CALDO DE LEGUMES,370054,370,2026-11-27_arthurwelle_entrada-2024#a1569,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 13210
 2024,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,PEIXE EM PO,370055,370,2026-11-27_arthurwelle_entrada-2024#a1570,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 13210
 2024,13210,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,TEMPERO DE MASSAS,370056,370,2026-11-27_arthurwelle_entrada-2024#a1571,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 13210
@@ -50004,7 +50004,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2024,07109,Patinho,PATINHO ORGANICO,371117,371,2026-11-27_arthurwelle_entrada-2024#a1783,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07109
 2024,07108,Lagarto redondo,LAGARTO REDONDO ORGANICO,371118,371,2026-11-27_arthurwelle_entrada-2024#a1784,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07108
 2024,07107,Lagarto comum,LAGARTO COMUM ORGANICO,371119,371,2026-11-27_arthurwelle_entrada-2024#a1785,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07107
-2024,07405,Porco eviscerado; Outras,CARNE BOVINA DE PRIMEIRA ORGANICA,371120,371,2026-11-27_arthurwelle_entrada-2024#a1786,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07405
+2024,07103,Carne não especificada,CARNE BOVINA DE PRIMEIRA ORGANICA,371120,371,2026-12-24_cinthya-beneducci_alimentacao#p03,2026-12-24_cinthya-beneducci_alimentacao,"Carne não especificada: carne bovina de primeira orgânica, com e sem osso, é carne bovina de primeira sem corte especificado, que 07103 reúne. O cadastro de 2008 a classifica em carne de boi de primeira. As 3 células estavam em 07405 (porco eviscerado)."
 2024,07506,Outras; Cane salgada não especificada; Costela de porco salgada; Paio; Pé de porco salgado; Salame,PANCETA SUINA,371121,371,2026-11-27_arthurwelle_entrada-2024#a1787,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07506
 2024,07107,Lagarto comum,PEIXINHO (LAGARTO DO BRACO),371122,371,2026-11-27_arthurwelle_entrada-2024#a1788,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07107
 2024,08102,Bovina Outras; Bucho; Língua,SANGUE BOVINO,371123,371,2026-11-27_arthurwelle_entrada-2024#a1789,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08102
@@ -51321,7 +51321,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 2024,15208,Suco de fruta envasado,SUCO DE FRUTA OU VEGETAL ORGANICO NAO-ESPECIFICADO,382105,382,2026-11-27_arthurwelle_entrada-2024#a3100,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15208
 2024,15301,Café moído,CAFE MOIDO ORGANICO,382106,382,2026-11-27_arthurwelle_entrada-2024#a3101,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15301
 2024,15302,Café solúvel,CAFE SOLUVEL ORGANICO,382107,382,2026-11-27_arthurwelle_entrada-2024#a3102,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15302
-2024,15301,Café moído,CAFE EM GRAO ORGANICO,382108,382,2026-11-27_arthurwelle_entrada-2024#a3103,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15301
+2024,15304,Café em grão,CAFE EM GRAO ORGANICO,382108,382,2026-12-24_cinthya-beneducci_alimentacao#p10,2026-12-24_cinthya-beneducci_alimentacao,"Café em grão: café em grão orgânico é café em grão, que 15304 reúne. As 3 células estavam em 15301 (café moído)."
 2024,15302,Café solúvel,CAFE DESCAFEINADO ORGANICO,382109,382,2026-11-27_arthurwelle_entrada-2024#a3104,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15302
 2024,15207,Suco de fruta em pó,SUCO DE FRUTA OU VEGETAL ARTIFICIAL EM PO LIGHT,382110,382,2026-11-27_arthurwelle_entrada-2024#a3105,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15207
 2024,15207,Suco de fruta em pó,SUCO DE FRUTA OU VEGETAL ARTIFICIAL EM PO DIET,382111,382,2026-11-27_arthurwelle_entrada-2024#a3106,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15207

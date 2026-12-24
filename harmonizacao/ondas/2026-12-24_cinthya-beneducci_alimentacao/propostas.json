@@ -1,0 +1,423 @@
+{
+ "onda": "2026-12-24_cinthya-beneducci_alimentacao",
+ "autor_ia": "claude-sonnet-5-5",
+ "resumo": "Alimentação: 15 ajustes de série (carnes, hortaliças, laticínios, doces, bebidas, cereais e temperos) que as edições de 2008 e 2017 já tinham no grupo certo.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "Ovo de marreca para Outros (Ovos)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:9143",
+      "2002:91043"
+     ],
+     "para": "10202"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: 2008:78043 e 2017:78043 já em 10202. Oficial (grupo geral): 2002 grupo 91 Aves, ovos e laticínios; 2008 faixa 1.8.4 Outros (Aves e ovos); 2017 Outros (Aves e ovos).",
+   "motivo_ia": "Outros (Ovos): ovo de marreca é ovo de ave, como ovo de pata, de codorna e de peru, que já estão em 10202. 2008 e 2017 já o têm nesse grupo, e o cadastro oficial o classifica em Outros de Aves e ovos. 1995 estava em 11106 (leite) e 2002 em 10107 (aves).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "Bofe de caprino para Outras carnes de outros animais",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:69098"
+     ],
+     "para": "07602"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: 2008:71098 e 2017:71098 já em 07602. Oficial (grupo geral): 2002 grupo 69 Carnes e vísceras; 2008 faixa 1.7.6 Outros; 2017 Outros (Carnes, vísceras e pescados).",
+   "motivo_ia": "Outras (Carnes de outros animais): bofe de caprino é víscera de outro animal que não boi, porco ou frango, como carneiro e bode, que estão em 07602. 2008 e 2017 já o têm nesse grupo. A célula de 2002 estava em 08103 (vísceras suínas).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p03",
+   "tipo": "MOVER",
+   "titulo": "Carne bovina de primeira orgânica para Carne não especificada (2008, 2017, 2024)",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:71120",
+      "2017:71120",
+      "2024:371120"
+     ],
+     "para": "07103"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a1786"
+   ],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: carne bovina de primeira sem corte específico em 07103; os cortes orgânicos vizinhos (71114 a 71119) já estão nos grupos de cada corte. Oficial: 2008 faixa 1.7.1 Carne de boi de primeira.",
+   "motivo_ia": "Carne não especificada: carne bovina de primeira orgânica, com e sem osso, é carne bovina de primeira sem corte especificado, que 07103 reúne. O cadastro de 2008 a classifica em carne de boi de primeira. As 3 células estavam em 07405 (porco eviscerado).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p04",
+   "tipo": "MOVER",
+   "titulo": "Almeirão orgânico para Outras hortaliças folhosas (2008, 2017, 2024)",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:67091",
+      "2017:67091",
+      "2024:367091"
+     ],
+     "para": "02107"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a1161"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: ALMEIRAO em 02107 em 1987, 1995 e 2002 (cód. 6516/65016).",
+   "motivo_ia": "Outras (Hortaliças folhosas e florais): almeirão é hortaliça folhosa, e em 1987, 1995 e 2002 já está em 02107. A versão orgânica de 2008, 2017 e 2024 estava em 02212 (hortaliças frutosas).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p05",
+   "tipo": "MOVER",
+   "titulo": "Alcachofra orgânica para Outras hortaliças folhosas (2017, 2024)",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:67112",
+      "2024:367112"
+     ],
+     "para": "02107"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a1182"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: ALCACHOFRA em 02107 em 1987, 1995, 2002 e 2008 (cód. 6523/65023/67023).",
+   "motivo_ia": "Outras (Hortaliças folhosas e florais): alcachofra está em 02107 de 1987 a 2008, e a versão orgânica de 2017 e 2024 acompanha. Estava em 02309 (hortaliças tuberosas).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p06",
+   "tipo": "MOVER",
+   "titulo": "Calzone e massa de rotolone semiprontos para Massa de pizza (1995, 2002)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:6443",
+      "2002:64043"
+     ],
+     "para": "05303"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: 2008:65043 e 2017:65043 (massa semipronta) já em 05303.",
+   "motivo_ia": "Massa de pizza: calzone e massa de rotolone semiprontos são massa pronta para assar, como as massas de pizza, de raviole e de pão que 05303 reúne. 2008 e 2017 já os têm nesse grupo. 1995 estava em 05105 (outras farinhas) e 2002 em 16102 (massa).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p07",
+   "tipo": "MOVER",
+   "titulo": "Salsa orgânica para Cheiro-verde (2008, 2017, 2024)",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:67090",
+      "2017:67090",
+      "2024:367090"
+     ],
+     "para": "02103"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a1160"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: SALSA em 02103 em 1987, 1995 e 2002.",
+   "motivo_ia": "Cheiro-verde: salsa está em 02103 junto de cheiro-verde e cebolinha de 1987 a 2002, e a versão orgânica de 2008, 2017 e 2024 acompanha. Estava em 02212 (hortaliças frutosas).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p08",
+   "tipo": "MOVER",
+   "titulo": "Farinha de arroz de 1995 para Flocos de cereal",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:6403"
+     ],
+     "para": "05206"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: FARINHA DE ARROZ em 05206 em 2002 (e farinha de aveia no mesmo grupo).",
+   "motivo_ia": "Flocos de cereal: farinha de arroz está em 05206 em 2002, junto de aveia em flocos e farinha de aveia. A célula de 1995 estava em 05105 (outras farinhas).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p09",
+   "tipo": "MOVER",
+   "titulo": "Café capuccino solúvel para Café solúvel (1995, 2002)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:9364",
+      "2002:93064"
+     ],
+     "para": "15302"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: CAFE CAPUCCINO (SOLUVEL) em 15302 em 2008 e 2017.",
+   "motivo_ia": "Café solúvel: café capuccino solúvel é café solúvel, como o café descafeinado e o café com leite em pó que 15302 reúne. 2008 e 2017 já o têm nesse grupo. 1995 estava em 15104 (bebidas alcoólicas) e 2002 em 15402 (chás).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p10",
+   "tipo": "MOVER",
+   "titulo": "Café em grão orgânico para Café em grão (2008, 2017, 2024)",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:82108",
+      "2017:82108",
+      "2024:382108"
+     ],
+     "para": "15304"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-11-27_arthurwelle_entrada-2024#a3103"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: o café em grão convencional está em 15304; a versão orgânica acompanha o grão.",
+   "motivo_ia": "Café em grão: café em grão orgânico é café em grão, que 15304 reúne. As 3 células estavam em 15301 (café moído).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p11",
+   "tipo": "MOVER",
+   "titulo": "Schmier de frutas para Doce de fruta (1987, 1995, 2002)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6746",
+      "1995:6746",
+      "2002:67046"
+     ],
+     "para": "12202"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: SCHIMIER DE FRUTAS em 12202 em 2008 e 2017.",
+   "motivo_ia": "Doce de fruta: schmier é doce de fruta (exceto o de cana), como doce de abóbora e abacaxi em calda. 2008 e 2017 já o têm em 12202. 1987 e 1995 estavam em 12201 (doce à base de leite) e 2002 em 12204 (outros doces).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p12",
+   "tipo": "MOVER",
+   "titulo": "Refrigerante Fratelly Vita para Refrigerante de guaraná (1987, 1995)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9719",
+      "1995:9358"
+     ],
+     "para": "15203"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: REFRIGERANTE FRATELLY VITA em 15203 em 2002, 2008 e 2017.",
+   "motivo_ia": "Refrigerante de guaraná: Fratelly Vita é refrigerante de guaraná, e 2002, 2008 e 2017 já o têm em 15203, com o Fratelly Vita light. 1987 estava em 15206 (outros refrigerantes) e 1995 em 15104 (bebidas alcoólicas).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p13",
+   "tipo": "MOVER",
+   "titulo": "Feijoada completa em conserva para Refeição (1987, 1995, 2002)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9019",
+      "1995:9019",
+      "2002:90019"
+     ],
+     "para": "16104"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: FEIJOADA COMPLETA EM CONSERVA em 16104 em 2008 e 2017.",
+   "motivo_ia": "Refeição: feijoada completa em conserva é refeição pronta, como farofa, mingau e risoto para viagem que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p14",
+   "tipo": "MOVER",
+   "titulo": "Dobradinha com feijão branco em conserva para Refeição (1987, 1995, 2002)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9020",
+      "1995:9020",
+      "2002:90020"
+     ],
+     "para": "16104"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: DOBRADINHA COM FEIJAO BRANCO EM CONSERVA em 16104 em 2008 e 2017.",
+   "motivo_ia": "Refeição: dobradinha com feijão branco em conserva é refeição pronta, como a feijoada em conserva, que 16104 reúne. 2008 e 2017 já a têm nesse grupo. 1987 e 1995 estavam em 16103 (outros produtos) e 2002 em 02212 (hortaliças frutosas).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p15",
+   "tipo": "MOVER",
+   "titulo": "Tempero misto de pimenta do reino e alho para Tempero misto (1987 a 2024)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6853",
+      "1995:6853",
+      "2002:68053",
+      "2008:70053",
+      "2017:70053",
+      "2024:370053"
+     ],
+     "para": "13207"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [
+    "2026-10-16_claude-v3_alimentos-visceras-a-oleos#p15",
+    "2026-11-27_arthurwelle_entrada-2024#a1568"
+   ],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: as 6 células são o mesmo tempero misto (pimenta do reino e alho, em pó ou em grão), todas em 13210 (Outros condimentos).",
+   "motivo_ia": "Tempero misto: pimenta do reino com alho e tempero misto em pó ou em grão são tempero misto, como alho em pasta, curry e fondor que 13207 reúne. As 6 células (1987 a 2024) estavam em 13210 (outros condimentos), com 2002 movida para lá por decisão anterior.",
+   "conflito": {
+    "decisao_anterior": "2026-10-16_claude-v3_alimentos-visceras-a-oleos#p15",
+    "nova_evidencia": "Os mesmos itens estão em 13207 nas outras edições e o conjunto de células forma a série do produto.",
+    "solucao": "As células da proposta passam para 13207. As demais células da decisão anterior não são alteradas."
+   },
+   "impacto": ""
+  }
+ ]
+}

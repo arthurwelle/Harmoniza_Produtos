@@ -1,10 +1,10 @@
 {
   "gerado_em": "2026-12-24",
-  "commit": "761cd4a 2026-12-24 onda/2026-12-24_cinthyabeneducci_outras-despesas-diversas",
+  "commit": "2a6db7c 2026-12-24 onda/2026-12-24_cinthyabeneducci_habitacao",
   "folhas": 325,
   "produtos": 53758,
   "celulas": 25683,
-  "decisoes_aplicadas": 7291,
+  "decisoes_aplicadas": 7323,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -235,6 +235,11 @@
       "onda": "2026-12-07_arthurwelle_frutas-secas-flan-2008",
       "tipo": "familia",
       "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-24_cinthya-beneducci_alimentacao",
+      "tipo": "familia",
+      "autor": "cinthya-beneducci"
     },
     {
       "onda": "2026-12-24_cinthya-beneducci_despesas",
