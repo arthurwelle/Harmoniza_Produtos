@@ -1,10 +1,10 @@
 {
   "gerado_em": "2026-12-24",
-  "commit": "ebcebf9 2026-12-22 ADR 0013: oficial decisivo do IBGE vence a série entre edições",
+  "commit": "c035126 2026-12-24 onda/2026-12-24_cinthyabeneducci_saude",
   "folhas": 325,
   "produtos": 53758,
   "celulas": 25683,
-  "decisoes_aplicadas": 7230,
+  "decisoes_aplicadas": 7254,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -235,6 +235,11 @@
       "onda": "2026-12-07_arthurwelle_frutas-secas-flan-2008",
       "tipo": "familia",
       "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-24_cinthya-beneducci_despesas",
+      "tipo": "familia",
+      "autor": "cinthya-beneducci"
     },
     {
       "onda": "2026-12-24_cinthya-beneducci_saude-materiais-e-remedios",

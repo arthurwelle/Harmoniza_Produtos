@@ -246,10 +246,10 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 34001,34. Transporte,Transporte,Urbano,ativo,202,121,6,,,outros
 34002,34. Transporte,Transporte,Gasolina para veiculo proprio,ativo,13,10,6,,,outros
 34003,34. Transporte,Transporte,Alcool para veiculo proprio,ativo,7,6,6,,,outros
-34004,34. Transporte,Transporte,Manutencao de veiculo proprio,ativo,494,275,6,,,outros
+34004,34. Transporte,Transporte,Manutencao de veiculo proprio,ativo,475,270,6,,,outros
 34005,34. Transporte,Transporte,Aquisicao de veiculos,ativo,154,136,6,,,outros
 34006,34. Transporte,Transporte,Viagens,extinto,0,0,0,1987;1995;2002;2008;2017;2024,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
-34007,34. Transporte,Transporte,Outros transporte,ativo,97,68,6,,,outros
+34007,34. Transporte,Transporte,Outros transporte,ativo,183,90,6,,,outros
 34008,34. Transporte,Transporte,Bicicleta,ativo,6,6,6,,,outros
 34009,34. Transporte,Transporte,Estacionamento e vaga cativa de estacionamento,ativo,26,16,6,,,outros
 34010,34. Transporte,Transporte,Oleo diesel,ativo,8,8,6,,,outros
@@ -294,7 +294,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 40005,40. Despesas_diversas,Despesas_diversas,Imoveis de uso ocasional,ativo,190,103,6,,,outros
 40006,40. Despesas_diversas,Despesas_diversas,Outras despesas diversas,ativo,122,101,6,,,outros
 40007,40. Despesas_diversas,Despesas_diversas,Apostas on-line (bets e jogos de azar on-line),ativo,3,3,2,1987;1995;2002;2008,2026-11-27_arthurwelle_entrada-2024-estruturais#r1 (ausencia_estrutural),outros
-41001,41. Outras_despesas_correntes,Outras_despesas_correntes,Impostos,ativo,268,168,6,,,outros
+41001,41. Outras_despesas_correntes,Outras_despesas_correntes,Impostos,ativo,201,151,6,,,outros
 41002,41. Outras_despesas_correntes,Outras_despesas_correntes,Contribuicoes trabalhistas,ativo,200,136,6,,,outros
 41003,41. Outras_despesas_correntes,Outras_despesas_correntes,Servicos bancarios,ativo,111,75,6,,,outros
 41004,41. Outras_despesas_correntes,Outras_despesas_correntes,Pensoes mesadas e doacoes,ativo,127,61,6,,,outros
@@ -305,7 +305,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 42003,42. Aumento_do_ativo,Aumento_do_ativo,Outros investimentos,ativo,38,25,6,,,outros
 43001,43. Diminuicao_do_passivo,Diminuicao_do_passivo,Emprestimo e carne,ativo,42,26,6,,,outros
 43002,43. Diminuicao_do_passivo,Diminuicao_do_passivo,Prestacao de imovel,ativo,14,9,6,,,outros
-44001,44. Rendimento_do_trabalho,Rendimento_do_trabalho,Empregado,ativo,139,81,6,,,outros
+44001,44. Rendimento_do_trabalho,Rendimento_do_trabalho,Empregado,ativo,151,91,6,,,outros
 44002,44. Rendimento_do_trabalho,Rendimento_do_trabalho,Empregador,ativo,10,10,6,,,outros
 44003,44. Rendimento_do_trabalho,Rendimento_do_trabalho,Conta propria,ativo,7,7,6,,,outros
 44004,44. Rendimento_do_trabalho,Rendimento_do_trabalho,Trabalho Nao remunerado,ativo,9,9,4,1987;1995,2026-10-16_claude-v4_nao-consumo-e-alugueis#r1 (ausencia_estrutural),outros
@@ -313,13 +313,13 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 45002,45. Transferencia,Transferencia,Aposentadoria prev privada,ativo,19,13,6,,,outros
 45003,45. Transferencia,Transferencia,Bolsa de estudo,ativo,6,6,6,,,outros
 45004,45. Transferencia,Transferencia,Pensao aliment mesada doacao,ativo,19,14,6,,,outros
-45005,45. Transferencia,Transferencia,Transferencias transitorias,ativo,147,97,6,,,outros
+45005,45. Transferencia,Transferencia,Transferencias transitorias,ativo,143,94,6,,,outros
 46001,46. Rendimento_de_aluguel,Rendimento_de_aluguel,Aluguel de bens imoveis,ativo,11,9,6,,,outros
 46002,46. Rendimento_de_aluguel,Rendimento_de_aluguel,Aluguel de bens moveis,ativo,13,7,6,,,outros
 47001,47. Outros_rendimentos,Outros_rendimentos,Vendas esporadicas,ativo,156,46,6,,,outros
 47002,47. Outros_rendimentos,Outros_rendimentos,Emprestimos,ativo,18,12,6,,,outros
 47003,47. Outros_rendimentos,Outros_rendimentos,Aplicacoes de capital,ativo,96,68,6,,,outros
-47004,47. Outros_rendimentos,Outros_rendimentos,Outros renda,ativo,274,221,6,,,outros
+47004,47. Outros_rendimentos,Outros_rendimentos,Outros renda,ativo,266,214,6,,,outros
 48001,40. Despesas_diversas,Despesas_diversas,Bens para animais,ativo,245,72,6,,,outros
 48002,40. Despesas_diversas,Despesas_diversas,Serviços para animais,ativo,47,16,6,,,outros
 88888,88. Inventário,Inventário,Inventário,ativo,194,158,5,2024,2026-11-27_arthurwelle_entrada-2024-estruturais#r4 (ausencia_estrutural),outros

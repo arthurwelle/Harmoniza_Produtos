@@ -1,0 +1,140 @@
+{
+ "onda": "2026-12-24_cinthya-beneducci_despesas",
+ "autor_ia": "claude-sonnet-5-5",
+ "resumo": "Renda do trabalho (Empregado), taxas administrativas, IPVA e emplacamento de veículo: 4 ajustes de série.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "Ajuda de custo, viagem a trabalho, aviso prévio e rescisão para Empregado (1995 a 2024)",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:55058",
+      "2017:55040",
+      "1995:5410",
+      "1995:5458",
+      "2002:54010",
+      "2002:54058",
+      "2024:504007",
+      "2024:504013",
+      "2024:504019",
+      "2024:504020"
+     ],
+     "para": "44001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Renda 2008 - 2009.doc: cód. 55011 e 55040, '1.1.1 - Empregado'. Tradutor_Rendimento.xls (2017): cód. 55058 e 55040, Nivel_3 = Empregado. 1995, 2002 e 2024 por correspondência de descrição.",
+   "motivo_ia": "Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "Taxas administrativas de veículo (Detran) para Outros transporte (1987, 2002, 2008)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5009",
+      "2002:50009",
+      "2008:50009",
+      "2008:50019"
+     ],
+     "para": "34007"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: 2017:50008 e 2024:431007 em 34007. Oficial: 2008 cód. 50009 '12.1 - Impostos'; 2017 cód. 50008 Nivel_3 'Impostos'.",
+   "motivo_ia": "Outros transporte: são taxas administrativas de veículo (transferência, habilitação, perícia, licenciamento), não impostos, e nenhuma outra folha descreve bem esse conjunto. 2017:50008 e 2024:431007 já estão em 34007; 1987 estava em 34004 e 2002/2008 em 41001. A ação deixa as cinco edições em 34007.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p03",
+   "tipo": "MOVER",
+   "titulo": "IPVA para Impostos (1987, 1995)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5004",
+      "1995:5004"
+     ],
+     "para": "41001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: 2002:50004, 2008:50004, 2017:50001 e 2024:431001 em 41001. Oficial: 2008 cód. 50004 '12.1 - Impostos'; 2017 cód. 50001 Nivel_3 'Impostos'.",
+   "motivo_ia": "Impostos: o IPVA é imposto sobre a propriedade de veículos e está em 41001 em 2002, 2008, 2017 e 2024. Em 1987 e 1995 estava em 34004 (Manutenção de veículo). A ação alinha a série. O oficial classifica o IPVA em Impostos (2008 faixa 12.1; 2017 Nivel_3 Impostos).",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p04",
+   "tipo": "MOVER",
+   "titulo": "Emplacamento e licença de veículo para Outros transporte (1987 a 2024)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5001",
+      "1995:5001",
+      "2002:50001",
+      "2002:50013",
+      "2002:50014",
+      "2002:50015",
+      "2008:50001",
+      "2008:50014",
+      "2008:50015",
+      "2008:50016",
+      "2017:50004",
+      "2017:50005",
+      "2017:50006",
+      "2017:50014",
+      "2024:431004",
+      "2024:431005",
+      "2024:431014",
+      "2024:431015"
+     ],
+     "para": "34007"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Oficial: 2008 faixa 12.1 Impostos (cód. 50001, 50014, 50016); 2017 Nivel_3 Impostos (cód. 50004, 50005, 50006, 50014). Taxas do Detran já em 34007 nas 5 edições.",
+   "motivo_ia": "Outros transporte: emplacamento e licença são taxas, não impostos, e ficam junto das demais taxas administrativas de veículo (34007). Em 1987 e 1995 estavam em 34004; de 2002 a 2024 em 41001. A ação deixa as cinco edições em 34007, o mesmo grupo das taxas do Detran.",
+   "conflito": null,
+   "impacto": "Resolve a pendência de taxas e impostos de veículos sem série: IPVA em Impostos e emplacamento em Outros transporte nas 5 edições. As células 2017:50017 e 2024:431018 (IPVA, seguro obrigatório e taxas numa célula só) não são divididas e ficam em 34007.",
+   "pendencias": [
+    "2026-11-21_arthurwelle#q7"
+   ]
+  }
+ ]
+}
