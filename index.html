@@ -96,7 +96,14 @@
   .conf-md{border-left:3px solid var(--md);background:#fffdf5}
   .conf-lo{border-left:3px solid var(--lo);background:#fff7f7}
   .item.decidido{border-left:3px solid var(--repo)}
-  .item .why{display:block;color:var(--repo);font-size:10.5px;margin-top:2px;line-height:1.3}
+  .item .doc{display:inline-block;margin-left:5px;cursor:help;font-size:13px;line-height:1;color:var(--mut);user-select:none}
+  .item .doc:hover,.item .doc.open{color:var(--repo)}
+  #docpop{display:none;position:fixed;z-index:1000;width:360px;max-width:calc(100vw - 24px);padding:9px 11px;background:#fff;color:#1f2937;border:1px solid var(--line);border-left:3px solid var(--repo);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18);font-size:12px;line-height:1.4;white-space:normal}
+  #docpop .frase{font-weight:600;margin-bottom:6px}
+  #docpop .just b{font-weight:600}
+  #docpop .fonte{color:var(--mut);font-size:10.5px;margin-top:8px;padding-top:6px;border-top:1px solid var(--line);word-break:break-all}
+  #docpop .fonte a{color:var(--mut);text-decoration:underline}
+  #docpop .fonte a:hover{color:var(--repo)}
   .same-code{border:1px solid #93c5fd;border-radius:6px;margin:2px 3px;background:rgba(147,197,253,.08)}
   .same-code .item{border-bottom:1px solid #e8eefc}
   .same-code .item:last-child{border-bottom:none}
@@ -574,7 +581,6 @@ function renderCenter(){
     col.appendChild(el('div','cct',shown.length+(shown.length!==list.length?(' / '+list.length):'')+' itens'));
     if(!shown.length){col.appendChild(el('div','empty',list.length?'(filtrados)':'—'));}
     const codeCount={}; shown.forEach(p=>{if(p.codigo)codeCount[p.codigo]=(codeCount[p.codigo]||0)+1;});
-    const motivoVisto=new Set();   // o motivo vale para a célula inteira: escrever uma vez por código
     let grpWrap=null, grpCode=null;
     shown.forEach(p=>{
       const it=el('div','item '+(temConfianca?confClass(p.confianca):'')+(p.decisao?' decidido':''));
@@ -584,16 +590,11 @@ function renderCenter(){
               (p.cod_harmo_antigo?(' · cod_harmo antigo '+p.cod_harmo_antigo):'')+
               (p.confianca?(' · confiança '+p.confianca):'')+(p.comentario?(' · '+p.comentario):'');
       if(p.decisao){
-        const chave=p.codigo||p.descri_item;
-        const curto='decidido '+p.decisao.split('#').pop()+' · '+(p.onda||'').split('_').slice(2).join('_');
-        const m=(p.motivo||'');
-        if(!motivoVisto.has(chave) && m){
-          motivoVisto.add(chave);
-          it.appendChild(el('span','why',curto+': '+(m.length>160?m.slice(0,160)+'…':m)));
-        }else{
-          it.appendChild(el('span','why',curto));
-        }
-        tip+='\n\ndecisão '+p.decisao+(m?('\n'+m):'');
+        const ic=el('span','doc','\u2261');
+        ic._onda=p.onda||p.decisao.split('#')[0]; ic._acao=p.decisao.split('#').pop();
+        ic._txt=p.motivo||''; ic._tipo=p.tipo||''; ic._data=p.data||'';
+        ic._de=(p.grupo_de&&p.grupo_de!==fo.cod_final)?p.grupo_de:''; ic._para=fo.cod_final;
+        it.appendChild(ic);
       }
       const outras=[...collideFolhas(p)].filter(c=>c!==fo.cod_final);
       if(outras.length){
@@ -812,6 +813,50 @@ async function boot(){
   }
 }
 boot();
+</script>
+<div id="docpop"></div>
+<script>
+(function(){
+  const pop=document.getElementById('docpop'); let fixo=null;
+  const GH='https://github.com/arthurwelle/Harmoniza_Produtos/tree/main/harmonizacao/ondas/';
+  function rotulo(cod){const f=FOLHA_BY[cod]; return cod+(f?' \u00b7 '+f.nome:'');}
+  function dataBR(d){const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(d||''); return m?(m[3]+'/'+m[2]+'/'+m[1]):'';}
+  function frase(ic){
+    const q=dataBR(ic._data), quando=q?(' em '+q):'', para=rotulo(ic._para);
+    if(ic._tipo==='ATRIBUIR') return 'Este produto foi classificado em '+para+quando+', a partir da classificação de um produto equivalente de outra edição.';
+    if(ic._de) return 'Este produto foi movido de '+rotulo(ic._de)+' para '+para+quando+'.';
+    return 'Este produto foi reclassificado'+quando+' e hoje est\u00e1 em '+para+'.';
+  }
+  function abre(ic){
+    pop.innerHTML='';
+    const f=document.createElement('div'); f.className='frase'; f.textContent=frase(ic); pop.appendChild(f);
+    const j=document.createElement('div'); j.className='just';
+    const jl=document.createElement('b'); jl.textContent='Justificativa: '; j.appendChild(jl);
+    j.appendChild(document.createTextNode(ic._txt||'n\u00e3o registrada.')); pop.appendChild(j);
+    const g=document.createElement('div'); g.className='fonte';
+    g.appendChild(document.createTextNode('Registro p\u00fablico no GitHub: revis\u00e3o '+ic._onda+' \u00b7 a\u00e7\u00e3o '+ic._acao+' \u00b7 '));
+    const a=document.createElement('a'); a.href=GH+encodeURIComponent(ic._onda); a.target='_blank'; a.rel='noopener'; a.textContent='ver documenta\u00e7\u00e3o \u2197';
+    g.appendChild(a); pop.appendChild(g);
+    pop.style.display='block';
+    const r=ic.getBoundingClientRect(), w=pop.offsetWidth, h=pop.offsetHeight;
+    let x=Math.min(Math.max(8,r.left),window.innerWidth-w-8);
+    let y=r.bottom+2; if(y+h>window.innerHeight-8) y=Math.max(8,r.top-h-2);
+    pop.style.left=x+'px'; pop.style.top=y+'px';
+  }
+  function fecha(){pop.style.display='none'; if(fixo){fixo.classList.remove('open');fixo=null;}}
+  document.addEventListener('mouseover',e=>{const ic=e.target.closest&&e.target.closest('.doc'); if(ic&&!fixo){clearTimeout(tmr); abre(ic);}});
+  let tmr=null;
+  const agenda=()=>{clearTimeout(tmr); tmr=setTimeout(()=>{if(!fixo)pop.style.display='none';},180);};
+  document.addEventListener('mouseout',e=>{const ic=e.target.closest&&e.target.closest('.doc'); if(ic&&!fixo) agenda();});
+  pop.addEventListener('mouseenter',()=>clearTimeout(tmr));
+  pop.addEventListener('mouseleave',()=>{if(!fixo)agenda();});
+  document.addEventListener('click',e=>{
+    const ic=e.target.closest&&e.target.closest('.doc');
+    if(ic){ if(fixo===ic){fecha();} else {fecha(); fixo=ic; ic.classList.add('open'); abre(ic);} e.stopPropagation(); return; }
+    if(!e.target.closest('#docpop')) fecha();
+  },true);
+  window.addEventListener('scroll',()=>{if(!fixo)pop.style.display='none';},true);
+})();
 </script>
 </body>
 </html>
