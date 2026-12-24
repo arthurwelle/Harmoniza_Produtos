@@ -1,0 +1,59 @@
+{
+ "onda": "2026-12-24_cinthya-beneducci_educacao",
+ "autor_ia": "claude-sonnet-5-5",
+ "resumo": "Berçário e creche (domicílio particular) de 1987 e 1995 alinhados ao grupo que 2002 e 2008 já usam.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "Berçário (1987, 1995) para Cursos regulares",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:4315",
+      "1995:4915"
+     ],
+     "para": "37001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: 2002:49015 e 2008:49011 em 37001. Oficial: 2008 cód. 49002 (supletivo) e 49011 (creche/berçário) na faixa '7.3 - Outros cursos e atividades'; 2017 cód. 49001 e 49004 com Nivel_4 'Outros cursos e atividades'.",
+   "motivo_ia": "Cursos regulares: em 2002 (cód. 49015) e 2008 (cód. 49011) BERCARIO está em 37001; em 1987 e 1995 estava em 37006 e 37005. A ação uniformiza a série. O oficial (2008 cód. 49011; 2017 cód. 49001) classifica creche e berçário em 'Outros cursos e atividades'; a série foi mantida em 37001.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "Creche (domicílio particular) (1987, 1995) para Cursos regulares",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:4323",
+      "1995:4923"
+     ],
+     "para": "37001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Série: 2002:49023 em 37001. Oficial: 2008 cód. 49002 (supletivo) e 49011 (creche/berçário) na faixa '7.3 - Outros cursos e atividades'; 2017 cód. 49001 e 49004 com Nivel_4 'Outros cursos e atividades'.",
+   "motivo_ia": "Cursos regulares: em 2002 (cód. 49023) CRECHE (DOMICILIO PARTICULAR) está em 37001; em 1987 e 1995 estava em 37006 e 37005. A ação uniformiza a série. O oficial classifica creche em 'Outros cursos e atividades' (2008 cód. 49011; 2017 cód. 49001); a série foi mantida em 37001.",
+   "conflito": null,
+   "impacto": ""
+  }
+ ]
+}

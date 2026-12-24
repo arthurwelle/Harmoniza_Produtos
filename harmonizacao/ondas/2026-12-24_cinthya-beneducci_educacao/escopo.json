@@ -1,0 +1,18 @@
+{
+  "onda": "2026-12-24_cinthya-beneducci_educacao",
+  "autor": "cinthya-beneducci",
+  "tipo": "familia",
+  "grupos": [
+    "37001",
+    "37005",
+    "37006"
+  ],
+  "celulas": [
+    "1987:4315",
+    "1995:4915",
+    "1987:4323",
+    "1995:4923"
+  ],
+  "pendencias": [],
+  "aberta_em": "2026-12-24"
+}

@@ -1878,7 +1878,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1987,37006,Outras educacao,COLAÇÃO DE GRAU,4314,43,,,
 1987,37006,Outras educacao,FESTA ESCOLAR,4314,43,,,
 1987,37006,Outras educacao,FORMATURA (CARNET),4314,43,,,
-1987,37006,Outras educacao,BERÇARIO,4315,43,,,
+1987,37001,Cursos regulares,BERÇARIO,4315,43,2026-12-24_cinthya-beneducci_educacao#p01,2026-12-24_cinthya-beneducci_educacao,Cursos regulares: em 2002 (cód. 49015) e 2008 (cód. 49011) BERCARIO está em 37001; em 1987 e 1995 estava em 37006 e 37005. A ação uniformiza a série. O oficial (2008 cód. 49011; 2017 cód. 49001) classifica creche e berçário em 'Outros cursos e atividades'; a série foi mantida em 37001.
 1987,37006,Outras educacao,EXCURSÃO ESCOLAR,4316,43,,,
 1987,37006,Outras educacao,CONGRESSO (TAXA DE INSCRIÇÃO),4317,43,,,
 1987,37006,Outras educacao,PALESTRA EDUCATIVA,4317,43,,,
@@ -1896,7 +1896,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1987,37002,Curso superior,ESPECIALIZAÇÃO (CURSO),4322,43,,,
 1987,37002,Curso superior,MESTRADO (CURSO),4322,43,,,
 1987,37002,Curso superior,POS-GRADUAÇÃO (CURSO),4322,43,,,
-1987,37006,Outras educacao,CRECHE (DOMICILIO PARTICULAR),4323,43,,,
+1987,37001,Cursos regulares,CRECHE (DOMICILIO PARTICULAR),4323,43,2026-12-24_cinthya-beneducci_educacao#p02,2026-12-24_cinthya-beneducci_educacao,Cursos regulares: em 2002 (cód. 49023) CRECHE (DOMICILIO PARTICULAR) está em 37001; em 1987 e 1995 estava em 37006 e 37005. A ação uniformiza a série. O oficial classifica creche em 'Outros cursos e atividades' (2008 cód. 49011; 2017 cód. 49001); a série foi mantida em 37001.
 1987,37006,Outras educacao,COLONIA DE FERIAS (EDUCAÇÃO),4324,43,,,
 1987,37005,Artigos escolares,APARELHOS PARA CURSO SUPERIOR,4325,43,2026-10-16_claude-v3_educacao-despesas-diversas#p03,2026-10-16_claude-v3_educacao-despesas-diversas,"Outlier pontual: os mesmos produtos estão em 37005 em todas as outras edições em que aparecem (pelo menos 2); só em 1987 a célula está em 37002, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 37005) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
 1987,37005,Artigos escolares,ESTETOSCOPIO,4325,43,2026-10-16_claude-v3_educacao-despesas-diversas#p03,2026-10-16_claude-v3_educacao-despesas-diversas,"Outlier pontual: os mesmos produtos estão em 37005 em todas as outras edições em que aparecem (pelo menos 2); só em 1987 a célula está em 37002, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 37005) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
@@ -8742,7 +8742,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1995,37005,Artigos escolares,CRECHE,4911,49,,,
 1995,37005,Artigos escolares,LOCAÇÃO DE ALOJAMENTO ESTUDANTIL,4912,49,,,
 1995,37006,Outras educacao,CARNE DE FORMATURA,4914,49,2026-10-16_claude-v3_educacao-despesas-diversas#p09,2026-10-16_claude-v3_educacao-despesas-diversas,"Outlier pontual: os mesmos produtos estão em 37006 em todas as outras edições em que aparecem (pelo menos 3); só em 1995 a célula está em 37005, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 37006) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
-1995,37005,Artigos escolares,BERÇARIO,4915,49,,,
+1995,37001,Cursos regulares,BERÇARIO,4915,49,2026-12-24_cinthya-beneducci_educacao#p01,2026-12-24_cinthya-beneducci_educacao,Cursos regulares: em 2002 (cód. 49015) e 2008 (cód. 49011) BERCARIO está em 37001; em 1987 e 1995 estava em 37006 e 37005. A ação uniformiza a série. O oficial (2008 cód. 49011; 2017 cód. 49001) classifica creche e berçário em 'Outros cursos e atividades'; a série foi mantida em 37001.
 1995,37005,Artigos escolares,EXCRUSÃO ESCOLAR,4916,49,,,
 1995,37005,Artigos escolares,"TAXA DE CONGRESSO, SEMINARIO, ETC. (EDUCAÇÃO)",4917,49,,,
 1995,37006,Outras educacao,ASSOCIAÇÃO DE PAIS E MESTRES (APM),4918,49,2026-10-16_claude-v4_educacao#p05,2026-10-16_claude-v4_educacao,"As outras edições põem os mesmos produtos em 37006, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte."
@@ -8750,7 +8750,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo
 1995,37005,Artigos escolares,MERENDEIRA ESCOLAR,4920,49,,,
 1995,37005,Artigos escolares,MOCHILA ESCOLAR,4921,49,,,
 1995,37005,Artigos escolares,PÓS-GRADUAÇÃO (MESTRADO),4922,49,,,
-1995,37005,Artigos escolares,CRECHE (DOMICÍLIO PARTICULAR),4923,49,,,
+1995,37001,Cursos regulares,CRECHE (DOMICÍLIO PARTICULAR),4923,49,2026-12-24_cinthya-beneducci_educacao#p02,2026-12-24_cinthya-beneducci_educacao,Cursos regulares: em 2002 (cód. 49023) CRECHE (DOMICILIO PARTICULAR) está em 37001; em 1987 e 1995 estava em 37006 e 37005. A ação uniformiza a série. O oficial classifica creche em 'Outros cursos e atividades' (2008 cód. 49011; 2017 cód. 49001); a série foi mantida em 37001.
 1995,37006,Outras educacao,COLÔNIA DE FÉRIAS (EDUCAÇÃO),4924,49,2026-10-16_claude-v3_educacao-despesas-diversas#p09,2026-10-16_claude-v3_educacao-despesas-diversas,"Outlier pontual: os mesmos produtos estão em 37006 em todas as outras edições em que aparecem (pelo menos 3); só em 1995 a célula está em 37005, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 37006) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005."
 1995,37005,Artigos escolares,INSTRUMENTOS E APARELHOS DE CURSOS EDUCATIVOS,4925,49,,,
 1995,37005,Artigos escolares,ALIMENTAÇÃO ESCOLAR,4926,49,,,

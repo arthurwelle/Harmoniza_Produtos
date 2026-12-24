@@ -53,6 +53,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2026-12-07_arthurwelle_correcoes-2008-alimentos | familia | 10 | 8 |  |
 | 2026-12-07_arthurwelle_frutas-secas-flan-2008 | familia | 2 | 2 |  |
 | 2026-12-24_cinthya-beneducci_despesas | familia | 4 | 4 |  |
+| 2026-12-24_cinthya-beneducci_educacao | familia | 2 | 2 |  |
 | 2026-12-24_cinthya-beneducci_saude-materiais-e-remedios | familia | 7 | 7 |  |
 
 ## Regras ativas
@@ -6650,7 +6651,7 @@ Células por ano: 1987: 14 · 1995: 14 · 2002: 12 · 2008: 12 · 2017: 12 · 20
 
 #### 37001 — Cursos regulares
 Educacao · status **ativo** · criado em base
-Células por ano: 1987: 2 · 1995: 4 · 2002: 7 · 2008: 5 · 2017: 8 · 2024: 9 (padrão 111111)
+Células por ano: 1987: 4 · 1995: 6 · 2002: 7 · 2008: 5 · 2017: 8 · 2024: 9 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_cynthia-folha-37#p02 REVISAR **aceita**. IA: A revisão manual propõe adotar a classificação mais recente (taxonomia que amadureceu). É escolha de critério para a série, não erro: decisão humana. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_cynthia-folha-37#p08 REVISAR **aceita**. IA: A revisão manual aponta outlier pontual, mas o detector não o confirmou: a célula tem itens sem histórico ou de outro conceito, ou o histórico não é unânime (R1). Precisa olhar a célula inteira. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_educacao-despesas-diversas#p02 MOVER **aceita** (37001 → 37006). IA: Outlier pontual: os mesmos produtos estão em 37006 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 37001, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 37006) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005. Humano (claude-ia (ADR 0005)): —
@@ -6680,6 +6681,8 @@ Células por ano: 1987: 2 · 1995: 4 · 2002: 7 · 2008: 5 · 2017: 8 · 2024: 9
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5255 ATRIBUIR **aceita** ( → 37001). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 37001 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5256 ATRIBUIR **aceita** ( → 37001). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 37001 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5289 ATRIBUIR **aceita** ( → 37001). IA: [regra frete] FRETE (item novo de 2024): grupo dominante do quadro 430 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-12-24_cinthya-beneducci_educacao#p01 MOVER **aceita** (37005;37006 → 37001). IA: Cursos regulares: em 2002 (cód. 49015) e 2008 (cód. 49011) BERCARIO está em 37001; em 1987 e 1995 estava em 37006 e 37005. A ação uniformiza a série. O oficial (2008 cód. 49011; 2017 cód. 49001) classifica creche e berçário em 'Outros cursos e atividades'; a série foi mantida em 37001. Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_educacao#p02 MOVER **aceita** (37005;37006 → 37001). IA: Cursos regulares: em 2002 (cód. 49023) CRECHE (DOMICILIO PARTICULAR) está em 37001; em 1987 e 1995 estava em 37006 e 37005. A ação uniformiza a série. O oficial classifica creche em 'Outros cursos e atividades' (2008 cód. 49011; 2017 cód. 49001); a série foi mantida em 37001. Humano (cinthya beneducci): —
 
 #### 37002 — Curso superior
 Educacao · status **ativo** · criado em base
@@ -6812,7 +6815,7 @@ Células por ano: 1987: 3 · 1995: 5 · 2002: 5 · 2008: 5 · 2017: 1 · 2024: 1
 
 #### 37005 — Artigos escolares
 Educacao · status **ativo** · criado em base
-Células por ano: 1987: 12 · 1995: 24 · 2002: 24 · 2008: 12 · 2017: 74 · 2024: 73 (padrão 111111)
+Células por ano: 1987: 12 · 1995: 22 · 2002: 24 · 2008: 12 · 2017: 74 · 2024: 73 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_1995-copia-de-1987#p01 MANTER **aceita**. IA: A coincidência de grupo com 1987 não é erro quando as edições seguintes confirmam. Nada a mudar. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_1995-copia-de-1987#p02 REVISAR **aceita**. IA: O padrão confirma a suspeita da pendência q3. O histórico dessas células vem de palavra-chave (descrições diferem), o que não basta para mover pela ADR 0005. Recomendação da IA: revisar a lista com o questionário de 1995 aberto; os casos evidentes acima podem ir para o grupo das edições seguintes. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_cynthia-folha-37#p06 REVISAR **aceita**. IA: Ação da revisão manual sem tipo identificado; decisão humana. Humano (claude-ia (ADR 0005)): —
@@ -6906,10 +6909,12 @@ Células por ano: 1987: 12 · 1995: 24 · 2002: 24 · 2008: 12 · 2017: 74 · 20
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a4224 ATRIBUIR **aceita** ( → 37005). IA: [regra frete] FRETE (item novo de 2024): grupo dominante do quadro 412 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a4225 ATRIBUIR **aceita** ( → 37005). IA: [decisão explícita] AGREGADO do quadro de papelaria (2017 Q32 = papelaria → 37005). Na base, 2017:32999 está em 34004 (manutenção de veículo), provável erro da base — ver pendências Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024-estruturais#p01 MOVER **aceita** (34004 → 37005). IA: O agregado segue o conteúdo do quadro, como os demais AGREGADO de 2017. Humano (arthurwelle): Arthur: 'Corrija o erro de 2017 agregado'.
+- Decisão 2026-12-24_cinthya-beneducci_educacao#p01 MOVER **aceita** (37005;37006 → 37001). IA: Cursos regulares: em 2002 (cód. 49015) e 2008 (cód. 49011) BERCARIO está em 37001; em 1987 e 1995 estava em 37006 e 37005. A ação uniformiza a série. O oficial (2008 cód. 49011; 2017 cód. 49001) classifica creche e berçário em 'Outros cursos e atividades'; a série foi mantida em 37001. Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_educacao#p02 MOVER **aceita** (37005;37006 → 37001). IA: Cursos regulares: em 2002 (cód. 49023) CRECHE (DOMICILIO PARTICULAR) está em 37001; em 1987 e 1995 estava em 37006 e 37005. A ação uniformiza a série. O oficial classifica creche em 'Outros cursos e atividades' (2008 cód. 49011; 2017 cód. 49001); a série foi mantida em 37001. Humano (cinthya beneducci): —
 
 #### 37006 — Outras educacao
 Educacao · status **ativo** · criado em base
-Células por ano: 1987: 15 · 1995: 14 · 2002: 23 · 2008: 23 · 2017: 27 · 2024: 28 (padrão 111111)
+Células por ano: 1987: 13 · 1995: 14 · 2002: 23 · 2008: 23 · 2017: 27 · 2024: 28 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_educacao-despesas-diversas#p01 MOVER **aceita** (34007 → 37006). IA: Outlier pontual: os mesmos produtos estão em 37006 em todas as outras edições em que aparecem (pelo menos 4); só em 1987 a célula está em 34007, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 37006) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_educacao-despesas-diversas#p02 MOVER **aceita** (37001 → 37006). IA: Outlier pontual: os mesmos produtos estão em 37006 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 37001, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 37006) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_educacao-despesas-diversas#p04 MOVER **aceita** (37006 → 37005). IA: Outlier pontual: os mesmos produtos estão em 37005 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 37006, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 37005) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005. Humano (claude-ia (ADR 0005)): —
@@ -6955,6 +6960,8 @@ Células por ano: 1987: 15 · 1995: 14 · 2002: 23 · 2008: 23 · 2017: 27 · 20
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5288 ATRIBUIR **aceita** ( → 37006). IA: [sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.60)) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5290 ATRIBUIR **aceita** ( → 37006). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 37006 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-12-06_arthurwelle_auditoria-2024#p02 MOVER **aceita** (37006 → 38001). IA: Segue a célula análoga de 2017 (R7). O nome do grupo 38001 não descreve bem software, mas a série fica comparável; renomear é outra discussão. Humano (arthur): Arthur (2026-12-06), via conversa: aceitou as duas mudanças e os três MANTER como propostos.
+- Decisão 2026-12-24_cinthya-beneducci_educacao#p01 MOVER **aceita** (37005;37006 → 37001). IA: Cursos regulares: em 2002 (cód. 49015) e 2008 (cód. 49011) BERCARIO está em 37001; em 1987 e 1995 estava em 37006 e 37005. A ação uniformiza a série. O oficial (2008 cód. 49011; 2017 cód. 49001) classifica creche e berçário em 'Outros cursos e atividades'; a série foi mantida em 37001. Humano (cinthya beneducci): —
+- Decisão 2026-12-24_cinthya-beneducci_educacao#p02 MOVER **aceita** (37005;37006 → 37001). IA: Cursos regulares: em 2002 (cód. 49023) CRECHE (DOMICILIO PARTICULAR) está em 37001; em 1987 e 1995 estava em 37006 e 37005. A ação uniformiza a série. O oficial classifica creche em 'Outros cursos e atividades' (2008 cód. 49011; 2017 cód. 49001); a série foi mantida em 37001. Humano (cinthya beneducci): —
 
 ### 38. Recreacao_e_cultura
 
