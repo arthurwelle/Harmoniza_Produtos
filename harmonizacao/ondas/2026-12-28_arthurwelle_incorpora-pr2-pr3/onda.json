@@ -1,0 +1,3710 @@
+{
+  "onda": "2026-12-28_arthurwelle_incorpora-pr2-pr3",
+  "autor_ia": "claude-opus-5-5",
+  "resumo": "Incorpora o que restava dos PRs #2 e #3 do Tales: 8 correções de grupo (estendidas a 2024 onde havia o mesmo erro) e 9 pendências (4 do PR #2, 4 do PR #3 e uma achada na conferência). O resto dos dois PRs já estava na main ou foi superado por decisão do revisor.",
+  "propostas": [
+    {
+      "id": "p01",
+      "tipo": "MOVER",
+      "titulo": "Contrafilé, bisteca e chuleta bovina de 2008, 2017 e 2024 em Contrafilé",
+      "movimentos": [
+        {
+          "celulas": [
+            "2008:71002",
+            "2017:71002",
+            "2024:371002"
+          ],
+          "para": "07105"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6"
+      ],
+      "evidencia": "1987:6902 e 2002:69002 (contrafilé, bisteca de boi, chuleta com osso) já estão em 07105. 2008/2017:71002 e 2024:371002 estavam em 07103 Carne não especificada.",
+      "motivo_ia": "Vem do p03 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada), que só tratava 2008 e 2017; 2024 tinha o mesmo erro e entra aqui.",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2008:71002",
+          "ano": "2008",
+          "codigo": "71002",
+          "quadro": "71",
+          "grupo": "07103",
+          "n_itens": 7,
+          "itens": [
+            "BISTECA BOVINA",
+            "CHULETA BOVINA",
+            "CHULETA COM OSSO (CONTRAFILE)",
+            "CONTRAFILE",
+            "FILE CURTO",
+            "FILE ESPECIAL",
+            "PONTA DE CHULETA"
+          ]
+        },
+        {
+          "cel": "2017:71002",
+          "ano": "2017",
+          "codigo": "71002",
+          "quadro": "71",
+          "grupo": "07103",
+          "n_itens": 9,
+          "itens": [
+            "ANCHO (CONTRAFILE DIANTEIRO)",
+            "BISTECA BOVINA",
+            "CHULETA BOVINA",
+            "CHULETA COM OSSO (CONTRAFILE)",
+            "CONTRAFILE",
+            "FILE CURTO",
+            "FILE ESPECIAL",
+            "PONTA DE CHULETA",
+            "PORTERHOUSE"
+          ]
+        },
+        {
+          "cel": "2024:371002",
+          "ano": "2024",
+          "codigo": "371002",
+          "quadro": "371",
+          "grupo": "07103",
+          "n_itens": 1,
+          "itens": [
+            "CONTRAFILE"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "07103": [
+          3,
+          1,
+          9,
+          4,
+          6,
+          6
+        ],
+        "07105": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "cobertura_depois": {
+        "07103": [
+          3,
+          1,
+          9,
+          3,
+          5,
+          5
+        ],
+        "07105": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "tipo": "MOVER",
+      "titulo": "Alcatrinha e carne bovina de segunda com osso de 2008, 2017 e 2024 em Outras carnes bovinas de segunda",
+      "movimentos": [
+        {
+          "celulas": [
+            "2008:71017",
+            "2017:71017",
+            "2024:371017"
+          ],
+          "para": "07208"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6"
+      ],
+      "evidencia": "2002:69017 (alcatrinha, carne bovina com osso) já está em 07208. 2008/2017:71017 e 2024:371017 (carne bovina de segunda) estavam em 07203 Carne moída.",
+      "motivo_ia": "Vem do p04 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada), estendido a 2024.",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2008:71017",
+          "ano": "2008",
+          "codigo": "71017",
+          "quadro": "71",
+          "grupo": "07203",
+          "n_itens": 8,
+          "itens": [
+            "ALCATRINHA",
+            "ALCATRINHA COM OSSO (DIANTEIRO DE SEGUNDA)",
+            "CARNE BOVINA COM OSSO NAO-ESPECIFICADA",
+            "CARNE BOVINA DE SEGUNDA",
+            "CARNE BOVINA DE SEGUNDA COM OSSO",
+            "CONTRA FILE DE SEGUNDA",
+            "FILE DE SEGUNDA",
+            "JACARE (CARNE BOVINA DE SEGUNDA C/ OSSO)"
+          ]
+        },
+        {
+          "cel": "2017:71017",
+          "ano": "2017",
+          "codigo": "71017",
+          "quadro": "71",
+          "grupo": "07203",
+          "n_itens": 8,
+          "itens": [
+            "ALCATRINHA",
+            "ALCATRINHA COM OSSO (DIANTEIRO DE SEGUNDA)",
+            "CARNE BOVINA COM OSSO NAO-ESPECIFICADA",
+            "CARNE BOVINA DE SEGUNDA",
+            "CARNE BOVINA DE SEGUNDA COM OSSO",
+            "CONTRA FILE DE SEGUNDA",
+            "FILE DE SEGUNDA",
+            "JACARE (CARNE BOVINA DE SEGUNDA C/ OSSO)"
+          ]
+        },
+        {
+          "cel": "2024:371017",
+          "ano": "2024",
+          "codigo": "371017",
+          "quadro": "371",
+          "grupo": "07203",
+          "n_itens": 1,
+          "itens": [
+            "CARNE BOVINA DE SEGUNDA"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "07203": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "07208": [
+          17,
+          15,
+          23,
+          23,
+          28,
+          28
+        ]
+      },
+      "cobertura_depois": {
+        "07203": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "07208": [
+          17,
+          15,
+          23,
+          24,
+          29,
+          29
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "tipo": "MOVER",
+      "titulo": "Bolo e rocambole de 1987 e 1995 em Bolos",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:9225",
+            "1995:9225"
+          ],
+          "para": "06201"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6"
+      ],
+      "evidencia": "Os demais bolos de 1987 (9226-9231) já estão em 06201. O código 9225 (bolo de qualquer marca e sabor; rocambole) estava em 06303 Biscoitos e roscas.",
+      "motivo_ia": "Vem do p07 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada). A parte das tortas (9235, 9236) já foi resolvida pelo grupo 06202 da onda fila-revisao.",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:9225",
+          "ano": "1987",
+          "codigo": "9225",
+          "quadro": "92",
+          "grupo": "06303",
+          "n_itens": 2,
+          "itens": [
+            "BOLO DE QUALQUER MARCA E SABOR",
+            "ROCAMBOLE"
+          ]
+        },
+        {
+          "cel": "1995:9225",
+          "ano": "1995",
+          "codigo": "9225",
+          "quadro": "92",
+          "grupo": "06303",
+          "n_itens": 1,
+          "itens": [
+            "BOLO DE QUALQUER MARCA E SABOR"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "06201": [
+          8,
+          7,
+          21,
+          33,
+          37,
+          38
+        ],
+        "06303": [
+          4,
+          4,
+          5,
+          13,
+          28,
+          28
+        ]
+      },
+      "cobertura_depois": {
+        "06201": [
+          9,
+          8,
+          21,
+          33,
+          37,
+          38
+        ],
+        "06303": [
+          3,
+          3,
+          5,
+          13,
+          28,
+          28
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "tipo": "MOVER",
+      "titulo": "Pensão alimentícia em dinheiro de 2017 em Pensões, mesadas e doações",
+      "movimentos": [
+        {
+          "celulas": [
+            "2017:48009"
+          ],
+          "para": "41004"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6"
+      ],
+      "evidencia": "Pensão alimentícia paga está em 41004 em 1987, 1995 e 2002 (4805, 48005). Em 2017 estava em 41006 Outras despesas.",
+      "motivo_ia": "Vem do p09 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada).",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2017:48009",
+          "ano": "2017",
+          "codigo": "48009",
+          "quadro": "48",
+          "grupo": "41006",
+          "n_itens": 1,
+          "itens": [
+            "PENSAO ALIMENTICIA EM DINHEIRO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "41004": [
+          7,
+          11,
+          10,
+          11,
+          11,
+          11
+        ],
+        "41006": [
+          9,
+          13,
+          16,
+          83,
+          18,
+          18
+        ]
+      },
+      "cobertura_depois": {
+        "41004": [
+          7,
+          11,
+          10,
+          11,
+          12,
+          11
+        ],
+        "41006": [
+          9,
+          13,
+          16,
+          83,
+          17,
+          18
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "tipo": "MOVER",
+      "titulo": "Livro escolar, apostila, dicionário e livro técnico de 2017 e 2024 em Livros e revistas técnicas",
+      "movimentos": [
+        {
+          "celulas": [
+            "2017:49030",
+            "2017:49031",
+            "2017:49032",
+            "2017:49033",
+            "2024:430035",
+            "2024:430036",
+            "2024:430037",
+            "2024:430038"
+          ],
+          "para": "37004"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6"
+      ],
+      "evidencia": "Livro escolar, apostila, dicionário e livro técnico estão em 37004 de 1987 a 2008 (4307, 4308, 4907, 49007). Em 2017 e 2024 estavam em 37006 Outras educação.",
+      "motivo_ia": "Vem do p10 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada), que só tratava 2017; 2024 tinha o mesmo erro.",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2017:49030",
+          "ano": "2017",
+          "codigo": "49030",
+          "quadro": "49",
+          "grupo": "37006",
+          "n_itens": 2,
+          "itens": [
+            "LIVRO ESCOLAR DE 1º OU 2º GRAU IMPRESSO",
+            "LIVRO ESCOLAR DE PRIMEIRO OU SEGUNDO GRAU IMPRESSO"
+          ]
+        },
+        {
+          "cel": "2017:49031",
+          "ano": "2017",
+          "codigo": "49031",
+          "quadro": "49",
+          "grupo": "37006",
+          "n_itens": 2,
+          "itens": [
+            "LIVRO ESCOLAR DE 1º OU 2º GRAU DIGITAL",
+            "LIVRO ESCOLAR DE PRIMEIRO OU SEGUNDO GRAU DIGITAL"
+          ]
+        },
+        {
+          "cel": "2017:49032",
+          "ano": "2017",
+          "codigo": "49032",
+          "quadro": "49",
+          "grupo": "37006",
+          "n_itens": 10,
+          "itens": [
+            "APOSTILA IMPRESSA",
+            "DICIONARIO IMPRESSO",
+            "ENCICLOPEDIA IMPRESSA",
+            "GUIA DE VESTIBULAR IMPRESSO",
+            "LIVRO PARADIDATICO IMPRESSO",
+            "LIVRO TECNICO IMPRESSO",
+            "LIVRO TECNICO, REVISTA TECNICA OU OUTRO LIVRO DIDATICO IMPRESSO",
+            "MANUAL DE VESTIBULAR IMPRESSO",
+            "OUTRO LIVRO DIDATICO IMPRESSO",
+            "REVISTA TECNICA IMPRESSA"
+          ]
+        },
+        {
+          "cel": "2017:49033",
+          "ano": "2017",
+          "codigo": "49033",
+          "quadro": "49",
+          "grupo": "37006",
+          "n_itens": 1,
+          "itens": [
+            "LIVRO TECNICO, REVISTA TECNICA OU OUTRO LIVRO DIDATICO DIGITAL"
+          ]
+        },
+        {
+          "cel": "2024:430035",
+          "ano": "2024",
+          "codigo": "430035",
+          "quadro": "430",
+          "grupo": "37006",
+          "n_itens": 1,
+          "itens": [
+            "LIVRO ESCOLAR DE PRIMEIRO OU SEGUNDO GRAU IMPRESSO"
+          ]
+        },
+        {
+          "cel": "2024:430036",
+          "ano": "2024",
+          "codigo": "430036",
+          "quadro": "430",
+          "grupo": "37006",
+          "n_itens": 1,
+          "itens": [
+            "LIVRO ESCOLAR DE PRIMEIRO OU SEGUNDO GRAU DIGITAL"
+          ]
+        },
+        {
+          "cel": "2024:430037",
+          "ano": "2024",
+          "codigo": "430037",
+          "quadro": "430",
+          "grupo": "37006",
+          "n_itens": 1,
+          "itens": [
+            "LIVRO TECNICO, REVISTA TECNICA OU OUTRO LIVRO DIDATICO IMPRESSO"
+          ]
+        },
+        {
+          "cel": "2024:430038",
+          "ano": "2024",
+          "codigo": "430038",
+          "quadro": "430",
+          "grupo": "37006",
+          "n_itens": 1,
+          "itens": [
+            "LIVRO TECNICO, REVISTA TECNICA OU OUTRO LIVRO DIDATICO DIGITAL"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "37004": [
+          3,
+          5,
+          5,
+          5,
+          1,
+          1
+        ],
+        "37006": [
+          13,
+          14,
+          23,
+          23,
+          27,
+          28
+        ]
+      },
+      "cobertura_depois": {
+        "37004": [
+          3,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "37006": [
+          13,
+          14,
+          23,
+          23,
+          23,
+          24
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "tipo": "MOVER",
+      "titulo": "Bíblia, romance e livro não didático impresso de 2017 e 2024 em Periódicos, livros e revistas",
+      "movimentos": [
+        {
+          "celulas": [
+            "2017:32017",
+            "2024:412001"
+          ],
+          "para": "38003"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6"
+      ],
+      "evidencia": "Livros não didáticos estão em 38003 em 1987, 2002 e 2008 (2804, 32004), e a versão digital de 2017 e 2024 (32018, 412002) também. Só a impressa de 2017 e 2024 estava em 37004 Livros técnicos.",
+      "motivo_ia": "Vem do p11 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada); 2024:412001 encontrado na conferência.",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2017:32017",
+          "ano": "2017",
+          "codigo": "32017",
+          "quadro": "32",
+          "grupo": "37004",
+          "n_itens": 5,
+          "itens": [
+            "BIBLIA IMPRESSA",
+            "FASCICULO IMPRESSO",
+            "LIVRO DE CATECISMO IMPRESSO",
+            "LIVRO NAO DIDATICO IMPRESSO",
+            "ROMANCE IMPRESSO"
+          ]
+        },
+        {
+          "cel": "2024:412001",
+          "ano": "2024",
+          "codigo": "412001",
+          "quadro": "412",
+          "grupo": "37004",
+          "n_itens": 1,
+          "itens": [
+            "LIVRO NAO DIDATICO IMPRESSO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "37004": [
+          3,
+          5,
+          5,
+          5,
+          1,
+          1
+        ],
+        "38003": [
+          7,
+          7,
+          7,
+          23,
+          25,
+          28
+        ]
+      },
+      "cobertura_depois": {
+        "37004": [
+          3,
+          5,
+          5,
+          5,
+          0,
+          0
+        ],
+        "38003": [
+          7,
+          7,
+          7,
+          23,
+          26,
+          29
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "tipo": "MOVER",
+      "titulo": "Uniforme escolar, creche e mestrado de 1987 e 1995 nos grupos das outras edições",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:4310",
+            "1995:4910"
+          ],
+          "para": "37006"
+        },
+        {
+          "celulas": [
+            "1987:4311",
+            "1995:4911"
+          ],
+          "para": "37001"
+        },
+        {
+          "celulas": [
+            "1995:4922"
+          ],
+          "para": "37002"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6"
+      ],
+      "evidencia": "Em 2002 e 2008, uniforme escolar está em 37006, creche em 37001 e mestrado em 37002. Em 1987, uniforme e creche estavam em 34007 Outros transporte; em 1995, os três em 37005 Artigos escolares.",
+      "motivo_ia": "Vem do p12 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada). A creche em domicílio particular (4323, 4923) já estava em 37001.",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:4310",
+          "ano": "1987",
+          "codigo": "4310",
+          "quadro": "43",
+          "grupo": "34007",
+          "n_itens": 1,
+          "itens": [
+            "UNIFORME ESCOLAR"
+          ]
+        },
+        {
+          "cel": "1995:4910",
+          "ano": "1995",
+          "codigo": "4910",
+          "quadro": "49",
+          "grupo": "37005",
+          "n_itens": 1,
+          "itens": [
+            "UNIFORME ESCOLAR"
+          ]
+        },
+        {
+          "cel": "1987:4311",
+          "ano": "1987",
+          "codigo": "4311",
+          "quadro": "43",
+          "grupo": "34007",
+          "n_itens": 1,
+          "itens": [
+            "CRECHE"
+          ]
+        },
+        {
+          "cel": "1995:4911",
+          "ano": "1995",
+          "codigo": "4911",
+          "quadro": "49",
+          "grupo": "37005",
+          "n_itens": 1,
+          "itens": [
+            "CRECHE"
+          ]
+        },
+        {
+          "cel": "1995:4922",
+          "ano": "1995",
+          "codigo": "4922",
+          "quadro": "49",
+          "grupo": "37005",
+          "n_itens": 1,
+          "itens": [
+            "PÓS-GRADUAÇÃO (MESTRADO)"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "34007": [
+          5,
+          13,
+          17,
+          17,
+          17,
+          21
+        ],
+        "37001": [
+          4,
+          6,
+          7,
+          5,
+          8,
+          9
+        ],
+        "37002": [
+          1,
+          2,
+          4,
+          5,
+          9,
+          8
+        ],
+        "37005": [
+          12,
+          24,
+          25,
+          12,
+          75,
+          74
+        ],
+        "37006": [
+          13,
+          14,
+          23,
+          23,
+          27,
+          28
+        ]
+      },
+      "cobertura_depois": {
+        "34007": [
+          3,
+          13,
+          17,
+          17,
+          17,
+          21
+        ],
+        "37001": [
+          5,
+          7,
+          7,
+          5,
+          8,
+          9
+        ],
+        "37002": [
+          1,
+          3,
+          4,
+          5,
+          9,
+          8
+        ],
+        "37005": [
+          12,
+          21,
+          25,
+          12,
+          75,
+          74
+        ],
+        "37006": [
+          14,
+          15,
+          23,
+          23,
+          27,
+          28
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "tipo": "MOVER",
+      "titulo": "Seguro voluntário de veículo de 1987 em Outros transporte",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:5006"
+          ],
+          "para": "34007"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6"
+      ],
+      "evidencia": "1995:5006 e 2002:50006 (seguro voluntário de veículo) estão em 34007. Em 1987 estava em 34004 Manutenção de veículo.",
+      "motivo_ia": "Vem do p15 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada).",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:5006",
+          "ano": "1987",
+          "codigo": "5006",
+          "quadro": "50",
+          "grupo": "34004",
+          "n_itens": 1,
+          "itens": [
+            "SEGURO VOLUNTARIO PARA VEICULO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "34004": [
+          37,
+          35,
+          37,
+          22,
+          69,
+          70
+        ],
+        "34007": [
+          5,
+          13,
+          17,
+          17,
+          17,
+          21
+        ]
+      },
+      "cobertura_depois": {
+        "34004": [
+          36,
+          35,
+          37,
+          22,
+          69,
+          70
+        ],
+        "34007": [
+          6,
+          13,
+          17,
+          17,
+          17,
+          21
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "tipo": "REVISAR",
+      "titulo": "Alimentação escolar dividida entre alimentação fora e educação",
+      "movimentos": [],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "MEDIA",
+      "regras_ref": [],
+      "evidencia": "",
+      "motivo_ia": "Vem da pergunta q1 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada). Merenda e lanche na escola (2002-2017) estão em 16201; 'alimentação escolar' está em 37001 (1987), 37005 (1995-2008) e 37006 (2017-2024). O revisor tende a alimentação fora; falta decidir o destino de 2024:430065, único item de 2024.",
+      "conflito": null,
+      "impacto": "",
+      "celulas_analisadas": [
+        "1987:4326",
+        "1995:4926",
+        "2002:24053",
+        "2002:49026",
+        "2008:24059",
+        "2008:49026",
+        "2017:24097",
+        "2017:49075",
+        "2017:49089",
+        "2024:430065"
+      ],
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:4326",
+          "ano": "1987",
+          "codigo": "4326",
+          "quadro": "43",
+          "grupo": "37001",
+          "n_itens": 1,
+          "itens": [
+            "ALIMENTAÇÃO ESCOLAR"
+          ]
+        },
+        {
+          "cel": "1995:4926",
+          "ano": "1995",
+          "codigo": "4926",
+          "quadro": "49",
+          "grupo": "37005",
+          "n_itens": 1,
+          "itens": [
+            "ALIMENTAÇÃO ESCOLAR"
+          ]
+        },
+        {
+          "cel": "2002:24053",
+          "ano": "2002",
+          "codigo": "24053",
+          "quadro": "24",
+          "grupo": "16201",
+          "n_itens": 4,
+          "itens": [
+            "LANCHE EM ESCOLA",
+            "LANCHE ESCOLAR",
+            "MERENDA EM ESCOLA",
+            "MERENDA ESCOLAR"
+          ]
+        },
+        {
+          "cel": "2002:49026",
+          "ano": "2002",
+          "codigo": "49026",
+          "quadro": "49",
+          "grupo": "37005",
+          "n_itens": 2,
+          "itens": [
+            "ALIMENTACAO ESCOLAR",
+            "ALIMENTACAO NA ESCOLA"
+          ]
+        },
+        {
+          "cel": "2008:24059",
+          "ano": "2008",
+          "codigo": "24059",
+          "quadro": "24",
+          "grupo": "16201",
+          "n_itens": 2,
+          "itens": [
+            "LANCHE DA ESCOLA",
+            "MERENDA DA ESCOLA"
+          ]
+        },
+        {
+          "cel": "2008:49026",
+          "ano": "2008",
+          "codigo": "49026",
+          "quadro": "49",
+          "grupo": "37005",
+          "n_itens": 2,
+          "itens": [
+            "ALIMENTACAO ESCOLAR",
+            "ALIMENTACAO NA ESCOLA"
+          ]
+        },
+        {
+          "cel": "2017:24097",
+          "ano": "2017",
+          "codigo": "24097",
+          "quadro": "24",
+          "grupo": "16201",
+          "n_itens": 1,
+          "itens": [
+            "MERENDA ESCOLAR"
+          ]
+        },
+        {
+          "cel": "2017:49075",
+          "ano": "2017",
+          "codigo": "49075",
+          "quadro": "49",
+          "grupo": "37006",
+          "n_itens": 2,
+          "itens": [
+            "ALIMENTACAO ESCOLAR",
+            "ALIMENTACAO NA ESCOLA"
+          ]
+        },
+        {
+          "cel": "2017:49089",
+          "ano": "2017",
+          "codigo": "49089",
+          "quadro": "49",
+          "grupo": "37006",
+          "n_itens": 1,
+          "itens": [
+            "MERENDA ESCOLAR"
+          ]
+        },
+        {
+          "cel": "2024:430065",
+          "ano": "2024",
+          "codigo": "430065",
+          "quadro": "430",
+          "grupo": "37006",
+          "n_itens": 1,
+          "itens": [
+            "ALIMENTACAO ESCOLAR"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "16201": [
+          35,
+          42,
+          64,
+          140,
+          129,
+          186
+        ],
+        "37001": [
+          4,
+          6,
+          7,
+          5,
+          8,
+          9
+        ],
+        "37005": [
+          12,
+          24,
+          25,
+          12,
+          75,
+          74
+        ],
+        "37006": [
+          13,
+          14,
+          23,
+          23,
+          27,
+          28
+        ]
+      },
+      "cobertura_depois": {
+        "16201": [
+          35,
+          42,
+          64,
+          140,
+          129,
+          186
+        ],
+        "37001": [
+          4,
+          6,
+          7,
+          5,
+          8,
+          9
+        ],
+        "37005": [
+          12,
+          24,
+          25,
+          12,
+          75,
+          74
+        ],
+        "37006": [
+          13,
+          14,
+          23,
+          23,
+          27,
+          28
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "tipo": "REVISAR",
+      "titulo": "Cursos livres e preparatórios espalhados entre 37001, 37003 e 37006",
+      "movimentos": [],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "MEDIA",
+      "regras_ref": [],
+      "evidencia": "",
+      "motivo_ia": "Vem da pergunta q3 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada). Sugestão da IA: cursos livres (idiomas, informática, música, preparatórios, aula particular) em 37003 Outros cursos; 37006 para despesas escolares que não são curso.",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [],
+      "cobertura_antes": {},
+      "cobertura_depois": {}
+    },
+    {
+      "id": "p11",
+      "tipo": "REVISAR",
+      "titulo": "Despesas de outros imóveis: consumo (40005) ou fora do consumo (41006)",
+      "movimentos": [],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "MEDIA",
+      "regras_ref": [],
+      "evidencia": "",
+      "motivo_ia": "Vem da pergunta q4 e do p08 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada). Decidir se 40005 é consumo de casa de veraneio ou despesa patrimonial. Em 2002, 48007 e 48008 juntam seguro de vida e de acidentes pessoais (41006 nas outras edições) com água, luz, gás e taxas de outros imóveis (40005); pela R1 a célula vai inteira, então o destino depende desta decisão.",
+      "conflito": null,
+      "impacto": "",
+      "celulas_analisadas": [
+        "2002:48007",
+        "2002:48008"
+      ],
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2002:48007",
+          "ano": "2002",
+          "codigo": "48007",
+          "quadro": "48",
+          "grupo": "40005",
+          "n_itens": 8,
+          "itens": [
+            "AGUA E ESGOTO (OUTROS IMOVEIS)",
+            "ENERGIA ELETRICA, GAS, ETC.",
+            "GAS DE BUJAO (OUTROS IMOVEIS)",
+            "GAS ENCANADO (OUTROS IMOVEIS)",
+            "LENHA (OUTROS IMOVEIS)",
+            "LUZ (OUTROS IMOVEIS)",
+            "SEGURO DE ACIDENTES PESSOAIS",
+            "TELEFONE RESIDENCIAL (OUTROS IMOVEIS)"
+          ]
+        },
+        {
+          "cel": "2002:48008",
+          "ano": "2002",
+          "codigo": "48008",
+          "quadro": "48",
+          "grupo": "40005",
+          "n_itens": 9,
+          "itens": [
+            "COLETA DE LIXO (OUTROS IMOVEIS)",
+            "PREVENCAO E EXTINCAO DE INCENDIO (OUTROS IMOVEIS)",
+            "SEGURO DE VIDA",
+            "TAXA (INCENDIO, LIXO, ETC.)",
+            "TAXA DE INSTALACAO DE HIDROMETRO (OUTROS IMOVEIS)",
+            "TAXA DE INSTALACAO DE RELOGIO DE AGUA (OUTROS IMOVEIS)",
+            "TAXA DE LIXO (OUTROS IMOVEIS)",
+            "TAXA DE MELHORAMENTOS (OUTROS IMOVEIS)",
+            "TAXA DE SEGURANCA (OUTROS IMOVEIS)"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "40005": [
+          10,
+          11,
+          13,
+          17,
+          24,
+          27
+        ]
+      },
+      "cobertura_depois": {
+        "40005": [
+          10,
+          11,
+          13,
+          17,
+          24,
+          27
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "tipo": "REVISAR",
+      "titulo": "Condomínio de 1987 vale 0,17 p.p. contra 2,2 em 1995",
+      "movimentos": [],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "MEDIA",
+      "regras_ref": [],
+      "evidencia": "",
+      "motivo_ia": "Vem da pergunta q5 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada). Não parece erro de classificação: conferir no questionário de 1987 se o condomínio vinha embutido no aluguel ou só era perguntado a parte dos domicílios.",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [],
+      "cobertura_antes": {},
+      "cobertura_depois": {}
+    },
+    {
+      "id": "p13",
+      "tipo": "REVISAR",
+      "titulo": "Refeições recebidas sem pagar são 17% a 30% da alimentação fora do domicílio",
+      "movimentos": [],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "MEDIA",
+      "regras_ref": [],
+      "evidencia": "",
+      "motivo_ia": "Vem da pergunta q1 do PR #3 (inspeção dos não monetários de 2026-12-07, não incorporada). Refeições recebidas por doação (governo e outros) são 17% de 16201 em 2008, 30% em 2017 e 19% em 2024. Provável mudança no registro de refeição do empregador ou escolar; decidir se ficam em 16201 ou se a série deve separá-las.",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [],
+      "cobertura_antes": {},
+      "cobertura_depois": {}
+    },
+    {
+      "id": "p14",
+      "tipo": "REVISAR",
+      "titulo": "Plano de saúde pago pela empresa só aparece como não monetário em 2024",
+      "movimentos": [],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "MEDIA",
+      "regras_ref": [],
+      "evidencia": "",
+      "motivo_ia": "Vem da pergunta q2 do PR #3 (inspeção dos não monetários de 2026-12-07, não incorporada). Em 2024 o não monetário é 19,6% do grupo de planos de saúde, quase todo 'doação de outros' (ex. 2024:423001); em 2002-2017 o grupo não tem valor não monetário. Ligado à regra de registro da forma 08 em 2017 e 2024.",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [],
+      "cobertura_antes": {},
+      "cobertura_depois": {}
+    },
+    {
+      "id": "p15",
+      "tipo": "REVISAR",
+      "titulo": "Remédios recebidos de graça não aparecem em 2002",
+      "movimentos": [],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "MEDIA",
+      "regras_ref": [],
+      "evidencia": "",
+      "motivo_ia": "Vem da pergunta q3 do PR #3 (inspeção dos não monetários de 2026-12-07, não incorporada). Em 36001 o não monetário é 0% em 2002, cerca de 21% em 2008 e 2017 e 26% em 2024. A série total do grupo quebra entre 2002 e 2008.",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [],
+      "cobertura_antes": {},
+      "cobertura_depois": {}
+    },
+    {
+      "id": "p16",
+      "tipo": "REVISAR",
+      "titulo": "Serviços públicos doados pelo governo só existem em 2024",
+      "movimentos": [],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "MEDIA",
+      "regras_ref": [],
+      "evidencia": "",
+      "motivo_ia": "Vem da pergunta q4 do PR #3 (inspeção dos não monetários de 2026-12-07, não incorporada). Escola pública, consulta, cirurgia, hospital, exames, passe e energia doados pelo governo são 8,1% do consumo de 2024 e não existem nas outras edições. Definir como a aba Valores trata a versão 'total' desses grupos.",
+      "conflito": null,
+      "impacto": "",
+      "estrutural": false,
+      "contexto_celulas": [],
+      "cobertura_antes": {},
+      "cobertura_depois": {}
+    },
+    {
+      "id": "p17",
+      "tipo": "REVISAR",
+      "titulo": "Deduções por fonte de renda de 1995 (quadros 56 a 58) estão em grupos incoerentes",
+      "movimentos": [],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "MEDIA",
+      "regras_ref": [],
+      "evidencia": "",
+      "motivo_ia": "Os quadros 56, 57 e 58 de 1995 registram IR, INSS e outras deduções retidos sobre cada fonte de renda. A 'pensão alimentícia' deles é a fonte da renda, não pagamento de pensão, e por isso não foi movida para 41004. Mas a alocação é incoerente: IR do salário em 41002 Contribuições trabalhistas, INSS do salário em 41001 Impostos, IR sobre aposentadoria em 41002 e outras deduções sobre aposentadoria em 41001, e dedução sobre aluguel de imóvel em 46001, que é grupo de renda. Comparar com 1987 (quadro 56 em 47004) e decidir uma regra.",
+      "conflito": null,
+      "impacto": "",
+      "celulas_analisadas": [
+        "1995:5601",
+        "1995:5614",
+        "1995:5621",
+        "1995:5701",
+        "1995:5714",
+        "1995:5801",
+        "1995:5811",
+        "1995:5814"
+      ],
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1995:5601",
+          "ano": "1995",
+          "codigo": "5601",
+          "quadro": "56",
+          "grupo": "41002",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO PRIVADO (IR)"
+          ]
+        },
+        {
+          "cel": "1995:5614",
+          "ano": "1995",
+          "codigo": "5614",
+          "quadro": "56",
+          "grupo": "41001",
+          "n_itens": 1,
+          "itens": [
+            "PENSÃO ALIMENTÍCIA MESADA E DOAÇÃO"
+          ]
+        },
+        {
+          "cel": "1995:5621",
+          "ano": "1995",
+          "codigo": "5621",
+          "quadro": "56",
+          "grupo": "46001",
+          "n_itens": 1,
+          "itens": [
+            "ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMOVEIS"
+          ]
+        },
+        {
+          "cel": "1995:5701",
+          "ano": "1995",
+          "codigo": "5701",
+          "quadro": "57",
+          "grupo": "41001",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO PRIVADO (INSS)"
+          ]
+        },
+        {
+          "cel": "1995:5714",
+          "ano": "1995",
+          "codigo": "5714",
+          "quadro": "57",
+          "grupo": "41001",
+          "n_itens": 1,
+          "itens": [
+            "PENSÃO ALIMENTÍCIA, MESADA E DOAÇÃO"
+          ]
+        },
+        {
+          "cel": "1995:5801",
+          "ano": "1995",
+          "codigo": "5801",
+          "quadro": "58",
+          "grupo": "41002",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO PRIVADO (OUTRAS)"
+          ]
+        },
+        {
+          "cel": "1995:5811",
+          "ano": "1995",
+          "codigo": "5811",
+          "quadro": "58",
+          "grupo": "41001",
+          "n_itens": 1,
+          "itens": [
+            "APOSENTADORIA E PENSÃO DO INSTITUTO"
+          ]
+        },
+        {
+          "cel": "1995:5814",
+          "ano": "1995",
+          "codigo": "5814",
+          "quadro": "58",
+          "grupo": "41001",
+          "n_itens": 1,
+          "itens": [
+            "PENSÃO ALIMENTÍCIA, MESADA E DOAÇÃO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "41001": [
+          5,
+          36,
+          12,
+          69,
+          16,
+          14
+        ],
+        "41002": [
+          3,
+          51,
+          32,
+          44,
+          3,
+          3
+        ],
+        "46001": [
+          1,
+          4,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "cobertura_depois": {
+        "41001": [
+          5,
+          36,
+          12,
+          69,
+          16,
+          14
+        ],
+        "41002": [
+          3,
+          51,
+          32,
+          44,
+          3,
+          3
+        ],
+        "46001": [
+          1,
+          4,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "gerado_em": "2026-12-28T23:33:42Z",
+  "anos": [
+    "1987",
+    "1995",
+    "2002",
+    "2008",
+    "2017",
+    "2024"
+  ],
+  "grupos": {
+    "01101": {
+      "nome": "Arroz",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01102": {
+      "nome": "Milho",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01103": {
+      "nome": "Aveia",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01104": {
+      "nome": "Cevada",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01105": {
+      "nome": "Trigo",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01199": {
+      "nome": "Outros cereais e amendoim",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01201": {
+      "nome": "Feijão-fradinho",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01202": {
+      "nome": "Feijão-jalo",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01203": {
+      "nome": "Feijão-manteiga",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01204": {
+      "nome": "Feijão-mulatinho",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01205": {
+      "nome": "Feijão-preto",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01206": {
+      "nome": "Feijão-rajado",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01207": {
+      "nome": "Feijão-roxo",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01208": {
+      "nome": "Outros feijões",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01209": {
+      "nome": "Grão de bico",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01210": {
+      "nome": "Lentilha",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01211": {
+      "nome": "Tremolo",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01212": {
+      "nome": "Soja em grão",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01213": {
+      "nome": "Ervilha em grãos",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01299": {
+      "nome": "Outras leguminosas",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "02101": {
+      "nome": "Agrião",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02102": {
+      "nome": "Alface",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02103": {
+      "nome": "Cheiro-verde",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02104": {
+      "nome": "Couve e brócolis",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02105": {
+      "nome": "Couve-flor",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02106": {
+      "nome": "Repolho",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02107": {
+      "nome": "Outras hortaliças folhosas e florais",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02201": {
+      "nome": "Abóbora",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02202": {
+      "nome": "Abobrinha",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02203": {
+      "nome": "Berinjela",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02204": {
+      "nome": "Cebola",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02205": {
+      "nome": "Chuchu",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02206": {
+      "nome": "Jiló",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02207": {
+      "nome": "Pepino fresco",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02208": {
+      "nome": "Pimentão",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02209": {
+      "nome": "Quiabo",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02210": {
+      "nome": "Tomate",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02211": {
+      "nome": "Vagem",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02212": {
+      "nome": "Outras; Maxixe; Azeitona em conserva; Outros feijões",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02301": {
+      "nome": "Alho",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02302": {
+      "nome": "Batata-doce",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02303": {
+      "nome": "Batata-inglesa",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02304": {
+      "nome": "Batata não especificada; Batata-baroa; Batata-aipo",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02305": {
+      "nome": "Beterraba",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02306": {
+      "nome": "Cenoura",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02307": {
+      "nome": "Inhame",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02308": {
+      "nome": "Mandioca",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02309": {
+      "nome": "Outras hortaliças tuberosas",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "03101": {
+      "nome": "Abacate",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03102": {
+      "nome": "Abacaxi",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03103": {
+      "nome": "Banana-d'água",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03104": {
+      "nome": "Banana-maçã",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03105": {
+      "nome": "Banana-prata",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03106": {
+      "nome": "Outras bananas",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03107": {
+      "nome": "Laranja-baía",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03108": {
+      "nome": "Laranja-lima",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03109": {
+      "nome": "Laranja-pêra",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03110": {
+      "nome": "Laranja-seleta",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03111": {
+      "nome": "Limão comum",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03112": {
+      "nome": "Mamão",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03113": {
+      "nome": "Manga",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03114": {
+      "nome": "Maracujá",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03115": {
+      "nome": "Melancia",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03116": {
+      "nome": "Melão",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03117": {
+      "nome": "Tangerina",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03118": {
+      "nome": "Outras frutas tropicais",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03119": {
+      "nome": "Outras laranjas",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03201": {
+      "nome": "Caqui",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "03202": {
+      "nome": "Maçã",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "03203": {
+      "nome": "Pêra",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "03204": {
+      "nome": "Uva",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "03205": {
+      "nome": "Outras frutas de clima temperado",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "04101": {
+      "nome": "Açaí",
+      "nivel1": "4. Cocos, castanhas e nozes",
+      "nivel2": "4.1 Cocos",
+      "status": "ativo"
+    },
+    "04103": {
+      "nome": "Coco-da-baía",
+      "nivel1": "4. Cocos, castanhas e nozes",
+      "nivel2": "4.1 Cocos",
+      "status": "ativo"
+    },
+    "04104": {
+      "nome": "Outros cocos, castanhas e nozes",
+      "nivel1": "4. Cocos, castanhas e nozes",
+      "nivel2": "4.1 Cocos",
+      "status": "ativo"
+    },
+    "05101": {
+      "nome": "Farinha de mandioca",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05102": {
+      "nome": "Farinha de rosca",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05103": {
+      "nome": "Farinha de trigo",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05104": {
+      "nome": "Farinha vitaminada",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05105": {
+      "nome": "Outras farinhas",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05201": {
+      "nome": "Amido de milho",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05202": {
+      "nome": "Fubá e creme de milho",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05203": {
+      "nome": "Fécula de mandioca",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05204": {
+      "nome": "Flocos de milho",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05206": {
+      "nome": "Flocos de cereais (arroz, aveia, mix)",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05301": {
+      "nome": "Macarrão",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.3 Massas",
+      "status": "ativo"
+    },
+    "05302": {
+      "nome": "Massa de pastel",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.3 Massas",
+      "status": "ativo"
+    },
+    "05303": {
+      "nome": "Outras massas",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.3 Massas",
+      "status": "ativo"
+    },
+    "06101": {
+      "nome": "Pão de forma industrializado",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.1 Pães",
+      "status": "ativo"
+    },
+    "06102": {
+      "nome": "Pão doce",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.1 Pães",
+      "status": "ativo"
+    },
+    "06103": {
+      "nome": "Pão francês",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.1 Pães",
+      "status": "ativo"
+    },
+    "06104": {
+      "nome": "Outros pães (exceto doces)",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.1 Pães",
+      "status": "ativo"
+    },
+    "06201": {
+      "nome": "Bolos",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.2 Bolos",
+      "status": "ativo"
+    },
+    "06202": {
+      "nome": "Tortas doces e salgadas",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.2 Bolos",
+      "status": "ativo"
+    },
+    "06301": {
+      "nome": "Biscoito doce",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.3 Biscoitos, roscas, etc.",
+      "status": "ativo"
+    },
+    "06302": {
+      "nome": "Biscoito salgado",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.3 Biscoitos, roscas, etc.",
+      "status": "ativo"
+    },
+    "06303": {
+      "nome": "Biscoitos e roscas",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.3 Biscoitos, roscas, etc.",
+      "status": "ativo"
+    },
+    "07101": {
+      "nome": "Alcatra",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07102": {
+      "nome": "Carne moída",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07103": {
+      "nome": "Carne não especificada",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07104": {
+      "nome": "Chã-de-dentro",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07105": {
+      "nome": "Contrafilé",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07106": {
+      "nome": "Filé mignon",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07107": {
+      "nome": "Lagarto comum",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07108": {
+      "nome": "Lagarto redondo",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07109": {
+      "nome": "Patinho",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07201": {
+      "nome": "Acém",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07203": {
+      "nome": "Carne moída",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07204": {
+      "nome": "Costela",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07205": {
+      "nome": "Músculo",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07206": {
+      "nome": "Pá",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07207": {
+      "nome": "Peito",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07208": {
+      "nome": "Outras carnes bovinas de segunda",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07401": {
+      "nome": "Carré",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07402": {
+      "nome": "Costela",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07403": {
+      "nome": "Lombo",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07404": {
+      "nome": "Pernil",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07405": {
+      "nome": "Outras carnes suínas",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07501": {
+      "nome": "Mortadela",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07502": {
+      "nome": "Presunto",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07503": {
+      "nome": "Salsicha",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07504": {
+      "nome": "Toucinho",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07506": {
+      "nome": "Outras carnes suínas salgadas e embutidos",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07601": {
+      "nome": "Linguiça",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.6 Carnes de outros animais",
+      "status": "ativo"
+    },
+    "07602": {
+      "nome": "Carnes de outros animais",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.6 Carnes de outros animais",
+      "status": "ativo"
+    },
+    "08101": {
+      "nome": "Bovina Fígado",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.7 Vísceras",
+      "status": "ativo"
+    },
+    "08102": {
+      "nome": "Outras vísceras bovinas",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.7 Vísceras",
+      "status": "ativo"
+    },
+    "08103": {
+      "nome": "Vísceras suínas",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.7 Vísceras",
+      "status": "ativo"
+    },
+    "08104": {
+      "nome": "Outras vísceras",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.7 Vísceras",
+      "status": "ativo"
+    },
+    "09101": {
+      "nome": "Bacalhau",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09102": {
+      "nome": "Camarão fresco",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09103": {
+      "nome": "Corvina fresca",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09104": {
+      "nome": "Pescada em filé fresco",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09107": {
+      "nome": "Sardinha em conserva",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09108": {
+      "nome": "Sardinha fresca",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09109": {
+      "nome": "Outros pescados de água salgada",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09201": {
+      "nome": "Pescados de água doce",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.2 Pescados de água doce e congelados",
+      "status": "ativo"
+    },
+    "10101": {
+      "nome": "Asa de frango (inclui coxa e asa juntas)",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10102": {
+      "nome": "Frango não especificado",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10103": {
+      "nome": "Coxa de frango",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10104": {
+      "nome": "Frango inteiro",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10105": {
+      "nome": "Frango vivo",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10106": {
+      "nome": "Peito de frango",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10107": {
+      "nome": "Outras aves e cortes de frango",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10201": {
+      "nome": "Ovo de galinha",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.2 Ovos",
+      "status": "ativo"
+    },
+    "10202": {
+      "nome": "Outros ovos",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.2 Ovos",
+      "status": "ativo"
+    },
+    "11101": {
+      "nome": "Creme de leite",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11102": {
+      "nome": "Leite condensado",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11103": {
+      "nome": "Leite de vaca fresco",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11104": {
+      "nome": "Leite de vaca pasteurizado",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11105": {
+      "nome": "Leite em pó",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11106": {
+      "nome": "Outros leites",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11107": {
+      "nome": "Leite com sabor e achocolatado",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11201": {
+      "nome": "Queijo minas",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11202": {
+      "nome": "Queijo mozarela",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11203": {
+      "nome": "Queijo prato",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11204": {
+      "nome": "Outros queijos",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11205": {
+      "nome": "Requeijão",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11301": {
+      "nome": "Iogurte",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.3 Outros laticínios",
+      "status": "ativo"
+    },
+    "11302": {
+      "nome": "Leite fermentado",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.3 Outros laticínios",
+      "status": "ativo"
+    },
+    "11303": {
+      "nome": "Manteiga",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.3 Outros laticínios",
+      "status": "ativo"
+    },
+    "11304": {
+      "nome": "Outros laticínios",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.3 Outros laticínios",
+      "status": "ativo"
+    },
+    "12101": {
+      "nome": "Açúcar cristal",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.1 Açúcares, doces e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12102": {
+      "nome": "Açúcar",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.1 Açúcares, doces e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12103": {
+      "nome": "Outros açúcares e adoçantes",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.1 Açúcares, doces e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12201": {
+      "nome": "Doce a base de leite",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12202": {
+      "nome": "Doce de fruta",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12203": {
+      "nome": "Sorvete",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12204": {
+      "nome": "Outros doces",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12205": {
+      "nome": "Pamonha",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12301": {
+      "nome": "Chocolate em pó",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12302": {
+      "nome": "Outros produtos de confeitaria",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12303": {
+      "nome": "Mel, própolis e geleia real",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12304": {
+      "nome": "Melado de cana",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12305": {
+      "nome": "Gelatina",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "13101": {
+      "nome": "Sal grosso",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.1 Sais",
+      "status": "ativo"
+    },
+    "13102": {
+      "nome": "Sal refinado",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.1 Sais",
+      "status": "ativo"
+    },
+    "13103": {
+      "nome": "Outros sais",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.1 Sais",
+      "status": "ativo"
+    },
+    "13201": {
+      "nome": "Caldo de carne em tablete",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13202": {
+      "nome": "Caldo de galinha em tablete",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13203": {
+      "nome": "Fermento",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13204": {
+      "nome": "Maionese",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13205": {
+      "nome": "Massa de tomate",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13206": {
+      "nome": "Molho de tomate",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13207": {
+      "nome": "Tempero misto",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13208": {
+      "nome": "Vinagre de álcool",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13209": {
+      "nome": "Vinagre de vinho",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13210": {
+      "nome": "Outros condimentos",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13211": {
+      "nome": "Outros vinagres",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "14101": {
+      "nome": "Azeite de oliva",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.1 Óleos",
+      "status": "ativo"
+    },
+    "14102": {
+      "nome": "Óleo de milho",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.1 Óleos",
+      "status": "ativo"
+    },
+    "14103": {
+      "nome": "Óleo de soja",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.1 Óleos",
+      "status": "ativo"
+    },
+    "14104": {
+      "nome": "Outros óleos",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.1 Óleos",
+      "status": "ativo"
+    },
+    "14201": {
+      "nome": "Margarina vegetal",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.2 Gorduras",
+      "status": "ativo"
+    },
+    "14202": {
+      "nome": "Banhas e gorduras",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.2 Gorduras",
+      "status": "ativo"
+    },
+    "15101": {
+      "nome": "Aguardentes",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.1 Bebidas alcoólicas",
+      "status": "ativo"
+    },
+    "15102": {
+      "nome": "Cerveja",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.1 Bebidas alcoólicas",
+      "status": "ativo"
+    },
+    "15103": {
+      "nome": "Vinho",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.1 Bebidas alcoólicas",
+      "status": "ativo"
+    },
+    "15104": {
+      "nome": "Outras bebidas alcoólicas",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.1 Bebidas alcoólicas",
+      "status": "ativo"
+    },
+    "15201": {
+      "nome": "Água mineral",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15202": {
+      "nome": "Refrigerante de cola",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15203": {
+      "nome": "Refrigerante de guaraná",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15204": {
+      "nome": "Refrigerante de laranja",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15205": {
+      "nome": "Refrigerante de limão",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15206": {
+      "nome": "Outros refrigerantes e bebidas energéticas",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15207": {
+      "nome": "Suco de fruta em pó",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15208": {
+      "nome": "Suco de fruta envasado",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15209": {
+      "nome": "Outras bebidas não alcoólicas",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15210": {
+      "nome": "Agua de coco",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15211": {
+      "nome": "Caldo de cana",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15212": {
+      "nome": "Chocolate engarrafado ou encartonado",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15301": {
+      "nome": "Café moído",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.3 Cafés",
+      "status": "ativo"
+    },
+    "15302": {
+      "nome": "Café solúvel",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.3 Cafés",
+      "status": "ativo"
+    },
+    "15303": {
+      "nome": "Café de cevada",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.3 Cafés",
+      "status": "ativo"
+    },
+    "15304": {
+      "nome": "Café em grão",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.3 Cafés",
+      "status": "ativo"
+    },
+    "15401": {
+      "nome": "Chá-mate",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.4 Chás",
+      "status": "ativo"
+    },
+    "15402": {
+      "nome": "Chás, exceto mate",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.4 Chás",
+      "status": "ativo"
+    },
+    "16016": {
+      "nome": "Outros",
+      "nivel1": "",
+      "nivel2": "",
+      "status": "extinto"
+    },
+    "16101": {
+      "nome": "Frango assado ou defumado",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16102": {
+      "nome": "Massa preparada",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16103": {
+      "nome": "Outros produtos alimentícios",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16104": {
+      "nome": "Refeição pronta",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16105": {
+      "nome": "Salgadinho",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16106": {
+      "nome": "Misturas industriais de pães e bolos",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16107": {
+      "nome": "Aspargo em conserva",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16108": {
+      "nome": "Cenoura em conserva",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16109": {
+      "nome": "Repolho em conserva, cucrute",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16110": {
+      "nome": "Tomate em lata",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16111": {
+      "nome": "Palmito em conserva",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16112": {
+      "nome": "Cogumelo em conserva",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16113": {
+      "nome": "Carne vegetal e proteína de soja",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16201": {
+      "nome": "Alimentação fora do domicílio",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.2 Alimentação fora do domicílio",
+      "status": "ativo"
+    },
+    "31001": {
+      "nome": "Aluguel",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31002": {
+      "nome": "Energia eletrica",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31003": {
+      "nome": "Telefonia e internet",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31005": {
+      "nome": "Gas domestico",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31006": {
+      "nome": "Agua e esgoto",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31007": {
+      "nome": "Outros servicos etc",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "32001": {
+      "nome": "Manutencao do lar, reparos e reforma",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "32002": {
+      "nome": "Artigos de limpeza",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "32003": {
+      "nome": "Mobiliarios e artigos do lar",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "32004": {
+      "nome": "Eletrodomesticos",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "32005": {
+      "nome": "Consertos de artigos do lar",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "33001": {
+      "nome": "Roupa de homem",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33002": {
+      "nome": "Roupa de mulher",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33003": {
+      "nome": "Roupa de crianca",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33004": {
+      "nome": "Calcados e apetrechos",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33005": {
+      "nome": "Joias e bijuterias",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33006": {
+      "nome": "Tecidos e armarinhos",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "34001": {
+      "nome": "Urbano",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34002": {
+      "nome": "Gasolina para veiculo proprio",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34003": {
+      "nome": "Alcool para veiculo proprio",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34004": {
+      "nome": "Manutencao de veiculo proprio",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34005": {
+      "nome": "Aquisicao de veiculos",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34006": {
+      "nome": "Viagens",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "extinto"
+    },
+    "34007": {
+      "nome": "Outros transporte",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34008": {
+      "nome": "Bicicleta",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34009": {
+      "nome": "Estacionamento e vaga cativa de estacionamento",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34010": {
+      "nome": "Oleo diesel",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34011": {
+      "nome": "Pedagio",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "35001": {
+      "nome": "Perfume",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35002": {
+      "nome": "Produtos para cabelo",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35003": {
+      "nome": "Sabonete",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35004": {
+      "nome": "Produtos de uso pessoal",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35005": {
+      "nome": "Creme dental e fio dental",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35006": {
+      "nome": "Fralda descartável infantil",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "36001": {
+      "nome": "Remedios",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36002": {
+      "nome": "Plano Seguro saude",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36003": {
+      "nome": "Consulta e tratamento dentario",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36004": {
+      "nome": "Consulta medica",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36005": {
+      "nome": "Tratamento ambulatorial",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36006": {
+      "nome": "Servicos de cirurgia",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36007": {
+      "nome": "Hospitalizacao",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36008": {
+      "nome": "Exames diversos",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36009": {
+      "nome": "Material de tratamento",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36010": {
+      "nome": "Outras assistencia saude",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "37001": {
+      "nome": "Cursos regulares",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37002": {
+      "nome": "Curso superior",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37003": {
+      "nome": "Outros cursos",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37004": {
+      "nome": "Livros e revistas tecnicas",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37005": {
+      "nome": "Artigos escolares",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37006": {
+      "nome": "Outras educacao",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "38001": {
+      "nome": "Brinquedos e jogos",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38002": {
+      "nome": "Celular e acessorios",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38003": {
+      "nome": "Periodicos livros e revistas",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38004": {
+      "nome": "Diversoes e esportes",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38005": {
+      "nome": "Outras recreacao etc",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38006": {
+      "nome": "Gastos com viagens",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38007": {
+      "nome": "Instrumentos musicais",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "39001": {
+      "nome": "Fumo",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "39002": {
+      "nome": "Cabeleireiro",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "39003": {
+      "nome": "Manicuro e pedicuro",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "39004": {
+      "nome": "Consertos de artigos pessoais",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "39005": {
+      "nome": "Outras servicos pessoais",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "40001": {
+      "nome": "Jogos e apostas",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40002": {
+      "nome": "Comunicacao",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40003": {
+      "nome": "Cerimonias e festas",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40004": {
+      "nome": "Servicos profissionais",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40005": {
+      "nome": "Imoveis de uso ocasional",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40006": {
+      "nome": "Outras despesas diversas",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40007": {
+      "nome": "Apostas on-line (bets e jogos de azar on-line)",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "41001": {
+      "nome": "Impostos",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41002": {
+      "nome": "Contribuicoes trabalhistas",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41003": {
+      "nome": "Servicos bancarios",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41004": {
+      "nome": "Pensoes mesadas e doacoes",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41005": {
+      "nome": "Previdencia privada",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41006": {
+      "nome": "Outras despesas",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "42001": {
+      "nome": "Imovel aquisicao",
+      "nivel1": "42. Aumento_do_ativo",
+      "nivel2": "Aumento_do_ativo",
+      "status": "ativo"
+    },
+    "42002": {
+      "nome": "Jazigo e sepultura (construcao, reforma e aquisicao)",
+      "nivel1": "42. Aumento_do_ativo",
+      "nivel2": "Aumento_do_ativo",
+      "status": "ativo"
+    },
+    "42003": {
+      "nome": "Outros investimentos",
+      "nivel1": "42. Aumento_do_ativo",
+      "nivel2": "Aumento_do_ativo",
+      "status": "ativo"
+    },
+    "43001": {
+      "nome": "Emprestimo e carne",
+      "nivel1": "43. Diminuicao_do_passivo",
+      "nivel2": "Diminuicao_do_passivo",
+      "status": "ativo"
+    },
+    "43002": {
+      "nome": "Prestacao de imovel",
+      "nivel1": "43. Diminuicao_do_passivo",
+      "nivel2": "Diminuicao_do_passivo",
+      "status": "ativo"
+    },
+    "44001": {
+      "nome": "Empregado",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "44002": {
+      "nome": "Empregador",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "44003": {
+      "nome": "Conta propria",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "44004": {
+      "nome": "Trabalho Nao remunerado",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "45001": {
+      "nome": "Aposentadoria prev publica",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45002": {
+      "nome": "Aposentadoria prev privada",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45003": {
+      "nome": "Bolsa de estudo",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45004": {
+      "nome": "Pensao aliment mesada doacao",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45005": {
+      "nome": "Transferencias transitorias",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "46001": {
+      "nome": "Aluguel de bens imoveis",
+      "nivel1": "46. Rendimento_de_aluguel",
+      "nivel2": "Rendimento_de_aluguel",
+      "status": "ativo"
+    },
+    "46002": {
+      "nome": "Aluguel de bens moveis",
+      "nivel1": "46. Rendimento_de_aluguel",
+      "nivel2": "Rendimento_de_aluguel",
+      "status": "ativo"
+    },
+    "47001": {
+      "nome": "Vendas esporadicas",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "47002": {
+      "nome": "Emprestimos",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "47003": {
+      "nome": "Aplicacoes de capital",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "47004": {
+      "nome": "Outros renda",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "48001": {
+      "nome": "Bens para animais",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "48002": {
+      "nome": "Serviços para animais",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "88888": {
+      "nome": "Inventário",
+      "nivel1": "88. Inventário",
+      "nivel2": "Inventário",
+      "status": "ativo"
+    },
+    "89001": {
+      "nome": "Valor declarado do imovel adquirido (nao somar a aquisicao)",
+      "nivel1": "42. Aumento_do_ativo",
+      "nivel2": "Aumento_do_ativo",
+      "status": "ativo"
+    }
+  },
+  "regras_ativas": [
+    {
+      "id": "2026-09-11_arthurwelle_cirurgia#r1",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2002:42015 o item implante de cabelo não propaga a R1: a célula segue o conceito dominante (outros tratamentos) e o implante fica registrado como contaminação.",
+      "celulas": "2002:42015#implante_cabelo",
+      "grupos": "36005;36006",
+      "anos": "2002",
+      "evidencia": "2002:42015 reúne outros tratamentos, massagem, enfermagem, dietético, acupuntura, hidroterapia e implante de cabelo (4201509/4201510). Em 2008 o IBGE tirou o implante dali e o pôs na célula de cirurgia (4200507/4200508). Junção isolada num ano e desfeita depois.",
+      "autor": "IA+arthur",
+      "onda": "2026-09-11_arthurwelle_cirurgia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-09-11_arthurwelle_cirurgia#r2",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2002:42016 o item instrumentador cirúrgico não propaga a R1: a célula segue o conceito dominante (enfermagem) e o instrumentador fica registrado como contaminação.",
+      "celulas": "2002:42016#instrumentador",
+      "grupos": "36005;36006;36010",
+      "anos": "2002",
+      "evidencia": "2002:42016 tem ENFERMEIRA (4201601) e INSTRUMENTADOR CIRURGICO (4201602). Em 2008 (4200509) e em 2017 (4202606) o instrumentador está dentro da célula de cirurgia.",
+      "autor": "IA+arthur",
+      "onda": "2026-09-11_arthurwelle_cirurgia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-09-11_arthurwelle_cirurgia#r3",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2002:42046 o item consulta médica nutricionista não propaga a R1: a célula segue o conceito dominante (consulta médica) e o nutricionista fica registrado como contaminação.",
+      "celulas": "2002:42046#nutricionista",
+      "grupos": "36004;36005",
+      "anos": "2002",
+      "evidencia": "2002:42046 lista 15 especialidades médicas e inclui CONSULTA MEDICA NUTRICIONISTA. Em 1987 (4215, tratamento com dietista) e em 2008 (42028, nutricionista e tratamento dietético) o nutricionista está com os tratamentos, e em 2017 tem célula própria (42015).",
+      "autor": "IA+arthur",
+      "onda": "2026-09-11_arthurwelle_cirurgia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-09-11_arthurwelle_cirurgia#r4",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2002:42008 os itens de exame ginecológico/pré-natal/preventivo e de exame oftalmológico não propagam a R1: a célula segue o conceito dominante (exames de laboratório) e eles ficam registrados como contaminação.",
+      "celulas": "2002:42008#exame_ginecologico;2002:42008#exame_oftalmologico",
+      "grupos": "36004;36008",
+      "anos": "2002",
+      "evidencia": "2002:42008 junta exames de laboratório com EXAME GINECOLOGICO, EXAME PRE-NATAL e EXAME OFTALMOLOGICO. Em 2008 (42011) e 2017 (42008, 42010) esses exames estão dentro da célula da consulta com ginecologista/oftalmologista.",
+      "autor": "IA+arthur",
+      "onda": "2026-09-11_arthurwelle_cirurgia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-10-16_claude-v4_recreacao-e-telefonia#r1",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "A telefonia celular começa no Brasil em 1990; a POF 1987-1988 não tem o produto.",
+      "celulas": "",
+      "grupos": "38002",
+      "anos": "1987",
+      "evidencia": "A telefonia celular começa no Brasil em 1990; a POF 1987-1988 não tem o produto.",
+      "autor": "IA+claude-ia (ADR 0007)",
+      "onda": "2026-10-16_claude-v4_recreacao-e-telefonia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-10-16_claude-v4_nao-consumo-e-alugueis#r1",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "O questionário de rendimentos de 1987 e 1995 não registra trabalho não remunerado; 44004 começa em 2002.",
+      "celulas": "",
+      "grupos": "44004",
+      "anos": "1987;1995",
+      "evidencia": "O questionário de rendimentos de 1987 e 1995 não registra trabalho não remunerado; 44004 começa em 2002.",
+      "autor": "IA+claude-ia (ADR 0007)",
+      "onda": "2026-10-16_claude-v4_nao-consumo-e-alugueis",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-10-16_claude-v4_nao-consumo-e-alugueis#r2",
+      "tipo": "convencao",
+      "enunciado": "Os gastos com viagens ficam em 38006 Gastos com viagens em todas as edições; 34006 Viagens (Transporte) nunca teve célula e é extinto.",
+      "celulas": "",
+      "grupos": "38006;34006",
+      "anos": "",
+      "evidencia": "Os gastos com viagens ficam em 38006 Gastos com viagens em todas as edições; 34006 Viagens (Transporte) nunca teve célula e é extinto.",
+      "autor": "IA+claude-ia (ADR 0007)",
+      "onda": "2026-10-16_claude-v4_nao-consumo-e-alugueis",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-21_arthurwelle_valor-imovel-2017#r1",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "A POF 2017-2018 não pergunta o valor total do imóvel adquirido; os quadros 12 e 47 só têm a aquisição paga (12001, 12002, 47001, 47002), que fica em 42001.",
+      "celulas": "",
+      "grupos": "89001",
+      "anos": "2017",
+      "evidencia": "De-para 2017, quadros 12 e 47: nenhum item 'VALOR DO IMOVEL ADQUIRIDO'; 1987-2008 têm (997, 4797, 1292-1295, 4794-4795, 12092-12095, 47094-47095, 48094-48095, 12026-12029).",
+      "autor": "IA+arthurwelle (delegado a claude-ia)",
+      "onda": "2026-11-21_arthurwelle_valor-imovel-2017",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r1",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "Apostas on-line não existiam ou não eram captadas pelo questionário antes de 2017; 40007 começa em 2017-2018.",
+      "celulas": "",
+      "grupos": "40007",
+      "anos": "1987;1995;2002;2008",
+      "evidencia": "Quadros de jogos e apostas de 1987-2008 só têm loterias, bicho, bolão, jogos presenciais; o primeiro item on-line é 2017:22029.",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r2",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2024:411005 o IBGE junta aluguel de roupa masculina, feminina e infantil; a célula fica em 33002 e não propaga a R1 para 33001/33003.",
+      "celulas": "2024:411005#aluguel_roupa_mfi",
+      "grupos": "33001;33002;33003",
+      "anos": "2024",
+      "evidencia": "Até 2017 são três células (34017→33001, 35020→33002, 36020→33003). Valor 2024: R$ 0,55/UC.",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r3",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2024:201005 o pacote de serviços inclui streaming junto com fixo, celular, internet e TV; a célula fica em 31003 (Telefonia) e não propaga a R1 para 38004.",
+      "celulas": "2024:201005#pacote_streaming",
+      "grupos": "31003;38004",
+      "anos": "2024",
+      "evidencia": "Até 2017 os pacotes (6008-6017) estão em 31003 e o streaming avulso (28xxx) em 38004; em 2024 o streaming avulso (407001) também vai para 38004.",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r4",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "A primeira divulgação dos microdados da POF 2024-2025 não traz o arquivo INVENTARIO.",
+      "celulas": "",
+      "grupos": "88888",
+      "anos": "2024",
+      "evidencia": "POF2024/DADOS: 8 arquivos, sem INVENTARIO.",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r5",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "A POF 2024-2025 não traz o valor total do imóvel adquirido; os quadros 208 e 428 só têm a aquisição paga (208001, 208002, 428001, 428002 → 42001).",
+      "celulas": "",
+      "grupos": "89001",
+      "anos": "2024",
+      "evidencia": "Mesma situação de 2017 (regra 2026-11-21_arthurwelle_valor-imovel-2017#r1).",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-12-28_arthurwelle_fila-revisao#r1",
+      "tipo": "convencao",
+      "enunciado": "Linha telefônica (residencial, móvel, ramal, central, 'aparelho e linha') fica em 32004 Eletrodomésticos em todas as edições, embora o IBGE 2008 a trate como aumento do ativo. A documentação do grupo avisa o leitor.",
+      "celulas": "",
+      "grupos": "32004;42003",
+      "anos": "",
+      "evidencia": "Comentário do revisor no item p11 da onda pendencias-formulario.",
+      "autor": "IA+arthur",
+      "onda": "2026-12-28_arthurwelle_fila-revisao",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-12-28_arthurwelle_fila-revisao#r2",
+      "tipo": "convencao",
+      "enunciado": "Células AGREGADO (gasto não discriminado dentro do quadro) e códigos-cabeçalho de quadro não são forçados num produto específico: vão para o grupo residual ('Outros ...') do próprio quadro.",
+      "celulas": "",
+      "grupos": "",
+      "anos": "",
+      "evidencia": "Pendência 2026-11-21_arthurwelle#q6; a Cynthia (folhas 37 e 40006) pede o mesmo.",
+      "autor": "IA+arthur",
+      "onda": "2026-12-28_arthurwelle_fila-revisao",
+      "status": "ativa",
+      "revogada_por": ""
+    }
+  ],
+  "escopo": {
+    "onda": "2026-12-28_arthurwelle_incorpora-pr2-pr3",
+    "autor": "arthurwelle",
+    "tipo": "global",
+    "grupos": [],
+    "celulas": [
+      "2008:71002",
+      "2017:71002",
+      "2024:371002",
+      "2008:71017",
+      "2017:71017",
+      "2024:371017",
+      "1987:9225",
+      "1995:9225",
+      "2017:48009",
+      "2017:49030",
+      "2017:49031",
+      "2017:49032",
+      "2017:49033",
+      "2024:430035",
+      "2024:430036",
+      "2024:430037",
+      "2024:430038",
+      "2017:32017",
+      "2024:412001",
+      "1987:4310",
+      "1995:4910",
+      "1987:4311",
+      "1995:4911",
+      "1995:4922",
+      "1987:5006"
+    ],
+    "pendencias": [],
+    "aberta_em": "2026-12-28"
+  }
+}

@@ -1,10 +1,10 @@
 {
   "gerado_em": "2026-12-28",
-  "commit": "6c65f99 2026-12-26 site: valores e composição recalculados com RGMT 2002 corrigido",
+  "commit": "cc813ad 2026-12-28 Merge onda 2026-12-28_arthurwelle_fila-revisao",
   "folhas": 331,
   "produtos": 53758,
   "celulas": 25683,
-  "decisoes_aplicadas": 7607,
+  "decisoes_aplicadas": 7625,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -269,6 +269,11 @@
     {
       "onda": "2026-12-28_arthurwelle_fila-revisao",
       "tipo": "pendencia",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-28_arthurwelle_incorpora-pr2-pr3",
+      "tipo": "global",
       "autor": "arthurwelle"
     }
   ]

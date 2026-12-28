@@ -91,27 +91,27 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 06102,6. Panificados,6.1 Pães,Pão doce,ativo,339,12,6,,,food
 06103,6. Panificados,6.1 Pães,Pão francês,ativo,207,14,6,,,food
 06104,6. Panificados,6.1 Pães,Outros pães (exceto doces),ativo,362,208,6,,,food
-06201,6. Panificados,6.2 Bolos,Bolos,ativo,303,144,6,,,food
+06201,6. Panificados,6.2 Bolos,Bolos,ativo,306,146,6,,,food
 06202,6. Panificados,6.2 Bolos,Tortas doces e salgadas,ativo,39,33,6,,,food
 06301,6. Panificados,"6.3 Biscoitos, roscas, etc.",Biscoito doce,ativo,556,28,6,,,food
 06302,6. Panificados,"6.3 Biscoitos, roscas, etc.",Biscoito salgado,ativo,234,15,6,,,food
-06303,6. Panificados,"6.3 Biscoitos, roscas, etc.",Biscoitos e roscas,ativo,239,82,6,,,food
+06303,6. Panificados,"6.3 Biscoitos, roscas, etc.",Biscoitos e roscas,ativo,236,80,6,,,food
 07101,7. Carnes,7.1 Carnes bovinas de primeira,Alcatra,ativo,53,13,6,,,food
 07102,7. Carnes,7.1 Carnes bovinas de primeira,Carne moída,ativo,15,9,6,,,food
-07103,7. Carnes,7.1 Carnes bovinas de primeira,Carne não especificada,ativo,64,29,6,,,food
+07103,7. Carnes,7.1 Carnes bovinas de primeira,Carne não especificada,ativo,47,26,6,,,food
 07104,7. Carnes,7.1 Carnes bovinas de primeira,Chã-de-dentro,ativo,27,12,6,,,food
-07105,7. Carnes,7.1 Carnes bovinas de primeira,Contrafilé,ativo,28,6,6,,,food
+07105,7. Carnes,7.1 Carnes bovinas de primeira,Contrafilé,ativo,45,9,6,,,food
 07106,7. Carnes,7.1 Carnes bovinas de primeira,Filé mignon,ativo,27,9,6,,,food
 07107,7. Carnes,7.1 Carnes bovinas de primeira,Lagarto comum,ativo,58,16,6,,,food
 07108,7. Carnes,7.1 Carnes bovinas de primeira,Lagarto redondo,ativo,51,9,6,,,food
 07109,7. Carnes,7.1 Carnes bovinas de primeira,Patinho,ativo,26,9,6,,,food
 07201,7. Carnes,7.2 Carnes bovinas de segunda,Acém,ativo,33,6,6,,,food
-07203,7. Carnes,7.2 Carnes bovinas de segunda,Carne moída,ativo,30,11,6,,,food
+07203,7. Carnes,7.2 Carnes bovinas de segunda,Carne moída,ativo,13,8,6,,,food
 07204,7. Carnes,7.2 Carnes bovinas de segunda,Costela,ativo,18,6,6,,,food
 07205,7. Carnes,7.2 Carnes bovinas de segunda,Músculo,ativo,70,14,6,,,food
 07206,7. Carnes,7.2 Carnes bovinas de segunda,Pá,ativo,40,6,6,,,food
 07207,7. Carnes,7.2 Carnes bovinas de segunda,Peito,ativo,12,6,6,,,food
-07208,7. Carnes,7.2 Carnes bovinas de segunda,Outras carnes bovinas de segunda,ativo,251,134,6,,,food
+07208,7. Carnes,7.2 Carnes bovinas de segunda,Outras carnes bovinas de segunda,ativo,268,137,6,,,food
 07401,7. Carnes,7.4 Carnes suínas com osso e sem osso,Carré,ativo,24,6,6,,,food
 07402,7. Carnes,7.4 Carnes suínas com osso e sem osso,Costela,ativo,30,22,6,,,food
 07403,7. Carnes,7.4 Carnes suínas com osso e sem osso,Lombo,ativo,40,20,6,,,food
@@ -251,10 +251,10 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 34001,34. Transporte,Transporte,Urbano,ativo,202,121,6,,,outros
 34002,34. Transporte,Transporte,Gasolina para veiculo proprio,ativo,13,10,6,,,outros
 34003,34. Transporte,Transporte,Alcool para veiculo proprio,ativo,7,6,6,,,outros
-34004,34. Transporte,Transporte,Manutencao de veiculo proprio,ativo,475,270,6,,,outros
+34004,34. Transporte,Transporte,Manutencao de veiculo proprio,ativo,474,269,6,,,outros
 34005,34. Transporte,Transporte,Aquisicao de veiculos,ativo,154,136,6,,,outros
 34006,34. Transporte,Transporte,Viagens,extinto,0,0,0,1987;1995;2002;2008;2017;2024,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
-34007,34. Transporte,Transporte,Outros transporte,ativo,183,90,6,,,outros
+34007,34. Transporte,Transporte,Outros transporte,ativo,182,89,6,,,outros
 34008,34. Transporte,Transporte,Bicicleta,ativo,6,6,6,,,outros
 34009,34. Transporte,Transporte,Estacionamento e vaga cativa de estacionamento,ativo,26,16,6,,,outros
 34010,34. Transporte,Transporte,Oleo diesel,ativo,8,8,6,,,outros
@@ -275,15 +275,15 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 36008,36. Assistencia_a_saude,Assistencia_a_saude,Exames diversos,ativo,157,73,6,,2026-09-11_arthurwelle_cirurgia#r4 (excecao_r1),outros
 36009,36. Assistencia_a_saude,Assistencia_a_saude,Material de tratamento,ativo,405,153,6,,,outros
 36010,36. Assistencia_a_saude,Assistencia_a_saude,Outras assistencia saude,ativo,144,78,6,,2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1),outros
-37001,37. Educacao,Educacao,Cursos regulares,ativo,58,39,6,,,outros
-37002,37. Educacao,Educacao,Curso superior,ativo,62,29,6,,,outros
+37001,37. Educacao,Educacao,Cursos regulares,ativo,60,41,6,,,outros
+37002,37. Educacao,Educacao,Curso superior,ativo,63,30,6,,,outros
 37003,37. Educacao,Educacao,Outros cursos,ativo,323,236,6,,,outros
-37004,37. Educacao,Educacao,Livros e revistas tecnicas,ativo,61,20,6,,,outros
-37005,37. Educacao,Educacao,Artigos escolares,ativo,433,222,6,,,outros
-37006,37. Educacao,Educacao,Outras educacao,ativo,238,128,6,,,outros
+37004,37. Educacao,Educacao,Livros e revistas tecnicas,ativo,74,26,6,,,outros
+37005,37. Educacao,Educacao,Artigos escolares,ativo,430,219,6,,,outros
+37006,37. Educacao,Educacao,Outras educacao,ativo,221,122,6,,,outros
 38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,276,75,6,,,outros
 38002,38. Recreacao_e_cultura,Recreacao_e_cultura,Celular e acessorios,ativo,50,20,5,1987,2026-10-16_claude-v4_recreacao-e-telefonia#r1 (ausencia_estrutural),outros
-38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,139,97,6,,,outros
+38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,145,99,6,,,outros
 38004,38. Recreacao_e_cultura,Recreacao_e_cultura,Diversoes e esportes,ativo,558,292,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
 38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreacao etc,ativo,473,340,6,,,outros
 38006,38. Recreacao_e_cultura,Recreacao_e_cultura,Gastos com viagens,ativo,333,234,6,,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
@@ -303,9 +303,9 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 41001,41. Outras_despesas_correntes,Outras_despesas_correntes,Impostos,ativo,202,152,6,,,outros
 41002,41. Outras_despesas_correntes,Outras_despesas_correntes,Contribuicoes trabalhistas,ativo,200,136,6,,,outros
 41003,41. Outras_despesas_correntes,Outras_despesas_correntes,Servicos bancarios,ativo,111,75,6,,,outros
-41004,41. Outras_despesas_correntes,Outras_despesas_correntes,Pensoes mesadas e doacoes,ativo,127,61,6,,,outros
+41004,41. Outras_despesas_correntes,Outras_despesas_correntes,Pensoes mesadas e doacoes,ativo,128,62,6,,,outros
 41005,41. Outras_despesas_correntes,Outras_despesas_correntes,Previdencia privada,ativo,17,8,6,,,outros
-41006,41. Outras_despesas_correntes,Outras_despesas_correntes,Outras despesas,ativo,276,157,6,,,outros
+41006,41. Outras_despesas_correntes,Outras_despesas_correntes,Outras despesas,ativo,275,156,6,,,outros
 42001,42. Aumento_do_ativo,Aumento_do_ativo,Imovel aquisicao,ativo,56,29,6,,,outros
 42002,42. Aumento_do_ativo,Aumento_do_ativo,"Jazigo e sepultura (construcao, reforma e aquisicao)",ativo,28,25,6,,,outros
 42003,42. Aumento_do_ativo,Aumento_do_ativo,Outros investimentos,ativo,24,13,6,,2026-12-28_arthurwelle_fila-revisao#r1 (convencao),outros
