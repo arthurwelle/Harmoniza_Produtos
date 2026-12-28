@@ -1,0 +1,178 @@
+% Preâmbulo da documentação dos grupos harmonizados. Cores e macros usadas pelo gerador.
+\usepackage{fontspec}
+\setmainfont{Calibri}
+\setsansfont{Calibri}
+\usepackage[brazilian]{babel}
+\usepackage[a4paper, top=22mm, bottom=20mm, left=20mm, right=24mm, headsep=6mm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs, longtable, array, calc, multicol, tabularx}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable, skins}
+\usepackage{tikz, eso-pic}
+\usepackage{fancyhdr}
+\usepackage[hidelinks, bookmarksnumbered=false]{hyperref}
+\usepackage{bookmark}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-1}
+\setcounter{tocdepth}{1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\columnsep}{6mm}
+\raggedbottom
+\emergencystretch=2em
+
+% ----------------------------------------------------------------- cores ---
+% edições: das frias (antigas) às quentes (recentes)
+\definecolor{a1987}{HTML}{5B2C6F}
+\definecolor{a1995}{HTML}{1F618D}
+\definecolor{a2002}{HTML}{117A65}
+\definecolor{a2008}{HTML}{6B7F12}
+\definecolor{a2017}{HTML}{B9770E}
+\definecolor{a2024}{HTML}{A93226}
+% partes do documento
+\definecolor{dalim}{HTML}{3A7D44}
+\definecolor{dcons}{HTML}{2B5C8A}
+\definecolor{doutr}{HTML}{8A6D3B}
+\definecolor{dativ}{HTML}{6B4C9A}
+\definecolor{drend}{HTML}{A0522D}
+\definecolor{dinv}{HTML}{666666}
+% caixas
+\definecolor{cnota}{HTML}{2F6690}
+\definecolor{cregra}{HTML}{D35400}
+\definecolor{clacuna}{HTML}{B03A2E}
+\definecolor{cpend}{HTML}{C0392B}
+\definecolor{chist}{HTML}{7F8C8D}
+% tipos de decisão
+\definecolor{tmover}{HTML}{1E8449}
+\definecolor{tatrib}{HTML}{148F9A}
+\definecolor{testr}{HTML}{7D3C98}
+\definecolor{tmanter}{HTML}{7F8C8D}
+\definecolor{trevisar}{HTML}{C0392B}
+\definecolor{TALTA}{HTML}{1E8449}
+\definecolor{TMEDIA}{HTML}{CA8A04}
+\definecolor{TBAIXA}{HTML}{C0392B}
+\definecolor{cagr}{HTML}{F5B041}
+
+\colorlet{tMOVER}{tmover}\colorlet{tATRIBUIR}{tatrib}\colorlet{tCRIAR}{testr}\colorlet{tUNIR}{testr}
+\colorlet{tDIVIDIR}{testr}\colorlet{tREGRA}{testr}\colorlet{tRENOMEAR}{testr}\colorlet{tMANTER}{tmanter}
+\colorlet{tREVISAR}{trevisar}
+
+% --------------------------------------------------------------- títulos ---
+\makeatletter
+\def\@makechapterhead#1{{\parindent\z@\raggedright\sffamily\Huge\bfseries\color{\corparte}#1\par
+  \vspace{1mm}{\color{\corparte}\hrule height 1.2pt}\vspace{8mm}}}
+\let\@makeschapterhead\@makechapterhead
+\newcommand{\Needspace}[1]{\par\begingroup\setlength{\dimen@}{#1}\vskip\z@\@plus\dimen@\penalty -100\vskip\z@\@plus -\dimen@\endgroup}
+\makeatother
+\newcommand\corparte{black}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+\fancyhead[L]{\sffamily\footnotesize\textcolor{\corparte}{\leftmark}}
+\fancyhead[R]{\sffamily\footnotesize\rightmark}
+\fancyfoot[C]{\sffamily\footnotesize\thepage}
+\fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\sffamily\footnotesize\thepage}}
+
+% ------------------------------------------------------- abas na margem ---
+\newcommand\thumbn{0}
+\newcommand\setthumb[3]{\gdef\thumbn{#1}\gdef\corparte{#2}}
+\newcommand\thumbtab[3]{% n, cor, rótulo
+  \ifnum\thumbn=#1\relax
+    \fill[#2] ([xshift=-8mm,yshift={-28mm-(#1-1)*38mm}]current page.north east) rectangle ++(8mm,-36mm);
+    \node[rotate=-90, text=white, font=\sffamily\scriptsize\bfseries]
+      at ([xshift=-4mm,yshift={-46mm-(#1-1)*38mm}]current page.north east) {#3};
+  \else
+    \fill[#2!12] ([xshift=-3mm,yshift={-28mm-(#1-1)*38mm}]current page.north east) rectangle ++(3mm,-36mm);
+  \fi}
+\AddToShipoutPictureBG{\ifnum\thumbn>0
+  \begin{tikzpicture}[remember picture, overlay]
+    \thumbtab{1}{dalim}{Alimentação}\thumbtab{2}{dcons}{Consumo não alimentar}\thumbtab{3}{doutr}{Outras despesas}
+    \thumbtab{4}{dativ}{Ativo e passivo}\thumbtab{5}{drend}{Rendimentos}\thumbtab{6}{dinv}{Inventário}
+  \end{tikzpicture}\fi}
+
+% ---------------------------------------------------------------- selos ---
+\newcommand\anolab[1]{\ifcase\numexpr#1-1987\relax 1987-88\or\or\or\or\or\or\or\or1995-96\or\or\or\or\or\or\or2002-03\or\or\or\or\or\or2008-09\or\or\or\or\or\or\or\or\or2017-18\or\or\or\or\or\or\or2024-25\fi}
+\newcommand\ano[1]{{\setlength{\fboxsep}{1.6pt}\colorbox{a#1}{\textcolor{white}{\sffamily\bfseries\scriptsize\strut\,\anolab{#1}\,}}}}
+\newcommand\dombox[2]{{\setlength{\fboxsep}{1.6pt}\colorbox{#1}{\textcolor{white}{\sffamily\bfseries\scriptsize\strut\,#2\,}}}}
+\newcommand\tagc[2]{{\setlength{\fboxsep}{1.6pt}\colorbox{#1!12}{\textcolor{#1}{\sffamily\bfseries\scriptsize\strut\,#2\,}}}}
+\newcommand\tipod[1]{{\setlength{\fboxsep}{1.2pt}\colorbox{t#1}{\textcolor{white}{\sffamily\bfseries\tiny\strut\,#1\,}}}}
+\newcommand\sentido[2]{{\setlength{\fboxsep}{1.2pt}\fcolorbox{#1}{white}{\textcolor{#1}{\sffamily\bfseries\tiny\strut\,#2\,}}}}
+\newcommand\conf[1]{\textcolor{T#1}{\sffamily\bfseries\tiny#1}}
+
+% régua de edições no cabeçalho do grupo
+\newcommand\anocheio[3]{\begin{tabular}[t]{@{}c@{}}\ano{#1}\\[-1pt]{\sffamily\tiny #2 cél. · #3 it.}\end{tabular}\hspace{1.2mm}}
+\newcommand\anovazio[1]{\begin{tabular}[t]{@{}c@{}}{\setlength{\fboxsep}{1.2pt}\fcolorbox{a#1}{white}{\textcolor{a#1}{\sffamily\bfseries\scriptsize\strut\,\anolab{#1}\,}}}\\[-1pt]{\sffamily\tiny\textcolor{clacuna}{sem célula}}\end{tabular}\hspace{1.2mm}}
+
+% ------------------------------------------------------------- partes ----
+\newcommand\parte[4]{% n, cor, nome, curto
+  \cleardoublepage\setthumb{#1}{#2}{#4}
+  \thispagestyle{empty}
+  \phantomsection\addcontentsline{toc}{part}{#3}
+  \begin{tikzpicture}[remember picture, overlay]
+    \fill[#2] (current page.north west) rectangle ([yshift=-95mm]current page.north east);
+    \node[anchor=south west, text=white, font=\sffamily\fontsize{30}{34}\selectfont\bfseries, text width=150mm]
+      at ([xshift=20mm,yshift=-85mm]current page.north west) {#3};
+  \end{tikzpicture}
+  \vspace*{110mm}
+  \markboth{#3}{}
+  \clearpage}
+
+\newcommand\subgrupo[2]{\Needspace{30mm}\par\vspace{4mm}{\sffamily\large\bfseries\textcolor{#1}{#2}}\par
+  {\color{#1!40}\hrule height 0.4pt}\vspace{1mm}}
+
+% ------------------------------------------------------- ficha do grupo ---
+\newcommand\grupo[5]{% cod, nome, cor, caminho, régua
+  \Needspace{45mm}\par\vspace{5mm}
+  \phantomsection\hypertarget{g#1}{}\addcontentsline{toc}{section}{#1\enspace #2}
+  \markright{#1 #2}
+  \begin{tcolorbox}[enhanced, colback=#3!8, colframe=#3, boxrule=0pt, leftrule=3.5mm, arc=0pt, outer arc=0pt,
+                    left=3mm, right=3mm, top=2mm, bottom=2mm, before skip=0pt, after skip=2mm]
+    {\sffamily\fontsize{15}{17}\selectfont\bfseries\textcolor{#3}{#1}\enspace\textcolor{black}{#2}}\par
+    \vspace{0.5mm}{\sffamily\footnotesize\textcolor{#3!80!black}{#4}}\par\vspace{1.5mm}
+    #5
+  \end{tcolorbox}}
+
+\newcommand\valores[1]{%
+  {\sffamily\scriptsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+  \begin{tabularx}{\linewidth}{@{}X*{6}{>{\centering\arraybackslash}p{13mm}}@{}}
+   \multicolumn{1}{@{}l}{\textcolor{chist}{Regiões metropolitanas}} & \ano{1987} & \ano{1995} & \ano{2002} & \ano{2008} & \ano{2017} & \ano{2024} \\
+   #1
+  \end{tabularx}}\par\vspace{1.5mm}}
+
+\newtcolorbox{caixaenv}[2]{enhanced, breakable, colback=#1!6, colframe=#1, boxrule=0pt, leftrule=1.4mm, arc=0pt,
+  outer arc=0pt, left=2.5mm, right=2mm, top=1mm, bottom=1mm, before skip=1.2mm, after skip=1.2mm,
+  fontupper=\small}
+\newcommand\caixa[3]{\begin{caixaenv}{#1}{#2}{\sffamily\bfseries\footnotesize\textcolor{#1}{#2.}}\enspace #3\end{caixaenv}}
+
+\newenvironment{decisoes}{\Needspace{15mm}\par\vspace{1mm}{\sffamily\bfseries\footnotesize\textcolor{tmover}{Decisões}}\par\vspace{-1mm}
+  \begin{list}{}{\setlength{\leftmargin}{0pt}\setlength{\labelwidth}{0pt}\setlength{\labelsep}{0pt}\setlength{\itemsep}{2.5pt}\setlength{\topsep}{1pt}\setlength{\parsep}{0pt}}\footnotesize}
+  {\end{list}}
+\newcommand\decitem[6]{% tipo, conf, id, status, células+de/para, motivo
+  \item\tipod{#1}\,\conf{#2}\enspace{\scriptsize\textcolor{chist}{#3}}\enspace#4\par
+  \vspace{-0.6mm}{\scriptsize\textbf{#5}}\par\vspace{-0.4mm}{\scriptsize #6}}
+
+\newcommand\regitem[5]{% tipo, id, grupos, anos, texto
+  \begin{caixaenv}{cregra}{}{\sffamily\bfseries\footnotesize\textcolor{cregra}{#1}}\enspace{\scriptsize\textcolor{chist}{#2}}\par
+  {\footnotesize Grupos: #3. Edições: #4.}\par #5\end{caixaenv}}
+\newcommand\penditem[4]{% id, data, grupos, texto
+  \begin{caixaenv}{cpend}{}{\sffamily\bfseries\footnotesize\textcolor{cpend}{#1}}\enspace{\scriptsize\textcolor{chist}{#2}}%
+  \ifx&#3&\else\enspace{\footnotesize Grupos: #3.}\fi\par #4\end{caixaenv}}
+
+% conteúdo por edição
+\setlength{\premulticols}{40mm}
+\newcommand\conteudo[1]{\par\vspace{1mm}{\sffamily\bfseries\footnotesize Conteúdo por edição}\par\vspace{-2mm}
+  \begin{multicols}{2}\raggedcolumns\sloppy\scriptsize #1\end{multicols}\vspace{-2mm}}
+\newcommand\edicao[2]{\par\goodbreak\vspace{1.4mm}\ano{#1}\enspace{\sffamily\tiny\textcolor{a#1}{#2 célula(s)}}\par\nobreak\vspace{0.3mm}}
+\newcommand\edvazia[1]{\par\vspace{1.4mm}{\setlength{\fboxsep}{1.2pt}\fcolorbox{a#1}{white}{\textcolor{a#1}{\sffamily\bfseries\scriptsize\strut\,\anolab{#1}\,}}}\enspace{\sffamily\tiny\textcolor{clacuna}{sem célula neste grupo}}\par}
+\newcommand\quadro[2]{\par\nobreak\vspace{0.2mm}{\sffamily\tiny\textcolor{chist}{Quadro #1\ifx&#2&\else\ · #2\fi}}\par\nobreak}
+\newcommand\corm{tmover}
+\newcommand\cel[4]{\par\hangindent=9mm\hangafter=1\noindent\gdef\corm{#2}\makebox[9mm][l]{\csname #1\endcsname{#3}}#4\par}
+\newcommand\celpad[1]{\textbf{#1}}
+\newcommand\celmov[1]{\textcolor{\corm}{$\blacktriangleright$\textbf{#1}}}
+\newcommand\celagr[1]{{\setlength{\fboxsep}{0.8pt}\colorbox{cagr}{\textbf{#1}}}}
+\newcommand\celmed[1]{\textbf{\textcolor{TMEDIA}{#1}}\textsuperscript{\textcolor{TMEDIA}{m}}}
+\newcommand\celbai[1]{\textbf{\textcolor{TBAIXA}{#1}}\textsuperscript{\textcolor{TBAIXA}{b}}}

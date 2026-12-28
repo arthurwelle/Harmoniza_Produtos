@@ -1,0 +1,377 @@
+{
+ "onda": "2026-12-28_arthurwelle_fila-revisao",
+ "modo": "artifact",
+ "decisoes": {
+  "p01": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-09-11_arthurwelle_cirurgia#p23",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p02": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_1995-copia-de-1987#p02",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p03": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_2017-quadros-deslocados#p08. Usou a sugestão.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p04": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_cynthia-folha-38#p02: 'Laranja tem um lugar específico não?' (A pergunta sobre laranja foi tratada na proposta de Outras laranjas.)",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p05": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_cynthia-folha-38#p05",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p06": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_cynthia-folha-38#p06. Usou a sugestão.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p07": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_habitacao-servicos#p37",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p08": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_nao-consumo#p26",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p09": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_pendencias-formulario#p09: 'Vamos usar todos em eletrodomésticos e marcar/avisar o leitos usuários disso' O comentário trata da linha telefônica e foi aplicado na proposta seguinte.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p10": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_pendencias-formulario#p11: 'Vamos deixar em eletrodomésticos em todos os anos. A função mudou do produto antes era realmente investimento hoje não é mais, vamos manter o uso mais recente.' O revisor marcou 'adiar', mas o comentário traz a decisão; aplicada aqui e confirmada na conversa de 2026-12-28 ('leia todos os comentários e aja de acordo').",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p11": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_pendencias-formulario#p11: 'Vamos deixar em eletrodomésticos em todos os anos. A função mudou do produto antes era realmente investimento hoje não é mais, vamos manter o uso mais recente.'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p12": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-11-21_arthurwelle#q4: 'Resolver no pipeline, não no de-para: a coluna Tipo já marca Previdência, IR, Outras deduções e INSS do empregado doméstico em todas as edições, inclusive 1987 (5401-5406 e 5601-5602); o relatório usa isso na seção 5.6.' Usou a sugestão.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p13": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-11-21_arthurwelle#q6: 'Não forçar em um produto específico, manter um outros para cada quadro'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p14": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-11-21_arthurwelle#q6: 'Não forçar em um produto específico, manter um outros para cada quadro' Aplicação da regra acima aos cabeçalhos 'FARINHAS,FECULAS E MASSAS' (estava em Outras tuberosas) e 'CARNES FRESCAS E VISCERAS' (estava em Filé mignon), apontados nos comentários de 02309 e 07106.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p15": {
+   "veredito": "aceita",
+   "motivo": "Aberta para onda própria após a regra desta onda (Arthur, q6).",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p16": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-11-21_arthurwelle#q9: 'Siga regra única sua sugestão'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p17": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-11-21_arthurwelle#q9: 'Siga regra única sua sugestão'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p18": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-11-22_tales-claude_inspecao-geral#q2: 'Eu não entendi. Não é possivel separar compra de serviço? se não é, deixe junto em serviço' (Pendência do PR #2 do Tales, ainda não mergeado.)",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p19": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-12-06_claude-ia#q1: 'Quero mover todos para instrumentos musicais, mas não encontrei o grupo, ele existe? Pandeiro tb é instrumento' Pediu o grupo próprio, com o pandeiro.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p20": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item 2026-12-07_arthurwelle_correcoes-2008-alimentos#p07. e #p08: aceitar.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p21": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#01199: 'Arroz aqui deveria ir para arroz / Verificar se centeio não está em outros lugares'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p22": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#01299: 'Aqui o amendoim deveria ir para o que acabei de mudar o nome para outros cereais e amendoim'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p23": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#02212: 'Cogumelos 2024 fazem sentido aqui?' Resposta: sim, o cogumelo fresco está em 02212 em todos os anos; o shitake orgânico estava em Outras tuberosas.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p24": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#02304: 'Araruta não é o mesmo que mandioquinha. E rabanete tb se for possível separar (código próprio) provavelmente não ficaria aqui.'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p25": {
+   "veredito": "aceita",
+   "motivo": "Arthur, 2026-12-28, na conversa, aprovou as correções extras levantadas pela IA ao conferir os comentários da fila (grupo 'Hortaliças fora de lugar').",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p26": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#03118: 'Verificar se não é possivel outras laranjas separados daqui. Precisaria ter em todos os anos.'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p27": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#03205: 'Em 2024 não tenho certeza da uva passa. Não está nos outros anos e sei que existe nos outros anos.' Resposta: nas outras edições a uva-passa está dentro do código da uva (2002-2017:66039/68039), em 03204.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p28": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#05105: '6439 Mandiopâ / 6444 Granola (flocos de cereal) / Não tenho certeza desses dois aqui'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p29": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#05301: 'Creio que crepe aqui poderia ir para outras massas que é o próximo grupo.'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p30": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#05303: '1987 - 6436 Bife vegetal · Carne vegetal · Massa de soja (carne vegetal) · Pasta de soja / Claramente está no lugar errado, não tem nada a ver com massa /  / 65042 Coxinha de fritar · Coxinha semipronta · Massa de coxinha  e  / 65045 Angu de milho semipronto · Massa para polenta · Mistura para polenta · Polenta semipronta · Polentina / Não está no lugar certo.' O destino (grupo próprio) é escolha da IA.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p31": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#05303: '1987 - 6436 Bife vegetal · Carne vegetal · Massa de soja (carne vegetal) · Pasta de soja / Claramente está no lugar errado, não tem nada a ver com massa /  / 65042 Coxinha de fritar · Coxinha semipronta · Massa de coxinha  e  / 65045 Angu de milho semipronto · Massa para polenta · Mistura para polenta · Polenta semipronta · Polentina / Não está no lugar certo.' Destinos escolhidos pela IA.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p32": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#06303: 'Tortas doces  não tenho certeza se entram bem em bolos'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p33": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#07208: 'Tem vários itens aqui que são carne de porco.  / Tem kit retalho pra pizza, deve ir pra outro lugar'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p34": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#07208: 'Tem vários itens aqui que são carne de porco.  / Tem kit retalho pra pizza, deve ir pra outro lugar' Destino escolhido pela IA.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p35": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#07506: '92108 Carne de boi empanada está erradamente entre suínos.  / 81041 Carne de aves defumada · Peito de galinha defumado lugar errado, não é suino / 92111 Pate de beringela em conserva o mesmo /  / Rever depois tenho minhas dúvidas sobre o grupo geral de outras carnes suinas...  Pq aqui parece haver bons cortes suínos, mas teria que entender se tem gupo melhor de carne suína para colocar eles'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p36": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#07506: '92108 Carne de boi empanada está erradamente entre suínos.  / 81041 Carne de aves defumada · Peito de galinha defumado lugar errado, não é suino / 92111 Pate de beringela em conserva o mesmo /  / Rever depois tenho minhas dúvidas sobre o grupo geral de outras carnes suinas...  Pq aqui parece haver bons cortes suínos, mas teria que entender se tem gupo melhor de carne suína para colocar eles' Os cortes frescos vão para Outras carnes suínas (07405), onde já estão alcatra, músculo e medalhão suínos.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p37": {
+   "veredito": "aceita",
+   "motivo": "Arthur, 2026-12-28, na conversa, aprovou as correções extras levantadas pela IA ao conferir os comentários da fila (grupo 'Carne suína e vísceras').",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p38": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#07506: '92108 Carne de boi empanada está erradamente entre suínos.  / 81041 Carne de aves defumada · Peito de galinha defumado lugar errado, não é suino / 92111 Pate de beringela em conserva o mesmo /  / Rever depois tenho minhas dúvidas sobre o grupo geral de outras carnes suinas...  Pq aqui parece haver bons cortes suínos, mas teria que entender se tem gupo melhor de carne suína para colocar eles'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p39": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#07602: '71053 Porco vivo · Suino vivo não está no lugar certo'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p40": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#10103: 'Aqui vejo que temos um coxa sozinha. Eu anteriormente falei em asa e coxa em outro lugar, mas creio que o lugar  certo é aqui e lá fica qdo não dá para separar, dica com asa e cocha' e nome#10102: 'se vamos criar um grupo de asa e coxa esse e outros devem ir lá'. Conferido: em 1987/1995 a coxa só aparece em 9105 (10103).",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p41": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#11105: 'Vamos retirar de 2017 e 2024 os itens q não são em pó. Temos leite de aveia e leite vejetal q não deveriam estar aqui' e nome#11204 (leite de soja em pó).",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p42": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#11106: 'Creio que achocolatado deva ser uma categoria a parte / 369103 Chocolate em po de qualquer marca diet parece esta no lugar errado (não seria achocolatado tb não, tem o em pó em outro lugar)'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p43": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#11106: 'Creio que achocolatado deva ser uma categoria a parte / 369103 Chocolate em po de qualquer marca diet parece esta no lugar errado (não seria achocolatado tb não, tem o em pó em outro lugar)' (Mesma proposta p05 do PR #2.)",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p44": {
+   "veredito": "aceita",
+   "motivo": "Arthur, 2026-12-28, na conversa, aprovou as correções extras levantadas pela IA ao conferir os comentários da fila (grupo 'Avulsos').",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p45": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#11304: '379097 Nata sem lactose / 379104 Bebida lactea sem lactose / 379125 Recheio para pizza / Esses quero  marcar para rever depois'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p46": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#12103: 'Creio q aqui podemos dividir em duas categorias outros açúcares e adoçantes e o verdadeiro outros que seria o resíduo dessa categoria.' A divisão pedida fica assim: 12103 só com açúcares e adoçantes; o resto sai.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p47": {
+   "veredito": "aceita",
+   "motivo": "Arthur, 2026-12-28, na conversa, aprovou as correções extras levantadas pela IA ao conferir os comentários da fila (grupo 'Doces e bebidas 1987/1995').",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p48": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#12302: 'Aqui creio que valeria tirar mel, geleia real e o própolis e fazer uma categoria nova com eles' e nome#12204. O grupo de mel (12303) já existe; própolis e geleia real vão para ele.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p49": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#13103: 'Verifique se Ajinomoto não está em outras categorias mas deveria estar aqui'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p50": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#13210: 'Aqui vinagre aparece nos anos mais recentes mas não nos iniciais. Creio que deveríamos fazer um grupo só para vinagre se ele esteiver presente e selecionável em todos os anos. Se vinagre não puder ser separado dessa categoria, deveremos chamar essa classe de \"vinagre e outros condimentos em pó \"'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p51": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#14202: '9426 Oleo de gergelim deve ir para outros oleos / 84022 Gordura de coco · Gordura vegetal tambem'",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p52": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), item nome#15104: '9360 Refrigerante dietético / 9361 Outros chas / 9362 Gatorate / 9705 Batida de qualquer sabor / Não deveriam estar aqui /  / 83052 Aguardente nao especificado tem um item só para aguardentes' A batida (9705) fica: é bebida alcoólica (batida de coco, leite de onça), em 15104 em todas as edições.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  },
+  "p53": {
+   "veredito": "aceita",
+   "motivo": "Arthur, fila de revisão (artefato), aba Nomes: nomes escritos ou aceitos um a um. 10101: o revisor escreveu 'Coxa e asa de frango' e depois, em 10103, disse que a coxa sozinha fica em 10103 e 10101 só quando não dá para separar; o nome registra isso. 12303 renomeado pela proposta de própolis.",
+   "revisor": "arthur",
+   "ts": "2026-12-28T20:00:00Z",
+   "movimentos": null
+  }
+ }
+}

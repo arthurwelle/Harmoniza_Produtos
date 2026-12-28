@@ -1,0 +1,2466 @@
+{
+"2026-09-11_arthurwelle_cirurgia#p23": {
+"acao": "manter",
+"texto": "As 8 células de 2017 do quadro 42 já estão no grupo das edições anteriores (dentista 36003, psicólogo e hemodiálise 36005, cirurgia 36006, óculos e lente 36009, ambulância 36010)."
+},
+"2026-10-16_claude-v3_1995-copia-de-1987#p02": {
+"acao": "manter",
+"texto": "Os casos evidentes já foram corrigidos (1995:901/902 em 32005, máquina de costura em 32004); o restante segue o grupo das edições seguintes."
+},
+"2026-10-16_claude-v3_cynthia-folha-38#p02": {
+"acao": "manter",
+"texto": "Ferramentas já estão em 32003. \"Metro\" de 2017:23007 e 41009 é metrô (transporte), e \"Lima\" de 68019 é a fruta: estão certos onde estão."
+},
+"2026-10-16_claude-v3_cynthia-folha-38#p05": {
+"acao": "manter",
+"texto": "Skate, patinete e porta-patins de 2008 já estão em 38001. O baldinho de praia de 2002 está numa célula de artigos esportivos e não se separa (R1)."
+},
+"2026-10-16_claude-v3_habitacao-servicos#p37": {
+"acao": "manter",
+"texto": "Condomínio de jazigo já está em 40003 nas cinco edições, como recomendado."
+},
+"2026-10-16_claude-v3_nao-consumo#p26": {
+"acao": "manter",
+"texto": "Valor do imóvel adquirido já está em 89001 (não somar) e o consórcio em 42001, conforme a ADR 0009."
+},
+"2026-10-16_claude-v3_pendencias-formulario#p09": {
+"acao": "manter",
+"texto": "Cartão de celular em 31003 é coerente com a regra de serviço de celular em Telefonia (item 14 desta fila)."
+},
+"2026-10-16_claude-v3_pendencias-formulario#p11": {
+"acao": "manter",
+"texto": "Linha telefônica é ativo (42003), como o IBGE e a ADR 0007; 1987, 1995 e 2017 entram pela proposta p13 do PR #2."
+},
+"2026-10-16_claude-v3_pendencias-formulario#p12": {
+"acao": "manter",
+"texto": "Três edições e o IBGE em 41006. Rejeitar a sugestão do formulário."
+},
+"2026-10-16_claude-v3_pendencias-formulario#p13": {
+"acao": "manter",
+"texto": "A ADR 0010 juntou reparos e reforma do quadro misto em 32001; 1995 já está coerente."
+},
+"2026-10-16_claude-v3_pendencias-validacao-e-criar#p34": {
+"acao": "manter",
+"texto": "O grupo 12205 Pamonha já existe e tem células nas cinco edições. Nada a criar."
+},
+"2026-10-16_claude-v3_recreacao-cultura#p18": {
+"acao": "manter",
+"texto": "Serviço de celular já está em 31003 em todas as edições e aparelhos em 38002, como recomendado."
+},
+"2026-10-16_claude-v3_vestuario-transporte-higiene-saude#p38": {
+"acao": "manter",
+"texto": "Seguro obrigatório já está em 34007 nas cinco edições."
+},
+"2026-10-16_claude-v3_2017-quadros-deslocados#p08": {
+"acao": "mover",
+"texto": "O INCRA de outros imóveis é imposto: vai para 41001, como IPTU e ITR de outros imóveis (o tradutor do IBGE 2017 põe os três em Impostos). Aluguel e garagem já estão em 40005; o título e a joia de clube ficam para decisão humana.",
+"para": "41001",
+"cels": [
+"2017:47026"
+]
+},
+"2026-10-16_claude-v3_cynthia-folha-38#p06": {
+"acao": "mover",
+"texto": "Binóculo, luneta e telescópio estão em 38005 em 1987 e 2002; só 2017 os põe em Brinquedos. As demais células já estão certas.",
+"para": "38005",
+"cels": [
+"2017:43044"
+]
+},
+"2026-12-07_arthurwelle_correcoes-2008-alimentos#p07": {
+"acao": "aceitar",
+"texto": "As células já estão em 12202 na main (aplicado por onda posterior). Aceitar só registra o fechamento."
+},
+"2026-12-07_arthurwelle_correcoes-2008-alimentos#p08": {
+"acao": "aceitar",
+"texto": "As células já estão em 12204 na main (aplicado por onda posterior). Aceitar só registra o fechamento."
+},
+"2026-11-21_arthurwelle#q4": {
+"acao": "resposta",
+"texto": "Resolver no pipeline, não no de-para: a coluna Tipo já marca Previdência, IR, Outras deduções e INSS do empregado doméstico em todas as edições, inclusive 1987 (5401-5406 e 5601-5602); o relatório usa isso na seção 5.6."
+},
+"2026-12-06_claude-ia#q1": {
+"acao": "mover",
+"texto": "Violino e sanfona são instrumentos musicais, como violão e contrabaixo em 38005. O pandeiro pode ser brinquedo e fica para decisão humana. As células de 2024 equivalentes devem seguir.",
+"para": "38005",
+"cels": [
+"2017:43025",
+"2017:43037"
+]
+},
+"2026-12-08_tales#q4": {
+"acao": "resposta",
+"texto": "Pôr aviso na aba Valores e na documentação dos grupos afetados: a versão total de 2024 inclui serviços fornecidos pelo governo, sem equivalente nas outras edições. Não mexer no de-para."
+},
+"2026-11-22_tales-claude_inspecao-geral#p03": {
+"acao": "aceitar",
+"texto": "A série das outras edições e a célula equivalente (orgânica, light ou digital) concordam com a proposta; a mudança corrige um desvio de uma ou duas edições."
+},
+"2026-11-22_tales-claude_inspecao-geral#p04": {
+"acao": "aceitar",
+"texto": "A série das outras edições e a célula equivalente (orgânica, light ou digital) concordam com a proposta; a mudança corrige um desvio de uma ou duas edições."
+},
+"2026-11-22_tales-claude_inspecao-geral#p05": {
+"acao": "aceitar",
+"texto": "A série das outras edições e a célula equivalente (orgânica, light ou digital) concordam com a proposta; a mudança corrige um desvio de uma ou duas edições."
+},
+"2026-11-22_tales-claude_inspecao-geral#p06": {
+"acao": "aceitar",
+"texto": "A série das outras edições e a célula equivalente (orgânica, light ou digital) concordam com a proposta; a mudança corrige um desvio de uma ou duas edições."
+},
+"2026-11-22_tales-claude_inspecao-geral#p07": {
+"acao": "aceitar",
+"texto": "A série das outras edições e a célula equivalente (orgânica, light ou digital) concordam com a proposta; a mudança corrige um desvio de uma ou duas edições."
+},
+"2026-11-22_tales-claude_inspecao-geral#p08": {
+"acao": "aceitar",
+"texto": "A série das outras edições e a célula equivalente (orgânica, light ou digital) concordam com a proposta; a mudança corrige um desvio de uma ou duas edições."
+},
+"2026-11-22_tales-claude_inspecao-geral#p09": {
+"acao": "aceitar",
+"texto": "A série das outras edições e a célula equivalente (orgânica, light ou digital) concordam com a proposta; a mudança corrige um desvio de uma ou duas edições."
+},
+"2026-11-22_tales-claude_inspecao-geral#p10": {
+"acao": "aceitar",
+"texto": "A série das outras edições e a célula equivalente (orgânica, light ou digital) concordam com a proposta; a mudança corrige um desvio de uma ou duas edições."
+},
+"2026-11-22_tales-claude_inspecao-geral#p11": {
+"acao": "aceitar",
+"texto": "A série das outras edições e a célula equivalente (orgânica, light ou digital) concordam com a proposta; a mudança corrige um desvio de uma ou duas edições."
+},
+"2026-11-22_tales-claude_inspecao-geral#p12": {
+"acao": "aceitar",
+"texto": "A série das outras edições e a célula equivalente (orgânica, light ou digital) concordam com a proposta; a mudança corrige um desvio de uma ou duas edições."
+},
+"2026-11-22_tales-claude_inspecao-geral#p13": {
+"acao": "aceitar",
+"texto": "A série das outras edições e a célula equivalente (orgânica, light ou digital) concordam com a proposta; a mudança corrige um desvio de uma ou duas edições."
+},
+"2026-11-22_tales-claude_inspecao-geral#p15": {
+"acao": "aceitar",
+"texto": "A série das outras edições e a célula equivalente (orgânica, light ou digital) concordam com a proposta; a mudança corrige um desvio de uma ou duas edições."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3497": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro cereal\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "01199"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3498": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outra leguminosa\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "01299"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3499": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outra oleaginosa\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "04104"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3500": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro arroz\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "01101"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3501": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro feijão\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "01208"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3502": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outra farinha ou fécula\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "05105"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3503": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outra massa\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "05303"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3504": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro tubérculo\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "02309"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3505": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outra raiz\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "02309"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3506": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro açúcar\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "12103"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3507": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro legume\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "02212"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3508": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outra verdura\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "02107"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3509": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outra fruta\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "03118"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3511": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outra víscera\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "08104"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3512": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro pescado\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "09109"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3513": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro peixe\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "09109"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3515": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro ovo\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "10202"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3516": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro leite\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "11106"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3517": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro derivado de leite\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "11304"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3519": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro pão\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "06104"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3520": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro biscoito\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "06303"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3521": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro óleo\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "14104"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3522": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro café\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "15303"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3524": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro refrigerante\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "15206"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3528": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro enlatado\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "16103"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3529": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outra conserva\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "16103"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3530": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro sal\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "13103"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3531": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro condimento\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "13210"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3532": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outro tempero\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "13210"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3533": {
+"acao": "mover",
+"texto": "O quadro 389 é a caderneta coletiva (comida comprada para casa), não alimentação fora do domicílio. \"Outra especiaria\" vai para o grupo residual do seu produto, como \"Outra ave\" (389018) já foi para 10107.",
+"para": "13210"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3526": {
+"acao": "mover",
+"texto": "Bebida não alcoólica foi para 15104 (Outras alcoólicas); o grupo certo é 15209 (Outras não alcoólicas). Está trocado com 389031.",
+"para": "15209"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3527": {
+"acao": "mover",
+"texto": "Bebida alcoólica foi para 15209 (Outras não alcoólicas); o grupo certo é 15104 (Outras alcoólicas). Está trocado com 389030.",
+"para": "15104"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3578": {
+"acao": "mover",
+"texto": "Helicóptero e jato não são óleo diesel; vão para 34007 Outros transporte, com os demais transportes sem grupo próprio.",
+"para": "34007"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3579": {
+"acao": "mover",
+"texto": "Helicóptero e jato não são óleo diesel; vão para 34007 Outros transporte, com os demais transportes sem grupo próprio.",
+"para": "34007"
+},
+"2026-11-27_arthurwelle_entrada-2024#a4032": {
+"acao": "mover",
+"texto": "O quadro 408 é o de remédios (o frete do quadro foi para 36001); \"outros produtos farmacêuticos\" fica em 36001.",
+"para": "36001"
+},
+"2026-11-27_arthurwelle_entrada-2024#a5038": {
+"acao": "mover",
+"texto": "Contrabaixo é instrumento musical: em 2017 (43026) está em 38005, não em Brinquedos.",
+"para": "38005"
+},
+"2026-11-27_arthurwelle_entrada-2024#a5079": {
+"acao": "mover",
+"texto": "Instrumentos musicais estão em 38005 em 2017 (violão, contrabaixo, teclado...).",
+"para": "38005"
+},
+"2026-11-27_arthurwelle_entrada-2024#a5072": {
+"acao": "mover",
+"texto": "Medalha segue troféu e escudo de time, que estão em 38005 em 2017.",
+"para": "38005"
+},
+"2026-11-27_arthurwelle_entrada-2024#a5195": {
+"acao": "mover",
+"texto": "Todas as outras aulas esportivas do quadro 429 estão em 37003; canoagem ou remo não tem razão para ir a 37006.",
+"para": "37003"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3294": {
+"acao": "mover",
+"texto": "O quadro 385 é comida para viagem/delivery; os itens equivalentes de 2017 (quadro 85) estão em 16104 Refeição pronta.",
+"para": "16104"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3303": {
+"acao": "mover",
+"texto": "O quadro 385 é comida para viagem/delivery; os itens equivalentes de 2017 (quadro 85) estão em 16104 Refeição pronta.",
+"para": "16104"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3363": {
+"acao": "mover",
+"texto": "O quadro 385 é comida para viagem/delivery; os itens equivalentes de 2017 (quadro 85) estão em 16104 Refeição pronta.",
+"para": "16104"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3374": {
+"acao": "mover",
+"texto": "O quadro 385 é comida para viagem/delivery; os itens equivalentes de 2017 (quadro 85) estão em 16104 Refeição pronta.",
+"para": "16104"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3381": {
+"acao": "mover",
+"texto": "O quadro 385 é comida para viagem/delivery; os itens equivalentes de 2017 (quadro 85) estão em 16104 Refeição pronta.",
+"para": "16104"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3611": {
+"acao": "mover",
+"texto": "O quadro 402 é alimentação fora do domicílio: os outros refrigerantes zero e diet do mesmo quadro estão em 16201. A descrição igual a 2017 veio de outro quadro.",
+"para": "16201"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3716": {
+"acao": "mover",
+"texto": "O quadro 402 é alimentação fora do domicílio: os outros refrigerantes zero e diet do mesmo quadro estão em 16201. A descrição igual a 2017 veio de outro quadro.",
+"para": "16201"
+},
+"2026-11-27_arthurwelle_entrada-2024#a3718": {
+"acao": "mover",
+"texto": "O quadro 402 é alimentação fora do domicílio: os outros refrigerantes zero e diet do mesmo quadro estão em 16201. A descrição igual a 2017 veio de outro quadro.",
+"para": "16201"
+},
+"2026-11-27_arthurwelle_entrada-2024#a5008": {
+"acao": "mover",
+"texto": "Consultas não médicas (psicólogo, nutricionista, fonoaudiólogo) estão em 36005, não em consulta médica.",
+"para": "36005"
+},
+"2026-11-27_arthurwelle_entrada-2024#a5011": {
+"acao": "mover",
+"texto": "\"Outros serviços de saúde\" é residual: vai para 36010 Outras assistência à saúde, não consulta médica.",
+"para": "36010"
+},
+"2026-11-27_arthurwelle_entrada-2024#a5170": {
+"acao": "mover",
+"texto": "INCRA de outros imóveis é imposto (41001), como IPTU e ITR de outros imóveis.",
+"para": "41001"
+},
+"2026-11-27_arthurwelle_entrada-2024#a5171": {
+"acao": "mover",
+"texto": "\"Outros impostos de outros imóveis\" é imposto corrente (41001), não aquisição de imóvel.",
+"para": "41001"
+},
+"2026-11-27_arthurwelle_entrada-2024#a0020": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0029": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0099": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0100": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0101": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0207": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0208": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0211": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0221": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0431": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0432": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0434": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0435": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0442": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0463": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0486": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0492": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0511": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0521": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0523": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0569": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0597": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0598": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0600": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0649": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0679": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0693": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0716": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0735": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0785": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0786": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0789": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0796": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0797": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0798": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0799": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0800": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0801": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0802": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0803": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0804": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0838": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0851": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0852": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3535": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3577": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3714": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3715": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3719": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3722": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3725": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3726": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3727": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3728": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3729": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3730": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3758": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3759": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3770": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3771": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3772": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3775": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3776": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3799": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3834": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3975": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4033": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4073": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4093": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4094": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4100": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4104": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4121": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4122": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4223": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4224": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4293": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4318": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4324": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4358": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4359": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4372": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4421": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4468": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4478": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4479": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4480": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4481": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4506": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4756": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4757": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4766": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4767": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4770": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4777": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4781": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4782": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4793": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4823": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4830": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4831": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4832": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4900": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4935": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4936": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4943": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4978": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4984": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4993": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5003": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5010": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5012": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5013": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5029": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5080": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5091": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5124": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5125": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5140": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5168": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5172": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5198": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5199": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5202": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5203": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5204": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5205": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5253": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5271": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5284": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5309": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5310": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5339": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5340": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0006": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0012": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0019": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0022": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0023": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0028": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0122": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0210": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0231": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0232": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0233": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0289": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0290": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0291": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0430": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0433": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0436": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0437": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0438": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0439": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0440": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0441": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0448": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0453": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0454": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0485": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0487": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0505": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0507": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0508": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0509": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0524": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0545": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0558": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0579": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0591": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0604": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0618": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0638": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0639": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0642": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0644": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0646": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0648": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0672": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0673": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0675": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0676": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0677": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0678": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0687": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0688": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0699": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0700": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0732": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0779": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0780": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0795": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a0835": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3287": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3288": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3289": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3290": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3291": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3292": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3293": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3295": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3296": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3298": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3299": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3300": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3301": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3302": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3304": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3305": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3306": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3307": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3308": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3309": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3310": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3311": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3312": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3313": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3314": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3315": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3316": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3317": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3318": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3319": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3320": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3321": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3322": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3323": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3324": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3325": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3326": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3327": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3328": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3329": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3330": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3331": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3332": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3333": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3335": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3336": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3337": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3339": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3340": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3341": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3342": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3343": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3344": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3345": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3346": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3347": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3348": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3349": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3350": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3351": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3352": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3353": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3354": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3355": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3356": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3357": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3358": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3359": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3360": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3361": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3362": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3364": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3365": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3366": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3367": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3368": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3370": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3371": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3372": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3373": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3375": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3376": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3377": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3378": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3379": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3380": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3382": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3383": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3384": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3385": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3386": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3387": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3388": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3389": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3390": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3391": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3392": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3393": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3394": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3395": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3396": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3397": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3398": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3399": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3400": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3401": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3402": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3514": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3534": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3536": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3553": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3554": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3559": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3565": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3581": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3584": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3585": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3604": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3609": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3652": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3689": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3690": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3713": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3717": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3720": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3721": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3723": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3724": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3733": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3761": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3762": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3763": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3782": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3793": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3797": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3809": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3810": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3830": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3836": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3837": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3838": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3839": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3841": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3842": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3860": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3863": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3864": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3865": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3866": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3867": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3868": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a3946": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4031": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4035": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4052": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4076": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4077": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4078": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4079": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4080": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4085": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4086": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4101": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4106": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4114": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4149": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4150": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4192": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4222": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4225": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4232": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4291": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4292": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4323": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4366": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4368": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4371": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4394": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4420": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4522": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4523": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4526": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4527": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4531": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4741": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4742": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4743": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4744": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4745": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4746": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4747": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4748": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4749": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4759": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4760": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4768": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4769": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4771": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4792": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4799": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4824": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4825": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4826": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4827": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4828": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4829": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4840": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4915": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4934": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4941": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4942": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4944": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4945": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a4988": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5007": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5009": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5015": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5016": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5017": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5018": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5019": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5028": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5030": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5082": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5083": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5084": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5092": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5104": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5117": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5129": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5139": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5147": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5151": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5156": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5160": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5165": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5175": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5176": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5177": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5178": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5179": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5180": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5181": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5182": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5183": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5184": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5185": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5186": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5187": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5188": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5189": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5190": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5191": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5192": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5193": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5194": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5196": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5197": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5200": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5201": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5206": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5217": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5218": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5227": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5228": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5229": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5230": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5231": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5232": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5233": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5235": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5237": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5241": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5254": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5259": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5285": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5286": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5287": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5288": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5303": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5317": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5327": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5342": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5343": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5344": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5347": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5377": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5391": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5392": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5413": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5431": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5432": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5435": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5436": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5451": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5461": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5464": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5465": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5484": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5485": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5486": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5487": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5488": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5493": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5494": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5495": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5496": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5497": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5520": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5521": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5524": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5525": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5526": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5527": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5528": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5529": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5530": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5532": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5533": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5534": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5535": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5536": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5537": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+},
+"2026-11-27_arthurwelle_entrada-2024#a5538": {
+"acao": "confirmar",
+"texto": "O grupo atribuído é o das células equivalentes de 2017 ou o dominante do quadro, e o conceito confere."
+}
+}
