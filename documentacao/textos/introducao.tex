@@ -1,0 +1,179 @@
+% Texto fixo da documentação. Editar aqui; o resto é gerado por gera_documentacao.R.
+
+\chapter{Apresentação}
+\setthumb{0}{black}{}
+
+Este documento descreve, grupo por grupo, a classificação harmonizada de produtos das Pesquisas de Orçamentos
+Familiares (POFs) do IBGE de 1987-88, 1995-96, 2002-03, 2008-09, 2017-18 e 2024-25. Para cada grupo ele mostra o que
+o compõe em cada edição, as decisões que levaram cada célula até ali, as regras e exceções que valem para o grupo e
+as questões ainda abertas. É a versão em texto corrido do explorador on-line
+(\url{https://arthurwelle.github.io/Harmoniza_Produtos/}) e serve como referência estável para citar e conferir.
+
+O documento é gerado a partir dos arquivos do repositório da harmonização (de-para, grupos, decisões, regras,
+pendências e ADRs). Quando a harmonização muda, basta rodar de novo o gerador. A versão impressa na capa identifica o
+estado do repositório que a originou; duas versões com o mesmo identificador são idênticas.
+
+O documento tem três partes. Os capítulos iniciais trazem as notas metodológicas gerais, que valem para todos os
+grupos, as regras registradas e as pendências abertas. Em seguida vêm os grupos, organizados pela hierarquia da
+classificação: alimentação, despesas de consumo não alimentares, outras despesas correntes, aumento do ativo e
+diminuição do passivo, rendimentos e inventário. Os anexos trazem o texto integral das decisões de arquitetura (ADRs),
+a lista das rodadas de revisão e os grupos extintos.
+
+\section{Como ler uma ficha de grupo}
+
+Cada grupo tem uma ficha com até cinco blocos, sempre na mesma ordem.
+
+\begin{enumerate}\itemsep2pt
+\item \textbf{Cabeçalho.} Código, nome e posição na hierarquia. A régua de edições mostra, para cada edição, quantas
+células e quantos itens caem no grupo; uma edição em branco não tem nenhuma célula no grupo.
+\item \textbf{Valores.} Participação do grupo na despesa de consumo, percentual de famílias com gasto e gasto médio
+mensal, nas regiões metropolitanas. São os mesmos números da aba Valores do site. A intensidade do fundo de cada
+número é proporcional ao maior valor da linha, para que a evolução se leia de relance. Grupos fora da despesa de
+consumo (rendimentos, ativo, passivo, outras despesas correntes) não têm este bloco.
+\item \textbf{Notas, regras e limites.} Caixas coloridas por tipo (abaixo).
+\item \textbf{Decisões.} Todas as decisões registradas que moveram, criaram, mantiveram ou puseram em discussão
+células do grupo, com o motivo. As atribuições de células de 2024-25 com confiança alta não são listadas uma a uma
+(são a maioria e repetem o grupo de 2017-18); as de confiança média ou baixa são.
+\item \textbf{Conteúdo por edição.} Todas as células do grupo, edição por edição, separadas pelo quadro do
+questionário de onde vêm, com todas as descrições de cada célula.
+\end{enumerate}
+
+\subsection*{Cores}
+
+\noindent\begin{tabular}{@{}p{0.23\linewidth}p{0.72\linewidth}@{}}
+\multicolumn{2}{@{}l}{\textbf{Edições}}\\[2pt]
+\ano{1987}\ \ano{1995}\ \ano{2002}\newline\ano{2008}\ \ano{2017}\ \ano{2024} &
+Cada edição tem uma cor fixa em todo o documento, das mais antigas (frias) às mais recentes (quentes). \\[6pt]
+\multicolumn{2}{@{}l}{\textbf{Partes do documento} (faixa no alto da ficha e aba na margem direita)}\\[2pt]
+\dombox{dalim}{Alimentação} \dombox{dcons}{Consumo não alimentar} &
+A aba na margem direita indica a parte em que se está; folheando o PDF impresso, ela funciona como índice de
+dedo. \\
+\dombox{doutr}{Outras despesas} \dombox{dativ}{Ativo e passivo} & \\
+\dombox{drend}{Rendimentos} \dombox{dinv}{Inventário} & \\[6pt]
+\multicolumn{2}{@{}l}{\textbf{Caixas}}\\[2pt]
+\tagc{cnota}{Nota} & Informação metodológica sobre o grupo: conceito, cobertura, cuidado de uso. \\
+\tagc{cregra}{Regra} & Regra registrada que vale para o grupo: exceção à junção obrigatória (R1), ausência
+estrutural, convenção. \\
+\tagc{clacuna}{Lacuna} & Edição sem nenhuma célula no grupo e sem regra de ausência estrutural que a explique. \\
+\tagc{cpend}{Pendência} & Questão aberta no repositório, ainda sem decisão. \\
+\tagc{chist}{Tratado} & Questão já levantada e resolvida; a decisão correspondente está no bloco de decisões. \\[6pt]
+\multicolumn{2}{@{}l}{\textbf{Decisões}}\\[2pt]
+\tipod{MOVER} \tipod{ATRIBUIR} & Mudam o grupo de células já existentes (MOVER) ou dão grupo a células de 2024-25
+(ATRIBUIR). \\
+\tipod{CRIAR} \tipod{UNIR} \tipod{REGRA} & Decisões estruturais: mudam a lista de grupos ou registram regra geral.
+Exigem ADR e aprovação de outro membro. \\
+\tipod{MANTER} \tipod{REVISAR} & Mantêm a classificação depois de exame (MANTER) ou registram evidência
+conflitante que pede discussão (REVISAR, não aplica nada). \\
+\conf{ALTA}\ \conf{MEDIA}\ \conf{BAIXA} & Confiança da decisão. \\
+\sentido{tmover}{entra no grupo} \sentido{trevisar}{sai do grupo} & Sentido da decisão em relação ao grupo da ficha: a célula chegou ao grupo ou saiu dele para outro. \\[6pt]
+\multicolumn{2}{@{}l}{\textbf{Marcas nas células}}\\[2pt]
+\celmov{12345} & Célula que chegou ao grupo por decisão registrada (cor do tipo da última decisão). \\
+\celagr{12345} & Célula AGREGADO: gasto que a família não discriminou dentro do quadro. \\
+\celmed{123456}\ \celbai{123456} & Célula de 2024-25 atribuída com confiança média ou baixa. \\
+\end{tabular}
+
+\chapter{Notas metodológicas gerais}
+
+\section{A unidade de decisão: a célula}
+
+A unidade da harmonização é a \textbf{célula}: o par (edição, código) tal como o IBGE o registra na despesa. Todos
+os itens de uma célula compartilham o mesmo registro de valor na POF daquele ano, de modo que não podem ser
+separados. Uma célula tem exatamente um grupo harmonizado; mover um item isolado de uma célula com vários itens não
+existe, move-se a célula inteira.
+
+O código que define a célula varia entre as edições. Em 1987-88 e 1995-96 é o código de quatro dígitos. De 2002-03 a
+2017-18 é o código de cinco dígitos: os microdados trazem sete dígitos por item, mas os dois últimos distinguem
+sinônimos e regionalismos de um mesmo produto, e os itens de uma mesma célula de cinco dígitos são tratados como
+inseparáveis, inclusive quando o IBGE juntou serviços distintos. Em 2024-25 a célula é o código de seis dígitos (o
+código do produto tem oito; os dois últimos são sinônimos). Em 1995-96 cada célula tem um único item; nas demais
+edições uma célula pode ter dezenas.
+
+\input{tab_edicoes.tex}
+
+\section{Regras de construção}
+
+A classificação busca a maior granularidade compatível com as classificações originais de todas as edições. A
+pergunta não é qual categoria combina com um produto, mas qual estrutura de grupos maximiza o detalhe sem violar as
+restrições que cada edição impõe. As oito regras abaixo são aplicadas nesta ordem.
+
+\begin{description}\itemsep2pt
+\item[R1 Junção obrigatória.] Se, em qualquer edição, uma célula contém os produtos A e B, nenhum grupo pode separar
+A de B em nenhuma edição. A regra vale em cadeia: se A se junta a B numa edição e B a C noutra, A, B e C ficam no mesmo
+grupo. A única exceção é a junção \emph{absurda}, item claramente de outro conceito dentro da célula; ela é
+registrada como regra (exceção à R1), a célula fica no grupo do seu conceito dominante e o item estranho fica
+documentado como contaminação.
+\item[R2 Máxima granularidade compatível.] Quando uma distinção é observável de forma comparável em todas as edições
+relevantes, os grupos ficam separados.
+\item[R3 Sem distinção temporal artificial.] Não se cria grupo que uma edição não consegue alimentar.
+\item[R4 Célula vazia é suspeita.] Grupo sem célula numa edição exige investigação: outro nome, agregado em código
+mais genérico, junto de outro produto, mudança de questionário, produto inexistente.
+\item[R5 Ausência estrutural só com evidência.] O vazio é legítimo quando o produto não existia ou não era observado,
+e é registrado como regra.
+\item[R6 Família analisada em conjunto.] Nenhuma decisão olha uma linha isolada: códigos vizinhos, descrições
+parecidas, as outras células do grupo e as correspondentes nas outras edições.
+\item[R7 Não contradição.] Decisões anteriores são restrições. Mudar uma decisão é uma nova decisão que declara o que
+revoga.
+\item[R8 Conservadorismo.] Entre duas alternativas igualmente plausíveis, mantém-se a atual.
+\end{description}
+
+Código de grupo extinto não volta a ser usado com outro significado.
+
+\section{Evidências}
+
+As evidências, em ordem de peso, são: a estrutura das classificações originais (o que cada edição junta e separa em
+células); a evidência de agregação e desagregação entre edições (sequência de códigos, quadros equivalentes); a
+classificação-base manual; outras harmonizações (Data Zoom, tradutores das Contas Nacionais, tabelas do SIDRA); a
+descrição textual dos produtos; e o conhecimento econômico geral. Fontes discordantes são registradas na evidência da
+decisão.
+
+Há uma exceção a essa ordem (ADR 0013): quando um cadastro ou tradutor oficial do IBGE traz linha explícita ou faixa
+de códigos nomeada para a célula, ele prevalece sobre as demais evidências, inclusive sobre a maioria das edições,
+sempre dentro do que a R1 permite. A documentação oficial nunca desfaz uma junção feita pelo próprio IBGE.
+
+\section{Decisões e confiança}
+
+Toda mudança na classificação é uma decisão registrada, com tipo, células, grupo de origem e de destino, regras
+citadas, evidência, confiança e motivo. A confiança é \conf{ALTA} quando há evidência direta na estrutura dos códigos
+ou convergência de duas fontes independentes; \conf{MEDIA} quando a decisão é plausível mas depende da interpretação
+de descrições; \conf{BAIXA} quando não há evidência suficiente. Confiança baixa nunca move células: vira REVISAR.
+
+As decisões são tomadas em rodadas (ondas), cada uma sobre uma família de produtos ou um problema transversal. As
+decisões de método, que mudam regras ou a lista de grupos, são registradas em ADRs (Anexo~A). O Anexo~B lista as
+rodadas.
+
+\section{Limites gerais}
+
+Alguns limites valem para todos os grupos e não são repetidos nas fichas.
+
+\begin{description}\itemsep2pt
+\item[Células AGREGADO.] Em todas as edições há células que registram gasto que a família não discriminou dentro de
+um quadro do questionário. Elas vão para o grupo dominante do quadro ou para o grupo residual. Seu peso é maior nas
+edições antigas.
+\item[Despesa não monetária.] 1987-88 e 1995-96 não registram aquisições não monetárias (doação, retirada do negócio,
+troca, produção própria). A comparação das seis edições só é possível na despesa monetária. Em 2024-25 a despesa
+total inclui ainda serviços fornecidos pelo governo (escola pública, SUS), registrados numa forma de aquisição
+própria.
+\item[Mesma célula, conceito mais largo.] A harmonização garante que cada grupo tenha o mesmo conteúdo possível em
+todas as edições, mas não que o IBGE tenha perguntado da mesma maneira. Mudanças de questionário (período de
+referência, quadro, forma de pergunta) afetam os valores mesmo quando o grupo é idêntico.
+\item[POF 2024-25.] As células de 2024-25 entraram por correspondência com 2017-18 (descrição idêntica ou quase
+igual no quadro equivalente, ou decisão individual). A primeira divulgação não traz o Cadastro de Produtos; as
+descrições vêm dos tradutores do IBGE e podem ser enriquecidas depois, sem mudar as células.
+\item[Nomes dos grupos.] Parte dos grupos de alimentos tem como nome a lista de seus membros. A troca por rótulos
+curtos está pendente.
+\item[Textos das descrições.] As descrições são as do IBGE, com as grafias e os erros de digitação originais. Textos
+inteiramente em maiúsculas aparecem aqui em caixa baixa para facilitar a leitura; a busca no PDF não diferencia
+maiúsculas.
+\end{description}
+
+\chapter{Regras registradas}
+
+As regras abaixo valem para grupos e células específicos e aparecem também nas fichas dos grupos afetados.
+
+\input{tab_regras.tex}
+
+\chapter{Pendências abertas}
+
+Questões levantadas e ainda sem decisão. Aparecem também nas fichas dos grupos que citam.
+
+\input{tab_pendencias.tex}

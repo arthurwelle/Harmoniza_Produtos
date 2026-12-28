@@ -1,10 +1,10 @@
 cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,regras,dominio
-01101,1. Cereais e leguminosas,1.1 Cereais,Arroz integral; Arroz não especificado; Arroz polido,ativo,167,53,6,,,food
-01102,1. Cereais e leguminosas,1.1 Cereais,Milho seco; Milho em grão; Milho verde em conserva; Milho verde em espiga,ativo,110,31,6,,,food
+01101,1. Cereais e leguminosas,1.1 Cereais,Arroz,ativo,170,55,6,,,food
+01102,1. Cereais e leguminosas,1.1 Cereais,Milho,ativo,110,31,6,,,food
 01103,1. Cereais e leguminosas,1.1 Cereais,Aveia,ativo,12,6,6,,,food
 01104,1. Cereais e leguminosas,1.1 Cereais,Cevada,ativo,6,6,6,,,food
 01105,1. Cereais e leguminosas,1.1 Cereais,Trigo,ativo,19,6,6,,,food
-01199,1. Cereais e leguminosas,1.1 Cereais,Outros,ativo,44,22,6,,,food
+01199,1. Cereais e leguminosas,1.1 Cereais,Outros cereais e amendoim,ativo,54,23,6,,,food
 01201,1. Cereais e leguminosas,1.2 Leguminosas,Feijão-fradinho,ativo,208,10,6,,,food
 01202,1. Cereais e leguminosas,1.2 Leguminosas,Feijão-jalo,ativo,30,6,6,,,food
 01203,1. Cereais e leguminosas,1.2 Leguminosas,Feijão-manteiga,ativo,44,8,6,,,food
@@ -18,18 +18,18 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 01211,1. Cereais e leguminosas,1.2 Leguminosas,Tremolo,ativo,14,6,6,,,food
 01212,1. Cereais e leguminosas,1.2 Leguminosas,Soja em grão,ativo,15,9,6,,,food
 01213,1. Cereais e leguminosas,1.2 Leguminosas,Ervilha em grãos,ativo,6,6,6,,,food
-01299,1. Cereais e leguminosas,1.2 Leguminosas,Outras,ativo,37,24,6,,,food
+01299,1. Cereais e leguminosas,1.2 Leguminosas,Outras leguminosas,ativo,24,21,6,,,food
 02101,2. Hortaliças,2.1 Hortaliças folhosas e florais,Agrião,ativo,36,9,6,,,food
 02102,2. Hortaliças,2.1 Hortaliças folhosas e florais,Alface,ativo,71,9,6,,,food
 02103,2. Hortaliças,2.1 Hortaliças folhosas e florais,Cheiro-verde,ativo,53,25,6,,,food
-02104,2. Hortaliças,2.1 Hortaliças folhosas e florais,Couve; Couve-brócolis,ativo,63,25,6,,,food
+02104,2. Hortaliças,2.1 Hortaliças folhosas e florais,Couve e brócolis,ativo,63,25,6,,,food
 02105,2. Hortaliças,2.1 Hortaliças folhosas e florais,Couve-flor,ativo,9,9,6,,,food
-02106,2. Hortaliças,2.1 Hortaliças folhosas e florais,Repolho fresco; Repolho,ativo,23,11,6,,,food
-02107,2. Hortaliças,2.1 Hortaliças folhosas e florais,Outras; Acelga,ativo,506,219,6,,,food
-02201,2. Hortaliças,2.2 Hortaliças frutosas,Abóbora comum; Abóbora,ativo,202,75,6,,,food
+02106,2. Hortaliças,2.1 Hortaliças folhosas e florais,Repolho,ativo,23,11,6,,,food
+02107,2. Hortaliças,2.1 Hortaliças folhosas e florais,Outras hortaliças folhosas e florais,ativo,509,222,6,,,food
+02201,2. Hortaliças,2.2 Hortaliças frutosas,Abóbora,ativo,202,75,6,,,food
 02202,2. Hortaliças,2.2 Hortaliças frutosas,Abobrinha,ativo,38,8,6,,,food
 02203,2. Hortaliças,2.2 Hortaliças frutosas,Berinjela,ativo,15,11,6,,,food
-02204,2. Hortaliças,2.2 Hortaliças frutosas,Cebola; Cebola fresca,ativo,58,13,6,,,food
+02204,2. Hortaliças,2.2 Hortaliças frutosas,Cebola,ativo,58,13,6,,,food
 02205,2. Hortaliças,2.2 Hortaliças frutosas,Chuchu,ativo,26,10,6,,,food
 02206,2. Hortaliças,2.2 Hortaliças frutosas,Jiló,ativo,20,9,6,,,food
 02207,2. Hortaliças,2.2 Hortaliças frutosas,Pepino fresco,ativo,10,9,6,,,food
@@ -37,22 +37,22 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 02209,2. Hortaliças,2.2 Hortaliças frutosas,Quiabo,ativo,16,8,6,,,food
 02210,2. Hortaliças,2.2 Hortaliças frutosas,Tomate,ativo,52,11,6,,,food
 02211,2. Hortaliças,2.2 Hortaliças frutosas,Vagem,ativo,26,13,6,,,food
-02212,2. Hortaliças,2.2 Hortaliças frutosas,Outras; Maxixe; Azeitona em conserva; Outros feijões,ativo,415,175,6,,,food
+02212,2. Hortaliças,2.2 Hortaliças frutosas,Outras; Maxixe; Azeitona em conserva; Outros feijões,ativo,443,183,6,,,food
 02301,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Alho,ativo,33,8,6,,,food
 02302,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Batata-doce,ativo,26,8,6,,,food
 02303,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Batata-inglesa,ativo,59,10,6,,,food
-02304,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Batata não especificada; Batata-baroa; Batata-aipo,ativo,76,26,6,,,food
+02304,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Batata não especificada; Batata-baroa; Batata-aipo,ativo,62,16,6,,,food
 02305,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Beterraba,ativo,12,12,6,,,food
 02306,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Cenoura,ativo,21,9,6,,,food
 02307,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Inhame,ativo,44,8,6,,,food
 02308,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Mandioca,ativo,59,10,6,,,food
-02309,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Outras; Cará,ativo,168,56,6,,,food
+02309,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Outras hortaliças tuberosas,ativo,150,54,6,,,food
 03101,3. Frutas,3.1 Frutas de clima tropical,Abacate,ativo,6,6,6,,,food
 03102,3. Frutas,3.1 Frutas de clima tropical,Abacaxi,ativo,18,8,6,,,food
 03103,3. Frutas,3.1 Frutas de clima tropical,Banana-d'água,ativo,71,9,6,,,food
 03104,3. Frutas,3.1 Frutas de clima tropical,Banana-maçã,ativo,34,6,6,,,food
 03105,3. Frutas,3.1 Frutas de clima tropical,Banana-prata,ativo,37,9,6,,,food
-03106,3. Frutas,3.1 Frutas de clima tropical,Outras bananas; Banana-ouro; Banana-da-terra,ativo,321,52,6,,,food
+03106,3. Frutas,3.1 Frutas de clima tropical,Outras bananas,ativo,321,52,6,,,food
 03107,3. Frutas,3.1 Frutas de clima tropical,Laranja-baía,ativo,38,6,6,,,food
 03108,3. Frutas,3.1 Frutas de clima tropical,Laranja-lima,ativo,62,6,6,,,food
 03109,3. Frutas,3.1 Frutas de clima tropical,Laranja-pêra,ativo,66,6,6,,,food
@@ -64,42 +64,44 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 03115,3. Frutas,3.1 Frutas de clima tropical,Melancia,ativo,6,6,6,,,food
 03116,3. Frutas,3.1 Frutas de clima tropical,Melão,ativo,38,8,6,,,food
 03117,3. Frutas,3.1 Frutas de clima tropical,Tangerina,ativo,113,6,6,,,food
-03118,3. Frutas,3.1 Frutas de clima tropical,Outras; Outras laranjas; Goiaba; Acerola,ativo,588,213,6,,,food
+03118,3. Frutas,3.1 Frutas de clima tropical,Outras frutas tropicais,ativo,536,193,6,,,food
+03119,3. Frutas,3.1 Frutas de clima tropical,Outras laranjas,ativo,52,20,6,,,food
 03201,3. Frutas,3.2 Frutas de clima temperado,Caqui,ativo,21,6,6,,,food
 03202,3. Frutas,3.2 Frutas de clima temperado,Maçã,ativo,67,9,6,,,food
 03203,3. Frutas,3.2 Frutas de clima temperado,Pêra,ativo,16,6,6,,,food
-03204,3. Frutas,3.2 Frutas de clima temperado,Uva,ativo,86,9,6,,,food
-03205,3. Frutas,3.2 Frutas de clima temperado,Outras; Pêssego; Morango; Ameixa,ativo,379,180,6,,,food
-04101,"4. Cocos, castanhas e nozes",4.1 Cocos,Coco-açaí em pasta; Açaí (emulsão),ativo,57,6,6,,,food
+03204,3. Frutas,3.2 Frutas de clima temperado,Uva,ativo,89,12,6,,,food
+03205,3. Frutas,3.2 Frutas de clima temperado,Outras frutas de clima temperado,ativo,376,177,6,,,food
+04101,"4. Cocos, castanhas e nozes",4.1 Cocos,Açaí,ativo,57,6,6,,,food
 04103,"4. Cocos, castanhas e nozes",4.1 Cocos,Coco-da-baía,ativo,26,13,6,,,food
-04104,"4. Cocos, castanhas e nozes",4.1 Cocos,Outros,ativo,460,141,6,,,food
+04104,"4. Cocos, castanhas e nozes",4.1 Cocos,"Outros cocos, castanhas e nozes",ativo,460,141,6,,,food
 05101,"5. Farinhas, féculas e massas",5.1 Farinhas,Farinha de mandioca,ativo,92,9,6,,,food
 05102,"5. Farinhas, féculas e massas",5.1 Farinhas,Farinha de rosca,ativo,6,6,6,,,food
 05103,"5. Farinhas, féculas e massas",5.1 Farinhas,Farinha de trigo,ativo,32,10,6,,,food
 05104,"5. Farinhas, féculas e massas",5.1 Farinhas,Farinha vitaminada,ativo,69,18,6,,,food
-05105,"5. Farinhas, féculas e massas",5.1 Farinhas,Outras,ativo,145,91,6,,,food
+05105,"5. Farinhas, féculas e massas",5.1 Farinhas,Outras farinhas,ativo,127,87,6,,,food
 05201,"5. Farinhas, féculas e massas",5.2 Féculas,Amido de milho,ativo,27,6,6,,,food
-05202,"5. Farinhas, féculas e massas",5.2 Féculas,Fubá de milho; Creme de milho,ativo,63,6,6,,,food
+05202,"5. Farinhas, féculas e massas",5.2 Féculas,Fubá e creme de milho,ativo,78,10,6,,,food
 05203,"5. Farinhas, féculas e massas",5.2 Féculas,Fécula de mandioca,ativo,72,6,6,,,food
 05204,"5. Farinhas, féculas e massas",5.2 Féculas,Flocos de milho,ativo,22,9,6,,,food
-05206,"5. Farinhas, féculas e massas",5.2 Féculas,Flocos de cereal; Flocos de aveia; Flocos de outros cereais; Outras,ativo,137,78,6,,,food
-05301,"5. Farinhas, féculas e massas",5.3 Massas,Macarrão com ovos; Macarrão não especificado; Macarrão sem ovos,ativo,237,47,6,,,food
+05206,"5. Farinhas, féculas e massas",5.2 Féculas,"Flocos de cereais (arroz, aveia, mix)",ativo,132,77,6,,,food
+05301,"5. Farinhas, féculas e massas",5.3 Massas,Macarrão,ativo,233,43,6,,,food
 05302,"5. Farinhas, féculas e massas",5.3 Massas,Massa de pastel,ativo,18,6,6,,,food
-05303,"5. Farinhas, féculas e massas",5.3 Massas,Massa de pizza; Outras; Massa de lasanha,ativo,171,98,6,,,food
+05303,"5. Farinhas, féculas e massas",5.3 Massas,Outras massas,ativo,144,88,6,,,food
 06101,6. Panificados,6.1 Pães,Pão de forma industrializado,ativo,147,18,6,,,food
 06102,6. Panificados,6.1 Pães,Pão doce,ativo,339,12,6,,,food
 06103,6. Panificados,6.1 Pães,Pão francês,ativo,207,14,6,,,food
-06104,6. Panificados,6.1 Pães,Pão caseiro; Pão de forma de padaria; Pão de milho; Pão de queijo; Pão integral; Torrada; Outros,ativo,383,225,6,,,food
-06201,6. Panificados,6.2 Bolos,Bolo de trigo; Outros bolos,ativo,317,156,6,,,food
+06104,6. Panificados,6.1 Pães,Outros pães (exceto doces),ativo,362,208,6,,,food
+06201,6. Panificados,6.2 Bolos,Bolos,ativo,303,144,6,,,food
+06202,6. Panificados,6.2 Bolos,Tortas doces e salgadas,ativo,39,33,6,,,food
 06301,6. Panificados,"6.3 Biscoitos, roscas, etc.",Biscoito doce,ativo,556,28,6,,,food
 06302,6. Panificados,"6.3 Biscoitos, roscas, etc.",Biscoito salgado,ativo,234,15,6,,,food
-06303,6. Panificados,"6.3 Biscoitos, roscas, etc.",Biscoito não especificado; Rosca doce; Rosca não especificada; Rosca salgada; Outros,ativo,243,86,6,,,food
+06303,6. Panificados,"6.3 Biscoitos, roscas, etc.",Biscoitos e roscas,ativo,239,82,6,,,food
 07101,7. Carnes,7.1 Carnes bovinas de primeira,Alcatra,ativo,53,13,6,,,food
 07102,7. Carnes,7.1 Carnes bovinas de primeira,Carne moída,ativo,15,9,6,,,food
-07103,7. Carnes,7.1 Carnes bovinas de primeira,Carne não especificada,ativo,63,28,6,,,food
+07103,7. Carnes,7.1 Carnes bovinas de primeira,Carne não especificada,ativo,64,29,6,,,food
 07104,7. Carnes,7.1 Carnes bovinas de primeira,Chã-de-dentro,ativo,27,12,6,,,food
 07105,7. Carnes,7.1 Carnes bovinas de primeira,Contrafilé,ativo,28,6,6,,,food
-07106,7. Carnes,7.1 Carnes bovinas de primeira,Filé e filé mignon; Filé mignon,ativo,28,10,6,,,food
+07106,7. Carnes,7.1 Carnes bovinas de primeira,Filé mignon,ativo,27,9,6,,,food
 07107,7. Carnes,7.1 Carnes bovinas de primeira,Lagarto comum,ativo,58,16,6,,,food
 07108,7. Carnes,7.1 Carnes bovinas de primeira,Lagarto redondo,ativo,51,9,6,,,food
 07109,7. Carnes,7.1 Carnes bovinas de primeira,Patinho,ativo,26,9,6,,,food
@@ -109,22 +111,22 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 07205,7. Carnes,7.2 Carnes bovinas de segunda,Músculo,ativo,70,14,6,,,food
 07206,7. Carnes,7.2 Carnes bovinas de segunda,Pá,ativo,40,6,6,,,food
 07207,7. Carnes,7.2 Carnes bovinas de segunda,Peito,ativo,12,6,6,,,food
-07208,7. Carnes,7.2 Carnes bovinas de segunda,Outros Capa de filé; Carne não especificada; Carne de hambúrger; Carne de sol; Carne moída não especificada; Mocotó; Outras; Carne-seca,ativo,294,144,6,,,food
+07208,7. Carnes,7.2 Carnes bovinas de segunda,Outras carnes bovinas de segunda,ativo,251,134,6,,,food
 07401,7. Carnes,7.4 Carnes suínas com osso e sem osso,Carré,ativo,24,6,6,,,food
 07402,7. Carnes,7.4 Carnes suínas com osso e sem osso,Costela,ativo,30,22,6,,,food
 07403,7. Carnes,7.4 Carnes suínas com osso e sem osso,Lombo,ativo,40,20,6,,,food
-07404,7. Carnes,7.4 Carnes suínas com osso e sem osso,Pernil,ativo,12,9,6,,,food
-07405,7. Carnes,7.4 Carnes suínas com osso e sem osso,Porco eviscerado; Outras,ativo,35,23,6,,,food
+07404,7. Carnes,7.4 Carnes suínas com osso e sem osso,Pernil,ativo,19,12,6,,,food
+07405,7. Carnes,7.4 Carnes suínas com osso e sem osso,Outras carnes suínas,ativo,65,49,6,,,food
 07501,7. Carnes,7.5 Carnes suínas outras,Mortadela,ativo,48,14,6,,,food
-07502,7. Carnes,7.5 Carnes suínas outras,Presunto,ativo,55,30,6,,,food
-07503,7. Carnes,7.5 Carnes suínas outras,Salsicha; Salsicha comum,ativo,31,15,6,,,food
-07504,7. Carnes,7.5 Carnes suínas outras,Toucinho fresco; Toucinho defumado; Toucinho,ativo,56,18,6,,,food
-07506,7. Carnes,7.5 Carnes suínas outras,Outras; Cane salgada não especificada; Costela de porco salgada; Paio; Pé de porco salgado; Salame,ativo,242,165,6,,,food
-07601,7. Carnes,7.6 Carnes de outros animais,Linguiça,ativo,106,25,6,,,food
-07602,7. Carnes,7.6 Carnes de outros animais,Outras; Carne de cabrito; Carne de carneiro,ativo,256,103,6,,,food
+07502,7. Carnes,7.5 Carnes suínas outras,Presunto,ativo,68,35,6,,,food
+07503,7. Carnes,7.5 Carnes suínas outras,Salsicha,ativo,31,15,6,,,food
+07504,7. Carnes,7.5 Carnes suínas outras,Toucinho,ativo,56,18,6,,,food
+07506,7. Carnes,7.5 Carnes suínas outras,Outras carnes suínas salgadas e embutidos,ativo,231,137,6,,,food
+07601,7. Carnes,7.6 Carnes de outros animais,Linguiça,ativo,105,24,6,,,food
+07602,7. Carnes,7.6 Carnes de outros animais,Carnes de outros animais,ativo,250,99,6,,,food
 08101,7. Carnes,7.7 Vísceras,Bovina Fígado,ativo,30,20,6,,,food
-08102,7. Carnes,7.7 Vísceras,Bovina Outras; Bucho; Língua,ativo,191,95,6,,,food
-08103,7. Carnes,7.7 Vísceras,Vísceras suínas,ativo,176,106,6,,,food
+08102,7. Carnes,7.7 Vísceras,Outras vísceras bovinas,ativo,191,95,6,,,food
+08103,7. Carnes,7.7 Vísceras,Vísceras suínas,ativo,184,112,6,,,food
 08104,7. Carnes,7.7 Vísceras,Outras vísceras,ativo,119,70,6,,,food
 09101,9. Pescados,9.1 Pescados de água salgada,Bacalhau,ativo,6,6,6,,,food
 09102,9. Pescados,9.1 Pescados de água salgada,Camarão fresco,ativo,133,37,6,,,food
@@ -132,48 +134,49 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 09104,9. Pescados,9.1 Pescados de água salgada,Pescada em filé fresco,ativo,244,42,6,,,food
 09107,9. Pescados,9.1 Pescados de água salgada,Sardinha em conserva,ativo,28,17,6,,,food
 09108,9. Pescados,9.1 Pescados de água salgada,Sardinha fresca,ativo,149,50,6,,,food
-09109,9. Pescados,9.1 Pescados de água salgada,Outros; Anchova fresca; Bagre fresco; Cação fresco; Meluza em filé congelado; Merluza em filé fresco; Parati fresco; Pescada em filé congelado; Tainha fresca; Outros pescados em filé congelado; Outros pescados em filé fresco; Outros pescados frescos; Outros pescados salgados,ativo,4970,2236,6,,,food
-09201,9. Pescados,9.2 Pescados de água doce e congelados,Pescados de água doce; Acará fresca; Acari fresco; Anujá fresco; Curimatã fresco; Dourada fresca; Jaraqui fresco; Lambari fresco; Mapará fresco; Piau fresco; Surubim fresco; Tambaqui fresco; Tilápia fresca; Traíra fresca; Tucunaré fresco; Outros pescados em filé congelado; Outros pescados em filé fresco; Outros pescados frescos; Outros pescados salgados; Pescados não especificados; Peixe em filé congelado; Peixe em filé fresco; Peixe fresco; Peixe salgado,ativo,3404,1615,6,,,food
-10101,10. Aves e ovos,10.1 Aves,Asa de frango; Asa de galinha,ativo,30,10,6,,,food
-10102,10. Aves e ovos,10.1 Aves,Carne de frango não especificada; Carne não especificada de galinha,ativo,96,52,6,,,food
-10103,10. Aves e ovos,10.1 Aves,Coxa de frango; Coxa de galinha,ativo,32,9,6,,,food
-10104,10. Aves e ovos,10.1 Aves,Frango abatido (inteiro); Frango abatido,ativo,76,22,6,,,food
+09109,9. Pescados,9.1 Pescados de água salgada,Outros pescados de água salgada,ativo,4970,2236,6,,,food
+09201,9. Pescados,9.2 Pescados de água doce e congelados,Pescados de água doce,ativo,3404,1615,6,,,food
+10101,10. Aves e ovos,10.1 Aves,Asa de frango (inclui coxa e asa juntas),ativo,36,14,6,,,food
+10102,10. Aves e ovos,10.1 Aves,Frango não especificado,ativo,83,41,6,,,food
+10103,10. Aves e ovos,10.1 Aves,Coxa de frango,ativo,45,21,6,,,food
+10104,10. Aves e ovos,10.1 Aves,Frango inteiro,ativo,76,22,6,,,food
 10105,10. Aves e ovos,10.1 Aves,Frango vivo,ativo,18,6,6,,,food
-10106,10. Aves e ovos,10.1 Aves,Peito de frango; Peito de galinha,ativo,30,12,6,,,food
-10107,10. Aves e ovos,10.1 Aves,Outras; Dorso de frango; Miúdos de frango; Outras carnes de frango; Pato inteiro ou em cortes; Peru abatido; Peru em cortes,ativo,454,250,6,,,food
+10106,10. Aves e ovos,10.1 Aves,Peito de frango,ativo,30,12,6,,,food
+10107,10. Aves e ovos,10.1 Aves,Outras aves e cortes de frango,ativo,454,249,6,,,food
 10201,10. Aves e ovos,10.2 Ovos,Ovo de galinha,ativo,17,9,6,,,food
-10202,10. Aves e ovos,10.2 Ovos,Outros,ativo,36,36,6,,,food
-11101,11. Laticínios,11.1 Leite e creme de leite,Creme de leite; Creme de leite em conserva,ativo,35,24,6,,,food
+10202,10. Aves e ovos,10.2 Ovos,Outros ovos,ativo,36,36,6,,,food
+11101,11. Laticínios,11.1 Leite e creme de leite,Creme de leite,ativo,35,24,6,,,food
 11102,11. Laticínios,11.1 Leite e creme de leite,Leite condensado,ativo,45,14,6,,,food
 11103,11. Laticínios,11.1 Leite e creme de leite,Leite de vaca fresco,ativo,22,9,6,,,food
 11104,11. Laticínios,11.1 Leite e creme de leite,Leite de vaca pasteurizado,ativo,113,27,6,,,food
-11105,11. Laticínios,11.1 Leite e creme de leite,Leite em pó integral; Leite em pó desengordurado; Leite em pó não especificado,ativo,101,38,6,,,food
-11106,11. Laticínios,11.1 Leite e creme de leite,Outros,ativo,239,52,6,,,food
+11105,11. Laticínios,11.1 Leite e creme de leite,Leite em pó,ativo,98,34,6,,,food
+11106,11. Laticínios,11.1 Leite e creme de leite,Outros leites,ativo,47,42,6,,,food
+11107,11. Laticínios,11.1 Leite e creme de leite,Leite com sabor e achocolatado,ativo,108,12,6,,,food
 11201,11. Laticínios,11.2 Queijos e requeijão,Queijo minas,ativo,94,15,6,,,food
 11202,11. Laticínios,11.2 Queijos e requeijão,Queijo mozarela,ativo,57,13,6,,,food
 11203,11. Laticínios,11.2 Queijos e requeijão,Queijo prato,ativo,29,12,6,,,food
-11204,11. Laticínios,11.2 Queijos e requeijão,Outros queijos; Queijo não especificado; Queijo parmezão,ativo,235,129,6,,,food
+11204,11. Laticínios,11.2 Queijos e requeijão,Outros queijos,ativo,232,127,6,,,food
 11205,11. Laticínios,11.2 Queijos e requeijão,Requeijão,ativo,53,12,6,,,food
 11301,11. Laticínios,11.3 Outros laticínios,Iogurte,ativo,90,25,6,,,food
 11302,11. Laticínios,11.3 Outros laticínios,Leite fermentado,ativo,34,12,6,,,food
 11303,11. Laticínios,11.3 Outros laticínios,Manteiga,ativo,46,11,6,,,food
-11304,11. Laticínios,11.3 Outros laticínios,Outros,ativo,43,28,6,,,food
+11304,11. Laticínios,11.3 Outros laticínios,Outros laticínios,ativo,43,28,6,,,food
 12101,12. Açúcares e produtos de confeitaria,"12.1 Açúcares, doces e produtos de confeitaria",Açúcar cristal,ativo,35,16,6,,,food
-12102,12. Açúcares e produtos de confeitaria,"12.1 Açúcares, doces e produtos de confeitaria",Açúcar refinado; Açúcar não especificado; Açúcar demerara,ativo,56,19,6,,,food
-12103,12. Açúcares e produtos de confeitaria,"12.1 Açúcares, doces e produtos de confeitaria",Outros,ativo,194,75,6,,,food
-12201,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce a base de leite,ativo,283,98,6,,,food
-12202,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce de fruta,ativo,434,69,6,,,food
+12102,12. Açúcares e produtos de confeitaria,"12.1 Açúcares, doces e produtos de confeitaria",Açúcar,ativo,56,19,6,,,food
+12103,12. Açúcares e produtos de confeitaria,"12.1 Açúcares, doces e produtos de confeitaria",Outros açúcares e adoçantes,ativo,128,55,6,,,food
+12201,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce a base de leite,ativo,288,101,6,,,food
+12202,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce de fruta,ativo,445,76,6,,,food
 12203,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Sorvete,ativo,107,34,6,,,food
-12204,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Outros; Rapadura; Bombom; Chiclete; Chocolate em tablete,ativo,852,296,6,,,food
+12204,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Outros doces,ativo,892,296,6,,,food
 12205,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Pamonha,ativo,6,6,6,,,food
-12301,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Chocolate em pó,ativo,134,9,6,,,food
-12302,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Outros; Polpa de fruta; Gelatina; Mel de abelha,ativo,59,46,6,,,food
-12303,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Mel de abelha,ativo,42,9,6,,,food
+12301,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Chocolate em pó,ativo,225,14,6,,,food
+12302,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Outros produtos de confeitaria,ativo,51,38,6,,,food
+12303,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,"Mel, própolis e geleia real",ativo,53,20,6,,,food
 12304,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Melado de cana,ativo,9,6,6,,,food
 12305,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Gelatina,ativo,32,12,6,,,food
 13101,13. Sais e condimentos,13.1 Sais,Sal grosso,ativo,16,6,6,,,food
 13102,13. Sais e condimentos,13.1 Sais,Sal refinado,ativo,26,14,6,,,food
-13103,13. Sais e condimentos,13.1 Sais,Outros,ativo,34,26,6,,,food
+13103,13. Sais e condimentos,13.1 Sais,Outros sais,ativo,37,28,6,,,food
 13201,13. Sais e condimentos,13.2 Condimentos,Caldo de carne em tablete,ativo,8,6,6,,,food
 13202,13. Sais e condimentos,13.2 Condimentos,Caldo de galinha em tablete,ativo,6,6,6,,,food
 13203,13. Sais e condimentos,13.2 Condimentos,Fermento,ativo,13,6,6,,,food
@@ -181,61 +184,63 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 13205,13. Sais e condimentos,13.2 Condimentos,Massa de tomate,ativo,21,6,6,,,food
 13206,13. Sais e condimentos,13.2 Condimentos,Molho de tomate,ativo,49,19,6,,,food
 13207,13. Sais e condimentos,13.2 Condimentos,Tempero misto,ativo,119,42,6,,,food
-13208,13. Sais e condimentos,13.2 Condimentos,Vinagre de álcool,ativo,17,11,6,,,food
+13208,13. Sais e condimentos,13.2 Condimentos,Vinagre de álcool,ativo,15,9,6,,,food
 13209,13. Sais e condimentos,13.2 Condimentos,Vinagre de vinho,ativo,10,6,6,,,food
-13210,13. Sais e condimentos,13.2 Condimentos,Outros; Vinagre não especificado; Coco ralado; Outros caldos em tablete; Colorau; Leite de coco,ativo,811,511,6,,,food
+13210,13. Sais e condimentos,13.2 Condimentos,Outros condimentos,ativo,787,488,6,,,food
+13211,13. Sais e condimentos,13.2 Condimentos,Outros vinagres,ativo,23,23,6,,,food
 14101,14. Óleos e gorduras,14.1 Óleos,Azeite de oliva,ativo,38,12,6,,,food
 14102,14. Óleos e gorduras,14.1 Óleos,Óleo de milho,ativo,6,6,6,,,food
 14103,14. Óleos e gorduras,14.1 Óleos,Óleo de soja,ativo,9,9,6,,,food
-14104,14. Óleos e gorduras,14.1 Óleos,Óleo não especificado; Óleo de girassol; Óleo de canola x. xOutros,ativo,188,131,6,,,food
+14104,14. Óleos e gorduras,14.1 Óleos,Outros óleos,ativo,200,139,6,,,food
 14201,14. Óleos e gorduras,14.2 Gorduras,Margarina vegetal,ativo,89,18,6,,,food
-14202,14. Óleos e gorduras,14.2 Gorduras,Outras; Banha de porco,ativo,69,63,6,,,food
-15101,15. Bebidas e infusões,15.1 Bebidas alcoólicas,Outras aguardentes; Aguardente de cana,ativo,96,57,6,,,food
+14202,14. Óleos e gorduras,14.2 Gorduras,Banhas e gorduras,ativo,57,55,6,,,food
+15101,15. Bebidas e infusões,15.1 Bebidas alcoólicas,Aguardentes,ativo,98,59,6,,,food
 15102,15. Bebidas e infusões,15.1 Bebidas alcoólicas,Cerveja,ativo,57,31,6,,,food
 15103,15. Bebidas e infusões,15.1 Bebidas alcoólicas,Vinho,ativo,99,11,6,,,food
-15104,15. Bebidas e infusões,15.1 Bebidas alcoólicas,Outras,ativo,172,154,6,,,food
+15104,15. Bebidas e infusões,15.1 Bebidas alcoólicas,Outras bebidas alcoólicas,ativo,164,146,6,,,food
 15201,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Água mineral,ativo,65,12,6,,,food
 15202,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Refrigerante de cola,ativo,70,20,6,,,food
 15203,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Refrigerante de guaraná,ativo,53,17,6,,,food
 15204,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Refrigerante de laranja,ativo,61,13,6,,,food
 15205,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Refrigerante de limão,ativo,70,16,6,,,food
-15206,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Outros refrigerantes; Refrigerante não especificado; Refrigerante de maçã; Refrigerante de uva; Bebida energética,ativo,454,261,6,,,food
+15206,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Outros refrigerantes e bebidas energéticas,ativo,457,264,6,,,food
 15207,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Suco de fruta em pó,ativo,85,12,6,,,food
 15208,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Suco de fruta envasado,ativo,187,93,6,,,food
-15209,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Outras,ativo,58,36,6,,,food
+15209,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Outras bebidas não alcoólicas,ativo,59,37,6,,,food
 15210,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Agua de coco,ativo,6,6,6,,,food
 15211,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Caldo de cana,ativo,10,6,6,,,food
 15212,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Chocolate engarrafado ou encartonado,ativo,35,12,6,,,food
 15301,15. Bebidas e infusões,15.3 Cafés,Café moído,ativo,15,9,6,,,food
 15302,15. Bebidas e infusões,15.3 Cafés,Café solúvel,ativo,54,37,6,,,food
-15303,15. Bebidas e infusões,15.3 Cafés,Outros,ativo,16,6,6,,,food
+15303,15. Bebidas e infusões,15.3 Cafés,Café de cevada,ativo,16,6,6,,,food
 15304,15. Bebidas e infusões,15.3 Cafés,Café em grão,ativo,9,9,6,,,food
 15401,15. Bebidas e infusões,15.4 Chás,Chá-mate,ativo,52,18,6,,,food
-15402,15. Bebidas e infusões,15.4 Chás,Outros; Chá preto,ativo,296,182,6,,,food
+15402,15. Bebidas e infusões,15.4 Chás,"Chás, exceto mate",ativo,297,183,6,,,food
 16016,(sem nível 1),(sem nível 2),Outros,extinto,0,0,0,1987;1995;2002;2008;2017;2024,,food
 16101,16. Outros produtos,16.1 Outros produtos,Frango assado ou defumado,ativo,42,6,6,,,food
-16102,16. Outros produtos,16.1 Outros produtos,Massa; Massa preparada,ativo,98,13,6,,,food
-16103,16. Outros produtos,16.1 Outros produtos,Outros produtos,ativo,303,164,6,,,food
-16104,16. Outros produtos,16.1 Outros produtos,Refeição; Refeição pronta,ativo,900,480,6,,,food
-16105,16. Outros produtos,16.1 Outros produtos,Salgadinho,ativo,109,15,6,,,food
-16106,16. Outros produtos,16.1 Outros produtos,Mistura para bolo; Mistura industrial para bolo,ativo,33,11,6,,,food
+16102,16. Outros produtos,16.1 Outros produtos,Massa preparada,ativo,97,12,6,,,food
+16103,16. Outros produtos,16.1 Outros produtos,Outros produtos alimentícios,ativo,299,166,6,,,food
+16104,16. Outros produtos,16.1 Outros produtos,Refeição pronta,ativo,897,480,6,,,food
+16105,16. Outros produtos,16.1 Outros produtos,Salgadinho,ativo,121,21,6,,,food
+16106,16. Outros produtos,16.1 Outros produtos,Misturas industriais de pães e bolos,ativo,33,11,6,,,food
 16107,16. Outros produtos,16.1 Outros produtos,Aspargo em conserva,ativo,6,6,6,,,food
 16108,16. Outros produtos,16.1 Outros produtos,Cenoura em conserva,ativo,6,6,6,,,food
 16109,16. Outros produtos,16.1 Outros produtos,"Repolho em conserva, cucrute",ativo,10,6,6,,,food
 16110,16. Outros produtos,16.1 Outros produtos,Tomate em lata,ativo,10,6,6,,,food
 16111,16. Outros produtos,16.1 Outros produtos,Palmito em conserva,ativo,6,6,6,,,food
 16112,16. Outros produtos,16.1 Outros produtos,Cogumelo em conserva,ativo,12,6,6,,,food
+16113,16. Outros produtos,16.1 Outros produtos,Carne vegetal e proteína de soja,ativo,40,15,6,,,food
 16201,16. Outros produtos,16.2 Alimentação fora do domicílio,Alimentação fora do domicílio,ativo,1550,596,6,,,food
 31001,31. Servicos_e_taxas,Servicos_e_taxas,Aluguel,ativo,42,27,6,,,outros
 31002,31. Servicos_e_taxas,Servicos_e_taxas,Energia eletrica,ativo,9,8,6,,,outros
-31003,31. Servicos_e_taxas,Servicos_e_taxas,Telefonia,ativo,56,45,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
+31003,31. Servicos_e_taxas,Servicos_e_taxas,Telefonia e internet,ativo,77,54,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
 31005,31. Servicos_e_taxas,Servicos_e_taxas,Gas domestico,ativo,21,14,6,,,outros
 31006,31. Servicos_e_taxas,Servicos_e_taxas,Agua e esgoto,ativo,10,8,6,,,outros
-31007,31. Servicos_e_taxas,Servicos_e_taxas,Outros servicos etc,ativo,295,187,6,,,outros
+31007,31. Servicos_e_taxas,Servicos_e_taxas,Outros servicos etc,ativo,275,179,6,,,outros
 32001,32. Habitacao,Habitacao,"Manutencao do lar, reparos e reforma",ativo,1835,1006,6,,,outros
 32002,32. Habitacao,Habitacao,Artigos de limpeza,ativo,834,334,6,,,outros
 32003,32. Habitacao,Habitacao,Mobiliarios e artigos do lar,ativo,3394,2115,6,,,outros
-32004,32. Habitacao,Habitacao,Eletrodomesticos,ativo,1128,846,6,,,outros
+32004,32. Habitacao,Habitacao,Eletrodomesticos,ativo,1142,858,6,,2026-12-28_arthurwelle_fila-revisao#r1 (convencao),outros
 32005,32. Habitacao,Habitacao,Consertos de artigos do lar,ativo,898,840,6,,,outros
 33001,33. Vestuario,Vestuario,Roupa de homem,ativo,321,209,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r2 (excecao_r1),outros
 33002,33. Vestuario,Vestuario,Roupa de mulher,ativo,480,319,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r2 (excecao_r1),outros
@@ -276,12 +281,13 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 37004,37. Educacao,Educacao,Livros e revistas tecnicas,ativo,61,20,6,,,outros
 37005,37. Educacao,Educacao,Artigos escolares,ativo,433,222,6,,,outros
 37006,37. Educacao,Educacao,Outras educacao,ativo,238,128,6,,,outros
-38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,328,113,6,,,outros
+38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,276,75,6,,,outros
 38002,38. Recreacao_e_cultura,Recreacao_e_cultura,Celular e acessorios,ativo,50,20,5,1987,2026-10-16_claude-v4_recreacao-e-telefonia#r1 (ausencia_estrutural),outros
 38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,139,97,6,,,outros
 38004,38. Recreacao_e_cultura,Recreacao_e_cultura,Diversoes e esportes,ativo,558,292,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
-38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreacao etc,ativo,550,407,6,,,outros
+38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreacao etc,ativo,473,340,6,,,outros
 38006,38. Recreacao_e_cultura,Recreacao_e_cultura,Gastos com viagens,ativo,333,234,6,,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
+38007,38. Recreacao_e_cultura,Recreacao_e_cultura,Instrumentos musicais,ativo,129,105,6,,,outros
 39001,39. Servicos_pessoais,Servicos_pessoais,Fumo,ativo,167,152,6,,,outros
 39002,39. Servicos_pessoais,Servicos_pessoais,Cabeleireiro,ativo,75,28,6,,,outros
 39003,39. Servicos_pessoais,Servicos_pessoais,Manicuro e pedicuro,ativo,17,8,6,,,outros
@@ -291,10 +297,10 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 40002,40. Despesas_diversas,Despesas_diversas,Comunicacao,ativo,85,30,6,,,outros
 40003,40. Despesas_diversas,Despesas_diversas,Cerimonias e festas,ativo,266,140,6,,,outros
 40004,40. Despesas_diversas,Despesas_diversas,Servicos profissionais,ativo,187,115,6,,,outros
-40005,40. Despesas_diversas,Despesas_diversas,Imoveis de uso ocasional,ativo,190,103,6,,,outros
-40006,40. Despesas_diversas,Despesas_diversas,Outras despesas diversas,ativo,103,85,6,,,outros
+40005,40. Despesas_diversas,Despesas_diversas,Imoveis de uso ocasional,ativo,189,102,6,,,outros
+40006,40. Despesas_diversas,Despesas_diversas,Outras despesas diversas,ativo,102,84,6,,,outros
 40007,40. Despesas_diversas,Despesas_diversas,Apostas on-line (bets e jogos de azar on-line),ativo,3,3,2,1987;1995;2002;2008,2026-11-27_arthurwelle_entrada-2024-estruturais#r1 (ausencia_estrutural),outros
-41001,41. Outras_despesas_correntes,Outras_despesas_correntes,Impostos,ativo,201,151,6,,,outros
+41001,41. Outras_despesas_correntes,Outras_despesas_correntes,Impostos,ativo,202,152,6,,,outros
 41002,41. Outras_despesas_correntes,Outras_despesas_correntes,Contribuicoes trabalhistas,ativo,200,136,6,,,outros
 41003,41. Outras_despesas_correntes,Outras_despesas_correntes,Servicos bancarios,ativo,111,75,6,,,outros
 41004,41. Outras_despesas_correntes,Outras_despesas_correntes,Pensoes mesadas e doacoes,ativo,127,61,6,,,outros
@@ -302,7 +308,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 41006,41. Outras_despesas_correntes,Outras_despesas_correntes,Outras despesas,ativo,276,157,6,,,outros
 42001,42. Aumento_do_ativo,Aumento_do_ativo,Imovel aquisicao,ativo,56,29,6,,,outros
 42002,42. Aumento_do_ativo,Aumento_do_ativo,"Jazigo e sepultura (construcao, reforma e aquisicao)",ativo,28,25,6,,,outros
-42003,42. Aumento_do_ativo,Aumento_do_ativo,Outros investimentos,ativo,38,25,6,,,outros
+42003,42. Aumento_do_ativo,Aumento_do_ativo,Outros investimentos,ativo,24,13,6,,2026-12-28_arthurwelle_fila-revisao#r1 (convencao),outros
 43001,43. Diminuicao_do_passivo,Diminuicao_do_passivo,Emprestimo e carne,ativo,42,26,6,,,outros
 43002,43. Diminuicao_do_passivo,Diminuicao_do_passivo,Prestacao de imovel,ativo,14,9,6,,,outros
 44001,44. Rendimento_do_trabalho,Rendimento_do_trabalho,Empregado,ativo,151,91,6,,,outros
@@ -320,7 +326,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 47002,47. Outros_rendimentos,Outros_rendimentos,Emprestimos,ativo,18,12,6,,,outros
 47003,47. Outros_rendimentos,Outros_rendimentos,Aplicacoes de capital,ativo,96,68,6,,,outros
 47004,47. Outros_rendimentos,Outros_rendimentos,Outros renda,ativo,266,214,6,,,outros
-48001,40. Despesas_diversas,Despesas_diversas,Bens para animais,ativo,245,72,6,,,outros
-48002,40. Despesas_diversas,Despesas_diversas,Serviços para animais,ativo,49,18,6,,,outros
+48001,40. Despesas_diversas,Despesas_diversas,Bens para animais,ativo,233,68,6,,,outros
+48002,40. Despesas_diversas,Despesas_diversas,Serviços para animais,ativo,61,22,6,,,outros
 88888,88. Inventário,Inventário,Inventário,ativo,194,158,5,2024,2026-11-27_arthurwelle_entrada-2024-estruturais#r4 (ausencia_estrutural),outros
 89001,42. Aumento_do_ativo,Aumento_do_ativo,Valor declarado do imovel adquirido (nao somar a aquisicao),ativo,30,22,4,2017;2024,2026-11-21_arthurwelle_valor-imovel-2017#r1 (ausencia_estrutural);2026-11-27_arthurwelle_entrada-2024-estruturais#r5 (ausencia_estrutural),outros

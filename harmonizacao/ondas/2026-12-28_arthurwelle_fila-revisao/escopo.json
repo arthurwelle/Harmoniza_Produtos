@@ -1,0 +1,15 @@
+{
+  "onda": "2026-12-28_arthurwelle_fila-revisao",
+  "autor": "arthurwelle",
+  "tipo": "pendencia",
+  "grupos": [],
+  "celulas": [],
+  "pendencias": [
+    "base#q3",
+    "2026-11-21_arthurwelle#q4",
+    "2026-11-21_arthurwelle#q6",
+    "2026-11-21_arthurwelle#q9",
+    "2026-12-06_claude-ia#q1"
+  ],
+  "aberta_em": "2026-12-28"
+}

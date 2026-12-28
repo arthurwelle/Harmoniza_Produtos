@@ -1,0 +1,1941 @@
+{
+ "onda": "2026-12-28_arthurwelle_fila-revisao",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Aplica as respostas da fila de revisão (artefato de celular): 63 nomes curtos de alimentos, mudanças de conteúdo pedidas nos comentários, grupos novos (instrumentos musicais, outras laranjas, tortas, leite com sabor, outros vinagres, carne vegetal e proteína de soja), internet em Telefonia, linha telefônica em Eletrodomésticos e a regra do AGREGADO.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MANTER",
+   "titulo": "Saúde 2017 (quadro 42): células já no grupo das edições anteriores",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "",
+   "motivo_ia": "As oito células já estão nos grupos de 1987-2008; o erro de PROCV foi corrigido por ondas posteriores.",
+   "conflito": null,
+   "impacto": "",
+   "celulas_analisadas": [
+    "2017:42012",
+    "2017:42013",
+    "2017:42025",
+    "2017:42026",
+    "2017:42028",
+    "2017:42056",
+    "2017:42060",
+    "2017:42078"
+   ]
+  },
+  {
+   "id": "p02",
+   "tipo": "MANTER",
+   "titulo": "1995 cópia de 1987: casos evidentes já corrigidos",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "",
+   "motivo_ia": "Conserto e manutenção de móveis em Consertos de artigos do lar e máquina de costura em Eletrodomésticos.",
+   "conflito": null,
+   "impacto": "",
+   "celulas_analisadas": [
+    "1995:901",
+    "1995:902",
+    "1995:1632"
+   ]
+  },
+  {
+   "id": "p03",
+   "tipo": "MOVER",
+   "titulo": "INCRA de outros imóveis 2017 para Impostos",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:47026"
+     ],
+     "para": "41001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6",
+    "ADR 0013"
+   ],
+   "evidencia": "IPTU e ITR de outros imóveis (2017:47006, 47007) já estão em 41001; o tradutor do IBGE 2017 põe os três em Impostos.",
+   "motivo_ia": "INCRA é imposto sobre o imóvel rural; Imóveis de uso ocasional é consumo.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p04",
+   "tipo": "MANTER",
+   "titulo": "Ferramentas 2017 já em Mobiliário; 'Metro' é metrô e 'Lima' é fruta",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [],
+   "evidencia": "",
+   "motivo_ia": "Células já certas.",
+   "conflito": null,
+   "impacto": "",
+   "celulas_analisadas": [
+    "2017:16014",
+    "2017:23007",
+    "2017:41009",
+    "2017:68019"
+   ]
+  },
+  {
+   "id": "p05",
+   "tipo": "MANTER",
+   "titulo": "Skate, patinete e porta-patins 2008 já em Brinquedos",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1"
+   ],
+   "evidencia": "",
+   "motivo_ia": "Baldinho de praia de 2002 divide célula com artigos esportivos (R1).",
+   "conflito": null,
+   "impacto": "",
+   "celulas_analisadas": [
+    "2002:33002",
+    "2008:33003",
+    "2008:33010"
+   ]
+  },
+  {
+   "id": "p06",
+   "tipo": "MOVER",
+   "titulo": "Binóculo, luneta e telescópio 2017 para Outras recreações",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:43044"
+     ],
+     "para": "38005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "1995:1608 BINÓCULOS e as edições de 1987/2002 estão em 38005; só 2017 os põe em Brinquedos.",
+   "motivo_ia": "Desvio de uma edição.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p07",
+   "tipo": "MANTER",
+   "titulo": "Condomínio de jazigo já em Cerimônias e festas nas cinco edições",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [],
+   "evidencia": "",
+   "motivo_ia": "Decisão do revisor registrada na fila de revisão.",
+   "conflito": null,
+   "impacto": "",
+   "celulas_analisadas": [
+    "1987:1107",
+    "1995:1107",
+    "2002:8083",
+    "2008:8076",
+    "2017:45014"
+   ]
+  },
+  {
+   "id": "p08",
+   "tipo": "MANTER",
+   "titulo": "Compra de outros imóveis já fora do consumo",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [],
+   "evidencia": "",
+   "motivo_ia": "Decisão do revisor registrada na fila de revisão.",
+   "conflito": null,
+   "impacto": "",
+   "celulas_analisadas": [
+    "1987:4797",
+    "2002:47094",
+    "2008:47094",
+    "2017:47027"
+   ]
+  },
+  {
+   "id": "p09",
+   "tipo": "MANTER",
+   "titulo": "Cartão de telefone celular 2002 fica em Telefonia",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [],
+   "evidencia": "",
+   "motivo_ia": "Decisão do revisor registrada na fila de revisão.",
+   "conflito": null,
+   "impacto": "",
+   "celulas_analisadas": [
+    "2002:28055"
+   ]
+  },
+  {
+   "id": "p10",
+   "tipo": "MOVER",
+   "titulo": "Linha telefônica em Eletrodomésticos em todas as edições",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:1673",
+      "1995:1697",
+      "2002:16039",
+      "2002:16073",
+      "2002:16098",
+      "2002:16101",
+      "2008:15149",
+      "2008:15165",
+      "2008:15172",
+      "2008:15174",
+      "2017:15098",
+      "2024:211124"
+     ],
+     "para": "32004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "1987:1639, 1995:1639 e 2017:15093 (linha residencial) já estão em 32004; 2002 e 2008 estavam em 42003 Outros investimentos, como o tradutor IBGE 2008 (13.3). A proposta p13 do PR #2 ia no sentido contrário (tudo para 42003).",
+   "motivo_ia": "Decisão humana de conceito: a linha deixou de ser direito revendável; vale o uso mais recente. Contraria o IBGE 2008, por isso o site deve avisar o leitor.",
+   "conflito": null,
+   "impacto": "42003 perde 12 células de linha/ramal/central; 32004 ganha. Série de Eletrodomésticos sobe em 2002 e 2008; aviso na documentação do grupo 32004."
+  },
+  {
+   "id": "p11",
+   "tipo": "REGRA",
+   "titulo": "Linha telefônica é bem durável (Eletrodomésticos), com aviso ao leitor",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": {
+    "tipo": "convencao",
+    "enunciado": "Linha telefônica (residencial, móvel, ramal, central, 'aparelho e linha') fica em 32004 Eletrodomésticos em todas as edições, embora o IBGE 2008 a trate como aumento do ativo. A documentação do grupo avisa o leitor.",
+    "celulas": [],
+    "grupos": [
+     "32004",
+     "42003"
+    ],
+    "anos": [],
+    "evidencia": "Comentário do revisor no item p11 da onda pendencias-formulario."
+   },
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "ADR 0013"
+   ],
+   "evidencia": "",
+   "motivo_ia": "Registrar a exceção ao oficial para que ondas futuras não a desfaçam.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p12",
+   "tipo": "MANTER",
+   "titulo": "Deduções do salário: tratar no pipeline (campo Tipo), não no de-para",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [],
+   "evidencia": "",
+   "motivo_ia": "Decisão do revisor registrada na fila de revisão.",
+   "conflito": null,
+   "impacto": "",
+   "pendencias": [
+    "2026-11-21_arthurwelle#q4"
+   ]
+  },
+  {
+   "id": "p13",
+   "tipo": "REGRA",
+   "titulo": "AGREGADO e cabeçalho de quadro vão para o grupo residual (Outros) do quadro",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": {
+    "tipo": "convencao",
+    "enunciado": "Células AGREGADO (gasto não discriminado dentro do quadro) e códigos-cabeçalho de quadro não são forçados num produto específico: vão para o grupo residual ('Outros ...') do próprio quadro.",
+    "celulas": [],
+    "grupos": [],
+    "anos": [],
+    "evidencia": "Pendência 2026-11-21_arthurwelle#q6; a Cynthia (folhas 37 e 40006) pede o mesmo."
+   },
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [],
+   "evidencia": "",
+   "motivo_ia": "Aplicação célula a célula fica para onda própria (pendência aberta abaixo); aqui só os cabeçalhos de alimentos de 1987 já vistos.",
+   "conflito": null,
+   "impacto": "",
+   "pendencias": [
+    "2026-11-21_arthurwelle#q6"
+   ]
+  },
+  {
+   "id": "p14",
+   "tipo": "MOVER",
+   "titulo": "Cabeçalhos de quadro de 1987 para o residual do quadro",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6400"
+     ],
+     "para": "05105"
+    },
+    {
+     "celulas": [
+      "1987:6900"
+     ],
+     "para": "07103"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "REGRA AGREGADO"
+   ],
+   "evidencia": "",
+   "motivo_ia": "Cabeçalho do quadro 64 vai para Outras farinhas; do quadro 69 para Carne não especificada.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p15",
+   "tipo": "REVISAR",
+   "titulo": "Aplicar a regra do AGREGADO às 42 células espalhadas",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [],
+   "evidencia": "",
+   "motivo_ia": "Listar as células AGREGADO e cabeçalhos de 1987-2024 por quadro e propor o residual de cada uma.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p16",
+   "tipo": "MOVER",
+   "titulo": "Internet (acesso e instalação) em Telefonia em todas as edições",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:1317",
+      "2002:7016",
+      "2002:12023",
+      "2008:6005",
+      "2008:6010",
+      "2008:12022",
+      "2017:6005",
+      "2017:12009",
+      "2024:201007"
+     ],
+     "para": "31003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "ADR 0013"
+   ],
+   "evidencia": "IBGE 2017: Habitação > Telefone e internet. Os pacotes com internet já estão em 31003 (2008:6008-6014, 2017:6008-6017, 2024:201005).",
+   "motivo_ia": "Regra única: conta, acesso e instalação de internet do domicílio em Telefonia. Ficam fora: lan-house e uso fora de casa (40002), outros imóveis (40005), aparelhos (32004) e jogos (38004).",
+   "conflito": null,
+   "impacto": "31007 perde acesso e instalação de internet; 31003 passa a ser Telefonia e internet.",
+   "pendencias": [
+    "2026-11-21_arthurwelle#q9"
+   ]
+  },
+  {
+   "id": "p17",
+   "tipo": "RENOMEAR",
+   "titulo": "31003 passa a se chamar Telefonia e internet",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [],
+   "evidencia": "",
+   "motivo_ia": "Decisão do revisor registrada na fila de revisão.",
+   "conflito": null,
+   "impacto": "",
+   "renomear": {
+    "31003": {
+     "nome": "Telefonia e internet"
+    }
+   }
+  },
+  {
+   "id": "p18",
+   "tipo": "MOVER",
+   "titulo": "Animais: compra e medicamentos em Serviços para animais",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:16018",
+      "2017:13001",
+      "2024:203001",
+      "2008:16024"
+     ],
+     "para": "48002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R1",
+    "R2"
+   ],
+   "evidencia": "1987:1640, 1995:1640 e 2002:16040 juntam compra e tratamento numa célula, em 48002. A compra só se separa de 2008 em diante (2008:16018, 2017:13001, 2024:203001). Medicamento: 2017:13002 e 2024:203003 já em 48002; 2008:16024 estava em 48001.",
+   "motivo_ia": "Como a compra não se separa em três edições, fica junto do serviço em todas, como pediu o revisor.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p19",
+   "tipo": "CRIAR",
+   "titulo": "Grupo novo: Instrumentos musicais",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:1601",
+      "1987:1602",
+      "1987:1603",
+      "1987:1604",
+      "1987:1605",
+      "1987:1606",
+      "1987:1607",
+      "1987:1665",
+      "1995:1601",
+      "1995:1605",
+      "1995:1606",
+      "1995:1607",
+      "1995:1690",
+      "2002:16001",
+      "2002:16005",
+      "2002:16006",
+      "2002:16007",
+      "2002:16090",
+      "2008:16001",
+      "2008:16002",
+      "2008:16003",
+      "2008:16004",
+      "2008:16005",
+      "2008:16006",
+      "2008:16007",
+      "2008:16008",
+      "2008:16009",
+      "2008:16010",
+      "2008:16011",
+      "2008:16012",
+      "2008:16013",
+      "2008:16014",
+      "2008:16015",
+      "2008:16028",
+      "2008:16029",
+      "2008:16030",
+      "2008:16031",
+      "2008:16032",
+      "2008:16033",
+      "2008:16034",
+      "2008:16036",
+      "2008:16037",
+      "2008:16038",
+      "2008:16040",
+      "2017:43013",
+      "2017:43014",
+      "2017:43015",
+      "2017:43016",
+      "2017:43017",
+      "2017:43018",
+      "2017:43019",
+      "2017:43022",
+      "2017:43023",
+      "2017:43024",
+      "2017:43025",
+      "2017:43026",
+      "2017:43027",
+      "2017:43028",
+      "2017:43029",
+      "2017:43030",
+      "2017:43031",
+      "2017:43032",
+      "2017:43033",
+      "2017:43034",
+      "2017:43035",
+      "2017:43036",
+      "2017:43037",
+      "2017:43038",
+      "2017:43039",
+      "2017:43040",
+      "2017:43041",
+      "2017:43042",
+      "2017:43054",
+      "2017:43055",
+      "2024:424015",
+      "2024:424016",
+      "2024:424017",
+      "2024:424018",
+      "2024:424019",
+      "2024:424020",
+      "2024:424021",
+      "2024:424022",
+      "2024:424023",
+      "2024:424024",
+      "2024:424025",
+      "2024:424026",
+      "2024:424027",
+      "2024:424028",
+      "2024:424029",
+      "2024:424030",
+      "2024:424031",
+      "2024:424032",
+      "2024:424033",
+      "2024:424034",
+      "2024:424035",
+      "2024:424036",
+      "2024:424037",
+      "2024:424038",
+      "2024:424039",
+      "2024:424040",
+      "2024:424041",
+      "2024:424042",
+      "2024:424054",
+      "2024:424055",
+      "2024:424058"
+     ],
+     "para": "NOVO:instrumentos"
+    }
+   ],
+   "novos_grupos": {
+    "instrumentos": {
+     "nome": "Instrumentos musicais",
+     "nivel1": "38. Recreacao_e_cultura",
+     "nivel2": "Recreacao_e_cultura",
+     "codigo_sugerido": "38007"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2"
+   ],
+   "evidencia": "Instrumentos e acessórios têm códigos próprios em todas as edições (1987:1601-1607 e 1665; 1995:1601-1607 e 1690; 2002:16001-16007 e 16090; 2008:16001-16015 e 16028-16040; 2017:43013-43042 e 43054-43055; 2024:424015-424042, 424054-424058). Estavam divididos sem critério entre 38001 e 38005.",
+   "motivo_ia": "Distinção observável nos seis anos (R2). Ficam fora: aluguel e conserto de instrumentos (32005, 39004), cabeçalho de 1987/1995 (1600, que junta fotografia e acampamento) e software 2017:43020-43021.",
+   "conflito": null,
+   "impacto": "38001 e 38005 perdem cerca de 100 células; grupo novo 38007.",
+   "pendencias": [
+    "2026-12-06_claude-ia#q1"
+   ]
+  },
+  {
+   "id": "p20",
+   "tipo": "MANTER",
+   "titulo": "Frutas secas e flan 2008-2024: aplicado por onda posterior",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [],
+   "evidencia": "",
+   "motivo_ia": "Fecha as duas propostas adiadas da onda correcoes-2008-alimentos.",
+   "conflito": null,
+   "impacto": "",
+   "celulas_analisadas": [
+    "2008:69024",
+    "2017:69024",
+    "2024:369024",
+    "2008:69028",
+    "2017:69028",
+    "2024:369028"
+   ]
+  },
+  {
+   "id": "p21",
+   "tipo": "MOVER",
+   "titulo": "Arroz japonês 1987/1995 para Arroz",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6337",
+      "1995:6337"
+     ],
+     "para": "01101"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "2002:63037, 2008-2024:63018 ARROZ ESPECIAL JAPONÊS em 01101.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p22",
+   "tipo": "MOVER",
+   "titulo": "Amendoim salgado/torrado 2008-2024 para Outros cereais e amendoim",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:69033",
+      "2017:69033",
+      "2024:369033"
+     ],
+     "para": "01199"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Amendoim em grão está em 01199 em todas as edições. Em 1987-2002 o amendoim salgado/torrado divide célula com o doce (6733, 67033) e fica em 12204; de 2008 em diante tem célula própria (69033).",
+   "motivo_ia": "Pedido do revisor; a série 1987-2002 do amendoim salgado continua dentro de Outros doces por causa da R1.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p23",
+   "tipo": "MOVER",
+   "titulo": "Cogumelo shitake orgânico para Outras hortaliças (com o cogumelo fresco)",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:67122",
+      "2024:367122"
+     ],
+     "para": "02212"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p24",
+   "tipo": "MOVER",
+   "titulo": "Araruta e rabanete saem de Batata-baroa",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6352",
+      "1995:6352",
+      "2002:63052",
+      "2008:64002",
+      "2017:64002",
+      "2024:364002",
+      "1987:6360",
+      "1995:6360"
+     ],
+     "para": "02309"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Rabanete 2002-2024 (63060, 64010) já em 02309; 1987/1995:6360 estava em 02304. Araruta tem código próprio em todas as edições.",
+   "motivo_ia": "Araruta e rabanete vão para Outras hortaliças tuberosas; 02304 fica com batata-baroa/mandioquinha e batata não especificada.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p25",
+   "tipo": "MOVER",
+   "titulo": "Hortaliças fora de lugar (extras)",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:67044",
+      "2017:67044",
+      "2024:367044",
+      "2008:67099",
+      "2017:67099",
+      "2024:367099"
+     ],
+     "para": "02212"
+    },
+    {
+     "celulas": [
+      "2008:67102",
+      "2017:67102",
+      "2024:367102"
+     ],
+     "para": "02107"
+    },
+    {
+     "celulas": [
+      "2017:64027",
+      "2024:364027"
+     ],
+     "para": "02309"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Palmito fresco 1987-2002 (6544, 65044) e o orgânico 2008-2024 (67077) estão em 02212; o comum de 2008-2024 (67044) estava em Outras tuberosas, junto com aspargo e couve-de-bruxelas, que não são tubérculos. Batata yacon estava em 02304.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p26",
+   "tipo": "CRIAR",
+   "titulo": "Grupo novo: Outras laranjas",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6616",
+      "1987:6617",
+      "1987:6618",
+      "1995:6616",
+      "1995:6617",
+      "1995:6618",
+      "2002:66017",
+      "2002:66018",
+      "2008:68017",
+      "2008:68018",
+      "2008:68095",
+      "2008:68097",
+      "2017:68017",
+      "2017:68018",
+      "2017:68095",
+      "2017:68097",
+      "2024:368017",
+      "2024:368018",
+      "2024:368095",
+      "2024:368097"
+     ],
+     "para": "NOVO:outras_laranjas"
+    }
+   ],
+   "novos_grupos": {
+    "outras_laranjas": {
+     "nome": "Outras laranjas",
+     "nivel1": "3. Frutas",
+     "nivel2": "3.1 Frutas de clima tropical",
+     "codigo_sugerido": "03119"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2"
+   ],
+   "evidencia": "Laranja caipira/da China, laranja amarga/da terra, laranja não especificada e (2008+) laranja champagne têm códigos próprios em todas as edições; estavam no residual 03118 com lima, cidra, kinkan e as frutas tropicais.",
+   "motivo_ia": "Distinção observável nos seis anos. Lima, cidra e kinkan ficam em 03118.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p27",
+   "tipo": "MOVER",
+   "titulo": "Uva-passa orgânica para Uva",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:68090",
+      "2017:68090",
+      "2024:368090"
+     ],
+     "para": "03204"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p28",
+   "tipo": "MOVER",
+   "titulo": "Granola 1995/2002 para Flocos de cereais",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:6444",
+      "2002:64044"
+     ],
+     "para": "05206"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "2008-2024:65041 GRANOLA em 05206; 2002:64044 estava em Massa preparada e 1995:6444 em Outras farinhas. Mandiopã só existe em 1987/1995 (6439) e fica em Outras farinhas.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p29",
+   "tipo": "MOVER",
+   "titulo": "Crepe para Outras massas",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:92106",
+      "2008:80061",
+      "2017:80061",
+      "2024:380061"
+     ],
+     "para": "05303"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p30",
+   "tipo": "CRIAR",
+   "titulo": "Grupo novo: Carne vegetal e proteína de soja",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6436",
+      "1995:6436",
+      "2002:64036",
+      "2008:65036",
+      "2017:65036",
+      "2024:365036",
+      "2008:65056",
+      "2017:65056",
+      "2024:365056",
+      "2008:65064",
+      "2017:65064",
+      "2024:365064",
+      "2008:65025",
+      "2017:65025",
+      "2024:365025"
+     ],
+     "para": "NOVO:soja"
+    }
+   ],
+   "novos_grupos": {
+    "soja": {
+     "nome": "Carne vegetal e proteína de soja",
+     "nivel1": "16. Outros produtos",
+     "nivel2": "16.1 Outros produtos",
+     "codigo_sugerido": "16113"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R2"
+   ],
+   "evidencia": "Bife/carne vegetal tem código em todas as edições (6436, 64036, 65036, 365036), mas estava em Outras massas (1987/1995) e Outras farinhas (2002-2024). Proteína de soja 2008-2024 estava em Flocos de cereais e Outros produtos; fibra de soja em Outras massas.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p31",
+   "tipo": "MOVER",
+   "titulo": "Massa de coxinha e polenta semipronta saem de Outras massas",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6442",
+      "1995:6442",
+      "2002:64042",
+      "2008:65042",
+      "2017:65042",
+      "2024:365042"
+     ],
+     "para": "16105"
+    },
+    {
+     "celulas": [
+      "2002:94067",
+      "2008:65045",
+      "2017:65045",
+      "2024:365045"
+     ],
+     "para": "05202"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Risole, folhado e burrito semiprontos (2017/2024) estão em Salgadinho; a coxinha semipronta vai junto. Massa/mistura para polenta é fubá pré-cozido: vai para Fubá e creme de milho (2002:94067 estava em Refeição pronta; 2008-2024:65045 em Outras massas).",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p32",
+   "tipo": "CRIAR",
+   "titulo": "Grupo novo: Tortas",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9235",
+      "1987:9236",
+      "1995:9235",
+      "1995:9236",
+      "2002:92035",
+      "2002:92036",
+      "2002:92100",
+      "2008:80035",
+      "2008:80036",
+      "2008:80058",
+      "2017:80035",
+      "2017:80036",
+      "2017:80058",
+      "2024:380035",
+      "2024:380036",
+      "2024:380058",
+      "2008:80070",
+      "2008:80071",
+      "2008:80072",
+      "2008:80095",
+      "2008:80096",
+      "2017:80070",
+      "2017:80071",
+      "2017:80072",
+      "2017:80095",
+      "2017:80096",
+      "2017:80150",
+      "2024:380070",
+      "2024:380071",
+      "2024:380072",
+      "2024:380095",
+      "2024:380096",
+      "2024:380150"
+     ],
+     "para": "NOVO:tortas"
+    }
+   ],
+   "novos_grupos": {
+    "tortas": {
+     "nome": "Tortas doces e salgadas",
+     "nivel1": "6. Panificados",
+     "nivel2": "6.2 Bolos",
+     "codigo_sugerido": "06202"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R2"
+   ],
+   "evidencia": "Tortas doces e salgadas têm códigos próprios em todas as edições: em Biscoitos (1987/1995), Bolos (2002-2024) e, as light/diet, em Pães (2008-2024). A proposta p07 do PR #2 levava as de 1987/1995 para Bolos; o revisor duvidou que tortas caibam em bolos.",
+   "motivo_ia": "Grupo próprio resolve as três posições e esvazia o desvio de Pães.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p33",
+   "tipo": "MOVER",
+   "titulo": "Carne de porco que estava em carne bovina",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:69105",
+      "2002:69109",
+      "2002:69125"
+     ],
+     "para": "07405"
+    },
+    {
+     "celulas": [
+      "2002:92108"
+     ],
+     "para": "07208"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "2008-2024: carne suína de segunda/músculo (71105) e alcatra suína (71065) em 07405. Carne bovina empanada 2008-2024 (81044) em 07208; a de 2002 (92108) estava entre os suínos.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p34",
+   "tipo": "MOVER",
+   "titulo": "Retalho para pizza (queijo e presunto) para Presunto",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:9273",
+      "2002:92073",
+      "2008:81023",
+      "2017:81023",
+      "2024:381023"
+     ],
+     "para": "07502"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Estava em Linguiça (1995), Outros produtos (2002) e Outras carnes bovinas (2008-2024). Retalho de presunto e de frios (2017/2024: 81070, 81071) estão em 07502.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p35",
+   "tipo": "MOVER",
+   "titulo": "Ave defumada e patê de berinjela saem de carnes suínas",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:81041",
+      "2017:81041",
+      "2024:381041"
+     ],
+     "para": "10107"
+    },
+    {
+     "celulas": [
+      "2002:92111"
+     ],
+     "para": "16104"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Carne de aves defumada 1987-2002 (9291, 92091) em 10107. Patê de berinjela 2008-2024 (81038) em 16104.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p36",
+   "tipo": "MOVER",
+   "titulo": "Cortes frescos de porco saem de Outras carnes suínas salgadas",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:71060",
+      "2017:71060",
+      "2024:371060",
+      "2008:71068",
+      "2017:71068",
+      "2024:371068",
+      "2008:71121",
+      "2017:71121",
+      "2024:371121",
+      "2017:71130",
+      "2024:371130",
+      "2017:71136",
+      "2024:371136",
+      "2017:71138",
+      "2024:371138",
+      "2017:71139",
+      "2024:371139"
+     ],
+     "para": "07405"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "",
+   "motivo_ia": "Carne suína de primeira, bife, panceta, picanha, barriga, fraldinha e patinho são carne fresca do quadro 71. A revisão do resto da família suína (suã, pé, apara, 'carne de porco não especificada') fica para pendência.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p37",
+   "tipo": "MOVER",
+   "titulo": "Carne suína e vísceras (extras)",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:71040",
+      "2017:71040",
+      "2024:371040",
+      "2008:71042",
+      "2017:71042",
+      "2024:371042"
+     ],
+     "para": "08103"
+    },
+    {
+     "celulas": [
+      "2008:71034",
+      "2017:71034",
+      "2024:371034"
+     ],
+     "para": "07404"
+    },
+    {
+     "celulas": [
+      "1987:9027",
+      "2002:90027",
+      "2008:77027",
+      "2017:77027",
+      "2024:377027"
+     ],
+     "para": "07506"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Coração e bofe de porco 1987-2002 em 08103. Pernil 1987-2002 (69034) em 07404 (proposta p06 do PR #2). Carne de porco em conserva de 1995 (9027) em 07506; nas outras edições estava em Outras carnes bovinas.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p38",
+   "tipo": "REVISAR",
+   "titulo": "Família suína: suã, pé, apara e carne não especificada em grupos diferentes",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [],
+   "evidencia": "",
+   "motivo_ia": "Suã, pé fresco, apara e carne de porco não especificada aparecem em 07506, 07405 e 08103 conforme o ano (ex.: 2002:69124 CARNE DE PORCO EM BIFE em Vísceras). Rever a família 7.4/7.5/8.1 inteira.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p39",
+   "tipo": "MOVER",
+   "titulo": "Porco vivo para Outras carnes suínas",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6953",
+      "1995:6953",
+      "2002:69053",
+      "2008:71053",
+      "2017:71053",
+      "2024:371053"
+     ],
+     "para": "07405"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Porco abatido/eviscerado está em 07405 em todas as edições; o vivo estava em Outras carnes salgadas (1987/1995) e em Carnes de outros animais (2002-2024).",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p40",
+   "tipo": "MOVER",
+   "titulo": "Coxa de frango sozinha em Coxa; coxa com asa em Asa",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:91023",
+      "2002:91024",
+      "2002:91042",
+      "2008:78023",
+      "2017:78023",
+      "2024:378023",
+      "2008:78024",
+      "2017:78024",
+      "2024:378024",
+      "2008:78042",
+      "2017:78042",
+      "2024:378042"
+     ],
+     "para": "10103"
+    },
+    {
+     "celulas": [
+      "2002:91025",
+      "2008:78025",
+      "2017:78025",
+      "2024:378025"
+     ],
+     "para": "10101"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Coxa/sobrecoxa não especificada e coxa de ave não especificada estavam em Outras aves e Frango não especificado. 'Coxa e asa' (91025/78025) estava em Frango não especificado; 'coxa e asa não especificada' (91099/78052) já está em 10101.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p41",
+   "tipo": "MOVER",
+   "titulo": "Leite de aveia, vegetal e de amêndoas saem de Leite em pó",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:79119",
+      "2017:79120",
+      "2017:79121",
+      "2024:379119",
+      "2024:379120",
+      "2024:379121"
+     ],
+     "para": "11106"
+    },
+    {
+     "celulas": [
+      "1987:9185",
+      "1995:9185"
+     ],
+     "para": "11105"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Leite de soja líquido 1987-2002 (9189, 91089) em 11106.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p42",
+   "tipo": "CRIAR",
+   "titulo": "Grupo novo: Leite com sabor e achocolatado líquido",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9188",
+      "1995:9188",
+      "2002:91088",
+      "2008:79031",
+      "2017:79031",
+      "2024:379031",
+      "2008:79067",
+      "2017:79067",
+      "2024:379067",
+      "2008:79068",
+      "2017:79068",
+      "2024:379068"
+     ],
+     "para": "NOVO:achocolatado"
+    }
+   ],
+   "novos_grupos": {
+    "achocolatado": {
+     "nome": "Leite com sabor e achocolatado",
+     "nivel1": "11. Laticínios",
+     "nivel2": "11.1 Leite e creme de leite",
+     "codigo_sugerido": "11107"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2"
+   ],
+   "evidencia": "Leite com sabor/achocolatado líquido tem código em todas as edições (9188, 91088, 79031 e as versões light/diet 79067-79068). O achocolatado em pó segue em Chocolate em pó (12301).",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p43",
+   "tipo": "MOVER",
+   "titulo": "Chocolate em pó diet para Chocolate em pó",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:69103",
+      "2017:69103",
+      "2024:369103"
+     ],
+     "para": "12301"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Versões comum (69008) e light (69102) em 12301.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p44",
+   "tipo": "MOVER",
+   "titulo": "Avulsos (extras)",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:91090"
+     ],
+     "para": "10107"
+    },
+    {
+     "celulas": [
+      "2017:69165",
+      "2024:369165"
+     ],
+     "para": "12301"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p45",
+   "tipo": "REVISAR",
+   "titulo": "Itens de 2024 marcados pelo revisor em Outros laticínios",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [],
+   "evidencia": "",
+   "motivo_ia": "Nata sem lactose, bebida láctea sem lactose e recheio para pizza: revisor quer rever.",
+   "conflito": null,
+   "impacto": "",
+   "celulas_analisadas": [
+    "2024:379097",
+    "2024:379104",
+    "2024:379125"
+   ]
+  },
+  {
+   "id": "p46",
+   "tipo": "MOVER",
+   "titulo": "Diet: doces vão para o grupo do doce comum; shake e barra de proteína para Outros produtos",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:69130",
+      "2017:69130",
+      "2024:369130",
+      "2008:69131",
+      "2017:69131",
+      "2024:369131"
+     ],
+     "para": "12204"
+    },
+    {
+     "celulas": [
+      "2008:69132",
+      "2017:69132",
+      "2024:369132",
+      "2008:69133",
+      "2017:69133",
+      "2024:369133"
+     ],
+     "para": "12202"
+    },
+    {
+     "celulas": [
+      "2008:69136",
+      "2017:69136",
+      "2024:369136"
+     ],
+     "para": "12201"
+    },
+    {
+     "celulas": [
+      "2008:69147",
+      "2017:69147",
+      "2024:369147",
+      "2017:69159",
+      "2024:369159"
+     ],
+     "para": "16103"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Cocada e doce de amendoim comuns em 12204; doce de abóbora e de batata-doce em 12202; doce de queijo em 12201.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p47",
+   "tipo": "MOVER",
+   "titulo": "Doces e bebidas 1987/1995 (extras)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6734",
+      "1987:6735",
+      "1995:6735"
+     ],
+     "para": "12202"
+    },
+    {
+     "celulas": [
+      "1987:9338"
+     ],
+     "para": "15209"
+    },
+    {
+     "celulas": [
+      "1995:9334"
+     ],
+     "para": "16103"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Doce de abóbora e de batata-doce 2002-2024 em 12202. 1987:9338 é 'CHOPP (REFRESCO EM SACO PLÁSTICO, BELÉM)', não alcoólico.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p48",
+   "tipo": "MOVER",
+   "titulo": "Própolis e geleia real para Mel",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6761",
+      "1995:6761",
+      "2002:67061",
+      "2008:69061",
+      "2017:69061",
+      "2024:369061",
+      "1995:6762",
+      "2002:67062",
+      "2008:69062",
+      "2017:69062",
+      "2024:369062"
+     ],
+     "para": "12303"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2"
+   ],
+   "evidencia": "",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p49",
+   "tipo": "MOVER",
+   "titulo": "Ajinomoto 1987/1995 para Outros sais",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6807",
+      "1995:6807"
+     ],
+     "para": "13103"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "2002-2024 (68007, 70007) em 13103.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p50",
+   "tipo": "CRIAR",
+   "titulo": "Grupo novo: Outros vinagres",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6835",
+      "1995:6835",
+      "2002:68035",
+      "2002:68088",
+      "2002:68089",
+      "2002:68090",
+      "2008:70035",
+      "2008:70088",
+      "2008:70089",
+      "2008:70090",
+      "2008:70124",
+      "2017:70035",
+      "2017:70088",
+      "2017:70089",
+      "2017:70090",
+      "2017:70124",
+      "2017:70127",
+      "2024:370035",
+      "2024:370088",
+      "2024:370089",
+      "2024:370090",
+      "2024:370124",
+      "2024:370127"
+     ],
+     "para": "NOVO:vinagres"
+    }
+   ],
+   "novos_grupos": {
+    "vinagres": {
+     "nome": "Outros vinagres",
+     "nivel1": "13. Sais e condimentos",
+     "nivel2": "13.2 Condimentos",
+     "codigo_sugerido": "13211"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2"
+   ],
+   "evidencia": "Vinagre de maçã tem código em todas as edições (6835, 68035, 70035), mas estava em Vinagre de álcool (1987/1995) e em Outros condimentos (2002-2024), junto com vinagre não especificado, de arroz, de milho e balsâmico. Vinagre de álcool e de vinho continuam nos seus grupos.",
+   "motivo_ia": "Com isso Outros condimentos fica sem vinagre e pode se chamar Outros condimentos.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p51",
+   "tipo": "MOVER",
+   "titulo": "Óleo de gergelim e gordura de coco/vegetal para Outros óleos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9426",
+      "1995:9426",
+      "1987:9422",
+      "1995:9422",
+      "2002:94022",
+      "2008:84022",
+      "2017:84022",
+      "2024:384022"
+     ],
+     "para": "14104"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Óleo de gergelim 2002-2024 (94026, 84026) já em 14104.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p52",
+   "tipo": "MOVER",
+   "titulo": "Bebidas não alcoólicas de 1995 e aguardente saem de Outras bebidas alcoólicas",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:9359",
+      "1995:9360",
+      "1995:9362"
+     ],
+     "para": "15206"
+    },
+    {
+     "celulas": [
+      "1995:9361"
+     ],
+     "para": "15402"
+    },
+    {
+     "celulas": [
+      "2017:83052",
+      "2024:383052"
+     ],
+     "para": "15101"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Em 1995 os códigos 9359-9362 foram reusados para Taffman, refrigerante dietético, outros chás e Gatorade (em 1987 eram gin, uísque, campari, champanhe), e herdaram o grupo de 1987. Gatorade/Taffman 2002+ em 15206; outros chás em 15402.",
+   "motivo_ia": "Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.",
+   "conflito": null,
+   "impacto": ""
+  },
+  {
+   "id": "p53",
+   "tipo": "RENOMEAR",
+   "titulo": "Nomes curtos para 64 grupos de alimentos",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [],
+   "evidencia": "",
+   "motivo_ia": "Fecha a pendência base#q3. Ficaram sem nome novo, por adiamento do revisor: 02212 e 02304.",
+   "conflito": null,
+   "impacto": "",
+   "renomear": {
+    "01101": {
+     "nome": "Arroz"
+    },
+    "01102": {
+     "nome": "Milho"
+    },
+    "01199": {
+     "nome": "Outros cereais e amendoim"
+    },
+    "01299": {
+     "nome": "Outras leguminosas"
+    },
+    "02104": {
+     "nome": "Couve e brócolis"
+    },
+    "02106": {
+     "nome": "Repolho"
+    },
+    "02107": {
+     "nome": "Outras hortaliças folhosas e florais"
+    },
+    "02201": {
+     "nome": "Abóbora"
+    },
+    "02204": {
+     "nome": "Cebola"
+    },
+    "02309": {
+     "nome": "Outras hortaliças tuberosas"
+    },
+    "03106": {
+     "nome": "Outras bananas"
+    },
+    "03118": {
+     "nome": "Outras frutas tropicais"
+    },
+    "03205": {
+     "nome": "Outras frutas de clima temperado"
+    },
+    "04101": {
+     "nome": "Açaí"
+    },
+    "04104": {
+     "nome": "Outros cocos, castanhas e nozes"
+    },
+    "05105": {
+     "nome": "Outras farinhas"
+    },
+    "05202": {
+     "nome": "Fubá e creme de milho"
+    },
+    "05206": {
+     "nome": "Flocos de cereais (arroz, aveia, mix)"
+    },
+    "05301": {
+     "nome": "Macarrão"
+    },
+    "05303": {
+     "nome": "Outras massas"
+    },
+    "06104": {
+     "nome": "Outros pães (exceto doces)"
+    },
+    "06201": {
+     "nome": "Bolos"
+    },
+    "06303": {
+     "nome": "Biscoitos e roscas"
+    },
+    "07106": {
+     "nome": "Filé mignon"
+    },
+    "07208": {
+     "nome": "Outras carnes bovinas de segunda"
+    },
+    "07405": {
+     "nome": "Outras carnes suínas"
+    },
+    "07503": {
+     "nome": "Salsicha"
+    },
+    "07504": {
+     "nome": "Toucinho"
+    },
+    "07506": {
+     "nome": "Outras carnes suínas salgadas e embutidos"
+    },
+    "07602": {
+     "nome": "Carnes de outros animais"
+    },
+    "08102": {
+     "nome": "Outras vísceras bovinas"
+    },
+    "09109": {
+     "nome": "Outros pescados de água salgada"
+    },
+    "09201": {
+     "nome": "Pescados de água doce"
+    },
+    "10101": {
+     "nome": "Asa de frango (inclui coxa e asa juntas)"
+    },
+    "10102": {
+     "nome": "Frango não especificado"
+    },
+    "10103": {
+     "nome": "Coxa de frango"
+    },
+    "10104": {
+     "nome": "Frango inteiro"
+    },
+    "10106": {
+     "nome": "Peito de frango"
+    },
+    "10107": {
+     "nome": "Outras aves e cortes de frango"
+    },
+    "10202": {
+     "nome": "Outros ovos"
+    },
+    "11101": {
+     "nome": "Creme de leite"
+    },
+    "11105": {
+     "nome": "Leite em pó"
+    },
+    "11106": {
+     "nome": "Outros leites"
+    },
+    "11204": {
+     "nome": "Outros queijos"
+    },
+    "11304": {
+     "nome": "Outros laticínios"
+    },
+    "12102": {
+     "nome": "Açúcar"
+    },
+    "12103": {
+     "nome": "Outros açúcares e adoçantes"
+    },
+    "12204": {
+     "nome": "Outros doces"
+    },
+    "12302": {
+     "nome": "Outros produtos de confeitaria"
+    },
+    "12303": {
+     "nome": "Mel, própolis e geleia real"
+    },
+    "13103": {
+     "nome": "Outros sais"
+    },
+    "13210": {
+     "nome": "Outros condimentos"
+    },
+    "14104": {
+     "nome": "Outros óleos"
+    },
+    "14202": {
+     "nome": "Banhas e gorduras"
+    },
+    "15101": {
+     "nome": "Aguardentes"
+    },
+    "15104": {
+     "nome": "Outras bebidas alcoólicas"
+    },
+    "15206": {
+     "nome": "Outros refrigerantes e bebidas energéticas"
+    },
+    "15209": {
+     "nome": "Outras bebidas não alcoólicas"
+    },
+    "15303": {
+     "nome": "Café de cevada"
+    },
+    "15402": {
+     "nome": "Chás, exceto mate"
+    },
+    "16102": {
+     "nome": "Massa preparada"
+    },
+    "16103": {
+     "nome": "Outros produtos alimentícios"
+    },
+    "16104": {
+     "nome": "Refeição pronta"
+    },
+    "16106": {
+     "nome": "Misturas industriais de pães e bolos"
+    }
+   },
+   "pendencias": [
+    "base#q3"
+   ]
+  }
+ ]
+}

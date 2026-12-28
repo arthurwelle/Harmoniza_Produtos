@@ -1,0 +1,72 @@
+\documentclass[10pt, a4paper, oneside, openany]{report}
+\input{preambulo.tex}
+\input{versao.tex}
+\hypersetup{pdftitle={Harmonização de produtos das POFs 1987-2025: documentação dos grupos}, pdfauthor={Harmoniza Produtos}}
+
+\begin{document}
+
+% ------------------------------------------------------------------ capa ---
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[dcons] (current page.north west) rectangle ([yshift=-120mm]current page.north east);
+  \foreach \a/\i in {1987/0,1995/1,2002/2,2008/3,2017/4,2024/5}
+    \fill[a\a] ([xshift=\i*35mm,yshift=-120mm]current page.north west) rectangle ++(35mm,-5mm);
+  \node[anchor=north west, text=white, text width=165mm, align=left]
+    at ([xshift=22mm,yshift=-38mm]current page.north west)
+    {\sffamily\fontsize{30}{34}\selectfont\bfseries Harmonização de produtos\\ das POFs, 1987-88 a 2024-25\par
+     \vspace{6mm}\fontsize{16}{20}\selectfont\mdseries Documentação dos grupos harmonizados:\\ conteúdo por edição, decisões, regras e limites};
+\end{tikzpicture}
+\vspace*{135mm}
+
+{\sffamily\large
+\begin{tabular}{@{}ll@{}}
+Versão do repositório & \textbf{\versao} \\
+Gerado em & \geradoem \\[2mm]
+Grupos ativos & \ngrupos \\
+Células & \ncelulas \\
+Itens (códigos completos) & \nitens \\
+Decisões registradas & \ndecisoes \\
+\end{tabular}}
+
+\vfill
+{\sffamily\small Gerado automaticamente a partir do repositório \url{https://github.com/arthurwelle/Harmoniza_Produtos}\\
+por \texttt{documentacao/gera\_documentacao.R}.\\ Explorador on-line: \url{https://arthurwelle.github.io/Harmoniza_Produtos/}.}
+\end{titlepage}
+
+\renewcommand{\contentsname}{Sumário}
+\tableofcontents
+
+\input{introducao.tex}
+
+\input{grupos.tex}
+
+% ---------------------------------------------------------------- anexos ---
+\cleardoublepage
+\setthumb{0}{black}{}
+\chapter{Anexo A. Decisões de arquitetura (ADRs)}
+\markboth{Anexo A. ADRs}{}
+Texto integral das ADRs do repositório, na ordem de numeração. Os nomes de arquivos e scripts referem-se ao
+repositório.
+
+{\small\sloppy
+\renewcommand{\section}[1]{\par\goodbreak\vspace{4mm}{\sffamily\large\bfseries\textcolor{cnota}{#1}}\par\vspace{1mm}}
+\renewcommand{\subsection}[1]{\par\vspace{2mm}{\sffamily\normalsize\bfseries #1}\par}
+\renewcommand{\subsubsection}[1]{\par\vspace{1mm}{\sffamily\bfseries #1}\par}
+\input{anexo_adr.tex}}
+
+\chapter{Anexo B. Rodadas de revisão (ondas)}
+\markboth{Anexo B. Ondas}{}
+Cada onda é uma rodada de decisões sobre uma família de produtos ou um problema transversal. A data é a da primeira
+decisão da onda.
+
+\input{anexo_ondas.tex}
+
+\chapter{Anexo C. Grupos extintos}
+\markboth{Anexo C. Grupos extintos}{}
+Códigos de grupos que deixaram de existir. Pela regra de não reuso, não voltam com outro significado.
+
+\begin{description}
+\input{anexo_extintos.tex}
+\end{description}
+
+\end{document}
