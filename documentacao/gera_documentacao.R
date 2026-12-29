@@ -168,6 +168,23 @@ adr <- rbindlist(lapply(adr_arq, function(f) {
 }))
 adr_long <- adr[, .(cod = unlist(cods)), by = .(num, titulo)]
 
+# coleta: questionário, período de referência e registro de cada célula, com o peso no grupo
+# (data/valores/coleta_celulas.csv, gerado a partir dos fatores de anualização dos microdados)
+col <- if (file.exists(file.path(RAIZ, "data/valores/coleta_celulas.csv")))
+  le("data/valores/coleta_celulas.csv") else data.table(ano = character(), codigo = character(), cod_harmo = character())
+if (nrow(col)) {
+  col[, pct_grupo := as.numeric(pct_grupo)]
+  col[, rot := paste0(periodo, fifelse(registro == "mensal", ", mensal", ""))]
+  col[, combo := paste(questionario, periodo, registro, sep = " · ")]
+}
+rot_cel <- setNames(col$rot, paste0(col$ano, ":", col$codigo))
+# mudanças entre edições consecutivas (data/valores/coleta_mudancas.csv): coleta nova = parte do
+# valor do grupo numa combinação que ele não tinha antes; quadro de outro conteúdo = parte do valor
+# num quadro cujo conteúdo não corresponde ao de nenhum quadro em que o grupo estava antes
+cmu <- if (file.exists(file.path(RAIZ, "data/valores/coleta_mudancas.csv")))
+  le("data/valores/coleta_mudancas.csv") else data.table(cod_harmo = character(), para = character())
+for (k in intersect(c("pct_coleta", "pct_quadro"), names(cmu))) set(cmu, j = k, value = as.numeric(cmu[[k]]))
+
 # valores (regiões metropolitanas)
 val <- val[cod != "" & recorte == "Regiões metropolitanas"]
 for (k in c("prev", "tot", "gasto")) set(val, j = k, value = suppressWarnings(as.numeric(val[[k]])))
@@ -239,6 +256,29 @@ ficha <- function(g) {
         linha("Famílias com gasto (\\%)", "mon", "prev", 1),
         if (any(!is.na(v$gasto))) linha("Gasto médio mensal (R\\$ jan/2018)", "mon", "gasto", 2),
         "}")
+  }
+
+  # coleta por edição: composição do valor do grupo e parte que mudou desde a edição anterior
+  cc <- col[cod_harmo == g, .(pct = sum(pct_grupo)), by = .(ano, combo)]
+  if (nrow(cc)) {
+    ant <- NULL
+    lin <- character()
+    for (a in ANOS) {
+      x <- cc[ano == a][order(-pct)]
+      if (!nrow(x)) { ant <- NULL; next }
+      comp <- paste(sprintf("%s (%s\\%%)", esc(x$combo), round(x$pct)), collapse = "; ")
+      mud <- ""
+      mm <- cmu[cod_harmo == g & para == a]
+      if (!is.null(ant) && nrow(mm)) {
+        f <- function(v, rot) if (v >= 95) sprintf("\\textcolor{clacuna}{%s: todo o grupo}", rot) else
+          if (v >= 1) sprintf("\\textcolor{cregra}{%s: %d\\%%}", rot, as.integer(round(v))) else NULL
+        mud <- paste(c(f(mm$pct_coleta, "coleta nova"), f(mm$pct_quadro, "quadro de outro conteúdo")), collapse = "; ")
+      }
+      lin <- c(lin, sprintf("\\ano{%s} & %s & %s \\\\", a, comp, mud))
+      ant <- x
+    }
+    add(sprintf("\\caixa{cnota}{Coleta}{{\\scriptsize Questionário · período de referência · registro (parcela do valor do grupo na edição). Período: o do fator de anualização dos microdados. Registro mensal: último valor mensal e número de meses. À direita, a parte do grupo que mudou em relação à edição anterior.}\\par{\\scriptsize\\setlength{\\tabcolsep}{3pt}\\begin{tabularx}{\\linewidth}{@{}l>{\\raggedright\\arraybackslash}X>{\\raggedright\\arraybackslash}p{2.6cm}@{}}%s\\end{tabularx}}}",
+                paste(lin, collapse = "")))
   }
 
   # notas manuais
@@ -315,16 +355,22 @@ ficha <- function(g) {
     add(sprintf("\\edicao{%s}{%s}", a, nrow(x)))
     for (q in unique(x$quadro)) {
       dq <- desc_quadro[paste0(a, ":", q)]
-      add(sprintf("\\quadro{%s}{%s}", esc(q), if (is.na(dq)) "" else esc(dq)))
       y <- x[quadro == q]
+      # período das células: no cabeçalho se é um só; em cada célula se o quadro mistura períodos
+      rc <- rot_cel[paste0(a, ":", sub("^0+", "", y$codigo))]
+      ru <- unique(rc[!is.na(rc)])
+      dq <- paste(c(if (!is.na(dq)) esc(dq), if (length(ru) == 1) esc(ru)), collapse = " · ")
+      add(sprintf("\\quadro{%s}{%s}", esc(q), dq))
+      tag <- if (length(ru) > 1) ifelse(is.na(rc), "", sprintf(" {\\tiny\\textcolor{cregra}{[%s]}}", esc(rc))) else rep("", nrow(y))
       marc <- ifelse(y$agreg, "celagr",
               ifelse(a == "2024" & y$conf_ult %in% "MEDIA", "celmed",
               ifelse(a == "2024" & y$conf_ult %in% "BAIXA", "celbai",
               ifelse(nzchar(y$decisao) & y$tipo != "ATRIBUIR", "celmov", "celpad"))))
       corm <- ifelse(marc == "celmov", cor_tipo[y$tipo], "")
       corm[is.na(corm)] <- "tmover"
-      add(sprintf("\\cel{%s}{%s}{%s}{%s}", marc, corm, esc(y$codigo),
-                  vapply(y$descs, function(s) gsub(",(?! )", ",\\\\hspace{0pt}", paste(esc(s), collapse = "; "), perl = TRUE), "")))
+      add(sprintf("\\cel{%s}{%s}{%s}{%s%s}", marc, corm, esc(y$codigo),
+                  vapply(y$descs, function(s) gsub(",(?! )", ",\\\\hspace{0pt}", paste(esc(s), collapse = "; "), perl = TRUE), ""),
+                  tag))
     }
   }
   add("}")
