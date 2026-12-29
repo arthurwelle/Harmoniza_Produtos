@@ -282,6 +282,7 @@ Cod_harmo,nome,nivel1,nivel2,status,criado_em,extinto_em,substituido_por,nome_or
 37004,Livros e revistas tecnicas,37. Educacao,Educacao,ativo,base,,,Livros_e_revistas_tecnicas
 37005,Artigos escolares,37. Educacao,Educacao,ativo,base,,,Artigos_escolares
 37006,Outras educacao,37. Educacao,Educacao,ativo,base,,,Outras_educacao
+37007,Aulas de esporte e atividade fisica,37. Educacao,Educacao,ativo,2026-12-29_arthurwelle_cursos-e-esporte,,,
 38001,Brinquedos e jogos,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,base,,,Brinquedos_e_jogos
 38002,Celular e acessorios,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,base,,,Celular_e_acessorios
 38003,Periodicos livros e revistas,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,base,,,Periodicos_livros_e_revistas

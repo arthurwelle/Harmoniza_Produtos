@@ -278,10 +278,11 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 36010,36. Assistencia_a_saude,Assistencia_a_saude,Outras assistencia saude,ativo,144,78,6,,2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1),outros
 37001,37. Educacao,Educacao,Cursos regulares,ativo,59,40,6,,,outros
 37002,37. Educacao,Educacao,Curso superior,ativo,63,30,6,,,outros
-37003,37. Educacao,Educacao,Outros cursos,ativo,323,236,6,,,outros
+37003,37. Educacao,Educacao,Outros cursos,ativo,261,176,6,,2026-12-29_arthurwelle_cursos-e-esporte#r1 (excecao_r1);2026-12-29_arthurwelle_cursos-e-esporte#r2 (excecao_r1),outros
 37004,37. Educacao,Educacao,Livros e revistas tecnicas,ativo,74,26,6,,,outros
 37005,37. Educacao,Educacao,Artigos escolares,ativo,425,216,6,,,outros
-37006,37. Educacao,Educacao,Outras educacao,ativo,217,119,6,,,outros
+37006,37. Educacao,Educacao,Outras educacao,ativo,196,107,6,,,outros
+37007,37. Educacao,Educacao,Aulas de esporte e atividade fisica,ativo,83,72,5,1987,2026-12-29_arthurwelle_cursos-e-esporte#r1 (excecao_r1);2026-12-29_arthurwelle_cursos-e-esporte#r2 (excecao_r1),outros
 38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,276,75,6,,,outros
 38002,38. Recreacao_e_cultura,Recreacao_e_cultura,Celular e acessorios,ativo,50,20,5,1987,2026-10-16_claude-v4_recreacao-e-telefonia#r1 (ausencia_estrutural),outros
 38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,145,99,6,,,outros

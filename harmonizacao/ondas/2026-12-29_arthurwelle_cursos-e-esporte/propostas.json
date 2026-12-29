@@ -1,0 +1,219 @@
+{
+ "onda": "2026-12-29_arthurwelle_cursos-e-esporte",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Devolve a Outros cursos dez células de curso livre que estavam em Outras educação e cria o grupo Aulas de esporte e atividade física (37007) com 72 células de 1995 a 2024, com exceção R1 para os códigos genéricos 1987:4302 e 2002:49040.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "Cursos livres que estão em Outras educação voltam para Outros cursos",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:49003",
+      "2002:49004",
+      "2008:49004",
+      "2017:49013",
+      "2017:49014",
+      "2017:49016",
+      "2017:49085",
+      "2024:430015",
+      "2024:430016",
+      "2024:430018"
+     ],
+     "para": "37003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6",
+    "R7"
+   ],
+   "evidencia": "Mesmo curso em 37003 nas outras edições: aula particular (1987:4303, 1995:4903, 2008:49003, 2017:49022, 2024:430032 em 37003; só 2002:49003 em 37006); curso em disco ou fita (1987:4304, 1995:4904, 2017:49055, 2024:430058 em 37003; 2002:49004 e 2008:49004 em 37006); preparatório para concurso (2008:49076 em 37003; 2017:49013 e 2024:430015 em 37006); informática (1995:4939, 2002:49039, 2008:49039 em 37003; 2017:49014 e 2024:430016 em 37006); música (1995:4938, 2002:49038, 2008:49038 em 37003; 2017:49016 e 2024:430018 em 37006); DVD ou CD de cursos (2017:49085) é o análogo de 2017:49055. 37006 reúne taxas, uniforme, transporte, formatura e associações escolares: nenhum curso. Pendência 2026-12-28_arthurwelle_incorpora-pr2-pr3#q2 (PR #2, q3).",
+   "motivo_ia": "A série de Outros cursos perde e a de Outras educação ganha valor conforme a edição por efeito de classificação herdada da base. Pôr o mesmo curso no mesmo grupo em todas as edições torna as duas séries comparáveis (R6). Cada célula tem um só item ou itens do mesmo curso; sem R1 envolvida.",
+   "conflito": null,
+   "impacto": "37003 ganha 10 células (2002 2, 2008 1, 2017 4, 2024 3); 37006 perde as mesmas. Nenhum vazio criado.",
+   "pendencias": [
+    "2026-12-28_arthurwelle_incorpora-pr2-pr3#q2"
+   ]
+  },
+  {
+   "id": "p02",
+   "tipo": "CRIAR",
+   "titulo": "Grupo novo: Aulas de esporte e atividade física, em Educação",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:4934",
+      "1995:4936",
+      "1995:4937",
+      "1995:4943",
+      "2002:49034",
+      "2002:49036",
+      "2002:49037",
+      "2002:49043",
+      "2002:49058",
+      "2008:49034",
+      "2008:49036",
+      "2008:49037",
+      "2008:49040",
+      "2008:49043",
+      "2008:49058",
+      "2008:49059",
+      "2008:49060",
+      "2008:49061",
+      "2008:49062",
+      "2008:49063",
+      "2008:49064",
+      "2008:49066",
+      "2017:49017",
+      "2017:49025",
+      "2017:49026",
+      "2017:49027",
+      "2017:49028",
+      "2017:49065",
+      "2017:49066",
+      "2017:49067",
+      "2017:49068",
+      "2017:49069",
+      "2017:49070",
+      "2017:49071",
+      "2017:49072",
+      "2017:49073",
+      "2017:49074",
+      "2017:49093",
+      "2017:49097",
+      "2017:49098",
+      "2017:49099",
+      "2017:49100",
+      "2017:49101",
+      "2024:429004",
+      "2024:429005",
+      "2024:429006",
+      "2024:429007",
+      "2024:429008",
+      "2024:429009",
+      "2024:429010",
+      "2024:429011",
+      "2024:429012",
+      "2024:429013",
+      "2024:429014",
+      "2024:429015",
+      "2024:429016",
+      "2024:429017",
+      "2024:429018",
+      "2024:429019",
+      "2024:429020",
+      "2024:429021",
+      "2024:429022",
+      "2024:429023",
+      "2024:429024",
+      "2024:429025",
+      "2024:429026",
+      "2024:429027",
+      "2024:429028",
+      "2024:429029",
+      "2024:429030",
+      "2024:429031",
+      "2024:429032"
+     ],
+     "para": "NOVO:aulas_esporte"
+    }
+   ],
+   "novos_grupos": {
+    "aulas_esporte": {
+     "nome": "Aulas de esporte e atividade fisica",
+     "nivel1": "37. Educacao",
+     "nivel2": "Educacao",
+     "codigo_sugerido": "37007"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fronteira do quadro 29 da POF 2024 (aulas de esporte e atividade física: natação, hidroginástica, ginástica, pilates, ioga, dança, balé, esportes com bola, lutas, capoeira, canoagem, xadrez e outras), aplicada às edições anteriores pelas descrições. Código próprio em 1995 (4934 ginástica, 4936 baile/balé, 4937 ioga, 4943 natação), 2002 (49034, 49036, 49037, 49043; capoeira 49058 estava em 37006), 2008 (49034-49064 e curso de dança 49066), 2017 (49017, 49025-49028, 49065-49074, 49093, 49097-49101) e 2024 (429004-429032; canoagem 429021 estava em 37006). hp_particao.py com as exceções 1987:4302 e 2002:49040 (p03, p04): esporte vira componente próprio de 72 células (particao_r1.md). Parcela de 37003 em valor monetário RM que vai para o grupo novo: 1995 10,6%; 2002 16,7%; 2008 20,0%; 2017 19,6%; 2024 35,0%. Em 2024, 35% de 37003 foi coletado no quadro 29, junto com a academia (relatório, seção 6.7).",
+   "motivo_ia": "As aulas de esporte crescem num ritmo diferente dos cursos e, em 2024, passaram a ser perguntadas no quadro da academia; dentro de 37003 essa mudança de quadro contamina a série de cursos. Separadas, a quebra fica isolada num grupo identificável e o usuário pode somá-las à academia (38004) e ao personal (39005) numa leitura de atividade física. Distinção observável de 1995 a 2024 (R2); 1987 e parte de 2002 ficam fora pelas exceções R1.",
+   "conflito": null,
+   "impacto": "Cria 37007 com 72 células (1995 4, 2002 5, 2008 13, 2017 21, 2024 29); 37003 perde 70 e 37006 perde 2 (2002:49058, 2024:429021). 37007 fica vazio em 1987 (alerta A01, não é ausência estrutural: as aulas estão em 1987:4302) e subestimado em 2002 (escolinhas em 2002:49040)."
+  },
+  {
+   "id": "p03",
+   "tipo": "REGRA",
+   "titulo": "Exceção R1: 1987:4302 (outros cursos com ginástica, balé e ioga) fica em Outros cursos",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": {
+    "tipo": "excecao_r1",
+    "enunciado": "1987:4302 reúne cursos livres (auto-escola, datilografia, música, supletivo, motorista) e aulas de ginástica, balé e ioga. Fica em 37003 pelo conceito dominante (curso) e não propaga a R1 entre curso e esporte; as aulas de esporte de 1987 são contaminação documentada de 37003 e 37007 fica vazio em 1987.",
+    "celulas": [
+     "1987:4302"
+    ],
+    "grupos": [
+     "37003",
+     "37007"
+    ],
+    "anos": [
+     "1987"
+    ],
+    "evidencia": "Itens da célula: AUTO-ESCOLA; CURSO DE BALE; CURSO DE DATILOGRAFIA; CURSO DE DIRECAO DE VEICULOS; CURSO DE GINASTICA; CURSO DE IOGA; CURSO DE MOTORISTA; CURSO DE MUSICA; CURSO SUPLETIVO; OUTROS CURSOS (SUPLETIVO, GINASTICA, DATILOGRAFIA, ETC.). 7 de 10 itens são curso. 89% do valor de 37003 em 1987."
+   },
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R1",
+    "ADR 0003"
+   ],
+   "evidencia": "Ver regra. hp_particao.py: sem esta exceção e a de p04, esporte e curso formam um só componente com as 355 células de 37003 e 37006.",
+   "motivo_ia": "Sem a exceção, a R1 estrita impede separar aulas de esporte de cursos em qualquer edição por causa de um código genérico de 1987. A junção não é absurda no sentido da ADR 0003 (é um código-resto de cursos livres), por isso é exceção estrutural com aprovação do dono, no padrão da ADR 0012: conceito dominante claro e desdobramento que só uma célula impede.",
+   "conflito": {
+    "decisao_anterior": "ADR 0003: exceção R1 só para junção absurda; junção apenas inconveniente não é exceção.",
+    "nova_evidencia": "Código-resto de 1987 junta curso e esporte; a distinção é observável de 1995 a 2024 e a quebra de quadro de 2024 só pode ser isolada com grupo próprio.",
+    "solucao": "Exceção registrada em ADR próprio, com o custo explícito (37007 vazio em 1987)."
+   },
+   "impacto": "37003 de 1987 continua com as aulas de esporte; 37007 sem dado em 1987."
+  },
+  {
+   "id": "p04",
+   "tipo": "REGRA",
+   "titulo": "Exceção R1: 2002:49040 (cursos e escolinhas de esporte) fica em Outros cursos",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": {
+    "tipo": "excecao_r1",
+    "enunciado": "2002:49040 reúne cursos livres, técnicos e profissionalizantes e escolinhas de esporte (futebol, vôlei, basquete, handebol, tênis, lutas) e curso de dança. Fica em 37003 pelo conceito dominante (curso) e não propaga a R1 entre curso e esporte; 37007 fica subestimado em 2002.",
+    "celulas": [
+     "2002:49040"
+    ],
+    "grupos": [
+     "37003",
+     "37007"
+    ],
+    "anos": [
+     "2002"
+    ],
+    "evidencia": "26 itens: 17 de curso (auto-escola, cabeleireiro, capacitação, corte e costura, culinária, desenho, direção, eletricista, enfermagem, pintura, secretariado, teatro, vigilante, preparatório, profissionalizante, técnico, outros cursos) e 9 de esporte ou dança. 20,2% do valor de 37003 em 2002."
+   },
+   "revoga": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R1",
+    "ADR 0003"
+   ],
+   "evidencia": "Ver regra e p03.",
+   "motivo_ia": "Mesmo caso de p03: código genérico de 2002 que impediria a separação em todas as edições. Em 2008 o IBGE desfez a junção (49059-49064 só esporte), sinal de que a distinção é a pretendida.",
+   "conflito": {
+    "decisao_anterior": "ADR 0003: exceção R1 só para junção absurda.",
+    "nova_evidencia": "Ver p03; em 2008 o IBGE separou as escolinhas em códigos próprios.",
+    "solucao": "Exceção registrada em ADR próprio, com o custo explícito (37007 subestimado em 2002)."
+   },
+   "impacto": "37003 de 2002 continua com as escolinhas e o curso de dança; a série de 37007 em 2002 não é comparável às demais."
+  }
+ ]
+}

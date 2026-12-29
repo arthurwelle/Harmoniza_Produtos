@@ -1,0 +1,5 @@
+padrao,conceito,nota
+^agregado|^despesas com educacao|^outros cursos$,agregado,"código-total ou genérico do quadro, sem conteúdo próprio"
+teoria esportiva|^mudanca,curso,"curso técnico sobre esporte, não aula de esporte"
+ginast|natac|bale|^baile$|ioga|pilates|futebol|futsal|volei|basquet|tenis|handeb|judo|karate|boxe|luta|capoeira|jiu|muay|taekw|skate|surf|atletismo|corrida|vela$|xadrez|esportiv|danca|canoagem|escolinha,esporte,"aula de esporte ou atividade física (fronteira do quadro 29 de 2024)"
+.,curso,"curso livre, técnico, profissionalizante, preparatório ou outra despesa de educação"

@@ -342,6 +342,7 @@ Despesas de consumo > Educação > Outros cursos;1987;Regiões metropolitanas;mo
 Despesas de consumo > Educação > Livros e revistas tecnicas;1987;Regiões metropolitanas;mon;37004;ok;19.0789;9.0324;0.28316;0.2848;
 Despesas de consumo > Educação > Artigos escolares;1987;Regiões metropolitanas;mon;37005;ok;47.8138;9.9776;0.31279;0.3146;
 Despesas de consumo > Educação > Outras educacao;1987;Regiões metropolitanas;mon;37006;ok;24.0771;14.4551;0.45316;0.45578;
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;1987;Regiões metropolitanas;mon;37007;ausente;;;;;
 Despesas de consumo > Recreação e cultura;1987;Regiões metropolitanas;mon;;ok;75.9068;3.968;3.96799;3.99091;
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1987;Regiões metropolitanas;mon;38001;ok;42.0891;22.1554;0.87912;0.8842;
 Despesas de consumo > Recreação e cultura > Celular e acessorios;1987;Regiões metropolitanas;mon;38002;ausente;;;;;
@@ -708,6 +709,7 @@ Despesas de consumo > Educação > Outros cursos;1987;Regiões metropolitanas;to
 Despesas de consumo > Educação > Livros e revistas tecnicas;1987;Regiões metropolitanas;tot;37004;ok;19.0789;9.0324;0.27412;0.2848;
 Despesas de consumo > Educação > Artigos escolares;1987;Regiões metropolitanas;tot;37005;ok;47.8138;9.9776;0.3028;0.3146;
 Despesas de consumo > Educação > Outras educacao;1987;Regiões metropolitanas;tot;37006;ok;24.0771;14.4551;0.43868;0.45578;
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;1987;Regiões metropolitanas;tot;37007;ausente;;;;;
 Despesas de consumo > Recreação e cultura;1987;Regiões metropolitanas;tot;;ok;75.9068;3.8412;3.84121;3.99091;
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1987;Regiões metropolitanas;tot;38001;ok;42.0891;22.1554;0.85104;0.8842;
 Despesas de consumo > Recreação e cultura > Celular e acessorios;1987;Regiões metropolitanas;tot;38002;ausente;;;;;
@@ -1070,10 +1072,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;1995;Reg
 Despesas de consumo > Educação;1995;Regiões metropolitanas;mon;;ok;51.2484;4.0225;4.02247;4.25034;171.0324
 Despesas de consumo > Educação > Cursos regulares;1995;Regiões metropolitanas;mon;37001;ok;17.6025;48.2889;1.94241;2.05245;82.5897
 Despesas de consumo > Educação > Curso superior;1995;Regiões metropolitanas;mon;37002;ok;4.214;20.0027;0.8046;0.85018;34.2111
-Despesas de consumo > Educação > Outros cursos;1995;Regiões metropolitanas;mon;37003;ok;14.4627;17.5728;0.70686;0.74691;30.0552
+Despesas de consumo > Educação > Outros cursos;1995;Regiões metropolitanas;mon;37003;ok;12.7656;15.7008;0.63156;0.66734;26.8535
 Despesas de consumo > Educação > Livros e revistas tecnicas;1995;Regiões metropolitanas;mon;37004;ok;8.4104;3.8419;0.15454;0.16329;6.5709
 Despesas de consumo > Educação > Artigos escolares;1995;Regiões metropolitanas;mon;37005;ok;33.6373;5.5942;0.22502;0.23777;9.5678
 Despesas de consumo > Educação > Outras educacao;1995;Regiões metropolitanas;mon;37006;ok;13.806;4.6995;0.18904;0.19974;8.0377
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;1995;Regiões metropolitanas;mon;37007;ok;2.9036;1.872;0.0753;0.07957;3.2017
 Despesas de consumo > Recreação e cultura;1995;Regiões metropolitanas;mon;;ok;65.1137;3.1384;3.13839;3.31618;133.442
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1995;Regiões metropolitanas;mon;38001;ok;32.0852;14.8963;0.4675;0.49399;19.8779
 Despesas de consumo > Recreação e cultura > Celular e acessorios;1995;Regiões metropolitanas;mon;38002;ok;0.1374;0.2745;0.00862;0.0091;0.3663
@@ -1436,10 +1439,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;1995;Reg
 Despesas de consumo > Educação;1995;Regiões metropolitanas;tot;;ok;51.2484;4.0225;4.02247;4.25034;171.0324
 Despesas de consumo > Educação > Cursos regulares;1995;Regiões metropolitanas;tot;37001;ok;17.6025;48.2889;1.94241;2.05245;82.5897
 Despesas de consumo > Educação > Curso superior;1995;Regiões metropolitanas;tot;37002;ok;4.214;20.0027;0.8046;0.85018;34.2111
-Despesas de consumo > Educação > Outros cursos;1995;Regiões metropolitanas;tot;37003;ok;14.4627;17.5728;0.70686;0.74691;30.0552
+Despesas de consumo > Educação > Outros cursos;1995;Regiões metropolitanas;tot;37003;ok;12.7656;15.7008;0.63156;0.66734;26.8535
 Despesas de consumo > Educação > Livros e revistas tecnicas;1995;Regiões metropolitanas;tot;37004;ok;8.4104;3.8419;0.15454;0.16329;6.5709
 Despesas de consumo > Educação > Artigos escolares;1995;Regiões metropolitanas;tot;37005;ok;33.6373;5.5942;0.22502;0.23777;9.5678
 Despesas de consumo > Educação > Outras educacao;1995;Regiões metropolitanas;tot;37006;ok;13.806;4.6995;0.18904;0.19974;8.0377
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;1995;Regiões metropolitanas;tot;37007;ok;2.9036;1.872;0.0753;0.07957;3.2017
 Despesas de consumo > Recreação e cultura;1995;Regiões metropolitanas;tot;;ok;65.1137;3.1384;3.13839;3.31618;133.442
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1995;Regiões metropolitanas;tot;38001;ok;32.0852;14.8963;0.4675;0.49399;19.8779
 Despesas de consumo > Recreação e cultura > Celular e acessorios;1995;Regiões metropolitanas;tot;38002;ok;0.1374;0.2745;0.00862;0.0091;0.3663
@@ -1802,10 +1806,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2002;Bra
 Despesas de consumo > Educação;2002;Brasil;mon;;ok;62.8504;4.8351;4.83513;4.94313;141.2929
 Despesas de consumo > Educação > Cursos regulares;2002;Brasil;mon;37001;ok;11.192;31.1375;1.50554;1.53917;43.9951
 Despesas de consumo > Educação > Curso superior;2002;Brasil;mon;37002;ok;6.095;36.2807;1.75422;1.7934;51.2621
-Despesas de consumo > Educação > Outros cursos;2002;Brasil;mon;37003;ok;16.5034;14.586;0.70525;0.72101;20.609
+Despesas de consumo > Educação > Outros cursos;2002;Brasil;mon;37003;ok;15.0857;12.61;0.60971;0.62333;17.8171
 Despesas de consumo > Educação > Livros e revistas tecnicas;2002;Brasil;mon;37004;ok;11.6761;3.5201;0.1702;0.17401;4.9737
 Despesas de consumo > Educação > Artigos escolares;2002;Brasil;mon;37005;ok;51.7666;8.5284;0.41236;0.42157;12.05
-Despesas de consumo > Educação > Outras educacao;2002;Brasil;mon;37006;ok;24.4283;5.9473;0.28756;0.29398;8.4031
+Despesas de consumo > Educação > Outras educacao;2002;Brasil;mon;37006;ok;23.6247;5.4721;0.26458;0.27049;7.7317
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2002;Brasil;mon;37007;ok;4.4322;2.4511;0.11852;0.12116;3.4633
 Despesas de consumo > Recreação e cultura;2002;Brasil;mon;;ok;57.2706;2.6984;2.69845;2.75872;78.8544
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2002;Brasil;mon;38001;ok;29.9403;12.6833;0.34225;0.3499;10.0014
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2002;Brasil;mon;38002;ok;12.4053;10.3693;0.27981;0.28606;8.1767
@@ -2168,10 +2173,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2002;Reg
 Despesas de consumo > Educação;2002;Regiões metropolitanas;mon;;ok;68.835;6.0423;6.04231;6.20479;237.2293
 Despesas de consumo > Educação > Cursos regulares;2002;Regiões metropolitanas;mon;37001;ok;17.1276;34.7028;2.09685;2.15323;82.3252
 Despesas de consumo > Educação > Curso superior;2002;Regiões metropolitanas;mon;37002;ok;8.8929;36.1393;2.18365;2.24237;85.733
-Despesas de consumo > Educação > Outros cursos;2002;Regiões metropolitanas;mon;37003;ok;23.2161;14.4692;0.87428;0.89779;34.3253
+Despesas de consumo > Educação > Outros cursos;2002;Regiões metropolitanas;mon;37003;ok;20.2773;12.0224;0.72643;0.74596;28.5206
 Despesas de consumo > Educação > Livros e revistas tecnicas;2002;Regiões metropolitanas;mon;37004;ok;16.4067;3.5256;0.21303;0.21876;8.3638
 Despesas de consumo > Educação > Artigos escolares;2002;Regiões metropolitanas;mon;37005;ok;55.4905;6.1194;0.36976;0.3797;14.5171
-Despesas de consumo > Educação > Outras educacao;2002;Regiões metropolitanas;mon;37006;ok;27.2231;5.0436;0.30475;0.31295;11.965
+Despesas de consumo > Educação > Outras educacao;2002;Regiões metropolitanas;mon;37006;ok;26.2667;4.603;0.27813;0.2856;10.9196
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2002;Regiões metropolitanas;mon;37007;ok;7.4616;2.8875;0.17447;0.17916;6.85
 Despesas de consumo > Recreação e cultura;2002;Regiões metropolitanas;mon;;ok;68.8611;3.236;3.23604;3.32306;127.0514
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2002;Regiões metropolitanas;mon;38001;ok;32.7267;11.156;0.36101;0.37072;14.1739
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2002;Regiões metropolitanas;mon;38002;ok;19.1765;10.548;0.34134;0.35052;13.4014
@@ -2534,10 +2540,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2002;Bra
 Despesas de consumo > Educação;2002;Brasil;tot;;ok;64.3167;4.0365;4.03648;4.80219;144.1272
 Despesas de consumo > Educação > Cursos regulares;2002;Brasil;tot;37001;ok;11.192;30.5252;1.23214;1.46588;43.9951
 Despesas de consumo > Educação > Curso superior;2002;Brasil;tot;37002;ok;6.095;35.5672;1.43566;1.70801;51.2621
-Despesas de consumo > Educação > Outros cursos;2002;Brasil;tot;37003;ok;16.5034;14.2992;0.57718;0.68667;20.609
+Despesas de consumo > Educação > Outros cursos;2002;Brasil;tot;37003;ok;15.0857;12.3621;0.49899;0.59365;17.8171
 Despesas de consumo > Educação > Livros e revistas tecnicas;2002;Brasil;tot;37004;ok;16.2399;4.4505;0.17964;0.21372;6.4143
 Despesas de consumo > Educação > Artigos escolares;2002;Brasil;tot;37005;ok;52.9518;8.6229;0.34806;0.41409;12.4279
-Despesas de consumo > Educação > Outras educacao;2002;Brasil;tot;37006;ok;25.9485;6.5351;0.26379;0.31383;9.4189
+Despesas de consumo > Educação > Outras educacao;2002;Brasil;tot;37006;ok;25.1698;6.0693;0.24499;0.29146;8.7475
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2002;Brasil;tot;37007;ok;4.4322;2.4029;0.09699;0.11539;3.4633
 Despesas de consumo > Recreação e cultura;2002;Brasil;tot;;ok;59.3255;2.2936;2.29358;2.72867;81.8949
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2002;Brasil;tot;38001;ok;32.4969;13.4843;0.30927;0.36794;11.0429
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2002;Brasil;tot;38002;ok;13.4092;11.1057;0.25472;0.30304;9.095
@@ -2900,10 +2907,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2002;Reg
 Despesas de consumo > Educação;2002;Regiões metropolitanas;tot;;ok;70.2241;5.0036;5.00361;6.0722;239.4819
 Despesas de consumo > Educação > Cursos regulares;2002;Regiões metropolitanas;tot;37001;ok;17.1276;34.3764;1.72006;2.0874;82.3252
 Despesas de consumo > Educação > Curso superior;2002;Regiões metropolitanas;tot;37002;ok;8.8929;35.7994;1.79126;2.17381;85.733
-Despesas de consumo > Educação > Outros cursos;2002;Regiões metropolitanas;tot;37003;ok;23.2161;14.3331;0.71717;0.87034;34.3253
+Despesas de consumo > Educação > Outros cursos;2002;Regiões metropolitanas;tot;37003;ok;20.2773;11.9093;0.5959;0.72316;28.5206
 Despesas de consumo > Educação > Livros e revistas tecnicas;2002;Regiões metropolitanas;tot;37004;ok;20.4627;4.0107;0.20068;0.24354;9.605
 Despesas de consumo > Educação > Artigos escolares;2002;Regiões metropolitanas;tot;37005;ok;56.7098;6.2209;0.31127;0.37775;14.898
-Despesas de consumo > Educação > Outras educacao;2002;Regiões metropolitanas;tot;37006;ok;28.3306;5.2594;0.26316;0.31936;12.5954
+Despesas de consumo > Educação > Outras educacao;2002;Regiões metropolitanas;tot;37006;ok;27.434;4.8229;0.24132;0.29286;11.55
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2002;Regiões metropolitanas;tot;37007;ok;7.4616;2.8603;0.14312;0.17369;6.85
 Despesas de consumo > Recreação e cultura;2002;Regiões metropolitanas;tot;;ok;70.5265;2.7528;2.75276;3.34065;131.7519
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2002;Regiões metropolitanas;tot;38001;ok;35.0541;11.6879;0.32174;0.39045;15.3991
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2002;Regiões metropolitanas;tot;38002;ok;20.8964;11.343;0.31225;0.37893;14.9446
@@ -3266,10 +3274,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2008;Bra
 Despesas de consumo > Educação;2008;Brasil;mon;;ok;55.1418;3.522;3.52201;3.61809;106.9384
 Despesas de consumo > Educação > Cursos regulares;2008;Brasil;mon;37001;ok;7.4771;27.8969;0.98253;1.00934;29.8326
 Despesas de consumo > Educação > Curso superior;2008;Brasil;mon;37002;ok;6.6587;38.0729;1.34093;1.37751;40.7145
-Despesas de consumo > Educação > Outros cursos;2008;Brasil;mon;37003;ok;14.8253;16.125;0.56792;0.58342;17.2438
+Despesas de consumo > Educação > Outros cursos;2008;Brasil;mon;37003;ok;12.3597;12.8819;0.4537;0.46608;13.7757
 Despesas de consumo > Educação > Livros e revistas tecnicas;2008;Brasil;mon;37004;ok;7.8731;3.5504;0.12504;0.12846;3.7967
 Despesas de consumo > Educação > Artigos escolares;2008;Brasil;mon;37005;ok;44.4259;8.305;0.2925;0.30048;8.8813
-Despesas de consumo > Educação > Outras educacao;2008;Brasil;mon;37006;ok;14.2405;6.0498;0.21307;0.21889;6.4696
+Despesas de consumo > Educação > Outras educacao;2008;Brasil;mon;37006;ok;14.2394;6.0493;0.21306;0.21887;6.469
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2008;Brasil;mon;37007;ok;3.8076;3.2436;0.11424;0.11736;3.4687
 Despesas de consumo > Recreação e cultura;2008;Brasil;mon;;ok;60.0056;2.2713;2.27128;2.33325;68.9628
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2008;Brasil;mon;38001;ok;26.0241;14.8739;0.33783;0.34704;10.2574
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2008;Brasil;mon;38002;ok;24.9959;15.7359;0.35741;0.36716;10.8519
@@ -3632,10 +3641,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2008;Reg
 Despesas de consumo > Educação;2008;Regiões metropolitanas;mon;;ok;55.1755;4.2079;4.20793;4.34966;162.0259
 Despesas de consumo > Educação > Cursos regulares;2008;Regiões metropolitanas;mon;37001;ok;10.7436;31.7088;1.33428;1.37922;51.3764
 Despesas de consumo > Educação > Curso superior;2008;Regiões metropolitanas;mon;37002;ok;8.4549;38.2421;1.6092;1.6634;61.9622
-Despesas de consumo > Educação > Outros cursos;2008;Regiões metropolitanas;mon;37003;ok;16.9761;16.3584;0.68835;0.71153;26.5048
+Despesas de consumo > Educação > Outros cursos;2008;Regiões metropolitanas;mon;37003;ok;13.6059;12.0687;0.50784;0.52495;19.5545
 Despesas de consumo > Educação > Livros e revistas tecnicas;2008;Regiões metropolitanas;mon;37004;ok;9.438;3.5515;0.14945;0.15448;5.7544
 Despesas de consumo > Educação > Artigos escolares;2008;Regiões metropolitanas;mon;37005;ok;41.7275;5.5099;0.23185;0.23966;8.9274
 Despesas de consumo > Educação > Outras educacao;2008;Regiões metropolitanas;mon;37006;ok;12.7091;4.6293;0.1948;0.20136;7.5007
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2008;Regiões metropolitanas;mon;37007;ok;5.2998;4.2896;0.1805;0.18658;6.9503
 Despesas de consumo > Recreação e cultura;2008;Regiões metropolitanas;mon;;ok;65.7846;2.5042;2.5042;2.58855;96.4239
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2008;Regiões metropolitanas;mon;38001;ok;26.3046;12.7628;0.3196;0.33037;12.3063
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2008;Regiões metropolitanas;mon;38002;ok;25.7849;12.0271;0.30118;0.31133;11.597
@@ -3998,10 +4008,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2008;Bra
 Despesas de consumo > Educação;2008;Brasil;tot;;ok;56.4755;2.9327;2.93268;3.46404;108.6283
 Despesas de consumo > Educação > Cursos regulares;2008;Brasil;tot;37001;ok;7.4771;27.463;0.8054;0.95133;29.8326
 Despesas de consumo > Educação > Curso superior;2008;Brasil;tot;37002;ok;6.6587;37.4806;1.09919;1.29834;40.7145
-Despesas de consumo > Educação > Outros cursos;2008;Brasil;tot;37003;ok;14.8253;15.8741;0.46554;0.54989;17.2438
+Despesas de consumo > Educação > Outros cursos;2008;Brasil;tot;37003;ok;12.3597;12.6815;0.37191;0.43929;13.7757
 Despesas de consumo > Educação > Livros e revistas tecnicas;2008;Brasil;tot;37004;ok;10.3809;4.3447;0.12742;0.1505;4.7196
 Despesas de consumo > Educação > Artigos escolares;2008;Brasil;tot;37005;ok;45.6496;8.7607;0.25692;0.30347;9.5166
-Despesas de consumo > Educação > Outras educacao;2008;Brasil;tot;37006;ok;15.1632;6.0769;0.17822;0.21051;6.6013
+Despesas de consumo > Educação > Outras educacao;2008;Brasil;tot;37006;ok;15.1621;6.0764;0.1782;0.21049;6.6007
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2008;Brasil;tot;37007;ok;3.8076;3.1932;0.09365;0.11061;3.4687
 Despesas de consumo > Recreação e cultura;2008;Brasil;tot;;ok;62.7489;1.9775;1.97754;2.33584;73.2493
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2008;Brasil;tot;38001;ok;28.024;15.4753;0.30603;0.36148;11.3356
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2008;Brasil;tot;38002;ok;29.0355;17.9876;0.35571;0.42016;13.1758
@@ -4364,10 +4375,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2008;Reg
 Despesas de consumo > Educação;2008;Regiões metropolitanas;tot;;ok;56.5057;3.5214;3.52142;4.22076;163.9351
 Despesas de consumo > Educação > Cursos regulares;2008;Regiões metropolitanas;tot;37001;ok;10.7436;31.3395;1.1036;1.32276;51.3764
 Despesas de consumo > Educação > Curso superior;2008;Regiões metropolitanas;tot;37002;ok;8.4549;37.7967;1.33098;1.59531;61.9622
-Despesas de consumo > Educação > Outros cursos;2008;Regiões metropolitanas;tot;37003;ok;16.9761;16.1678;0.56934;0.68241;26.5048
+Despesas de consumo > Educação > Outros cursos;2008;Regiões metropolitanas;tot;37003;ok;13.6059;11.9282;0.42004;0.50346;19.5545
 Despesas de consumo > Educação > Livros e revistas tecnicas;2008;Regiões metropolitanas;tot;37004;ok;11.9757;4.0843;0.14383;0.17239;6.6956
 Despesas de consumo > Educação > Artigos escolares;2008;Regiões metropolitanas;tot;37005;ok;43.0994;5.9863;0.2108;0.25267;9.8136
 Despesas de consumo > Educação > Outras educacao;2008;Regiões metropolitanas;tot;37006;ok;13.4302;4.6254;0.16288;0.19523;7.5826
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2008;Regiões metropolitanas;tot;37007;ok;5.2998;4.2397;0.1493;0.17895;6.9503
 Despesas de consumo > Recreação e cultura;2008;Regiões metropolitanas;tot;;ok;68.1548;2.1681;2.16811;2.59868;100.9332
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2008;Regiões metropolitanas;tot;38001;ok;28.0925;13.1215;0.28449;0.34099;13.244
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2008;Regiões metropolitanas;tot;38002;ok;30.0933;14.1263;0.30627;0.3671;14.2582
@@ -4730,10 +4742,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2017;Bra
 Despesas de consumo > Educação;2017;Brasil;mon;;ok;49.9891;5.3838;5.38377;5.55873;161.7495
 Despesas de consumo > Educação > Cursos regulares;2017;Brasil;mon;37001;ok;9.1507;38.0885;2.0506;2.11724;61.608
 Despesas de consumo > Educação > Curso superior;2017;Brasil;mon;37002;ok;8.5421;34.1486;1.83848;1.89823;55.2352
-Despesas de consumo > Educação > Outros cursos;2017;Brasil;mon;37003;ok;9.4179;10.2916;0.55407;0.57208;16.6465
+Despesas de consumo > Educação > Outros cursos;2017;Brasil;mon;37003;ok;9.339;9.8418;0.52986;0.54708;15.919
 Despesas de consumo > Educação > Livros e revistas tecnicas;2017;Brasil;mon;37004;ok;6.6349;3.6437;0.19617;0.20255;5.8937
 Despesas de consumo > Educação > Artigos escolares;2017;Brasil;mon;37005;ok;35.4084;4.9857;0.26842;0.27714;8.0644
-Despesas de consumo > Educação > Outras educacao;2017;Brasil;mon;37006;ok;20.3592;8.8418;0.47602;0.49149;14.3016
+Despesas de consumo > Educação > Outras educacao;2017;Brasil;mon;37006;ok;18.9454;7.2687;0.39133;0.40405;11.7571
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2017;Brasil;mon;37007;ok;2.8303;2.0229;0.10891;0.11245;3.272
 Despesas de consumo > Recreação e cultura;2017;Brasil;mon;;ok;60.738;2.8381;2.8381;2.93034;85.2677
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2017;Brasil;mon;38001;ok;31.8925;11.1559;0.31662;0.32691;9.5124
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2017;Brasil;mon;38002;ok;32.1342;41.8393;1.18744;1.22603;35.6754
@@ -5096,10 +5109,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2017;Reg
 Despesas de consumo > Educação;2017;Regiões metropolitanas;mon;;ok;52.7809;6.7211;6.72113;6.97383;264.4928
 Despesas de consumo > Educação > Cursos regulares;2017;Regiões metropolitanas;mon;37001;ok;13.1446;43.2277;2.90539;3.01463;114.3342
 Despesas de consumo > Educação > Curso superior;2017;Regiões metropolitanas;mon;37002;ok;11.2979;31.9836;2.14966;2.23048;84.5942
-Despesas de consumo > Educação > Outros cursos;2017;Regiões metropolitanas;mon;37003;ok;12.6264;10.0123;0.67294;0.69824;26.4818
+Despesas de consumo > Educação > Outros cursos;2017;Regiões metropolitanas;mon;37003;ok;12.2609;9.2052;0.61869;0.64196;24.3471
 Despesas de consumo > Educação > Livros e revistas tecnicas;2017;Regiões metropolitanas;mon;37004;ok;9.5862;3.3523;0.22532;0.23379;8.8667
 Despesas de consumo > Educação > Artigos escolares;2017;Regiões metropolitanas;mon;37005;ok;35.6484;3.653;0.24552;0.25475;9.6618
-Despesas de consumo > Educação > Outras educacao;2017;Regiões metropolitanas;mon;37006;ok;20.4802;7.7711;0.52231;0.54194;20.554
+Despesas de consumo > Educação > Outras educacao;2017;Regiões metropolitanas;mon;37006;ok;18.7343;6.2281;0.4186;0.43434;16.4728
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2017;Regiões metropolitanas;mon;37007;ok;3.9728;2.3501;0.15796;0.16389;6.2159
 Despesas de consumo > Recreação e cultura;2017;Regiões metropolitanas;mon;;ok;67.7609;3.1281;3.12807;3.24568;123.097
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2017;Regiões metropolitanas;mon;38001;ok;34.3571;10.5492;0.32999;0.34239;12.9858
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2017;Regiões metropolitanas;mon;38002;ok;35.2238;36.4879;1.14137;1.18428;44.9155
@@ -5462,10 +5476,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2017;Bra
 Despesas de consumo > Educação;2017;Brasil;tot;;ok;52.944;4.4351;4.43506;5.42816;169.8623
 Despesas de consumo > Educação > Cursos regulares;2017;Brasil;tot;37001;ok;9.1507;36.2694;1.60857;1.96876;61.608
 Despesas de consumo > Educação > Curso superior;2017;Brasil;tot;37002;ok;8.5421;32.5176;1.44218;1.76511;55.2352
-Despesas de consumo > Educação > Outros cursos;2017;Brasil;tot;37003;ok;9.4179;9.8;0.43464;0.53196;16.6465
+Despesas de consumo > Educação > Outros cursos;2017;Brasil;tot;37003;ok;9.339;9.3717;0.41564;0.50871;15.919
 Despesas de consumo > Educação > Livros e revistas tecnicas;2017;Brasil;tot;37004;ok;13.0904;7.3873;0.32763;0.40099;12.5482
 Despesas de consumo > Educação > Artigos escolares;2017;Brasil;tot;37005;ok;37.0613;5.1409;0.228;0.27906;8.7325
-Despesas de consumo > Educação > Outras educacao;2017;Brasil;tot;37006;ok;24.2209;8.8848;0.39404;0.48228;15.0919
+Despesas de consumo > Educação > Outras educacao;2017;Brasil;tot;37006;ok;22.8958;7.3868;0.32761;0.40097;12.5474
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2017;Brasil;tot;37007;ok;2.8303;1.9263;0.08543;0.10456;3.272
 Despesas de consumo > Recreação e cultura;2017;Brasil;tot;;ok;64.3179;2.3848;2.38475;2.91875;91.3356
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2017;Brasil;tot;38001;ok;35.2652;11.7424;0.28003;0.34273;10.725
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2017;Brasil;tot;38002;ok;35.5185;43.4689;1.03662;1.26875;39.7026
@@ -5828,10 +5843,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2017;Reg
 Despesas de consumo > Educação;2017;Regiões metropolitanas;tot;;ok;55.424;5.4695;5.46946;6.84011;272.6202
 Despesas de consumo > Educação > Cursos regulares;2017;Regiões metropolitanas;tot;37001;ok;13.1446;41.939;2.29384;2.86867;114.3342
 Despesas de consumo > Educação > Curso superior;2017;Regiões metropolitanas;tot;37002;ok;11.2979;31.0301;1.69718;2.12249;84.5942
-Despesas de consumo > Educação > Outros cursos;2017;Regiões metropolitanas;tot;37003;ok;12.6264;9.7138;0.53129;0.66444;26.4818
+Despesas de consumo > Educação > Outros cursos;2017;Regiões metropolitanas;tot;37003;ok;12.2609;8.9308;0.48847;0.61087;24.3471
 Despesas de consumo > Educação > Livros e revistas tecnicas;2017;Regiões metropolitanas;tot;37004;ok;14.6147;5.5123;0.30149;0.37705;15.0276
 Despesas de consumo > Educação > Artigos escolares;2017;Regiões metropolitanas;tot;37005;ok;37.1981;3.8654;0.21142;0.2644;10.5378
-Despesas de consumo > Educação > Outras educacao;2017;Regiões metropolitanas;tot;37006;ok;23.6909;7.9395;0.43425;0.54307;21.6446
+Despesas de consumo > Educação > Outras educacao;2017;Regiões metropolitanas;tot;37006;ok;22.0366;6.4425;0.35237;0.44067;17.5634
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2017;Regiões metropolitanas;tot;37007;ok;3.9728;2.2801;0.12471;0.15596;6.2159
 Despesas de consumo > Recreação e cultura;2017;Regiões metropolitanas;tot;;ok;70.8772;2.6067;2.6067;3.25994;129.9287
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2017;Regiões metropolitanas;tot;38001;ok;37.438;11.1136;0.2897;0.3623;14.4398
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2017;Regiões metropolitanas;tot;38002;ok;38.5677;38.0268;0.99125;1.23965;49.4077
@@ -6194,10 +6210,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2024;Bra
 Despesas de consumo > Educação;2024;Brasil;mon;;ok;39.1146;4.7279;4.72787;4.93902;148.8056
 Despesas de consumo > Educação > Cursos regulares;2024;Brasil;mon;37001;ok;7.6864;39.2114;1.85386;1.93666;58.3487
 Despesas de consumo > Educação > Curso superior;2024;Brasil;mon;37002;ok;10.0554;34.7581;1.64332;1.71671;51.722
-Despesas de consumo > Educação > Outros cursos;2024;Brasil;mon;37003;ok;10.574;12.7409;0.60237;0.62927;18.9591
+Despesas de consumo > Educação > Outros cursos;2024;Brasil;mon;37003;ok;7.0845;9.3492;0.44202;0.46176;13.9121
 Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Brasil;mon;37004;ok;3.3976;4.2336;0.20016;0.2091;6.2999
 Despesas de consumo > Educação > Artigos escolares;2024;Brasil;mon;37005;ok;21.0901;3.073;0.14529;0.15178;4.5728
-Despesas de consumo > Educação > Outras educacao;2024;Brasil;mon;37006;ok;10.6874;5.983;0.28287;0.2955;8.9031
+Despesas de consumo > Educação > Outras educacao;2024;Brasil;mon;37006;ok;9.5714;4.6263;0.21873;0.22849;6.8842
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2024;Brasil;mon;37007;ok;5.5765;4.7484;0.2245;0.23453;7.0659
 Despesas de consumo > Recreação e cultura;2024;Brasil;mon;;ok;62.8486;2.754;2.75398;2.87697;86.679
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Brasil;mon;38001;ok;25.2978;8.6037;0.23694;0.24753;7.4576
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Brasil;mon;38002;ok;29.3623;31.5533;0.86897;0.90778;27.3501
@@ -6560,10 +6577,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2024;Reg
 Despesas de consumo > Educação;2024;Regiões metropolitanas;mon;;ok;41.3601;5.7224;5.72244;6.02149;219.1598
 Despesas de consumo > Educação > Cursos regulares;2024;Regiões metropolitanas;mon;37001;ok;10.4502;43.3868;2.48278;2.61253;95.0864
 Despesas de consumo > Educação > Curso superior;2024;Regiões metropolitanas;mon;37002;ok;12.4259;32.0778;1.83563;1.93156;70.3016
-Despesas de consumo > Educação > Outros cursos;2024;Regiões metropolitanas;mon;37003;ok;12.9102;13.8196;0.79082;0.83215;30.2871
+Despesas de consumo > Educação > Outros cursos;2024;Regiões metropolitanas;mon;37003;ok;8.7182;9.7619;0.55862;0.58781;21.3941
 Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Regiões metropolitanas;mon;37004;ok;4.0969;4.152;0.2376;0.25001;9.0995
 Despesas de consumo > Educação > Artigos escolares;2024;Regiões metropolitanas;mon;37005;ok;19.2264;2.0289;0.1161;0.12217;4.4466
-Despesas de consumo > Educação > Outras educacao;2024;Regiões metropolitanas;mon;37006;ok;10.1167;4.5349;0.25951;0.27307;9.9386
+Despesas de consumo > Educação > Outras educacao;2024;Regiões metropolitanas;mon;37006;ok;8.6398;3.4672;0.19841;0.20878;7.5988
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2024;Regiões metropolitanas;mon;37007;ok;6.9712;5.1254;0.2933;0.30863;11.2328
 Despesas de consumo > Recreação e cultura;2024;Regiões metropolitanas;mon;;ok;66.4769;3.0154;3.01541;3.173;115.4853
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Regiões metropolitanas;mon;38001;ok;24.5606;8.0201;0.24184;0.25448;9.262
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Regiões metropolitanas;mon;38002;ok;28.8638;26.1536;0.78864;0.82985;30.2036
@@ -6926,10 +6944,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2024;Bra
 Despesas de consumo > Educação;2024;Brasil;tot;;ok;56.5046;8.9314;8.93138;10.65707;384.1995
 Despesas de consumo > Educação > Cursos regulares;2024;Brasil;tot;37001;ok;37.7765;62.1549;5.55129;6.62389;238.7987
 Despesas de consumo > Educação > Curso superior;2024;Brasil;tot;37002;ok;13.4066;21.4788;1.91835;2.28901;82.5215
-Despesas de consumo > Educação > Outros cursos;2024;Brasil;tot;37003;ok;13.4201;6.472;0.57804;0.68973;24.8654
+Despesas de consumo > Educação > Outros cursos;2024;Brasil;tot;37003;ok;8.9526;4.8596;0.43403;0.5179;18.6707
 Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Brasil;tot;37004;ok;9.5196;3.6776;0.32846;0.39192;14.1292
 Despesas de consumo > Educação > Artigos escolares;2024;Brasil;tot;37005;ok;22.7577;1.3646;0.12188;0.14543;5.2428
-Despesas de consumo > Educação > Outras educacao;2024;Brasil;tot;37006;ok;18.1749;4.8521;0.43336;0.5171;18.6419
+Despesas de consumo > Educação > Outras educacao;2024;Brasil;tot;37006;ok;16.9721;4.2072;0.37576;0.44836;16.164
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2024;Brasil;tot;37007;ok;7.1486;2.2573;0.20161;0.24056;8.6726
 Despesas de consumo > Recreação e cultura;2024;Brasil;tot;;ok;65.7387;2.1867;2.18666;2.60916;94.0633
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Brasil;tot;38001;ok;27.1933;8.6282;0.18867;0.22512;8.116
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Brasil;tot;38002;ok;31.48;32.4886;0.71042;0.84768;30.5598
@@ -7292,10 +7311,11 @@ Despesas de consumo > Assistência à saúde > Outras assistencia saude;2024;Reg
 Despesas de consumo > Educação;2024;Regiões metropolitanas;tot;;ok;56.8524;8.5974;8.59736;10.44203;439.9306
 Despesas de consumo > Educação > Cursos regulares;2024;Regiões metropolitanas;tot;37001;ok;34.1925;58.4064;5.0214;6.09881;256.9474
 Despesas de consumo > Educação > Curso superior;2024;Regiões metropolitanas;tot;37002;ok;16.0005;24.796;2.1318;2.58921;109.0852
-Despesas de consumo > Educação > Outros cursos;2024;Regiões metropolitanas;tot;37003;ok;16.1731;8.7049;0.74839;0.90897;38.2956
+Despesas de consumo > Educação > Outros cursos;2024;Regiões metropolitanas;tot;37003;ok;10.7598;6.2994;0.54159;0.65779;27.7132
 Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Regiões metropolitanas;tot;37004;ok;8.7098;3.4296;0.29485;0.35811;15.0876
 Despesas de consumo > Educação > Artigos escolares;2024;Regiões metropolitanas;tot;37005;ok;20.8836;1.1494;0.09882;0.12002;5.0566
-Despesas de consumo > Educação > Outras educacao;2024;Regiões metropolitanas;tot;37006;ok;15.3972;3.5137;0.30209;0.36691;15.4581
+Despesas de consumo > Educação > Outras educacao;2024;Regiões metropolitanas;tot;37006;ok;13.7554;2.9029;0.24957;0.30312;12.7708
+Despesas de consumo > Educação > Aulas de esporte e atividade fisica;2024;Regiões metropolitanas;tot;37007;ok;8.8906;3.0163;0.25932;0.31497;13.2697
 Despesas de consumo > Recreação e cultura;2024;Regiões metropolitanas;tot;;ok;69.4628;2.4185;2.41855;2.93748;123.7581
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Regiões metropolitanas;tot;38001;ok;26.3851;7.9545;0.19238;0.23366;9.8443
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Regiões metropolitanas;tot;38002;ok;30.9197;26.9999;0.65301;0.79312;33.4146
