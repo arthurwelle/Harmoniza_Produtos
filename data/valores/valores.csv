@@ -1,7 +1,7 @@
 ﻿caminho;ano;recorte;modo;cod;status;prev;cat;tot;tot_sa;gasto
 Despesas de consumo;1987;Regiões metropolitanas;mon;;ok;99.8594;;100.0;100.0;
-Despesas de consumo > Alimentação;1987;Regiões metropolitanas;mon;;ok;99.1469;23.2981;23.29809;23.43269;
-Despesas de consumo > Alimentação > No domicílio;1987;Regiões metropolitanas;mon;;ok;98.3976;75.5082;17.59197;17.6936;
+Despesas de consumo > Alimentação;1987;Regiões metropolitanas;mon;;ok;99.1469;23.2988;23.29883;23.43343;
+Despesas de consumo > Alimentação > No domicílio;1987;Regiões metropolitanas;mon;;ok;98.3976;75.5058;17.59197;17.6936;
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;1987;Regiões metropolitanas;mon;;ok;71.0412;7.168;1.26099;1.26827;
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;1987;Regiões metropolitanas;mon;;ok;63.2148;63.2635;0.79774;0.80235;
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;1987;Regiões metropolitanas;mon;01101;ok;58.0623;93.5982;0.74667;0.75099;
@@ -283,7 +283,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;1987;Regiões metropolitanas;mon;16111;ok;2.5566;3.2533;0.02053;0.02065;
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;1987;Regiões metropolitanas;mon;16112;ok;0.3748;0.5489;0.00346;0.00348;
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;1987;Regiões metropolitanas;mon;16113;ok;0.1719;0.1782;0.00112;0.00113;
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;1987;Regiões metropolitanas;mon;16201;ok;78.5967;24.4918;5.70613;5.73909;
+Despesas de consumo > Alimentação > Fora do domicílio;1987;Regiões metropolitanas;mon;;ok;78.6019;24.4942;5.70686;5.73983;
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;1987;Regiões metropolitanas;mon;16201;ok;78.5967;99.9871;5.70613;5.73909;
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;1987;Regiões metropolitanas;mon;16202;ok;0.1608;0.0129;0.00074;0.00074;
 Despesas de consumo > Habitação;1987;Regiões metropolitanas;mon;;ok;99.6303;21.7273;21.72731;21.27513;
 Despesas de consumo > Habitação > Aluguel;1987;Regiões metropolitanas;mon;31001;ok;30.5222;2.6436;0.57438;;
 Despesas de consumo > Habitação > Energia eletrica;1987;Regiões metropolitanas;mon;31002;ok;93.1431;7.9894;1.73589;1.74592;
@@ -333,13 +335,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;1987;Regiões metr
 Despesas de consumo > Assistência à saúde > Exames diversos;1987;Regiões metropolitanas;mon;36008;ok;12.7651;3.8423;0.25408;0.25555;
 Despesas de consumo > Assistência à saúde > Material de tratamento;1987;Regiões metropolitanas;mon;36009;ok;19.6634;6.8592;0.45358;0.4562;
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;1987;Regiões metropolitanas;mon;36010;ok;13.4753;4.0726;0.26931;0.27086;
-Despesas de consumo > Educação;1987;Regiões metropolitanas;mon;;ok;65.1222;3.1357;3.13569;3.15381;
-Despesas de consumo > Educação > Cursos regulares;1987;Regiões metropolitanas;mon;37001;ok;30.3302;49.4516;1.55065;1.55961;
-Despesas de consumo > Educação > Curso superior;1987;Regiões metropolitanas;mon;37002;ok;0.1044;0.1367;0.00429;0.00431;
-Despesas de consumo > Educação > Outros cursos;1987;Regiões metropolitanas;mon;37003;ok;17.5979;16.9544;0.53164;0.53471;
-Despesas de consumo > Educação > Livros e revistas tecnicas;1987;Regiões metropolitanas;mon;37004;ok;19.0789;9.0303;0.28316;0.2848;
-Despesas de consumo > Educação > Artigos escolares;1987;Regiões metropolitanas;mon;37005;ok;47.8138;9.9752;0.31279;0.3146;
-Despesas de consumo > Educação > Outras educacao;1987;Regiões metropolitanas;mon;37006;ok;24.0771;14.4517;0.45316;0.45578;
+Despesas de consumo > Educação;1987;Regiões metropolitanas;mon;;ok;65.1135;3.135;3.13495;3.15306;
+Despesas de consumo > Educação > Cursos regulares;1987;Regiões metropolitanas;mon;37001;ok;30.2977;49.4397;1.54991;1.55887;
+Despesas de consumo > Educação > Curso superior;1987;Regiões metropolitanas;mon;37002;ok;0.1044;0.1368;0.00429;0.00431;
+Despesas de consumo > Educação > Outros cursos;1987;Regiões metropolitanas;mon;37003;ok;17.5979;16.9584;0.53164;0.53471;
+Despesas de consumo > Educação > Livros e revistas tecnicas;1987;Regiões metropolitanas;mon;37004;ok;19.0789;9.0324;0.28316;0.2848;
+Despesas de consumo > Educação > Artigos escolares;1987;Regiões metropolitanas;mon;37005;ok;47.8138;9.9776;0.31279;0.3146;
+Despesas de consumo > Educação > Outras educacao;1987;Regiões metropolitanas;mon;37006;ok;24.0771;14.4551;0.45316;0.45578;
 Despesas de consumo > Recreação e cultura;1987;Regiões metropolitanas;mon;;ok;75.9068;3.968;3.96799;3.99091;
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1987;Regiões metropolitanas;mon;38001;ok;42.0891;22.1554;0.87912;0.8842;
 Despesas de consumo > Recreação e cultura > Celular e acessorios;1987;Regiões metropolitanas;mon;38002;ausente;;;;;
@@ -364,8 +366,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;1987;Regiões metropolitanas;mon;48001;ok;9.5457;3.4594;0.0975;0.09806;
 Despesas de consumo > Despesas diversas > Serviços para animais;1987;Regiões metropolitanas;mon;48002;ok;3.1801;1.6852;0.04749;0.04777;
 Despesas de consumo;1987;Regiões metropolitanas;tot;;ok;100.0;;100.0;100.0;
-Despesas de consumo > Alimentação;1987;Regiões metropolitanas;tot;;ok;99.1469;22.5537;22.55372;23.43269;
-Despesas de consumo > Alimentação > No domicílio;1987;Regiões metropolitanas;tot;;ok;98.3976;75.5082;17.0299;17.6936;
+Despesas de consumo > Alimentação;1987;Regiões metropolitanas;tot;;ok;99.1469;22.5544;22.55443;23.43343;
+Despesas de consumo > Alimentação > No domicílio;1987;Regiões metropolitanas;tot;;ok;98.3976;75.5058;17.0299;17.6936;
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;1987;Regiões metropolitanas;tot;;ok;71.0412;7.168;1.2207;1.26827;
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;1987;Regiões metropolitanas;tot;;ok;63.2148;63.2635;0.77226;0.80235;
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;1987;Regiões metropolitanas;tot;01101;ok;58.0623;93.5982;0.72282;0.75099;
@@ -647,7 +649,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;1987;Regiões metropolitanas;tot;16111;ok;2.5566;3.2533;0.01988;0.02065;
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;1987;Regiões metropolitanas;tot;16112;ok;0.3748;0.5489;0.00335;0.00348;
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;1987;Regiões metropolitanas;tot;16113;ok;0.1719;0.1782;0.00109;0.00113;
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;1987;Regiões metropolitanas;tot;16201;ok;78.5967;24.4918;5.52381;5.73909;
+Despesas de consumo > Alimentação > Fora do domicílio;1987;Regiões metropolitanas;tot;;ok;78.6019;24.4942;5.52453;5.73983;
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;1987;Regiões metropolitanas;tot;16201;ok;78.5967;99.9871;5.52381;5.73909;
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;1987;Regiões metropolitanas;tot;16202;ok;0.1608;0.0129;0.00071;0.00074;
 Despesas de consumo > Habitação;1987;Regiões metropolitanas;tot;;ok;100.0;24.2281;24.22812;21.27513;
 Despesas de consumo > Habitação > Aluguel;1987;Regiões metropolitanas;tot;31001;ok;99.6364;15.4821;3.75102;;
 Despesas de consumo > Habitação > Energia eletrica;1987;Regiões metropolitanas;tot;31002;ok;93.1431;6.9359;1.68043;1.74592;
@@ -697,13 +701,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;1987;Regiões metr
 Despesas de consumo > Assistência à saúde > Exames diversos;1987;Regiões metropolitanas;tot;36008;ok;12.7651;3.8423;0.24596;0.25555;
 Despesas de consumo > Assistência à saúde > Material de tratamento;1987;Regiões metropolitanas;tot;36009;ok;19.6634;6.8592;0.43909;0.4562;
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;1987;Regiões metropolitanas;tot;36010;ok;13.4753;4.0726;0.2607;0.27086;
-Despesas de consumo > Educação;1987;Regiões metropolitanas;tot;;ok;65.1222;3.0355;3.03551;3.15381;
-Despesas de consumo > Educação > Cursos regulares;1987;Regiões metropolitanas;tot;37001;ok;30.3302;49.4516;1.50111;1.55961;
-Despesas de consumo > Educação > Curso superior;1987;Regiões metropolitanas;tot;37002;ok;0.1044;0.1367;0.00415;0.00431;
-Despesas de consumo > Educação > Outros cursos;1987;Regiões metropolitanas;tot;37003;ok;17.5979;16.9544;0.51465;0.53471;
-Despesas de consumo > Educação > Livros e revistas tecnicas;1987;Regiões metropolitanas;tot;37004;ok;19.0789;9.0303;0.27412;0.2848;
-Despesas de consumo > Educação > Artigos escolares;1987;Regiões metropolitanas;tot;37005;ok;47.8138;9.9752;0.3028;0.3146;
-Despesas de consumo > Educação > Outras educacao;1987;Regiões metropolitanas;tot;37006;ok;24.0771;14.4517;0.43868;0.45578;
+Despesas de consumo > Educação;1987;Regiões metropolitanas;tot;;ok;65.1135;3.0348;3.03479;3.15306;
+Despesas de consumo > Educação > Cursos regulares;1987;Regiões metropolitanas;tot;37001;ok;30.2977;49.4397;1.50039;1.55887;
+Despesas de consumo > Educação > Curso superior;1987;Regiões metropolitanas;tot;37002;ok;0.1044;0.1368;0.00415;0.00431;
+Despesas de consumo > Educação > Outros cursos;1987;Regiões metropolitanas;tot;37003;ok;17.5979;16.9584;0.51465;0.53471;
+Despesas de consumo > Educação > Livros e revistas tecnicas;1987;Regiões metropolitanas;tot;37004;ok;19.0789;9.0324;0.27412;0.2848;
+Despesas de consumo > Educação > Artigos escolares;1987;Regiões metropolitanas;tot;37005;ok;47.8138;9.9776;0.3028;0.3146;
+Despesas de consumo > Educação > Outras educacao;1987;Regiões metropolitanas;tot;37006;ok;24.0771;14.4551;0.43868;0.45578;
 Despesas de consumo > Recreação e cultura;1987;Regiões metropolitanas;tot;;ok;75.9068;3.8412;3.84121;3.99091;
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1987;Regiões metropolitanas;tot;38001;ok;42.0891;22.1554;0.85104;0.8842;
 Despesas de consumo > Recreação e cultura > Celular e acessorios;1987;Regiões metropolitanas;tot;38002;ausente;;;;;
@@ -728,8 +732,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;1987;Regiões metropolitanas;tot;48001;ok;9.5457;3.4594;0.09438;0.09806;
 Despesas de consumo > Despesas diversas > Serviços para animais;1987;Regiões metropolitanas;tot;48002;ok;3.1801;1.6852;0.04598;0.04777;
 Despesas de consumo;1995;Regiões metropolitanas;mon;;ok;99.9513;;100.0;100.0;4251.9215
-Despesas de consumo > Alimentação;1995;Regiões metropolitanas;mon;;ok;96.8268;19.9248;19.92478;21.05351;847.186
-Despesas de consumo > Alimentação > No domicílio;1995;Regiões metropolitanas;mon;;ok;94.9679;74.7162;14.88705;15.73039;632.9855
+Despesas de consumo > Alimentação;1995;Regiões metropolitanas;mon;;ok;96.8268;19.9252;19.92521;21.05396;847.2041
+Despesas de consumo > Alimentação > No domicílio;1995;Regiões metropolitanas;mon;;ok;94.9679;74.7146;14.88705;15.73039;632.9855
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;1995;Regiões metropolitanas;mon;;ok;36.5125;5.5122;0.82061;0.86709;34.8915
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;1995;Regiões metropolitanas;mon;;ok;31.2026;64.4757;0.52909;0.55906;22.4965
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;1995;Regiões metropolitanas;mon;01101;ok;27.2013;90.6653;0.4797;0.50688;20.3966
@@ -1011,7 +1015,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;1995;Regiões metropolitanas;mon;16111;ok;0.4804;0.5884;0.00952;0.01006;0.4048
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;1995;Regiões metropolitanas;mon;16112;ok;0.1923;0.2223;0.0036;0.0038;0.1529
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;1995;Regiões metropolitanas;mon;16113;ok;0.0343;0.008;0.00013;0.00014;0.0055
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;1995;Regiões metropolitanas;mon;16201;ok;60.9415;25.2838;5.03774;5.32312;214.2006
+Despesas de consumo > Alimentação > Fora do domicílio;1995;Regiões metropolitanas;mon;;ok;60.9415;25.2854;5.03816;5.32357;214.2186
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;1995;Regiões metropolitanas;mon;16201;ok;60.9415;99.9916;5.03774;5.32312;214.2006
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;1995;Regiões metropolitanas;mon;16202;ok;0.0153;0.0084;0.00042;0.00045;0.0181
 Despesas de consumo > Habitação;1995;Regiões metropolitanas;mon;;ok;99.5672;30.1629;30.16291;26.20666;1282.5032
 Despesas de consumo > Habitação > Aluguel;1995;Regiões metropolitanas;mon;31001;ok;19.3032;17.7743;5.36125;;227.9563
 Despesas de consumo > Habitação > Energia eletrica;1995;Regiões metropolitanas;mon;31002;ok;91.1314;8.4015;2.53415;2.67771;107.7501
@@ -1061,13 +1067,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;1995;Regiões metr
 Despesas de consumo > Assistência à saúde > Exames diversos;1995;Regiões metropolitanas;mon;36008;ok;5.1111;1.6468;0.12852;0.1358;5.4644
 Despesas de consumo > Assistência à saúde > Material de tratamento;1995;Regiões metropolitanas;mon;36009;ok;10.9671;3.3281;0.25972;0.27443;11.0431
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;1995;Regiões metropolitanas;mon;36010;ok;13.9482;8.5603;0.66803;0.70588;28.4042
-Despesas de consumo > Educação;1995;Regiões metropolitanas;mon;;ok;51.2484;4.0229;4.0229;4.25079;171.0504
-Despesas de consumo > Educação > Cursos regulares;1995;Regiões metropolitanas;mon;37001;ok;17.6025;48.2838;1.94241;2.05245;82.5897
-Despesas de consumo > Educação > Curso superior;1995;Regiões metropolitanas;mon;37002;ok;4.214;20.0006;0.8046;0.85018;34.2111
-Despesas de consumo > Educação > Outros cursos;1995;Regiões metropolitanas;mon;37003;ok;14.4627;17.571;0.70686;0.74691;30.0552
-Despesas de consumo > Educação > Livros e revistas tecnicas;1995;Regiões metropolitanas;mon;37004;ok;8.4104;3.8415;0.15454;0.16329;6.5709
-Despesas de consumo > Educação > Artigos escolares;1995;Regiões metropolitanas;mon;37005;ok;33.6428;5.6041;0.22545;0.23822;9.5859
-Despesas de consumo > Educação > Outras educacao;1995;Regiões metropolitanas;mon;37006;ok;13.806;4.699;0.18904;0.19974;8.0377
+Despesas de consumo > Educação;1995;Regiões metropolitanas;mon;;ok;51.2484;4.0225;4.02247;4.25034;171.0324
+Despesas de consumo > Educação > Cursos regulares;1995;Regiões metropolitanas;mon;37001;ok;17.6025;48.2889;1.94241;2.05245;82.5897
+Despesas de consumo > Educação > Curso superior;1995;Regiões metropolitanas;mon;37002;ok;4.214;20.0027;0.8046;0.85018;34.2111
+Despesas de consumo > Educação > Outros cursos;1995;Regiões metropolitanas;mon;37003;ok;14.4627;17.5728;0.70686;0.74691;30.0552
+Despesas de consumo > Educação > Livros e revistas tecnicas;1995;Regiões metropolitanas;mon;37004;ok;8.4104;3.8419;0.15454;0.16329;6.5709
+Despesas de consumo > Educação > Artigos escolares;1995;Regiões metropolitanas;mon;37005;ok;33.6373;5.5942;0.22502;0.23777;9.5678
+Despesas de consumo > Educação > Outras educacao;1995;Regiões metropolitanas;mon;37006;ok;13.806;4.6995;0.18904;0.19974;8.0377
 Despesas de consumo > Recreação e cultura;1995;Regiões metropolitanas;mon;;ok;65.1137;3.1384;3.13839;3.31618;133.442
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1995;Regiões metropolitanas;mon;38001;ok;32.0852;14.8963;0.4675;0.49399;19.8779
 Despesas de consumo > Recreação e cultura > Celular e acessorios;1995;Regiões metropolitanas;mon;38002;ok;0.1374;0.2745;0.00862;0.0091;0.3663
@@ -1092,8 +1098,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;1995;Regiões metropolitanas;mon;48001;ok;5.0804;4.6238;0.12357;0.13057;5.254
 Despesas de consumo > Despesas diversas > Serviços para animais;1995;Regiões metropolitanas;mon;48002;ok;1.9113;0.9563;0.02556;0.02701;1.0867
 Despesas de consumo;1995;Regiões metropolitanas;tot;;ok;99.9513;;100.0;100.0;4251.9215
-Despesas de consumo > Alimentação;1995;Regiões metropolitanas;tot;;ok;96.8268;19.9248;19.92478;21.05351;847.186
-Despesas de consumo > Alimentação > No domicílio;1995;Regiões metropolitanas;tot;;ok;94.9679;74.7162;14.88705;15.73039;632.9855
+Despesas de consumo > Alimentação;1995;Regiões metropolitanas;tot;;ok;96.8268;19.9252;19.92521;21.05396;847.2041
+Despesas de consumo > Alimentação > No domicílio;1995;Regiões metropolitanas;tot;;ok;94.9679;74.7146;14.88705;15.73039;632.9855
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;1995;Regiões metropolitanas;tot;;ok;36.5125;5.5122;0.82061;0.86709;34.8915
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;1995;Regiões metropolitanas;tot;;ok;31.2026;64.4757;0.52909;0.55906;22.4965
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;1995;Regiões metropolitanas;tot;01101;ok;27.2013;90.6653;0.4797;0.50688;20.3966
@@ -1375,7 +1381,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;1995;Regiões metropolitanas;tot;16111;ok;0.4804;0.5884;0.00952;0.01006;0.4048
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;1995;Regiões metropolitanas;tot;16112;ok;0.1923;0.2223;0.0036;0.0038;0.1529
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;1995;Regiões metropolitanas;tot;16113;ok;0.0343;0.008;0.00013;0.00014;0.0055
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;1995;Regiões metropolitanas;tot;16201;ok;60.9415;25.2838;5.03774;5.32312;214.2006
+Despesas de consumo > Alimentação > Fora do domicílio;1995;Regiões metropolitanas;tot;;ok;60.9415;25.2854;5.03816;5.32357;214.2186
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;1995;Regiões metropolitanas;tot;16201;ok;60.9415;99.9916;5.03774;5.32312;214.2006
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;1995;Regiões metropolitanas;tot;16202;ok;0.0153;0.0084;0.00042;0.00045;0.0181
 Despesas de consumo > Habitação;1995;Regiões metropolitanas;tot;;ok;99.5672;30.1629;30.16291;26.20666;1282.5032
 Despesas de consumo > Habitação > Aluguel;1995;Regiões metropolitanas;tot;31001;ok;19.3032;17.7743;5.36125;;227.9563
 Despesas de consumo > Habitação > Energia eletrica;1995;Regiões metropolitanas;tot;31002;ok;91.1314;8.4015;2.53415;2.67771;107.7501
@@ -1425,13 +1433,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;1995;Regiões metr
 Despesas de consumo > Assistência à saúde > Exames diversos;1995;Regiões metropolitanas;tot;36008;ok;5.1111;1.6468;0.12852;0.1358;5.4644
 Despesas de consumo > Assistência à saúde > Material de tratamento;1995;Regiões metropolitanas;tot;36009;ok;10.9671;3.3281;0.25972;0.27443;11.0431
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;1995;Regiões metropolitanas;tot;36010;ok;13.9482;8.5603;0.66803;0.70588;28.4042
-Despesas de consumo > Educação;1995;Regiões metropolitanas;tot;;ok;51.2484;4.0229;4.0229;4.25079;171.0504
-Despesas de consumo > Educação > Cursos regulares;1995;Regiões metropolitanas;tot;37001;ok;17.6025;48.2838;1.94241;2.05245;82.5897
-Despesas de consumo > Educação > Curso superior;1995;Regiões metropolitanas;tot;37002;ok;4.214;20.0006;0.8046;0.85018;34.2111
-Despesas de consumo > Educação > Outros cursos;1995;Regiões metropolitanas;tot;37003;ok;14.4627;17.571;0.70686;0.74691;30.0552
-Despesas de consumo > Educação > Livros e revistas tecnicas;1995;Regiões metropolitanas;tot;37004;ok;8.4104;3.8415;0.15454;0.16329;6.5709
-Despesas de consumo > Educação > Artigos escolares;1995;Regiões metropolitanas;tot;37005;ok;33.6428;5.6041;0.22545;0.23822;9.5859
-Despesas de consumo > Educação > Outras educacao;1995;Regiões metropolitanas;tot;37006;ok;13.806;4.699;0.18904;0.19974;8.0377
+Despesas de consumo > Educação;1995;Regiões metropolitanas;tot;;ok;51.2484;4.0225;4.02247;4.25034;171.0324
+Despesas de consumo > Educação > Cursos regulares;1995;Regiões metropolitanas;tot;37001;ok;17.6025;48.2889;1.94241;2.05245;82.5897
+Despesas de consumo > Educação > Curso superior;1995;Regiões metropolitanas;tot;37002;ok;4.214;20.0027;0.8046;0.85018;34.2111
+Despesas de consumo > Educação > Outros cursos;1995;Regiões metropolitanas;tot;37003;ok;14.4627;17.5728;0.70686;0.74691;30.0552
+Despesas de consumo > Educação > Livros e revistas tecnicas;1995;Regiões metropolitanas;tot;37004;ok;8.4104;3.8419;0.15454;0.16329;6.5709
+Despesas de consumo > Educação > Artigos escolares;1995;Regiões metropolitanas;tot;37005;ok;33.6373;5.5942;0.22502;0.23777;9.5678
+Despesas de consumo > Educação > Outras educacao;1995;Regiões metropolitanas;tot;37006;ok;13.806;4.6995;0.18904;0.19974;8.0377
 Despesas de consumo > Recreação e cultura;1995;Regiões metropolitanas;tot;;ok;65.1137;3.1384;3.13839;3.31618;133.442
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1995;Regiões metropolitanas;tot;38001;ok;32.0852;14.8963;0.4675;0.49399;19.8779
 Despesas de consumo > Recreação e cultura > Celular e acessorios;1995;Regiões metropolitanas;tot;38002;ok;0.1374;0.2745;0.00862;0.0091;0.3663
@@ -1456,8 +1464,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;1995;Regiões metropolitanas;tot;48001;ok;5.0804;4.6238;0.12357;0.13057;5.254
 Despesas de consumo > Despesas diversas > Serviços para animais;1995;Regiões metropolitanas;tot;48002;ok;1.9113;0.9563;0.02556;0.02701;1.0867
 Despesas de consumo;2002;Brasil;mon;;ok;99.9643;;100.0;100.0;2922.213
-Despesas de consumo > Alimentação;2002;Brasil;mon;;ok;94.9856;21.9697;21.96966;22.46039;642.0003
-Despesas de consumo > Alimentação > No domicílio;2002;Brasil;mon;;ok;92.1876;78.2688;17.19539;17.57947;502.4858
+Despesas de consumo > Alimentação;2002;Brasil;mon;;ok;94.9859;21.9703;21.97033;22.46108;642.02
+Despesas de consumo > Alimentação > No domicílio;2002;Brasil;mon;;ok;92.1876;78.2664;17.19539;17.57947;502.4858
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2002;Brasil;mon;;ok;44.0671;9.9244;1.70654;1.74466;49.8688
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2002;Brasil;mon;;ok;37.6096;66.6524;1.13745;1.16286;33.2388
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2002;Brasil;mon;01101;ok;33.6609;92.3791;1.05077;1.07424;30.7057
@@ -1739,7 +1747,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2002;Brasil;mon;16111;ok;0.5287;0.9342;0.00991;0.01013;0.2896
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2002;Brasil;mon;16112;ok;0.1479;0.2624;0.00278;0.00285;0.0813
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2002;Brasil;mon;16113;ok;0.08;0.0717;0.00076;0.00078;0.0222
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2002;Brasil;mon;16201;ok;58.0957;21.7312;4.77428;4.88092;139.5145
+Despesas de consumo > Alimentação > Fora do domicílio;2002;Brasil;mon;;ok;58.0995;21.7336;4.77495;4.8816;139.5342
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2002;Brasil;mon;16201;ok;57.9083;99.5793;4.75486;4.86107;138.9472
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2002;Brasil;mon;16202;ok;0.871;0.4207;0.02009;0.02054;0.587
 Despesas de consumo > Habitação;2002;Brasil;mon;;ok;99.4127;27.2329;27.23291;25.60754;795.8038
 Despesas de consumo > Habitação > Aluguel;2002;Brasil;mon;31001;ok;15.6483;8.0229;2.18486;;63.8463
 Despesas de consumo > Habitação > Energia eletrica;2002;Brasil;mon;31002;ok;87.5933;11.6657;3.17691;3.24787;92.836
@@ -1789,13 +1799,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2002;Brasil;mon;36
 Despesas de consumo > Assistência à saúde > Exames diversos;2002;Brasil;mon;36008;ok;9.0059;3.0109;0.23168;0.23686;6.7703
 Despesas de consumo > Assistência à saúde > Material de tratamento;2002;Brasil;mon;36009;ok;16.3976;5.9736;0.45966;0.46993;13.4323
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2002;Brasil;mon;36010;ok;4.2307;0.7513;0.05781;0.0591;1.6894
-Despesas de consumo > Educação;2002;Brasil;mon;;ok;62.8507;4.8358;4.83581;4.94382;141.3125
-Despesas de consumo > Educação > Cursos regulares;2002;Brasil;mon;37001;ok;11.192;31.1332;1.50554;1.53917;43.9951
-Despesas de consumo > Educação > Curso superior;2002;Brasil;mon;37002;ok;6.095;36.2757;1.75422;1.7934;51.2621
-Despesas de consumo > Educação > Outros cursos;2002;Brasil;mon;37003;ok;16.5034;14.584;0.70525;0.72101;20.609
-Despesas de consumo > Educação > Livros e revistas tecnicas;2002;Brasil;mon;37004;ok;11.6761;3.5197;0.1702;0.17401;4.9737
-Despesas de consumo > Educação > Artigos escolares;2002;Brasil;mon;37005;ok;51.7798;8.5411;0.41303;0.42226;12.0696
-Despesas de consumo > Educação > Outras educacao;2002;Brasil;mon;37006;ok;24.4283;5.9464;0.28756;0.29398;8.4031
+Despesas de consumo > Educação;2002;Brasil;mon;;ok;62.8504;4.8351;4.83513;4.94313;141.2929
+Despesas de consumo > Educação > Cursos regulares;2002;Brasil;mon;37001;ok;11.192;31.1375;1.50554;1.53917;43.9951
+Despesas de consumo > Educação > Curso superior;2002;Brasil;mon;37002;ok;6.095;36.2807;1.75422;1.7934;51.2621
+Despesas de consumo > Educação > Outros cursos;2002;Brasil;mon;37003;ok;16.5034;14.586;0.70525;0.72101;20.609
+Despesas de consumo > Educação > Livros e revistas tecnicas;2002;Brasil;mon;37004;ok;11.6761;3.5201;0.1702;0.17401;4.9737
+Despesas de consumo > Educação > Artigos escolares;2002;Brasil;mon;37005;ok;51.7666;8.5284;0.41236;0.42157;12.05
+Despesas de consumo > Educação > Outras educacao;2002;Brasil;mon;37006;ok;24.4283;5.9473;0.28756;0.29398;8.4031
 Despesas de consumo > Recreação e cultura;2002;Brasil;mon;;ok;57.2706;2.6984;2.69845;2.75872;78.8544
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2002;Brasil;mon;38001;ok;29.9403;12.6833;0.34225;0.3499;10.0014
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2002;Brasil;mon;38002;ok;12.4053;10.3693;0.27981;0.28606;8.1767
@@ -1820,8 +1830,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2002;Brasil;mon;48001;ok;7.0372;6.8676;0.23073;0.23589;6.7426
 Despesas de consumo > Despesas diversas > Serviços para animais;2002;Brasil;mon;48002;ok;5.5623;1.9024;0.06392;0.06535;1.8678
 Despesas de consumo;2002;Regiões metropolitanas;mon;;ok;99.9654;;100.0;100.0;3926.1392
-Despesas de consumo > Alimentação;2002;Regiões metropolitanas;mon;;ok;96.4136;19.6605;19.66052;20.18921;771.8993
-Despesas de consumo > Alimentação > No domicílio;2002;Regiões metropolitanas;mon;;ok;93.6204;72.2626;14.2072;14.58924;557.7944
+Despesas de consumo > Alimentação;2002;Regiões metropolitanas;mon;;ok;96.4136;19.6606;19.66065;20.18934;771.9043
+Despesas de consumo > Alimentação > No domicílio;2002;Regiões metropolitanas;mon;;ok;93.6204;72.2621;14.2072;14.58924;557.7944
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2002;Regiões metropolitanas;mon;;ok;39.1437;7.2272;1.02678;1.05439;40.3129
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2002;Regiões metropolitanas;mon;;ok;32.3292;63.4519;0.65151;0.66903;25.5793
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2002;Regiões metropolitanas;mon;01101;ok;28.2174;91.7016;0.59745;0.61351;23.4566
@@ -2103,7 +2113,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2002;Regiões metropolitanas;mon;16111;ok;0.8215;1.1387;0.01209;0.01241;0.4746
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2002;Regiões metropolitanas;mon;16112;ok;0.3287;0.4575;0.00486;0.00499;0.1907
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2002;Regiões metropolitanas;mon;16113;ok;0.0495;0.0226;0.00024;0.00025;0.0094
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2002;Regiões metropolitanas;mon;16201;ok;66.8354;27.7374;5.45332;5.59996;214.1049
+Despesas de consumo > Alimentação > Fora do domicílio;2002;Regiões metropolitanas;mon;;ok;66.8354;27.7379;5.45345;5.60009;214.1099
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2002;Regiões metropolitanas;mon;16201;ok;66.6892;99.7261;5.43851;5.58476;213.5235
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2002;Regiões metropolitanas;mon;16202;ok;0.7811;0.2739;0.01494;0.01534;0.5864
 Despesas de consumo > Habitação;2002;Regiões metropolitanas;mon;;ok;99.7946;28.0285;28.02853;26.09315;1100.439
 Despesas de consumo > Habitação > Aluguel;2002;Regiões metropolitanas;mon;31001;ok;18.6497;9.3429;2.61867;;102.8125
 Despesas de consumo > Habitação > Energia eletrica;2002;Regiões metropolitanas;mon;31002;ok;91.1912;11.1719;3.13131;3.21551;122.9396
@@ -2153,13 +2165,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2002;Regiões metr
 Despesas de consumo > Assistência à saúde > Exames diversos;2002;Regiões metropolitanas;mon;36008;ok;7.1932;1.8031;0.13468;0.13831;5.2879
 Despesas de consumo > Assistência à saúde > Material de tratamento;2002;Regiões metropolitanas;mon;36009;ok;20.284;5.8902;0.43999;0.45182;17.2746
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2002;Regiões metropolitanas;mon;36010;ok;4.3627;0.8331;0.06223;0.0639;2.4432
-Despesas de consumo > Educação;2002;Regiões metropolitanas;mon;;ok;68.835;6.0424;6.04243;6.20492;237.2343
-Despesas de consumo > Educação > Cursos regulares;2002;Regiões metropolitanas;mon;37001;ok;17.1276;34.7021;2.09685;2.15323;82.3252
-Despesas de consumo > Educação > Curso superior;2002;Regiões metropolitanas;mon;37002;ok;8.8929;36.1385;2.18365;2.24237;85.733
-Despesas de consumo > Educação > Outros cursos;2002;Regiões metropolitanas;mon;37003;ok;23.2161;14.4689;0.87428;0.89779;34.3253
+Despesas de consumo > Educação;2002;Regiões metropolitanas;mon;;ok;68.835;6.0423;6.04231;6.20479;237.2293
+Despesas de consumo > Educação > Cursos regulares;2002;Regiões metropolitanas;mon;37001;ok;17.1276;34.7028;2.09685;2.15323;82.3252
+Despesas de consumo > Educação > Curso superior;2002;Regiões metropolitanas;mon;37002;ok;8.8929;36.1393;2.18365;2.24237;85.733
+Despesas de consumo > Educação > Outros cursos;2002;Regiões metropolitanas;mon;37003;ok;23.2161;14.4692;0.87428;0.89779;34.3253
 Despesas de consumo > Educação > Livros e revistas tecnicas;2002;Regiões metropolitanas;mon;37004;ok;16.4067;3.5256;0.21303;0.21876;8.3638
-Despesas de consumo > Educação > Artigos escolares;2002;Regiões metropolitanas;mon;37005;ok;55.4905;6.1214;0.36988;0.37983;14.5221
-Despesas de consumo > Educação > Outras educacao;2002;Regiões metropolitanas;mon;37006;ok;27.2231;5.0435;0.30475;0.31295;11.965
+Despesas de consumo > Educação > Artigos escolares;2002;Regiões metropolitanas;mon;37005;ok;55.4905;6.1194;0.36976;0.3797;14.5171
+Despesas de consumo > Educação > Outras educacao;2002;Regiões metropolitanas;mon;37006;ok;27.2231;5.0436;0.30475;0.31295;11.965
 Despesas de consumo > Recreação e cultura;2002;Regiões metropolitanas;mon;;ok;68.8611;3.236;3.23604;3.32306;127.0514
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2002;Regiões metropolitanas;mon;38001;ok;32.7267;11.156;0.36101;0.37072;14.1739
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2002;Regiões metropolitanas;mon;38002;ok;19.1765;10.548;0.34134;0.35052;13.4014
@@ -2184,8 +2196,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2002;Regiões metropolitanas;mon;48001;ok;8.5948;5.9757;0.2059;0.21144;8.084
 Despesas de consumo > Despesas diversas > Serviços para animais;2002;Regiões metropolitanas;mon;48002;ok;6.9276;2.0469;0.07053;0.07242;2.769
 Despesas de consumo;2002;Brasil;tot;;ok;100.0;;100.0;100.0;3570.6145
-Despesas de consumo > Alimentação;2002;Brasil;tot;;ok;96.7458;19.7061;19.70614;23.44433;703.6303
-Despesas de consumo > Alimentação > No domicílio;2002;Brasil;tot;;ok;94.1665;77.6188;15.29568;18.19722;546.1496
+Despesas de consumo > Alimentação;2002;Brasil;tot;;ok;96.7458;19.707;19.70697;23.44531;703.6597
+Despesas de consumo > Alimentação > No domicílio;2002;Brasil;tot;;ok;94.1665;77.6156;15.29568;18.19722;546.1496
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2002;Brasil;tot;;ok;47.5995;10.3019;1.57574;1.87466;56.2638
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2002;Brasil;tot;;ok;40.376;64.9422;1.02332;1.21744;36.5389
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2002;Brasil;tot;01101;ok;35.9171;91.375;0.93506;1.11244;33.3874
@@ -2467,7 +2479,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2002;Brasil;tot;16111;ok;0.5338;0.8581;0.0082;0.00976;0.2929
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2002;Brasil;tot;16112;ok;0.1541;0.2397;0.00229;0.00273;0.0818
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2002;Brasil;tot;16113;ok;0.08;0.0651;0.00062;0.00074;0.0222
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2002;Brasil;tot;16201;ok;61.8983;22.3812;4.41046;5.24711;157.4806
+Despesas de consumo > Alimentação > Fora do domicílio;2002;Brasil;tot;;ok;61.9057;22.3844;4.41129;5.2481;157.5101
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2002;Brasil;tot;16201;ok;60.0546;95.5209;4.2137;5.01303;150.4551
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2002;Brasil;tot;16202;ok;5.5541;4.4791;0.19758;0.23507;7.055
 Despesas de consumo > Habitação;2002;Brasil;tot;;ok;99.8853;37.1525;37.15254;25.23059;1326.574
 Despesas de consumo > Habitação > Aluguel;2002;Brasil;tot;31001;ok;99.527;42.9176;15.94496;;569.3331
 Despesas de consumo > Habitação > Energia eletrica;2002;Brasil;tot;31002;ok;87.5933;6.9982;2.6;3.09321;92.836
@@ -2517,13 +2531,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2002;Brasil;tot;36
 Despesas de consumo > Assistência à saúde > Exames diversos;2002;Brasil;tot;36008;ok;9.0059;3.0109;0.18961;0.22558;6.7703
 Despesas de consumo > Assistência à saúde > Material de tratamento;2002;Brasil;tot;36009;ok;16.3976;5.9736;0.37619;0.44755;13.4323
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2002;Brasil;tot;36010;ok;4.2307;0.7513;0.04731;0.05629;1.6894
-Despesas de consumo > Educação;2002;Brasil;tot;;ok;64.3172;4.0373;4.03731;4.80317;144.1567
-Despesas de consumo > Educação > Cursos regulares;2002;Brasil;tot;37001;ok;11.192;30.5189;1.23214;1.46588;43.9951
-Despesas de consumo > Educação > Curso superior;2002;Brasil;tot;37002;ok;6.095;35.56;1.43566;1.70801;51.2621
-Despesas de consumo > Educação > Outros cursos;2002;Brasil;tot;37003;ok;16.5034;14.2963;0.57718;0.68667;20.609
-Despesas de consumo > Educação > Livros e revistas tecnicas;2002;Brasil;tot;37004;ok;16.2399;4.4495;0.17964;0.21372;6.4143
-Despesas de consumo > Educação > Artigos escolares;2002;Brasil;tot;37005;ok;52.9698;8.6416;0.34889;0.41507;12.4574
-Despesas de consumo > Educação > Outras educacao;2002;Brasil;tot;37006;ok;25.9485;6.5338;0.26379;0.31383;9.4189
+Despesas de consumo > Educação;2002;Brasil;tot;;ok;64.3167;4.0365;4.03648;4.80219;144.1272
+Despesas de consumo > Educação > Cursos regulares;2002;Brasil;tot;37001;ok;11.192;30.5252;1.23214;1.46588;43.9951
+Despesas de consumo > Educação > Curso superior;2002;Brasil;tot;37002;ok;6.095;35.5672;1.43566;1.70801;51.2621
+Despesas de consumo > Educação > Outros cursos;2002;Brasil;tot;37003;ok;16.5034;14.2992;0.57718;0.68667;20.609
+Despesas de consumo > Educação > Livros e revistas tecnicas;2002;Brasil;tot;37004;ok;16.2399;4.4505;0.17964;0.21372;6.4143
+Despesas de consumo > Educação > Artigos escolares;2002;Brasil;tot;37005;ok;52.9518;8.6229;0.34806;0.41409;12.4279
+Despesas de consumo > Educação > Outras educacao;2002;Brasil;tot;37006;ok;25.9485;6.5351;0.26379;0.31383;9.4189
 Despesas de consumo > Recreação e cultura;2002;Brasil;tot;;ok;59.3255;2.2936;2.29358;2.72867;81.8949
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2002;Brasil;tot;38001;ok;32.4969;13.4843;0.30927;0.36794;11.0429
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2002;Brasil;tot;38002;ok;13.4092;11.1057;0.25472;0.30304;9.095
@@ -2548,8 +2562,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2002;Brasil;tot;48001;ok;7.1837;6.948;0.19247;0.22898;6.8724
 Despesas de consumo > Despesas diversas > Serviços para animais;2002;Brasil;tot;48002;ok;6.2962;2.0815;0.05766;0.0686;2.0589
 Despesas de consumo;2002;Regiões metropolitanas;tot;;ok;100.0;;100.0;100.0;4786.1806
-Despesas de consumo > Alimentação;2002;Regiões metropolitanas;tot;;ok;97.0706;16.7524;16.75236;20.33007;801.7984
-Despesas de consumo > Alimentação > No domicílio;2002;Regiões metropolitanas;tot;;ok;94.2726;71.7056;12.01239;14.57781;574.9345
+Despesas de consumo > Alimentação;2002;Regiões metropolitanas;tot;;ok;97.0706;16.7526;16.75256;20.33031;801.8076
+Despesas de consumo > Alimentação > No domicílio;2002;Regiões metropolitanas;tot;;ok;94.2726;71.7048;12.01239;14.57781;574.9345
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2002;Regiões metropolitanas;tot;;ok;40.5643;7.3096;0.87806;1.06558;42.0255
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2002;Regiões metropolitanas;tot;;ok;33.6829;63.5321;0.55785;0.67699;26.6997
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2002;Regiões metropolitanas;tot;01101;ok;29.4894;91.9261;0.51281;0.62233;24.544
@@ -2831,7 +2845,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2002;Regiões metropolitanas;tot;16111;ok;0.8266;1.0758;0.00996;0.01209;0.4767
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2002;Regiões metropolitanas;tot;16112;ok;0.3481;0.4337;0.00402;0.00487;0.1922
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2002;Regiões metropolitanas;tot;16113;ok;0.0495;0.0212;0.0002;0.00024;0.0094
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2002;Regiões metropolitanas;tot;16201;ok;68.9593;28.2944;4.73998;5.75227;226.8639
+Despesas de consumo > Alimentação > Fora do domicílio;2002;Regiões metropolitanas;tot;;ok;68.9593;28.2952;4.74017;5.7525;226.8731
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2002;Regiões metropolitanas;tot;16201;ok;68.225;98.6562;4.67647;5.6752;223.8243
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2002;Regiões metropolitanas;tot;16202;ok;2.6004;1.3438;0.0637;0.0773;3.0488
 Despesas de consumo > Habitação;2002;Regiões metropolitanas;tot;;ok;99.966;38.9771;38.97713;25.94481;1865.5158
 Despesas de consumo > Habitação > Aluguel;2002;Regiões metropolitanas;tot;31001;ok;99.6101;45.1498;17.59811;;842.2775
 Despesas de consumo > Habitação > Energia eletrica;2002;Regiões metropolitanas;tot;31002;ok;91.1912;6.5901;2.56864;3.11721;122.9396
@@ -2881,13 +2897,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2002;Regiões metr
 Despesas de consumo > Assistência à saúde > Exames diversos;2002;Regiões metropolitanas;tot;36008;ok;7.1932;1.8031;0.11048;0.13408;5.2879
 Despesas de consumo > Assistência à saúde > Material de tratamento;2002;Regiões metropolitanas;tot;36009;ok;20.284;5.8902;0.36093;0.43801;17.2746
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2002;Regiões metropolitanas;tot;36010;ok;4.3627;0.8331;0.05105;0.06195;2.4432
-Despesas de consumo > Educação;2002;Regiões metropolitanas;tot;;ok;70.2241;5.0038;5.0038;6.07244;239.4911
-Despesas de consumo > Educação > Cursos regulares;2002;Regiões metropolitanas;tot;37001;ok;17.1276;34.375;1.72006;2.0874;82.3252
-Despesas de consumo > Educação > Curso superior;2002;Regiões metropolitanas;tot;37002;ok;8.8929;35.798;1.79126;2.17381;85.733
-Despesas de consumo > Educação > Outros cursos;2002;Regiões metropolitanas;tot;37003;ok;23.2161;14.3326;0.71717;0.87034;34.3253
-Despesas de consumo > Educação > Livros e revistas tecnicas;2002;Regiões metropolitanas;tot;37004;ok;20.4627;4.0106;0.20068;0.24354;9.605
-Despesas de consumo > Educação > Artigos escolares;2002;Regiões metropolitanas;tot;37005;ok;56.718;6.2245;0.31146;0.37798;14.9072
-Despesas de consumo > Educação > Outras educacao;2002;Regiões metropolitanas;tot;37006;ok;28.3306;5.2592;0.26316;0.31936;12.5954
+Despesas de consumo > Educação;2002;Regiões metropolitanas;tot;;ok;70.2241;5.0036;5.00361;6.0722;239.4819
+Despesas de consumo > Educação > Cursos regulares;2002;Regiões metropolitanas;tot;37001;ok;17.1276;34.3764;1.72006;2.0874;82.3252
+Despesas de consumo > Educação > Curso superior;2002;Regiões metropolitanas;tot;37002;ok;8.8929;35.7994;1.79126;2.17381;85.733
+Despesas de consumo > Educação > Outros cursos;2002;Regiões metropolitanas;tot;37003;ok;23.2161;14.3331;0.71717;0.87034;34.3253
+Despesas de consumo > Educação > Livros e revistas tecnicas;2002;Regiões metropolitanas;tot;37004;ok;20.4627;4.0107;0.20068;0.24354;9.605
+Despesas de consumo > Educação > Artigos escolares;2002;Regiões metropolitanas;tot;37005;ok;56.7098;6.2209;0.31127;0.37775;14.898
+Despesas de consumo > Educação > Outras educacao;2002;Regiões metropolitanas;tot;37006;ok;28.3306;5.2594;0.26316;0.31936;12.5954
 Despesas de consumo > Recreação e cultura;2002;Regiões metropolitanas;tot;;ok;70.5265;2.7528;2.75276;3.34065;131.7519
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2002;Regiões metropolitanas;tot;38001;ok;35.0541;11.6879;0.32174;0.39045;15.3991
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2002;Regiões metropolitanas;tot;38002;ok;20.8964;11.343;0.31225;0.37893;14.9446
@@ -2912,8 +2928,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2002;Regiões metropolitanas;tot;48001;ok;8.6089;5.9462;0.16938;0.20556;8.107
 Despesas de consumo > Despesas diversas > Serviços para animais;2002;Regiões metropolitanas;tot;48002;ok;7.5731;2.1777;0.06203;0.07528;2.969
 Despesas de consumo;2008;Brasil;mon;;ok;99.9315;;100.0;100.0;3036.2909
-Despesas de consumo > Alimentação;2008;Brasil;mon;;ok;94.2774;20.8544;20.85437;21.42329;633.1994
-Despesas de consumo > Alimentação > No domicílio;2008;Brasil;mon;;ok;90.7509;73.5564;15.33973;15.7582;465.7587
+Despesas de consumo > Alimentação;2008;Brasil;mon;;ok;94.2774;20.8547;20.85469;21.42361;633.209
+Despesas de consumo > Alimentação > No domicílio;2008;Brasil;mon;;ok;90.7509;73.5553;15.33973;15.7582;465.7587
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2008;Brasil;mon;;ok;38.8608;7.8011;1.19666;1.22931;36.3341
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2008;Brasil;mon;;ok;33.2857;66.2459;0.79274;0.81436;24.0698
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2008;Brasil;mon;01101;ok;28.2407;90.2117;0.71514;0.73465;21.7138
@@ -3195,7 +3211,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2008;Brasil;mon;16111;ok;0.552;0.8982;0.01106;0.01137;0.3359
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2008;Brasil;mon;16112;ok;0.2455;0.322;0.00397;0.00407;0.1204
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2008;Brasil;mon;16113;ok;0.3183;0.3948;0.00486;0.005;0.1477
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2008;Brasil;mon;16201;ok;60.3134;26.4436;5.51465;5.66509;167.4407
+Despesas de consumo > Alimentação > Fora do domicílio;2008;Brasil;mon;;ok;60.316;26.4447;5.51496;5.66541;167.4503
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2008;Brasil;mon;16201;ok;60.3134;99.9943;5.51465;5.66509;167.4407
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2008;Brasil;mon;16202;ok;0.0091;0.0057;0.00032;0.00033;0.0096
 Despesas de consumo > Habitação;2008;Brasil;mon;;ok;99.5245;28.5911;28.59109;26.64303;868.1086
 Despesas de consumo > Habitação > Aluguel;2008;Brasil;mon;31001;ok;16.9268;9.2882;2.65559;;80.6316
 Despesas de consumo > Habitação > Energia eletrica;2008;Brasil;mon;31002;ok;90.975;11.7761;3.36692;3.45877;102.2296
@@ -3245,13 +3263,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2008;Brasil;mon;36
 Despesas de consumo > Assistência à saúde > Exames diversos;2008;Brasil;mon;36008;ok;10.3138;3.3013;0.25329;0.2602;7.6907
 Despesas de consumo > Assistência à saúde > Material de tratamento;2008;Brasil;mon;36009;ok;11.5806;4.9536;0.38007;0.39044;11.54
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2008;Brasil;mon;36010;ok;3.3317;0.8058;0.06183;0.06352;1.8773
-Despesas de consumo > Educação;2008;Brasil;mon;;ok;55.1418;3.5223;3.52232;3.61841;106.948
-Despesas de consumo > Educação > Cursos regulares;2008;Brasil;mon;37001;ok;7.4771;27.8944;0.98253;1.00934;29.8326
-Despesas de consumo > Educação > Curso superior;2008;Brasil;mon;37002;ok;6.6587;38.0694;1.34093;1.37751;40.7145
-Despesas de consumo > Educação > Outros cursos;2008;Brasil;mon;37003;ok;14.8253;16.1235;0.56792;0.58342;17.2438
-Despesas de consumo > Educação > Livros e revistas tecnicas;2008;Brasil;mon;37004;ok;7.8731;3.5501;0.12504;0.12846;3.7967
-Despesas de consumo > Educação > Artigos escolares;2008;Brasil;mon;37005;ok;44.4295;8.3133;0.29282;0.30081;8.8909
-Despesas de consumo > Educação > Outras educacao;2008;Brasil;mon;37006;ok;14.2405;6.0493;0.21307;0.21889;6.4696
+Despesas de consumo > Educação;2008;Brasil;mon;;ok;55.1418;3.522;3.52201;3.61809;106.9384
+Despesas de consumo > Educação > Cursos regulares;2008;Brasil;mon;37001;ok;7.4771;27.8969;0.98253;1.00934;29.8326
+Despesas de consumo > Educação > Curso superior;2008;Brasil;mon;37002;ok;6.6587;38.0729;1.34093;1.37751;40.7145
+Despesas de consumo > Educação > Outros cursos;2008;Brasil;mon;37003;ok;14.8253;16.125;0.56792;0.58342;17.2438
+Despesas de consumo > Educação > Livros e revistas tecnicas;2008;Brasil;mon;37004;ok;7.8731;3.5504;0.12504;0.12846;3.7967
+Despesas de consumo > Educação > Artigos escolares;2008;Brasil;mon;37005;ok;44.4259;8.305;0.2925;0.30048;8.8813
+Despesas de consumo > Educação > Outras educacao;2008;Brasil;mon;37006;ok;14.2405;6.0498;0.21307;0.21889;6.4696
 Despesas de consumo > Recreação e cultura;2008;Brasil;mon;;ok;60.0056;2.2713;2.27128;2.33325;68.9628
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2008;Brasil;mon;38001;ok;26.0241;14.8739;0.33783;0.34704;10.2574
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2008;Brasil;mon;38002;ok;24.9959;15.7359;0.35741;0.36716;10.8519
@@ -3559,7 +3577,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2008;Regiões metropolitanas;mon;16111;ok;0.4595;0.5679;0.00758;0.00784;0.292
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2008;Regiões metropolitanas;mon;16112;ok;0.3597;0.2761;0.00369;0.00381;0.1419
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2008;Regiões metropolitanas;mon;16113;ok;0.3102;0.2562;0.00342;0.00354;0.1317
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2008;Regiões metropolitanas;mon;16201;ok;67.3694;33.8404;6.56036;6.78133;252.606
+Despesas de consumo > Alimentação > Fora do domicílio;2008;Regiões metropolitanas;mon;;ok;67.3694;33.8404;6.56036;6.78133;252.606
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2008;Regiões metropolitanas;mon;16201;ok;67.3694;100.0;6.56036;6.78133;252.606
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2008;Regiões metropolitanas;mon;16202;sem_compra;0.0;0.0;0.0;0.0;0.0
 Despesas de consumo > Habitação;2008;Regiões metropolitanas;mon;;ok;99.5339;29.8816;29.8816;27.51991;1150.5873
 Despesas de consumo > Habitação > Aluguel;2008;Regiões metropolitanas;mon;31001;ok;20.2869;10.9044;3.2584;;125.4643
 Despesas de consumo > Habitação > Energia eletrica;2008;Regiões metropolitanas;mon;31002;ok;91.9962;10.9594;3.27483;3.38513;126.0971
@@ -3640,8 +3660,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2008;Regiões metropolitanas;mon;48001;ok;7.0575;7.6827;0.21277;0.21994;8.1928
 Despesas de consumo > Despesas diversas > Serviços para animais;2008;Regiões metropolitanas;mon;48002;ok;11.2078;5.5533;0.1538;0.15898;5.9221
 Despesas de consumo;2008;Brasil;tot;;ok;100.0;;100.0;100.0;3704.0589
-Despesas de consumo > Alimentação;2008;Brasil;tot;;ok;95.8377;18.7918;18.7918;22.19658;696.0594
-Despesas de consumo > Alimentação > No domicílio;2008;Brasil;tot;;ok;92.3495;70.7675;13.29849;15.70797;492.5838
+Despesas de consumo > Alimentação;2008;Brasil;tot;;ok;95.8377;18.7921;18.79208;22.19691;696.0696
+Despesas de consumo > Alimentação > No domicílio;2008;Brasil;tot;;ok;92.3495;70.7665;13.29849;15.70797;492.5838
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2008;Brasil;tot;;ok;40.5691;7.9763;1.06072;1.25291;39.2898
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2008;Brasil;tot;;ok;34.7303;65.3801;0.6935;0.81915;25.6877
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2008;Brasil;tot;01101;ok;29.4275;89.5846;0.62127;0.73384;23.0123
@@ -3923,7 +3943,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2008;Brasil;tot;16111;ok;0.5546;0.8434;0.00912;0.01077;0.3379
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2008;Brasil;tot;16112;ok;0.2462;0.3014;0.00326;0.00385;0.1207
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2008;Brasil;tot;16113;ok;0.3246;0.3749;0.00405;0.00479;0.1502
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2008;Brasil;tot;16201;ok;65.1194;29.2325;5.49331;6.48862;203.4756
+Despesas de consumo > Alimentação > Fora do domicílio;2008;Brasil;tot;;ok;65.1204;29.2335;5.49359;6.48894;203.4858
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2008;Brasil;tot;16201;ok;64.4488;97.6301;5.3634;6.33516;198.6635
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2008;Brasil;tot;16202;ok;3.6712;2.3699;0.13019;0.15378;4.8224
 Despesas de consumo > Habitação;2008;Brasil;tot;;ok;99.9758;37.2411;37.24107;25.87013;1379.4313
 Despesas de consumo > Habitação > Aluguel;2008;Brasil;tot;31001;ok;99.3367;41.189;15.33922;;568.1738
 Despesas de consumo > Habitação > Energia eletrica;2008;Brasil;tot;31002;ok;90.975;7.411;2.75993;3.25999;102.2296
@@ -3973,13 +3995,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2008;Brasil;tot;36
 Despesas de consumo > Assistência à saúde > Exames diversos;2008;Brasil;tot;36008;ok;10.3138;2.9544;0.20763;0.24525;7.6907
 Despesas de consumo > Assistência à saúde > Material de tratamento;2008;Brasil;tot;36009;ok;12.0781;4.7069;0.33079;0.39072;12.2526
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2008;Brasil;tot;36010;ok;3.6579;0.7727;0.0543;0.06414;2.0115
-Despesas de consumo > Educação;2008;Brasil;tot;;ok;56.4824;2.933;2.93296;3.46437;108.6385
-Despesas de consumo > Educação > Cursos regulares;2008;Brasil;tot;37001;ok;7.4771;27.4604;0.8054;0.95133;29.8326
-Despesas de consumo > Educação > Curso superior;2008;Brasil;tot;37002;ok;6.6587;37.4771;1.09919;1.29834;40.7145
-Despesas de consumo > Educação > Outros cursos;2008;Brasil;tot;37003;ok;14.8253;15.8726;0.46554;0.54989;17.2438
-Despesas de consumo > Educação > Livros e revistas tecnicas;2008;Brasil;tot;37004;ok;10.3809;4.3443;0.12742;0.1505;4.7196
-Despesas de consumo > Educação > Artigos escolares;2008;Brasil;tot;37005;ok;45.6601;8.7693;0.2572;0.3038;9.5268
-Despesas de consumo > Educação > Outras educacao;2008;Brasil;tot;37006;ok;15.1632;6.0763;0.17822;0.21051;6.6013
+Despesas de consumo > Educação;2008;Brasil;tot;;ok;56.4755;2.9327;2.93268;3.46404;108.6283
+Despesas de consumo > Educação > Cursos regulares;2008;Brasil;tot;37001;ok;7.4771;27.463;0.8054;0.95133;29.8326
+Despesas de consumo > Educação > Curso superior;2008;Brasil;tot;37002;ok;6.6587;37.4806;1.09919;1.29834;40.7145
+Despesas de consumo > Educação > Outros cursos;2008;Brasil;tot;37003;ok;14.8253;15.8741;0.46554;0.54989;17.2438
+Despesas de consumo > Educação > Livros e revistas tecnicas;2008;Brasil;tot;37004;ok;10.3809;4.3447;0.12742;0.1505;4.7196
+Despesas de consumo > Educação > Artigos escolares;2008;Brasil;tot;37005;ok;45.6496;8.7607;0.25692;0.30347;9.5166
+Despesas de consumo > Educação > Outras educacao;2008;Brasil;tot;37006;ok;15.1632;6.0769;0.17822;0.21051;6.6013
 Despesas de consumo > Recreação e cultura;2008;Brasil;tot;;ok;62.7489;1.9775;1.97754;2.33584;73.2493
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2008;Brasil;tot;38001;ok;28.024;15.4753;0.30603;0.36148;11.3356
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2008;Brasil;tot;38002;ok;29.0355;17.9876;0.35571;0.42016;13.1758
@@ -4004,8 +4026,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2008;Brasil;tot;48001;ok;6.5566;9.0159;0.22019;0.26009;8.156
 Despesas de consumo > Despesas diversas > Serviços para animais;2008;Brasil;tot;48002;ok;11.025;4.717;0.1152;0.13607;4.2671
 Despesas de consumo;2008;Regiões metropolitanas;tot;;ok;100.0;;100.0;100.0;4655.3647
-Despesas de consumo > Alimentação;2008;Regiões metropolitanas;tot;;ok;97.2412;16.9234;16.92343;20.28432;787.8472
-Despesas de consumo > Alimentação > No domicílio;2008;Regiões metropolitanas;tot;;ok;93.3363;63.9604;10.8243;12.97394;503.9106
+Despesas de consumo > Alimentação;2008;Regiões metropolitanas;tot;;ok;97.2412;16.9235;16.92347;20.28438;787.8492
+Despesas de consumo > Alimentação > No domicílio;2008;Regiões metropolitanas;tot;;ok;93.3363;63.9603;10.8243;12.97394;503.9106
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2008;Regiões metropolitanas;tot;;ok;36.5501;6.1766;0.66857;0.80134;31.1244
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2008;Regiões metropolitanas;tot;;ok;31.1854;63.2877;0.42312;0.50715;19.6979
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2008;Regiões metropolitanas;tot;01101;ok;25.6196;90.0818;0.38116;0.45685;17.7442
@@ -4287,7 +4309,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2008;Regiões metropolitanas;tot;16111;ok;0.4595;0.531;0.00627;0.00752;0.292
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2008;Regiões metropolitanas;tot;16112;ok;0.3597;0.2582;0.00305;0.00365;0.1419
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2008;Regiões metropolitanas;tot;16113;ok;0.3102;0.2396;0.00283;0.00339;0.1317
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2008;Regiões metropolitanas;tot;16201;ok;71.3463;36.0396;6.09913;7.31038;283.9366
+Despesas de consumo > Alimentação > Fora do domicílio;2008;Regiões metropolitanas;tot;;ok;71.3463;36.0397;6.09917;7.31043;283.9386
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2008;Regiões metropolitanas;tot;16201;ok;71.0684;99.0357;6.04035;7.23994;281.2005
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2008;Regiões metropolitanas;tot;16202;ok;2.0585;0.9643;0.05882;0.0705;2.7381
 Despesas de consumo > Habitação;2008;Regiões metropolitanas;tot;;ok;99.9617;39.1008;39.10077;27.00652;1820.2834
 Despesas de consumo > Habitação > Aluguel;2008;Regiões metropolitanas;tot;31001;ok;99.1312;42.375;16.56895;;771.345
 Despesas de consumo > Habitação > Energia eletrica;2008;Regiões metropolitanas;tot;31002;ok;91.9962;6.9273;2.70864;3.24656;126.0971
@@ -4337,13 +4361,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2008;Regiões metr
 Despesas de consumo > Assistência à saúde > Exames diversos;2008;Regiões metropolitanas;tot;36008;ok;6.8651;1.4262;0.10178;0.122;4.7384
 Despesas de consumo > Assistência à saúde > Material de tratamento;2008;Regiões metropolitanas;tot;36009;ok;13.7968;4.6799;0.33401;0.40034;15.5492
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2008;Regiões metropolitanas;tot;36010;ok;4.4174;0.7244;0.0517;0.06196;2.4067
-Despesas de consumo > Educação;2008;Regiões metropolitanas;tot;;ok;56.5278;3.5215;3.52147;4.22081;163.9372
-Despesas de consumo > Educação > Cursos regulares;2008;Regiões metropolitanas;tot;37001;ok;10.7436;31.3391;1.1036;1.32276;51.3764
-Despesas de consumo > Educação > Curso superior;2008;Regiões metropolitanas;tot;37002;ok;8.4549;37.7963;1.33098;1.59531;61.9622
-Despesas de consumo > Educação > Outros cursos;2008;Regiões metropolitanas;tot;37003;ok;16.9761;16.1676;0.56934;0.68241;26.5048
+Despesas de consumo > Educação;2008;Regiões metropolitanas;tot;;ok;56.5057;3.5214;3.52142;4.22076;163.9351
+Despesas de consumo > Educação > Cursos regulares;2008;Regiões metropolitanas;tot;37001;ok;10.7436;31.3395;1.1036;1.32276;51.3764
+Despesas de consumo > Educação > Curso superior;2008;Regiões metropolitanas;tot;37002;ok;8.4549;37.7967;1.33098;1.59531;61.9622
+Despesas de consumo > Educação > Outros cursos;2008;Regiões metropolitanas;tot;37003;ok;16.9761;16.1678;0.56934;0.68241;26.5048
 Despesas de consumo > Educação > Livros e revistas tecnicas;2008;Regiões metropolitanas;tot;37004;ok;11.9757;4.0843;0.14383;0.17239;6.6956
-Despesas de consumo > Educação > Artigos escolares;2008;Regiões metropolitanas;tot;37005;ok;43.1215;5.9874;0.21084;0.25272;9.8156
-Despesas de consumo > Educação > Outras educacao;2008;Regiões metropolitanas;tot;37006;ok;13.4302;4.6253;0.16288;0.19523;7.5826
+Despesas de consumo > Educação > Artigos escolares;2008;Regiões metropolitanas;tot;37005;ok;43.0994;5.9863;0.2108;0.25267;9.8136
+Despesas de consumo > Educação > Outras educacao;2008;Regiões metropolitanas;tot;37006;ok;13.4302;4.6254;0.16288;0.19523;7.5826
 Despesas de consumo > Recreação e cultura;2008;Regiões metropolitanas;tot;;ok;68.1548;2.1681;2.16811;2.59868;100.9332
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2008;Regiões metropolitanas;tot;38001;ok;28.0925;13.1215;0.28449;0.34099;13.244
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2008;Regiões metropolitanas;tot;38002;ok;30.0933;14.1263;0.30627;0.3671;14.2582
@@ -4368,8 +4392,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2008;Regiões metropolitanas;tot;48001;ok;7.0789;8.6956;0.20365;0.24409;9.4805
 Despesas de consumo > Despesas diversas > Serviços para animais;2008;Regiões metropolitanas;tot;48002;ok;11.6157;6.277;0.147;0.1762;6.8435
 Despesas de consumo;2017;Brasil;mon;;ok;99.9379;;100.0;100.0;3004.389
-Despesas de consumo > Alimentação;2017;Brasil;mon;;ok;88.4714;18.2725;18.27254;18.86636;548.9782
-Despesas de consumo > Alimentação > No domicílio;2017;Brasil;mon;;ok;84.3801;76.8974;14.05111;14.50774;422.1501
+Despesas de consumo > Alimentação;2017;Brasil;mon;;ok;88.4868;18.2858;18.28578;18.88003;549.376
+Despesas de consumo > Alimentação > No domicílio;2017;Brasil;mon;;ok;84.3801;76.8417;14.05111;14.50774;422.1501
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2017;Brasil;mon;;ok;31.684;4.8386;0.67987;0.70197;20.426
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2017;Brasil;mon;;ok;27.5546;71.9742;0.48933;0.50524;14.7015
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2017;Brasil;mon;01101;ok;21.3917;83.9732;0.41091;0.42426;12.3453
@@ -4651,7 +4675,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2017;Brasil;mon;16111;ok;0.4446;0.604;0.01056;0.0109;0.3171
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2017;Brasil;mon;16112;ok;0.3258;0.2656;0.00464;0.00479;0.1395
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2017;Brasil;mon;16113;ok;0.1219;0.0626;0.00109;0.00113;0.0329
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2017;Brasil;mon;16201;ok;44.8794;23.1026;4.22143;4.35862;126.8282
+Despesas de consumo > Alimentação > Fora do domicílio;2017;Brasil;mon;;ok;44.9933;23.1583;4.23467;4.37229;127.2259
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2017;Brasil;mon;16201;ok;44.8757;99.6793;4.22109;4.35827;126.8179
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2017;Brasil;mon;16202;ok;0.3188;0.3207;0.01358;0.01402;0.408
 Despesas de consumo > Habitação;2017;Brasil;mon;;ok;99.7441;26.7611;26.76111;24.381;804.0077
 Despesas de consumo > Habitação > Aluguel;2017;Brasil;mon;31001;ok;17.041;11.7615;3.1475;;94.563
 Despesas de consumo > Habitação > Energia eletrica;2017;Brasil;mon;31002;ok;92.3933;14.3521;3.84077;3.96559;115.3917
@@ -4701,13 +4727,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2017;Brasil;mon;36
 Despesas de consumo > Assistência à saúde > Exames diversos;2017;Brasil;mon;36008;ok;10.8641;3.2647;0.29789;0.30757;8.9497
 Despesas de consumo > Assistência à saúde > Material de tratamento;2017;Brasil;mon;36009;ok;28.5454;5.4855;0.50053;0.51679;15.0378
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2017;Brasil;mon;36010;ok;4.1333;1.2404;0.11318;0.11686;3.4004
-Despesas de consumo > Educação;2017;Brasil;mon;;ok;50.0038;5.397;5.39701;5.5724;162.1472
-Despesas de consumo > Educação > Cursos regulares;2017;Brasil;mon;37001;ok;9.1507;37.9951;2.0506;2.11724;61.608
-Despesas de consumo > Educação > Curso superior;2017;Brasil;mon;37002;ok;8.5421;34.0648;1.83848;1.89823;55.2352
-Despesas de consumo > Educação > Outros cursos;2017;Brasil;mon;37003;ok;9.4179;10.2663;0.55407;0.57208;16.6465
-Despesas de consumo > Educação > Livros e revistas tecnicas;2017;Brasil;mon;37004;ok;6.6349;3.6348;0.19617;0.20255;5.8937
-Despesas de consumo > Educação > Artigos escolares;2017;Brasil;mon;37005;ok;35.4084;4.9735;0.26842;0.27714;8.0644
-Despesas de consumo > Educação > Outras educacao;2017;Brasil;mon;37006;ok;20.4455;9.0655;0.48926;0.50516;14.6994
+Despesas de consumo > Educação;2017;Brasil;mon;;ok;49.9891;5.3838;5.38377;5.55873;161.7495
+Despesas de consumo > Educação > Cursos regulares;2017;Brasil;mon;37001;ok;9.1507;38.0885;2.0506;2.11724;61.608
+Despesas de consumo > Educação > Curso superior;2017;Brasil;mon;37002;ok;8.5421;34.1486;1.83848;1.89823;55.2352
+Despesas de consumo > Educação > Outros cursos;2017;Brasil;mon;37003;ok;9.4179;10.2916;0.55407;0.57208;16.6465
+Despesas de consumo > Educação > Livros e revistas tecnicas;2017;Brasil;mon;37004;ok;6.6349;3.6437;0.19617;0.20255;5.8937
+Despesas de consumo > Educação > Artigos escolares;2017;Brasil;mon;37005;ok;35.4084;4.9857;0.26842;0.27714;8.0644
+Despesas de consumo > Educação > Outras educacao;2017;Brasil;mon;37006;ok;20.3592;8.8418;0.47602;0.49149;14.3016
 Despesas de consumo > Recreação e cultura;2017;Brasil;mon;;ok;60.738;2.8381;2.8381;2.93034;85.2677
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2017;Brasil;mon;38001;ok;31.8925;11.1559;0.31662;0.32691;9.5124
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2017;Brasil;mon;38002;ok;32.1342;41.8393;1.18744;1.22603;35.6754
@@ -4732,8 +4758,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2017;Brasil;mon;48001;ok;11.5999;8.3682;0.30425;0.31413;9.1408
 Despesas de consumo > Despesas diversas > Serviços para animais;2017;Brasil;mon;48002;ok;24.1058;9.7788;0.35553;0.36709;10.6816
 Despesas de consumo;2017;Regiões metropolitanas;mon;;ok;99.9411;;100.0;100.0;3935.2402
-Despesas de consumo > Alimentação;2017;Regiões metropolitanas;mon;;ok;90.6755;16.8911;16.89111;17.52617;664.7058
-Despesas de consumo > Alimentação > No domicílio;2017;Regiões metropolitanas;mon;;ok;85.7611;70.513;11.91042;12.35822;468.7038
+Despesas de consumo > Alimentação;2017;Regiões metropolitanas;mon;;ok;90.6825;16.8994;16.89939;17.53476;665.0317
+Despesas de consumo > Alimentação > No domicílio;2017;Regiões metropolitanas;mon;;ok;85.7611;70.4784;11.91042;12.35822;468.7038
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2017;Regiões metropolitanas;mon;;ok;30.6269;3.7706;0.4491;0.46598;17.673
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2017;Regiões metropolitanas;mon;;ok;25.9001;68.3708;0.30705;0.3186;12.0832
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2017;Regiões metropolitanas;mon;01101;ok;18.8517;79.4922;0.24408;0.25326;9.6052
@@ -5015,7 +5041,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2017;Regiões metropolitanas;mon;16111;ok;0.7159;0.8173;0.01383;0.01435;0.5441
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2017;Regiões metropolitanas;mon;16112;ok;0.5207;0.3549;0.006;0.00623;0.2362
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2017;Regiões metropolitanas;mon;16113;ok;0.0859;0.0366;0.00062;0.00064;0.0244
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2017;Regiões metropolitanas;mon;16201;ok;53.1423;29.487;4.98069;5.16795;196.0021
+Despesas de consumo > Alimentação > Fora do domicílio;2017;Regiões metropolitanas;mon;;ok;53.2046;29.5216;4.98897;5.17654;196.3279
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2017;Regiões metropolitanas;mon;16201;ok;53.1423;99.8295;4.98046;5.16772;195.9933
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2017;Regiões metropolitanas;mon;16202;ok;0.2382;0.1705;0.0085;0.00882;0.3347
 Despesas de consumo > Habitação;2017;Regiões metropolitanas;mon;;ok;99.8477;27.504;27.50404;24.77839;1082.3501
 Despesas de consumo > Habitação > Aluguel;2017;Regiões metropolitanas;mon;31001;ok;20.3836;13.1744;3.6235;;142.5935
 Despesas de consumo > Habitação > Energia eletrica;2017;Regiões metropolitanas;mon;31002;ok;92.0252;12.0199;3.30597;3.43027;130.0979
@@ -5065,13 +5093,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2017;Regiões metr
 Despesas de consumo > Assistência à saúde > Exames diversos;2017;Regiões metropolitanas;mon;36008;ok;7.6882;1.8429;0.17326;0.17977;6.8182
 Despesas de consumo > Assistência à saúde > Material de tratamento;2017;Regiões metropolitanas;mon;36009;ok;28.5516;4.8695;0.45781;0.47502;18.016
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2017;Regiões metropolitanas;mon;36010;ok;4.2726;1.0453;0.09828;0.10197;3.8674
-Despesas de consumo > Educação;2017;Regiões metropolitanas;mon;;ok;52.7971;6.7294;6.72941;6.98242;264.8186
-Despesas de consumo > Educação > Cursos regulares;2017;Regiões metropolitanas;mon;37001;ok;13.1446;43.1745;2.90539;3.01463;114.3342
-Despesas de consumo > Educação > Curso superior;2017;Regiões metropolitanas;mon;37002;ok;11.2979;31.9442;2.14966;2.23048;84.5942
-Despesas de consumo > Educação > Outros cursos;2017;Regiões metropolitanas;mon;37003;ok;12.6264;10.0;0.67294;0.69824;26.4818
-Despesas de consumo > Educação > Livros e revistas tecnicas;2017;Regiões metropolitanas;mon;37004;ok;9.5862;3.3482;0.22532;0.23379;8.8667
-Despesas de consumo > Educação > Artigos escolares;2017;Regiões metropolitanas;mon;37005;ok;35.6484;3.6485;0.24552;0.25475;9.6618
-Despesas de consumo > Educação > Outras educacao;2017;Regiões metropolitanas;mon;37006;ok;20.5317;7.8846;0.53059;0.55054;20.8799
+Despesas de consumo > Educação;2017;Regiões metropolitanas;mon;;ok;52.7809;6.7211;6.72113;6.97383;264.4928
+Despesas de consumo > Educação > Cursos regulares;2017;Regiões metropolitanas;mon;37001;ok;13.1446;43.2277;2.90539;3.01463;114.3342
+Despesas de consumo > Educação > Curso superior;2017;Regiões metropolitanas;mon;37002;ok;11.2979;31.9836;2.14966;2.23048;84.5942
+Despesas de consumo > Educação > Outros cursos;2017;Regiões metropolitanas;mon;37003;ok;12.6264;10.0123;0.67294;0.69824;26.4818
+Despesas de consumo > Educação > Livros e revistas tecnicas;2017;Regiões metropolitanas;mon;37004;ok;9.5862;3.3523;0.22532;0.23379;8.8667
+Despesas de consumo > Educação > Artigos escolares;2017;Regiões metropolitanas;mon;37005;ok;35.6484;3.653;0.24552;0.25475;9.6618
+Despesas de consumo > Educação > Outras educacao;2017;Regiões metropolitanas;mon;37006;ok;20.4802;7.7711;0.52231;0.54194;20.554
 Despesas de consumo > Recreação e cultura;2017;Regiões metropolitanas;mon;;ok;67.7609;3.1281;3.12807;3.24568;123.097
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2017;Regiões metropolitanas;mon;38001;ok;34.3571;10.5492;0.32999;0.34239;12.9858
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2017;Regiões metropolitanas;mon;38002;ok;35.2238;36.4879;1.14137;1.18428;44.9155
@@ -5096,8 +5124,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2017;Regiões metropolitanas;mon;48001;ok;12.2449;8.0894;0.30369;0.31511;11.951
 Despesas de consumo > Despesas diversas > Serviços para animais;2017;Regiões metropolitanas;mon;48002;ok;24.2662;9.6648;0.36284;0.37648;14.2785
 Despesas de consumo;2017;Brasil;tot;;ok;100.0;;100.0;100.0;3829.9859
-Despesas de consumo > Alimentação;2017;Brasil;tot;;ok;91.2633;16.3775;16.37751;20.04476;627.2562
-Despesas de consumo > Alimentação > No domicílio;2017;Brasil;tot;;ok;86.3339;70.5083;11.54751;14.13323;442.2678
+Despesas de consumo > Alimentação;2017;Brasil;tot;;ok;91.4157;16.5332;16.53321;20.23533;633.2195
+Despesas de consumo > Alimentação > No domicílio;2017;Brasil;tot;;ok;86.3339;69.8443;11.54751;14.13323;442.2678
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2017;Brasil;tot;;ok;33.0685;4.8729;0.5627;0.6887;21.5514
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2017;Brasil;tot;;ok;28.7156;71.2364;0.40085;0.49061;15.3525
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2017;Brasil;tot;01101;ok;22.345;83.462;0.33456;0.40947;12.8135
@@ -5379,7 +5407,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2017;Brasil;tot;16111;ok;0.4446;0.5648;0.00828;0.01013;0.3171
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2017;Brasil;tot;16112;ok;0.3258;0.2484;0.00364;0.00446;0.1395
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2017;Brasil;tot;16113;ok;0.1232;0.0588;0.00086;0.00106;0.033
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2017;Brasil;tot;16201;ok;53.9264;29.4917;4.83;5.91154;184.9884
+Despesas de consumo > Alimentação > Fora do domicílio;2017;Brasil;tot;;ok;54.8066;30.1557;4.9857;6.1021;190.9516
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2017;Brasil;tot;16201;ok;53.8079;96.5015;4.81128;5.88862;184.2712
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2017;Brasil;tot;16202;ok;3.1983;3.4985;0.17443;0.21348;6.6805
 Despesas de consumo > Habitação;2017;Brasil;tot;;ok;99.9942;37.4248;37.42479;23.41293;1433.3643
 Despesas de consumo > Habitação > Aluguel;2017;Brasil;tot;31001;ok;98.4838;48.8856;18.29534;;700.7087
 Despesas de consumo > Habitação > Energia eletrica;2017;Brasil;tot;31002;ok;92.3933;8.0504;3.01285;3.68749;115.3917
@@ -5429,13 +5459,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2017;Brasil;tot;36
 Despesas de consumo > Assistência à saúde > Exames diversos;2017;Brasil;tot;36008;ok;10.8641;2.9477;0.23367;0.286;8.9497
 Despesas de consumo > Assistência à saúde > Material de tratamento;2017;Brasil;tot;36009;ok;29.7834;5.4833;0.43467;0.532;16.6478
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2017;Brasil;tot;36010;ok;4.5811;1.1702;0.09277;0.11354;3.5529
-Despesas de consumo > Educação;2017;Brasil;tot;;ok;53.2808;4.5908;4.59076;5.61873;175.8256
-Despesas de consumo > Educação > Cursos regulares;2017;Brasil;tot;37001;ok;9.1507;35.0393;1.60857;1.96876;61.608
-Despesas de consumo > Educação > Curso superior;2017;Brasil;tot;37002;ok;8.5421;31.4148;1.44218;1.76511;55.2352
-Despesas de consumo > Educação > Outros cursos;2017;Brasil;tot;37003;ok;9.4179;9.4676;0.43464;0.53196;16.6465
-Despesas de consumo > Educação > Livros e revistas tecnicas;2017;Brasil;tot;37004;ok;13.0904;7.1367;0.32763;0.40099;12.5482
-Despesas de consumo > Educação > Artigos escolares;2017;Brasil;tot;37005;ok;37.0613;4.9666;0.228;0.27906;8.7325
-Despesas de consumo > Educação > Outras educacao;2017;Brasil;tot;37006;ok;25.3218;11.975;0.54974;0.67284;21.0551
+Despesas de consumo > Educação;2017;Brasil;tot;;ok;52.944;4.4351;4.43506;5.42816;169.8623
+Despesas de consumo > Educação > Cursos regulares;2017;Brasil;tot;37001;ok;9.1507;36.2694;1.60857;1.96876;61.608
+Despesas de consumo > Educação > Curso superior;2017;Brasil;tot;37002;ok;8.5421;32.5176;1.44218;1.76511;55.2352
+Despesas de consumo > Educação > Outros cursos;2017;Brasil;tot;37003;ok;9.4179;9.8;0.43464;0.53196;16.6465
+Despesas de consumo > Educação > Livros e revistas tecnicas;2017;Brasil;tot;37004;ok;13.0904;7.3873;0.32763;0.40099;12.5482
+Despesas de consumo > Educação > Artigos escolares;2017;Brasil;tot;37005;ok;37.0613;5.1409;0.228;0.27906;8.7325
+Despesas de consumo > Educação > Outras educacao;2017;Brasil;tot;37006;ok;24.2209;8.8848;0.39404;0.48228;15.0919
 Despesas de consumo > Recreação e cultura;2017;Brasil;tot;;ok;64.3179;2.3848;2.38475;2.91875;91.3356
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2017;Brasil;tot;38001;ok;35.2652;11.7424;0.28003;0.34273;10.725
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2017;Brasil;tot;38002;ok;35.5185;43.4689;1.03662;1.26875;39.7026
@@ -5460,8 +5490,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2017;Brasil;tot;48001;ok;11.9707;8.4034;0.24167;0.29579;9.256
 Despesas de consumo > Despesas diversas > Serviços para animais;2017;Brasil;tot;48002;ok;25.6459;10.4026;0.29917;0.36616;11.4581
 Despesas de consumo;2017;Regiões metropolitanas;tot;;ok;100.0;;100.0;100.0;4984.4045
-Despesas de consumo > Alimentação;2017;Regiões metropolitanas;tot;;ok;92.1049;14.5232;14.52318;18.16268;723.8939
-Despesas de consumo > Alimentação > No domicílio;2017;Regiões metropolitanas;tot;;ok;86.5722;66.0628;9.59442;11.99878;478.2248
+Despesas de consumo > Alimentação;2017;Regiões metropolitanas;tot;;ok;92.1537;14.6009;14.60088;18.25986;727.7671
+Despesas de consumo > Alimentação > No domicílio;2017;Regiões metropolitanas;tot;;ok;86.5722;65.7112;9.59442;11.99878;478.2248
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2017;Regiões metropolitanas;tot;;ok;31.3574;3.8017;0.36475;0.45615;18.1806
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2017;Regiões metropolitanas;tot;;ok;26.6494;68.3992;0.24949;0.31201;12.4353
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2017;Regiões metropolitanas;tot;01101;ok;19.5807;79.9473;0.19946;0.24944;9.9417
@@ -5743,7 +5773,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2017;Regiões metropolitanas;tot;16111;ok;0.7159;0.7799;0.01092;0.01365;0.5441
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2017;Regiões metropolitanas;tot;16112;ok;0.5207;0.3386;0.00474;0.00593;0.2362
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2017;Regiões metropolitanas;tot;16113;ok;0.0878;0.0353;0.00049;0.00062;0.0246
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2017;Regiões metropolitanas;tot;16201;ok;58.8095;33.9372;4.92876;6.1639;245.6691
+Despesas de consumo > Alimentação > Fora do domicílio;2017;Regiões metropolitanas;tot;;ok;59.3734;34.2888;5.00646;6.26108;249.5423
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2017;Regiões metropolitanas;tot;16201;ok;58.7402;98.3305;4.92288;6.15655;245.3762
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2017;Regiões metropolitanas;tot;16202;ok;1.9804;1.6695;0.08358;0.10453;4.1661
 Despesas de consumo > Habitação;2017;Regiões metropolitanas;tot;;ok;100.0;39.3309;39.33086;24.12721;1960.409
 Despesas de consumo > Habitação > Aluguel;2017;Regiões metropolitanas;tot;31001;ok;98.491;50.9481;20.03834;;998.7919
 Despesas de consumo > Habitação > Energia eletrica;2017;Regiões metropolitanas;tot;31002;ok;92.0252;6.6363;2.6101;3.26419;130.0979
@@ -5793,13 +5825,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2017;Regiões metr
 Despesas de consumo > Assistência à saúde > Exames diversos;2017;Regiões metropolitanas;tot;36008;ok;7.6882;1.6946;0.13679;0.17107;6.8182
 Despesas de consumo > Assistência à saúde > Material de tratamento;2017;Regiões metropolitanas;tot;36009;ok;29.8177;4.9579;0.40021;0.5005;19.948
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2017;Regiões metropolitanas;tot;36010;ok;4.6865;1.0121;0.0817;0.10217;4.072
-Despesas de consumo > Educação;2017;Regiões metropolitanas;tot;;ok;55.5142;5.5472;5.54717;6.93729;276.4934
-Despesas de consumo > Educação > Cursos regulares;2017;Regiões metropolitanas;tot;37001;ok;13.1446;41.3515;2.29384;2.86867;114.3342
-Despesas de consumo > Educação > Curso superior;2017;Regiões metropolitanas;tot;37002;ok;11.2979;30.5954;1.69718;2.12249;84.5942
-Despesas de consumo > Educação > Outros cursos;2017;Regiões metropolitanas;tot;37003;ok;12.6264;9.5777;0.53129;0.66444;26.4818
-Despesas de consumo > Educação > Livros e revistas tecnicas;2017;Regiões metropolitanas;tot;37004;ok;14.6147;5.4351;0.30149;0.37705;15.0276
-Despesas de consumo > Educação > Artigos escolares;2017;Regiões metropolitanas;tot;37005;ok;37.1981;3.8112;0.21142;0.2644;10.5378
-Despesas de consumo > Educação > Outras educacao;2017;Regiões metropolitanas;tot;37006;ok;24.2159;9.2291;0.51195;0.64025;25.5178
+Despesas de consumo > Educação;2017;Regiões metropolitanas;tot;;ok;55.424;5.4695;5.46946;6.84011;272.6202
+Despesas de consumo > Educação > Cursos regulares;2017;Regiões metropolitanas;tot;37001;ok;13.1446;41.939;2.29384;2.86867;114.3342
+Despesas de consumo > Educação > Curso superior;2017;Regiões metropolitanas;tot;37002;ok;11.2979;31.0301;1.69718;2.12249;84.5942
+Despesas de consumo > Educação > Outros cursos;2017;Regiões metropolitanas;tot;37003;ok;12.6264;9.7138;0.53129;0.66444;26.4818
+Despesas de consumo > Educação > Livros e revistas tecnicas;2017;Regiões metropolitanas;tot;37004;ok;14.6147;5.5123;0.30149;0.37705;15.0276
+Despesas de consumo > Educação > Artigos escolares;2017;Regiões metropolitanas;tot;37005;ok;37.1981;3.8654;0.21142;0.2644;10.5378
+Despesas de consumo > Educação > Outras educacao;2017;Regiões metropolitanas;tot;37006;ok;23.6909;7.9395;0.43425;0.54307;21.6446
 Despesas de consumo > Recreação e cultura;2017;Regiões metropolitanas;tot;;ok;70.8772;2.6067;2.6067;3.25994;129.9287
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2017;Regiões metropolitanas;tot;38001;ok;37.438;11.1136;0.2897;0.3623;14.4398
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2017;Regiões metropolitanas;tot;38002;ok;38.5677;38.0268;0.99125;1.23965;49.4077
@@ -5824,8 +5856,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2017;Regiões metropolitanas;tot;48001;ok;12.8181;8.1234;0.24247;0.30323;12.0856
 Despesas de consumo > Despesas diversas > Serviços para animais;2017;Regiões metropolitanas;tot;48002;ok;25.3479;10.1881;0.30409;0.3803;15.1572
 Despesas de consumo;2024;Brasil;mon;;ok;99.9674;;100.0;100.0;3147.4111
-Despesas de consumo > Alimentação;2024;Brasil;mon;;ok;88.0115;21.1709;21.17088;22.11639;666.3347
-Despesas de consumo > Alimentação > No domicílio;2024;Brasil;mon;;ok;83.2367;74.0926;15.68606;16.38661;493.7047
+Despesas de consumo > Alimentação;2024;Brasil;mon;;ok;88.0203;21.181;21.18098;22.12693;666.6524
+Despesas de consumo > Alimentação > No domicílio;2024;Brasil;mon;;ok;83.2367;74.0573;15.68606;16.38661;493.7047
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2024;Brasil;mon;;ok;33.1107;5.2859;0.82914;0.86617;26.0966
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2024;Brasil;mon;;ok;29.2514;72.3645;0.60001;0.6268;18.8847
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2024;Brasil;mon;01101;ok;22.3891;82.5083;0.49506;0.51716;15.5814
@@ -6107,7 +6139,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2024;Brasil;mon;16111;ok;0.3412;0.589;0.00593;0.0062;0.1868
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2024;Brasil;mon;16112;ok;0.2732;0.3402;0.00343;0.00358;0.1079
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2024;Brasil;mon;16113;ok;0.1577;0.3735;0.00376;0.00393;0.1184
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2024;Brasil;mon;16201;ok;46.2406;25.9074;5.48483;5.72978;172.63
+Despesas de consumo > Alimentação > Fora do domicílio;2024;Brasil;mon;;ok;46.3138;25.9427;5.49492;5.74033;172.9477
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2024;Brasil;mon;16201;ok;46.2406;99.8163;5.48483;5.72978;172.63
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2024;Brasil;mon;16202;ok;0.1906;0.1837;0.01009;0.01055;0.3177
 Despesas de consumo > Habitação;2024;Brasil;mon;;ok;99.7866;24.3778;24.3778;21.00046;767.2695
 Despesas de consumo > Habitação > Aluguel;2024;Brasil;mon;31001;ok;23.9467;17.537;4.27513;;134.5561
 Despesas de consumo > Habitação > Energia eletrica;2024;Brasil;mon;31002;ok;94.4181;16.0589;3.91481;4.08965;123.2151
@@ -6157,13 +6191,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2024;Brasil;mon;36
 Despesas de consumo > Assistência à saúde > Exames diversos;2024;Brasil;mon;36008;ok;10.1439;2.838;0.31506;0.32913;9.9161
 Despesas de consumo > Assistência à saúde > Material de tratamento;2024;Brasil;mon;36009;ok;27.5086;2.7277;0.30281;0.31633;9.5307
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2024;Brasil;mon;36010;ok;1.9763;0.9528;0.10578;0.1105;3.3292
-Despesas de consumo > Educação;2024;Brasil;mon;;ok;39.1374;4.738;4.73797;4.94957;149.1233
-Despesas de consumo > Educação > Cursos regulares;2024;Brasil;mon;37001;ok;7.6864;39.1278;1.85386;1.93666;58.3487
-Despesas de consumo > Educação > Curso superior;2024;Brasil;mon;37002;ok;10.0554;34.684;1.64332;1.71671;51.722
-Despesas de consumo > Educação > Outros cursos;2024;Brasil;mon;37003;ok;10.574;12.7137;0.60237;0.62927;18.9591
-Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Brasil;mon;37004;ok;3.3976;4.2246;0.20016;0.2091;6.2999
-Despesas de consumo > Educação > Artigos escolares;2024;Brasil;mon;37005;ok;21.0901;3.0665;0.14529;0.15178;4.5728
-Despesas de consumo > Educação > Outras educacao;2024;Brasil;mon;37006;ok;10.7536;6.1833;0.29296;0.30605;9.2208
+Despesas de consumo > Educação;2024;Brasil;mon;;ok;39.1146;4.7279;4.72787;4.93902;148.8056
+Despesas de consumo > Educação > Cursos regulares;2024;Brasil;mon;37001;ok;7.6864;39.2114;1.85386;1.93666;58.3487
+Despesas de consumo > Educação > Curso superior;2024;Brasil;mon;37002;ok;10.0554;34.7581;1.64332;1.71671;51.722
+Despesas de consumo > Educação > Outros cursos;2024;Brasil;mon;37003;ok;10.574;12.7409;0.60237;0.62927;18.9591
+Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Brasil;mon;37004;ok;3.3976;4.2336;0.20016;0.2091;6.2999
+Despesas de consumo > Educação > Artigos escolares;2024;Brasil;mon;37005;ok;21.0901;3.073;0.14529;0.15178;4.5728
+Despesas de consumo > Educação > Outras educacao;2024;Brasil;mon;37006;ok;10.6874;5.983;0.28287;0.2955;8.9031
 Despesas de consumo > Recreação e cultura;2024;Brasil;mon;;ok;62.8486;2.754;2.75398;2.87697;86.679
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Brasil;mon;38001;ok;25.2978;8.6037;0.23694;0.24753;7.4576
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Brasil;mon;38002;ok;29.3623;31.5533;0.86897;0.90778;27.3501
@@ -6188,8 +6222,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2024;Brasil;mon;48001;ok;12.9238;9.5876;0.36452;0.3808;11.4731
 Despesas de consumo > Despesas diversas > Serviços para animais;2024;Brasil;mon;48002;ok;18.2733;14.4736;0.55029;0.57487;17.32
 Despesas de consumo;2024;Regiões metropolitanas;mon;;ok;99.9821;;100.0;100.0;3829.8317
-Despesas de consumo > Alimentação;2024;Regiões metropolitanas;mon;;ok;91.18;20.157;20.15703;21.21042;771.9804
-Despesas de consumo > Alimentação > No domicílio;2024;Regiões metropolitanas;mon;;ok;86.1288;69.0032;13.909;14.63587;532.6912
+Despesas de consumo > Alimentação;2024;Regiões metropolitanas;mon;;ok;91.18;20.1727;20.17269;21.22689;772.58
+Despesas de consumo > Alimentação > No domicílio;2024;Regiões metropolitanas;mon;;ok;86.1288;68.9496;13.909;14.63587;532.6912
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2024;Regiões metropolitanas;mon;;ok;32.3326;4.4525;0.6193;0.65166;23.718
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2024;Regiões metropolitanas;mon;;ok;28.2933;69.999;0.4335;0.45616;16.6024
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2024;Regiões metropolitanas;mon;01101;ok;21.0658;80.5923;0.34937;0.36763;13.3802
@@ -6471,7 +6505,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2024;Regiões metropolitanas;mon;16111;ok;0.5432;0.8951;0.00867;0.00912;0.3319
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2024;Regiões metropolitanas;mon;16112;ok;0.3842;0.4555;0.00441;0.00464;0.1689
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2024;Regiões metropolitanas;mon;16113;ok;0.1766;0.3991;0.00386;0.00407;0.148
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2024;Regiões metropolitanas;mon;16201;ok;53.0206;30.9968;6.24804;6.57455;239.2892
+Despesas de consumo > Alimentação > Fora do domicílio;2024;Regiões metropolitanas;mon;;ok;53.0651;31.0504;6.26369;6.59102;239.8888
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2024;Regiões metropolitanas;mon;16201;ok;53.0206;99.7501;6.24804;6.57455;239.2892
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2024;Regiões metropolitanas;mon;16202;ok;0.2262;0.2499;0.01566;0.01647;0.5996
 Despesas de consumo > Habitação;2024;Regiões metropolitanas;mon;;ok;99.7879;25.4176;25.41763;21.52004;973.4526
 Despesas de consumo > Habitação > Aluguel;2024;Regiões metropolitanas;mon;31001;ok;26.9043;19.539;4.96636;;190.2031
 Despesas de consumo > Habitação > Energia eletrica;2024;Regiões metropolitanas;mon;31002;ok;93.6954;13.5749;3.45043;3.63075;132.1456
@@ -6521,13 +6557,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2024;Regiões metr
 Despesas de consumo > Assistência à saúde > Exames diversos;2024;Regiões metropolitanas;mon;36008;ok;7.5536;1.5867;0.19266;0.20273;7.3786
 Despesas de consumo > Assistência à saúde > Material de tratamento;2024;Regiões metropolitanas;mon;36009;ok;27.5882;2.0602;0.25016;0.26323;9.5808
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2024;Regiões metropolitanas;mon;36010;ok;1.7697;1.1277;0.13693;0.14409;5.2443
-Despesas de consumo > Educação;2024;Regiões metropolitanas;mon;;ok;41.3795;5.7381;5.7381;6.03796;219.7594
-Despesas de consumo > Educação > Cursos regulares;2024;Regiões metropolitanas;mon;37001;ok;10.4502;43.2684;2.48278;2.61253;95.0864
-Despesas de consumo > Educação > Curso superior;2024;Regiões metropolitanas;mon;37002;ok;12.4259;31.9902;1.83563;1.93156;70.3016
-Despesas de consumo > Educação > Outros cursos;2024;Regiões metropolitanas;mon;37003;ok;12.9102;13.7819;0.79082;0.83215;30.2871
-Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Regiões metropolitanas;mon;37004;ok;4.0969;4.1407;0.2376;0.25001;9.0995
-Despesas de consumo > Educação > Artigos escolares;2024;Regiões metropolitanas;mon;37005;ok;19.2264;2.0234;0.1161;0.12217;4.4466
-Despesas de consumo > Educação > Outras educacao;2024;Regiões metropolitanas;mon;37006;ok;10.1798;4.7953;0.27516;0.28954;10.5382
+Despesas de consumo > Educação;2024;Regiões metropolitanas;mon;;ok;41.3601;5.7224;5.72244;6.02149;219.1598
+Despesas de consumo > Educação > Cursos regulares;2024;Regiões metropolitanas;mon;37001;ok;10.4502;43.3868;2.48278;2.61253;95.0864
+Despesas de consumo > Educação > Curso superior;2024;Regiões metropolitanas;mon;37002;ok;12.4259;32.0778;1.83563;1.93156;70.3016
+Despesas de consumo > Educação > Outros cursos;2024;Regiões metropolitanas;mon;37003;ok;12.9102;13.8196;0.79082;0.83215;30.2871
+Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Regiões metropolitanas;mon;37004;ok;4.0969;4.152;0.2376;0.25001;9.0995
+Despesas de consumo > Educação > Artigos escolares;2024;Regiões metropolitanas;mon;37005;ok;19.2264;2.0289;0.1161;0.12217;4.4466
+Despesas de consumo > Educação > Outras educacao;2024;Regiões metropolitanas;mon;37006;ok;10.1167;4.5349;0.25951;0.27307;9.9386
 Despesas de consumo > Recreação e cultura;2024;Regiões metropolitanas;mon;;ok;66.4769;3.0154;3.01541;3.173;115.4853
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Regiões metropolitanas;mon;38001;ok;24.5606;8.0201;0.24184;0.25448;9.262
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Regiões metropolitanas;mon;38002;ok;28.8638;26.1536;0.78864;0.82985;30.2036
@@ -6552,8 +6588,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2024;Regiões metropolitanas;mon;48001;ok;15.8577;10.1528;0.38863;0.40894;14.8838
 Despesas de consumo > Despesas diversas > Serviços para animais;2024;Regiões metropolitanas;mon;48002;ok;19.6174;15.4818;0.59261;0.62358;22.696
 Despesas de consumo;2024;Brasil;tot;;ok;100.0;;100.0;100.0;4301.6801
-Despesas de consumo > Alimentação;2024;Brasil;tot;;ok;90.4947;16.8809;16.88088;20.14253;726.1613
-Despesas de consumo > Alimentação > No domicílio;2024;Brasil;tot;;ok;84.9293;70.2071;11.85158;14.14149;509.8171
+Despesas de consumo > Alimentação;2024;Brasil;tot;;ok;90.6561;16.9823;16.98233;20.26359;730.5256
+Despesas de consumo > Alimentação > No domicílio;2024;Brasil;tot;;ok;84.9293;69.7877;11.85158;14.14149;509.8171
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2024;Brasil;tot;;ok;34.2289;5.3536;0.63448;0.75708;27.2935
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2024;Brasil;tot;;ok;30.2552;72.0673;0.45726;0.54561;19.6697
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2024;Brasil;tot;01101;ok;23.233;82.6111;0.37774;0.45073;16.2494
@@ -6835,7 +6871,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2024;Brasil;tot;16111;ok;0.3412;0.5702;0.00434;0.00518;0.1868
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2024;Brasil;tot;16112;ok;0.2732;0.3294;0.00251;0.00299;0.1079
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2024;Brasil;tot;16113;ok;0.1648;0.3773;0.00287;0.00343;0.1236
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2024;Brasil;tot;16201;ok;52.929;29.7929;5.0293;6.00104;216.3442
+Despesas de consumo > Alimentação > Fora do domicílio;2024;Brasil;tot;;ok;53.6947;30.2123;5.13075;6.12209;220.7085
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2024;Brasil;tot;16201;ok;52.929;98.0226;5.0293;6.00104;216.3442
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2024;Brasil;tot;16202;ok;1.8856;1.9774;0.10146;0.12106;4.3643
 Despesas de consumo > Habitação;2024;Brasil;tot;;ok;100.0;31.7478;31.74778;18.56037;1365.6879
 Despesas de consumo > Habitação > Aluguel;2024;Brasil;tot;31001;ok;99.8956;51.0047;16.19287;;696.5653
 Despesas de consumo > Habitação > Energia eletrica;2024;Brasil;tot;31002;ok;98.8751;9.4009;2.98458;3.56125;128.3871
@@ -6885,13 +6923,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2024;Brasil;tot;36
 Despesas de consumo > Assistência à saúde > Exames diversos;2024;Brasil;tot;36008;ok;19.5706;4.0765;0.49189;0.58693;21.1593
 Despesas de consumo > Assistência à saúde > Material de tratamento;2024;Brasil;tot;36009;ok;28.5622;2.2031;0.26584;0.3172;11.4354
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2024;Brasil;tot;36010;ok;3.328;1.0005;0.12072;0.14405;5.1931
-Despesas de consumo > Educação;2024;Brasil;tot;;ok;56.5161;9.0328;9.03284;10.77812;388.5638
-Despesas de consumo > Educação > Cursos regulares;2024;Brasil;tot;37001;ok;37.7765;61.4568;5.55129;6.62389;238.7987
-Despesas de consumo > Educação > Curso superior;2024;Brasil;tot;37002;ok;13.4066;21.2376;1.91835;2.28901;82.5215
-Despesas de consumo > Educação > Outros cursos;2024;Brasil;tot;37003;ok;13.4201;6.3993;0.57804;0.68973;24.8654
-Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Brasil;tot;37004;ok;9.5196;3.6363;0.32846;0.39192;14.1292
-Despesas de consumo > Educação > Artigos escolares;2024;Brasil;tot;37005;ok;22.7577;1.3493;0.12188;0.14543;5.2428
-Despesas de consumo > Educação > Outras educacao;2024;Brasil;tot;37006;ok;18.6934;5.9208;0.53482;0.63815;23.0062
+Despesas de consumo > Educação;2024;Brasil;tot;;ok;56.5046;8.9314;8.93138;10.65707;384.1995
+Despesas de consumo > Educação > Cursos regulares;2024;Brasil;tot;37001;ok;37.7765;62.1549;5.55129;6.62389;238.7987
+Despesas de consumo > Educação > Curso superior;2024;Brasil;tot;37002;ok;13.4066;21.4788;1.91835;2.28901;82.5215
+Despesas de consumo > Educação > Outros cursos;2024;Brasil;tot;37003;ok;13.4201;6.472;0.57804;0.68973;24.8654
+Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Brasil;tot;37004;ok;9.5196;3.6776;0.32846;0.39192;14.1292
+Despesas de consumo > Educação > Artigos escolares;2024;Brasil;tot;37005;ok;22.7577;1.3646;0.12188;0.14543;5.2428
+Despesas de consumo > Educação > Outras educacao;2024;Brasil;tot;37006;ok;18.1749;4.8521;0.43336;0.5171;18.6419
 Despesas de consumo > Recreação e cultura;2024;Brasil;tot;;ok;65.7387;2.1867;2.18666;2.60916;94.0633
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Brasil;tot;38001;ok;27.1933;8.6282;0.18867;0.22512;8.116
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Brasil;tot;38002;ok;31.48;32.4886;0.71042;0.84768;30.5598
@@ -6916,8 +6954,8 @@ Despesas de consumo > Despesas diversas > Apostas on-line (bets e jogos de azar 
 Despesas de consumo > Despesas diversas > Bens para animais;2024;Brasil;tot;48001;ok;13.0793;9.2123;0.27016;0.32236;11.6213
 Despesas de consumo > Despesas diversas > Serviços para animais;2024;Brasil;tot;48002;ok;19.7779;15.1287;0.44366;0.52938;19.0848
 Despesas de consumo;2024;Regiões metropolitanas;tot;;ok;100.0;;100.0;100.0;5117.0451
-Despesas de consumo > Alimentação;2024;Regiões metropolitanas;tot;;ok;92.4335;15.9258;15.92577;19.34285;814.9286
-Despesas de consumo > Alimentação > No domicílio;2024;Regiões metropolitanas;tot;;ok;87.0583;66.4744;10.58655;12.85803;541.7186
+Despesas de consumo > Alimentação;2024;Regiões metropolitanas;tot;;ok;92.5703;16.0155;16.01546;19.45178;819.5181
+Despesas de consumo > Alimentação > No domicílio;2024;Regiões metropolitanas;tot;;ok;87.0583;66.1021;10.58655;12.85803;541.7186
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas;2024;Regiões metropolitanas;tot;;ok;33.2105;4.566;0.48338;0.58709;24.7347
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais;2024;Regiões metropolitanas;tot;;ok;29.1239;69.719;0.33701;0.40932;17.2448
 Despesas de consumo > Alimentação > No domicílio > Cereais e leguminosas > Cereais > Arroz;2024;Regiões metropolitanas;tot;01101;ok;21.806;81.1049;0.27333;0.33198;13.9864
@@ -7199,7 +7237,9 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Tomate e
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito em conserva;2024;Regiões metropolitanas;tot;16111;ok;0.5432;0.881;0.00649;0.00788;0.3319
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2024;Regiões metropolitanas;tot;16112;ok;0.3842;0.4484;0.0033;0.00401;0.1689
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2024;Regiões metropolitanas;tot;16113;ok;0.1912;0.3934;0.0029;0.00352;0.1482
-Despesas de consumo > Alimentação > Alimentação fora do domicílio;2024;Regiões metropolitanas;tot;16201;ok;57.6969;33.5256;5.33922;6.48481;273.2101
+Despesas de consumo > Alimentação > Fora do domicílio;2024;Regiões metropolitanas;tot;;ok;58.3916;33.8979;5.42891;6.59375;277.7996
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2024;Regiões metropolitanas;tot;16201;ok;57.6969;98.3479;5.33922;6.48481;273.2101
+Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2024;Regiões metropolitanas;tot;16202;ok;1.6389;1.6521;0.08969;0.10893;4.5895
 Despesas de consumo > Habitação;2024;Regiões metropolitanas;tot;;ok;100.0;33.6726;33.67257;19.44116;1723.0406
 Despesas de consumo > Habitação > Aluguel;2024;Regiões metropolitanas;tot;31001;ok;99.9348;52.4637;17.66586;;903.9701
 Despesas de consumo > Habitação > Energia eletrica;2024;Regiões metropolitanas;tot;31002;ok;98.6953;7.9647;2.68193;3.25737;137.2353
@@ -7249,13 +7289,13 @@ Despesas de consumo > Assistência à saúde > Hospitalizacao;2024;Regiões metr
 Despesas de consumo > Assistência à saúde > Exames diversos;2024;Regiões metropolitanas;tot;36008;ok;16.1444;2.7128;0.34476;0.41873;17.6415
 Despesas de consumo > Assistência à saúde > Material de tratamento;2024;Regiões metropolitanas;tot;36009;ok;28.5773;1.7627;0.22402;0.27208;11.463
 Despesas de consumo > Assistência à saúde > Outras assistencia saude;2024;Regiões metropolitanas;tot;36010;ok;2.8173;1.0455;0.13287;0.16137;6.7988
-Despesas de consumo > Educação;2024;Regiões metropolitanas;tot;;ok;56.8752;8.687;8.68705;10.55096;444.52
-Despesas de consumo > Educação > Cursos regulares;2024;Regiões metropolitanas;tot;37001;ok;34.1925;57.8033;5.0214;6.09881;256.9474
-Despesas de consumo > Educação > Curso superior;2024;Regiões metropolitanas;tot;37002;ok;16.0005;24.54;2.1318;2.58921;109.0852
-Despesas de consumo > Educação > Outros cursos;2024;Regiões metropolitanas;tot;37003;ok;16.1731;8.6151;0.74839;0.90897;38.2956
-Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Regiões metropolitanas;tot;37004;ok;8.7098;3.3941;0.29485;0.35811;15.0876
-Despesas de consumo > Educação > Artigos escolares;2024;Regiões metropolitanas;tot;37005;ok;20.8836;1.1375;0.09882;0.12002;5.0566
-Despesas de consumo > Educação > Outras educacao;2024;Regiões metropolitanas;tot;37006;ok;15.9352;4.5099;0.39178;0.47584;20.0476
+Despesas de consumo > Educação;2024;Regiões metropolitanas;tot;;ok;56.8524;8.5974;8.59736;10.44203;439.9306
+Despesas de consumo > Educação > Cursos regulares;2024;Regiões metropolitanas;tot;37001;ok;34.1925;58.4064;5.0214;6.09881;256.9474
+Despesas de consumo > Educação > Curso superior;2024;Regiões metropolitanas;tot;37002;ok;16.0005;24.796;2.1318;2.58921;109.0852
+Despesas de consumo > Educação > Outros cursos;2024;Regiões metropolitanas;tot;37003;ok;16.1731;8.7049;0.74839;0.90897;38.2956
+Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Regiões metropolitanas;tot;37004;ok;8.7098;3.4296;0.29485;0.35811;15.0876
+Despesas de consumo > Educação > Artigos escolares;2024;Regiões metropolitanas;tot;37005;ok;20.8836;1.1494;0.09882;0.12002;5.0566
+Despesas de consumo > Educação > Outras educacao;2024;Regiões metropolitanas;tot;37006;ok;15.3972;3.5137;0.30209;0.36691;15.4581
 Despesas de consumo > Recreação e cultura;2024;Regiões metropolitanas;tot;;ok;69.4628;2.4185;2.41855;2.93748;123.7581
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Regiões metropolitanas;tot;38001;ok;26.3851;7.9545;0.19238;0.23366;9.8443
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Regiões metropolitanas;tot;38002;ok;30.9197;26.9999;0.65301;0.79312;33.4146

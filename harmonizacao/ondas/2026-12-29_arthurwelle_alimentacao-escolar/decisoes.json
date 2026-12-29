@@ -1,0 +1,13 @@
+{
+ "onda": "2026-12-29_arthurwelle_alimentacao-escolar",
+ "modo": "conversa",
+ "decisoes": {
+  "p01": {
+   "veredito": "aceita",
+   "motivo": "Arthur escolheu a opção C (grupo próprio dentro de Alimentação fora) na conversa de 2026-12-29, depois de ver os valores por edição.",
+   "revisor": "arthur",
+   "ts": "2026-12-29T00:30:00Z",
+   "movimentos": null
+  }
+ }
+}

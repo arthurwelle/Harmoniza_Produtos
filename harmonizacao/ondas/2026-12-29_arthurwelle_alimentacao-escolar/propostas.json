@@ -1,0 +1,57 @@
+{
+ "onda": "2026-12-29_arthurwelle_alimentacao-escolar",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Cria o grupo Alimentação escolar (16202) dentro de Alimentação fora do domicílio, com as 16 células de merenda e alimentação escolar das seis edições.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "CRIAR",
+   "titulo": "Grupo novo: Alimentação escolar, dentro de Alimentação fora do domicílio",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:4326",
+      "1995:4926",
+      "2002:24051",
+      "2002:24052",
+      "2002:24053",
+      "2002:24054",
+      "2002:49026",
+      "2008:24057",
+      "2008:24058",
+      "2008:24059",
+      "2008:24060",
+      "2008:49026",
+      "2017:24097",
+      "2017:49075",
+      "2017:49089",
+      "2024:430065"
+     ],
+     "para": "NOVO:escolar"
+    }
+   ],
+   "novos_grupos": {
+    "escolar": {
+     "nome": "Alimentação escolar",
+     "nivel1": "16. Outros produtos",
+     "nivel2": "16.2 Alimentação fora do domicílio",
+     "codigo_sugerido": "16202"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Toda edição tem código próprio de alimentação escolar, sem mistura com outros produtos: 1987:4326 (37001), 1995:4926 (37005), 2002:24051-24054 (16201) e 49026 (37005), 2008:24057-24060 (16201) e 49026 (37005), 2017:24097 (16201) e 49075, 49089 (37006), 2024:430065 (37006). Despesa total média por UC, Brasil, R$ jan/2018: 2002 7,0; 2008 4,8; 2017 6,7; 2024 4,4; a monetária fica abaixo de R$ 0,60 em todas as edições. Em 2002 e 2008 a merenda recebida era registrada no quadro de refeições (24); de 2017 em diante, no de educação (49/430).",
+   "motivo_ia": "O valor é quase todo não monetário (merenda recebida de graça) e mudou de quadro em 2017; por isso a série de 16201 perde cerca de R$ 5 a partir de 2017 e a de educação ganha o mesmo. Um grupo próprio dentro de Alimentação fora torna as duas séries coerentes (R6) e deixa a distinção observável em todas as edições (R2). 1987 e 1995 só registram o pago.",
+   "conflito": null,
+   "impacto": "",
+   "pendencias": [
+    "2026-12-28_arthurwelle_incorpora-pr2-pr3#q1"
+   ]
+  }
+ ]
+}
