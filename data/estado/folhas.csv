@@ -230,7 +230,8 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 16111,16. Outros produtos,16.1 Outros produtos,Palmito em conserva,ativo,6,6,6,,,food
 16112,16. Outros produtos,16.1 Outros produtos,Cogumelo em conserva,ativo,12,6,6,,,food
 16113,16. Outros produtos,16.1 Outros produtos,Carne vegetal e proteína de soja,ativo,40,15,6,,,food
-16201,16. Outros produtos,16.2 Alimentação fora do domicílio,Alimentação fora do domicílio,ativo,1550,596,6,,,food
+16201,16. Outros produtos,16.2 Alimentação fora do domicílio,Alimentação fora do domicílio,ativo,1533,587,6,,,food
+16202,16. Outros produtos,16.2 Alimentação fora do domicílio,Alimentação escolar,ativo,27,16,6,,,food
 31001,31. Servicos_e_taxas,Servicos_e_taxas,Aluguel,ativo,42,27,6,,,outros
 31002,31. Servicos_e_taxas,Servicos_e_taxas,Energia eletrica,ativo,9,8,6,,,outros
 31003,31. Servicos_e_taxas,Servicos_e_taxas,Telefonia e internet,ativo,77,54,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
@@ -275,12 +276,12 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 36008,36. Assistencia_a_saude,Assistencia_a_saude,Exames diversos,ativo,157,73,6,,2026-09-11_arthurwelle_cirurgia#r4 (excecao_r1),outros
 36009,36. Assistencia_a_saude,Assistencia_a_saude,Material de tratamento,ativo,405,153,6,,,outros
 36010,36. Assistencia_a_saude,Assistencia_a_saude,Outras assistencia saude,ativo,144,78,6,,2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1),outros
-37001,37. Educacao,Educacao,Cursos regulares,ativo,60,41,6,,,outros
+37001,37. Educacao,Educacao,Cursos regulares,ativo,59,40,6,,,outros
 37002,37. Educacao,Educacao,Curso superior,ativo,63,30,6,,,outros
 37003,37. Educacao,Educacao,Outros cursos,ativo,323,236,6,,,outros
 37004,37. Educacao,Educacao,Livros e revistas tecnicas,ativo,74,26,6,,,outros
-37005,37. Educacao,Educacao,Artigos escolares,ativo,430,219,6,,,outros
-37006,37. Educacao,Educacao,Outras educacao,ativo,221,122,6,,,outros
+37005,37. Educacao,Educacao,Artigos escolares,ativo,425,216,6,,,outros
+37006,37. Educacao,Educacao,Outras educacao,ativo,217,119,6,,,outros
 38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,276,75,6,,,outros
 38002,38. Recreacao_e_cultura,Recreacao_e_cultura,Celular e acessorios,ativo,50,20,5,1987,2026-10-16_claude-v4_recreacao-e-telefonia#r1 (ausencia_estrutural),outros
 38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,145,99,6,,,outros

@@ -8,7 +8,7 @@ data/valores/hierarquia.csv). Níveis:
   h2  Alimentação: No domicílio / Fora do domicílio
   h3  Alimentação no domicílio: grupo de alimentos (nível 1 do repositório)
   h4  subgrupo de alimentos (nível 2), só quando o grupo tem mais de um
-  h5  produto harmonizado ("<Cod_harmo> <nome>"); vazio em 16201, que abre direto nos itens
+  h5  produto harmonizado ("<Cod_harmo> <nome>"); em Fora do domicílio: 16201 refeições e 16202 alimentação escolar
 Ficam fora: inventário (88888), valor declarado de imóvel (89001) e rendimentos (44-47).
 
 Uso: python valores/hierarquia.py   (grava data/valores/hierarquia.csv)
@@ -64,7 +64,7 @@ def hierarquia(grp=None):
         return _limpa(r.nivel1) if r.n1 <= 40 else None
     g["h1"] = g.apply(h1, axis=1)
     ali = g.n1 <= 16
-    fora = g.Cod_harmo == "16201"
+    fora = g.nivel2.str.startswith("16.2")
     g["h2"] = None
     g.loc[ali, "h2"] = "No domicílio"
     g.loc[fora, "h2"] = "Fora do domicílio"
@@ -76,7 +76,7 @@ def hierarquia(grp=None):
     g.loc[unico[unico].index, "h4"] = None
     # alimentos têm lista de membros no nome; fica o primeiro
     g["nome"] = g.nome.str.split(";").str[0].str.strip()
-    g["h5"] = (g.Cod_harmo + " " + g.nome).where(~fora, None)
+    g["h5"] = g.Cod_harmo + " " + g.nome
     g = g.sort_values("Cod_harmo")
     return g[["Cod_harmo", "nome", "n1", *NIVEIS]].reset_index(drop=True)
 

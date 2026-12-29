@@ -229,7 +229,8 @@ Cod_harmo,nome,n1,h0,h1,h2,h3,h4,h5
 16111,Palmito em conserva,16,Despesas de consumo,Alimentação,No domicílio,Outros produtos,,16111 Palmito em conserva
 16112,Cogumelo em conserva,16,Despesas de consumo,Alimentação,No domicílio,Outros produtos,,16112 Cogumelo em conserva
 16113,Carne vegetal e proteína de soja,16,Despesas de consumo,Alimentação,No domicílio,Outros produtos,,16113 Carne vegetal e proteína de soja
-16201,Alimentação fora do domicílio,16,Despesas de consumo,Alimentação,Fora do domicílio,,,
+16201,Alimentação fora do domicílio,16,Despesas de consumo,Alimentação,Fora do domicílio,,,16201 Alimentação fora do domicílio
+16202,Alimentação escolar,16,Despesas de consumo,Alimentação,Fora do domicílio,,,16202 Alimentação escolar
 31001,Aluguel,31,Despesas de consumo,Habitação,,,,31001 Aluguel
 31002,Energia eletrica,31,Despesas de consumo,Habitação,,,,31002 Energia eletrica
 31003,Telefonia e internet,31,Despesas de consumo,Habitação,,,,31003 Telefonia e internet

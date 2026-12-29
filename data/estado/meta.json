@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-28",
-  "commit": "cc813ad 2026-12-28 Merge onda 2026-12-28_arthurwelle_fila-revisao",
-  "folhas": 331,
+  "gerado_em": "2026-12-29",
+  "commit": "b29ea72 2026-12-28 revisao_fila: itens do PR #2 já tratados saem da fila",
+  "folhas": 332,
   "produtos": 53758,
   "celulas": 25683,
-  "decisoes_aplicadas": 7625,
+  "decisoes_aplicadas": 7631,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -274,6 +274,11 @@
     {
       "onda": "2026-12-28_arthurwelle_incorpora-pr2-pr3",
       "tipo": "global",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-29_arthurwelle_alimentacao-escolar",
+      "tipo": "pendencia",
       "autor": "arthurwelle"
     }
   ]
