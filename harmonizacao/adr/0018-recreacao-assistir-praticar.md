@@ -1,6 +1,6 @@
 # 0018 — Recreação: assistir, praticar, mídia e outras
 
-Onda: 2026-12-30_arthurwelle_recreacao-assistir-praticar · Decisões: #p01–#p07 · Status: proposta
+Onda: 2026-12-30_arthurwelle_recreacao-assistir-praticar · Decisões: #p01–#p07 · Status: aceita na onda (entra na main com aprovação de outro membro ou dispensa do dono)
 
 ## Contexto
 
@@ -54,7 +54,7 @@ Parte de cada classe no valor monetário de 38004 + 38005 (regiões metropolitan
 
 ## Motivos (humanos)
 
-_Revisor na página de revisão; aprovador do PR._
+Arthur aceitou #p01 a #p05 e #p07 na página de revisão em 2026-12-30, sem trocar a classe de nenhuma célula. Rejeitou #p06: "Acho q vale um grupo para arma, porte e etc relacionado a armas de fogo" (pendência 2026-12-30_arthurwelle#q1).
 
 ## Consequências
 
@@ -64,6 +64,6 @@ _Revisor na página de revisão; aprovador do PR._
 - **Mídia e jogos em 1987.** Tem só duas células: disco e fita, e aluguel de fita de vídeo.
 - **Outras recreações.** Cai de 34% para 2% porque revelação de fotografia e os agregados de quadro somem. É resíduo; não serve como série.
 - **Ambiguidade.** Linhas antigas sem "ingresso" nos quadros de diversões (FUTEBOL, VOLEIBOL, BASQUETEBOL ETC.) foram lidas como ingresso. Em 2008 o quadro diz explicitamente "ingressos para eventos esportivos".
-- **Itens que não são recreação** ficam em Outras recreações até uma onda própria (pendência criada por #p06): motel, hotel, prostituta, papelaria, impressora, disquete, armas fora de caça.
+- **Itens que não são recreação** ficam em Outras recreações até uma onda própria (pendência 2026-12-30_arthurwelle#q1, que pede grupo para armas): motel, hotel, prostituta, papelaria, impressora, disquete, armas fora de caça.
 - **Conflito com o Form.** 1987:3218 EXPOSIÇÃO (INGRESSO) estava em 38006 por ação do Form. O quadro 32 de 1987 é o de diversões, então a célula vai para Espetáculos. As 14 pendências do Form sobre a fronteira 38004/38005 ficam superadas.
 - **Decisão estrutural.** Entra na main com a aprovação de outro membro ou com a dispensa expressa do dono do projeto.

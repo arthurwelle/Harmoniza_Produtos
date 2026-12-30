@@ -305,18 +305,18 @@ Despesas de consumo > Vestuário > Roupa de crianca;1987;Regiões metropolitanas
 Despesas de consumo > Vestuário > Calcados e apetrechos;1987;Regiões metropolitanas;mon;33004;ok;81.3505;22.9588;2.75598;2.7719;
 Despesas de consumo > Vestuário > Joias e bijuterias;1987;Regiões metropolitanas;mon;33005;ok;44.3364;8.7589;1.05142;1.0575;
 Despesas de consumo > Vestuário > Tecidos e armarinhos;1987;Regiões metropolitanas;mon;33006;ok;39.8043;5.2137;0.62585;0.62946;
-Despesas de consumo > Transporte;1987;Regiões metropolitanas;mon;;ok;91.7839;21.7662;21.76617;21.89191;
-Despesas de consumo > Transporte > Urbano;1987;Regiões metropolitanas;mon;34001;ok;79.6736;13.4222;2.92149;2.93837;
-Despesas de consumo > Transporte > Gasolina para veiculo proprio;1987;Regiões metropolitanas;mon;34002;ok;22.1256;14.2212;3.09541;3.11329;
-Despesas de consumo > Transporte > Alcool para veiculo proprio;1987;Regiões metropolitanas;mon;34003;ok;8.0509;6.5933;1.43512;1.44341;
-Despesas de consumo > Transporte > Manutencao de veiculo proprio;1987;Regiões metropolitanas;mon;34004;ok;31.9613;16.0658;3.49691;3.51711;
-Despesas de consumo > Transporte > Aquisicao de veiculos;1987;Regiões metropolitanas;mon;34005;ok;9.0638;31.1764;6.78591;6.82511;
-Despesas de consumo > Transporte > Outros transporte;1987;Regiões metropolitanas;mon;34007;ok;10.6431;1.649;0.35892;0.36099;
-Despesas de consumo > Transporte > Bicicleta;1987;Regiões metropolitanas;mon;34008;ok;4.8777;0.5109;0.11121;0.11186;
+Despesas de consumo > Transporte;1987;Regiões metropolitanas;mon;;ok;91.7839;21.7644;21.7644;21.89013;
+Despesas de consumo > Transporte > Urbano;1987;Regiões metropolitanas;mon;34001;ok;79.6736;13.4233;2.92149;2.93837;
+Despesas de consumo > Transporte > Gasolina para veiculo proprio;1987;Regiões metropolitanas;mon;34002;ok;22.1256;14.2224;3.09541;3.11329;
+Despesas de consumo > Transporte > Alcool para veiculo proprio;1987;Regiões metropolitanas;mon;34003;ok;8.0509;6.5939;1.43512;1.44341;
+Despesas de consumo > Transporte > Manutencao de veiculo proprio;1987;Regiões metropolitanas;mon;34004;ok;31.9613;16.0671;3.49691;3.51711;
+Despesas de consumo > Transporte > Aquisicao de veiculos;1987;Regiões metropolitanas;mon;34005;ok;9.0638;31.1789;6.78591;6.82511;
+Despesas de consumo > Transporte > Outros transporte;1987;Regiões metropolitanas;mon;34007;ok;10.6431;1.6491;0.35892;0.36099;
+Despesas de consumo > Transporte > Bicicleta;1987;Regiões metropolitanas;mon;34008;ok;4.8777;0.511;0.11121;0.11186;
 Despesas de consumo > Transporte > Estacionamento e vaga cativa de estacionamento;1987;Regiões metropolitanas;mon;34009;ok;4.7914;0.6721;0.14628;0.14713;
 Despesas de consumo > Transporte > Oleo diesel;1987;Regiões metropolitanas;mon;34010;ok;0.1873;0.0952;0.02073;0.02085;
 Despesas de consumo > Transporte > Pedagio;1987;Regiões metropolitanas;mon;34011;ok;1.1149;0.0417;0.00908;0.00913;
-Despesas de consumo > Transporte > Gastos com viagens;1987;Regiões metropolitanas;mon;38006;ok;39.549;15.5522;3.38511;3.40467;
+Despesas de consumo > Transporte > Gastos com viagens;1987;Regiões metropolitanas;mon;38006;ok;39.4606;15.5453;3.38334;3.40289;
 Despesas de consumo > Higiene e cuidados pessoais;1987;Regiões metropolitanas;mon;;ok;81.7733;1.8192;1.81924;1.82975;
 Despesas de consumo > Higiene e cuidados pessoais > Perfume;1987;Regiões metropolitanas;mon;35001;ok;29.4915;25.2169;0.45876;0.46141;
 Despesas de consumo > Higiene e cuidados pessoais > Produtos para cabelo;1987;Regiões metropolitanas;mon;35002;ok;15.2369;5.2377;0.09529;0.09584;
@@ -342,13 +342,16 @@ Despesas de consumo > Educação > Outros cursos;1987;Regiões metropolitanas;mo
 Despesas de consumo > Educação > Livros e revistas tecnicas;1987;Regiões metropolitanas;mon;37004;ok;19.0789;9.0324;0.28316;0.2848;
 Despesas de consumo > Educação > Artigos escolares;1987;Regiões metropolitanas;mon;37005;ok;47.8138;9.9776;0.31279;0.3146;
 Despesas de consumo > Educação > Outras educacao;1987;Regiões metropolitanas;mon;37006;ok;24.0771;14.4551;0.45316;0.45578;
-Despesas de consumo > Recreação e cultura;1987;Regiões metropolitanas;mon;;ok;75.9068;3.968;3.96799;3.99091;
-Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1987;Regiões metropolitanas;mon;38001;ok;42.0891;22.1554;0.87912;0.8842;
+Despesas de consumo > Recreação e cultura;1987;Regiões metropolitanas;mon;;ok;75.9068;3.9698;3.96976;3.99269;
+Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1987;Regiões metropolitanas;mon;38001;ok;42.0891;22.1456;0.87912;0.8842;
 Despesas de consumo > Recreação e cultura > Celular e acessorios;1987;Regiões metropolitanas;mon;38002;ausente;;;;;
-Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;1987;Regiões metropolitanas;mon;38003;ok;35.8138;17.474;0.69336;0.69737;
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;1987;Regiões metropolitanas;mon;38004;ok;54.7046;51.1811;2.03086;2.04259;
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;1987;Regiões metropolitanas;mon;38005;ok;12.9643;8.4078;0.33362;0.33555;
-Despesas de consumo > Recreação e cultura > Instrumentos musicais;1987;Regiões metropolitanas;mon;38007;ok;1.1361;0.7817;0.03102;0.0312;
+Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;1987;Regiões metropolitanas;mon;38003;ok;35.8138;17.4662;0.69336;0.69737;
+Despesas de consumo > Recreação e cultura > Outras recreações;1987;Regiões metropolitanas;mon;38005;ok;22.1487;20.5092;0.81417;0.81887;
+Despesas de consumo > Recreação e cultura > Instrumentos musicais;1987;Regiões metropolitanas;mon;38007;ok;1.1361;0.7813;0.03102;0.0312;
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;1987;Regiões metropolitanas;mon;38008;ok;33.3049;14.3397;0.56925;0.57254;
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;1987;Regiões metropolitanas;mon;38009;ok;16.8599;11.6183;0.46122;0.46388;
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;1987;Regiões metropolitanas;mon;38010;ok;24.2871;13.1398;0.52162;0.52463;
+Despesas de consumo > Recreação e cultura > Academia;1987;Regiões metropolitanas;mon;38011;ausente;;;;;
 Despesas de consumo > Fumo;1987;Regiões metropolitanas;mon;39001;ok;52.7146;1.3872;1.38715;1.39517;
 Despesas de consumo > Serviços pessoais;1987;Regiões metropolitanas;mon;;ok;88.5073;1.4633;1.46332;1.47177;
 Despesas de consumo > Serviços pessoais > Cabeleireiro;1987;Regiões metropolitanas;mon;39002;ok;83.1357;49.0929;0.71838;0.72253;
@@ -671,18 +674,18 @@ Despesas de consumo > Vestuário > Roupa de crianca;1987;Regiões metropolitanas
 Despesas de consumo > Vestuário > Calcados e apetrechos;1987;Regiões metropolitanas;tot;33004;ok;81.3505;22.9588;2.66793;2.7719;
 Despesas de consumo > Vestuário > Joias e bijuterias;1987;Regiões metropolitanas;tot;33005;ok;44.3364;8.7589;1.01783;1.0575;
 Despesas de consumo > Vestuário > Tecidos e armarinhos;1987;Regiões metropolitanas;tot;33006;ok;39.8043;5.2137;0.60585;0.62946;
-Despesas de consumo > Transporte;1987;Regiões metropolitanas;tot;;ok;91.7839;21.0707;21.07074;21.89191;
-Despesas de consumo > Transporte > Urbano;1987;Regiões metropolitanas;tot;34001;ok;79.6736;13.4222;2.82815;2.93837;
-Despesas de consumo > Transporte > Gasolina para veiculo proprio;1987;Regiões metropolitanas;tot;34002;ok;22.1256;14.2212;2.99651;3.11329;
-Despesas de consumo > Transporte > Alcool para veiculo proprio;1987;Regiões metropolitanas;tot;34003;ok;8.0509;6.5933;1.38926;1.44341;
-Despesas de consumo > Transporte > Manutencao de veiculo proprio;1987;Regiões metropolitanas;tot;34004;ok;31.9613;16.0658;3.38518;3.51711;
-Despesas de consumo > Transporte > Aquisicao de veiculos;1987;Regiões metropolitanas;tot;34005;ok;9.0638;31.1764;6.5691;6.82511;
-Despesas de consumo > Transporte > Outros transporte;1987;Regiões metropolitanas;tot;34007;ok;10.6431;1.649;0.34745;0.36099;
-Despesas de consumo > Transporte > Bicicleta;1987;Regiões metropolitanas;tot;34008;ok;4.8777;0.5109;0.10766;0.11186;
+Despesas de consumo > Transporte;1987;Regiões metropolitanas;tot;;ok;91.7839;21.069;21.06903;21.89013;
+Despesas de consumo > Transporte > Urbano;1987;Regiões metropolitanas;tot;34001;ok;79.6736;13.4233;2.82815;2.93837;
+Despesas de consumo > Transporte > Gasolina para veiculo proprio;1987;Regiões metropolitanas;tot;34002;ok;22.1256;14.2224;2.99651;3.11329;
+Despesas de consumo > Transporte > Alcool para veiculo proprio;1987;Regiões metropolitanas;tot;34003;ok;8.0509;6.5939;1.38926;1.44341;
+Despesas de consumo > Transporte > Manutencao de veiculo proprio;1987;Regiões metropolitanas;tot;34004;ok;31.9613;16.0671;3.38518;3.51711;
+Despesas de consumo > Transporte > Aquisicao de veiculos;1987;Regiões metropolitanas;tot;34005;ok;9.0638;31.1789;6.5691;6.82511;
+Despesas de consumo > Transporte > Outros transporte;1987;Regiões metropolitanas;tot;34007;ok;10.6431;1.6491;0.34745;0.36099;
+Despesas de consumo > Transporte > Bicicleta;1987;Regiões metropolitanas;tot;34008;ok;4.8777;0.511;0.10766;0.11186;
 Despesas de consumo > Transporte > Estacionamento e vaga cativa de estacionamento;1987;Regiões metropolitanas;tot;34009;ok;4.7914;0.6721;0.14161;0.14713;
 Despesas de consumo > Transporte > Oleo diesel;1987;Regiões metropolitanas;tot;34010;ok;0.1873;0.0952;0.02007;0.02085;
 Despesas de consumo > Transporte > Pedagio;1987;Regiões metropolitanas;tot;34011;ok;1.1149;0.0417;0.00879;0.00913;
-Despesas de consumo > Transporte > Gastos com viagens;1987;Regiões metropolitanas;tot;38006;ok;39.549;15.5522;3.27696;3.40467;
+Despesas de consumo > Transporte > Gastos com viagens;1987;Regiões metropolitanas;tot;38006;ok;39.4606;15.5453;3.27525;3.40289;
 Despesas de consumo > Higiene e cuidados pessoais;1987;Regiões metropolitanas;tot;;ok;81.7733;1.7611;1.76112;1.82975;
 Despesas de consumo > Higiene e cuidados pessoais > Perfume;1987;Regiões metropolitanas;tot;35001;ok;29.4915;25.2169;0.4441;0.46141;
 Despesas de consumo > Higiene e cuidados pessoais > Produtos para cabelo;1987;Regiões metropolitanas;tot;35002;ok;15.2369;5.2377;0.09224;0.09584;
@@ -708,13 +711,16 @@ Despesas de consumo > Educação > Outros cursos;1987;Regiões metropolitanas;to
 Despesas de consumo > Educação > Livros e revistas tecnicas;1987;Regiões metropolitanas;tot;37004;ok;19.0789;9.0324;0.27412;0.2848;
 Despesas de consumo > Educação > Artigos escolares;1987;Regiões metropolitanas;tot;37005;ok;47.8138;9.9776;0.3028;0.3146;
 Despesas de consumo > Educação > Outras educacao;1987;Regiões metropolitanas;tot;37006;ok;24.0771;14.4551;0.43868;0.45578;
-Despesas de consumo > Recreação e cultura;1987;Regiões metropolitanas;tot;;ok;75.9068;3.8412;3.84121;3.99091;
-Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1987;Regiões metropolitanas;tot;38001;ok;42.0891;22.1554;0.85104;0.8842;
+Despesas de consumo > Recreação e cultura;1987;Regiões metropolitanas;tot;;ok;75.9068;3.8429;3.84292;3.99269;
+Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1987;Regiões metropolitanas;tot;38001;ok;42.0891;22.1456;0.85104;0.8842;
 Despesas de consumo > Recreação e cultura > Celular e acessorios;1987;Regiões metropolitanas;tot;38002;ausente;;;;;
-Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;1987;Regiões metropolitanas;tot;38003;ok;35.8138;17.474;0.67121;0.69737;
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;1987;Regiões metropolitanas;tot;38004;ok;54.7046;51.1811;1.96597;2.04259;
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;1987;Regiões metropolitanas;tot;38005;ok;12.9643;8.4078;0.32296;0.33555;
-Despesas de consumo > Recreação e cultura > Instrumentos musicais;1987;Regiões metropolitanas;tot;38007;ok;1.1361;0.7817;0.03003;0.0312;
+Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;1987;Regiões metropolitanas;tot;38003;ok;35.8138;17.4662;0.67121;0.69737;
+Despesas de consumo > Recreação e cultura > Outras recreações;1987;Regiões metropolitanas;tot;38005;ok;22.1487;20.5092;0.78815;0.81887;
+Despesas de consumo > Recreação e cultura > Instrumentos musicais;1987;Regiões metropolitanas;tot;38007;ok;1.1361;0.7813;0.03003;0.0312;
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;1987;Regiões metropolitanas;tot;38008;ok;33.3049;14.3397;0.55106;0.57254;
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;1987;Regiões metropolitanas;tot;38009;ok;16.8599;11.6183;0.44648;0.46388;
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;1987;Regiões metropolitanas;tot;38010;ok;24.2871;13.1398;0.50495;0.52463;
+Despesas de consumo > Recreação e cultura > Academia;1987;Regiões metropolitanas;tot;38011;ausente;;;;;
 Despesas de consumo > Fumo;1987;Regiões metropolitanas;tot;39001;ok;52.7146;1.3428;1.34283;1.39517;
 Despesas de consumo > Serviços pessoais;1987;Regiões metropolitanas;tot;;ok;88.5073;1.4166;1.41656;1.47177;
 Despesas de consumo > Serviços pessoais > Cabeleireiro;1987;Regiões metropolitanas;tot;39002;ok;83.1357;49.0929;0.69543;0.72253;
@@ -1078,9 +1084,12 @@ Despesas de consumo > Recreação e cultura;1995;Regiões metropolitanas;mon;;ok
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1995;Regiões metropolitanas;mon;38001;ok;32.0852;14.8963;0.4675;0.49399;19.8779
 Despesas de consumo > Recreação e cultura > Celular e acessorios;1995;Regiões metropolitanas;mon;38002;ok;0.1374;0.2745;0.00862;0.0091;0.3663
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;1995;Regiões metropolitanas;mon;38003;ok;28.0413;18.8972;0.59307;0.62667;25.2168
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;1995;Regiões metropolitanas;mon;38004;ok;43.3842;61.5314;1.9311;2.04049;82.1087
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;1995;Regiões metropolitanas;mon;38005;ok;5.8732;3.9171;0.12293;0.1299;5.2271
+Despesas de consumo > Recreação e cultura > Outras recreações;1995;Regiões metropolitanas;mon;38005;ok;15.6735;14.8701;0.46668;0.49312;19.8429
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;1995;Regiões metropolitanas;mon;38007;ok;0.4953;0.4835;0.01517;0.01603;0.6452
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;1995;Regiões metropolitanas;mon;38008;ok;17.2031;18.7786;0.58935;0.62273;25.0585
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;1995;Regiões metropolitanas;mon;38009;ok;8.1006;10.0653;0.31589;0.33378;13.4314
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;1995;Regiões metropolitanas;mon;38010;ok;27.6527;21.7345;0.68211;0.72076;29.003
+Despesas de consumo > Recreação e cultura > Academia;1995;Regiões metropolitanas;mon;38011;ausente;;;;;
 Despesas de consumo > Fumo;1995;Regiões metropolitanas;mon;39001;ok;35.3096;1.1971;1.19711;1.26493;50.9002
 Despesas de consumo > Serviços pessoais;1995;Regiões metropolitanas;mon;;ok;77.9503;1.3916;1.39162;1.47045;59.1705
 Despesas de consumo > Serviços pessoais > Cabeleireiro;1995;Regiões metropolitanas;mon;39002;ok;73.57;59.9856;0.83477;0.88206;35.4938
@@ -1444,9 +1453,12 @@ Despesas de consumo > Recreação e cultura;1995;Regiões metropolitanas;tot;;ok
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;1995;Regiões metropolitanas;tot;38001;ok;32.0852;14.8963;0.4675;0.49399;19.8779
 Despesas de consumo > Recreação e cultura > Celular e acessorios;1995;Regiões metropolitanas;tot;38002;ok;0.1374;0.2745;0.00862;0.0091;0.3663
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;1995;Regiões metropolitanas;tot;38003;ok;28.0413;18.8972;0.59307;0.62667;25.2168
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;1995;Regiões metropolitanas;tot;38004;ok;43.3842;61.5314;1.9311;2.04049;82.1087
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;1995;Regiões metropolitanas;tot;38005;ok;5.8732;3.9171;0.12293;0.1299;5.2271
+Despesas de consumo > Recreação e cultura > Outras recreações;1995;Regiões metropolitanas;tot;38005;ok;15.6735;14.8701;0.46668;0.49312;19.8429
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;1995;Regiões metropolitanas;tot;38007;ok;0.4953;0.4835;0.01517;0.01603;0.6452
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;1995;Regiões metropolitanas;tot;38008;ok;17.2031;18.7786;0.58935;0.62273;25.0585
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;1995;Regiões metropolitanas;tot;38009;ok;8.1006;10.0653;0.31589;0.33378;13.4314
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;1995;Regiões metropolitanas;tot;38010;ok;27.6527;21.7345;0.68211;0.72076;29.003
+Despesas de consumo > Recreação e cultura > Academia;1995;Regiões metropolitanas;tot;38011;ausente;;;;;
 Despesas de consumo > Fumo;1995;Regiões metropolitanas;tot;39001;ok;35.3096;1.1971;1.19711;1.26493;50.9002
 Despesas de consumo > Serviços pessoais;1995;Regiões metropolitanas;tot;;ok;77.9503;1.3916;1.39162;1.47045;59.1705
 Despesas de consumo > Serviços pessoais > Cabeleireiro;1995;Regiões metropolitanas;tot;39002;ok;73.57;59.9856;0.83477;0.88206;35.4938
@@ -1810,9 +1822,12 @@ Despesas de consumo > Recreação e cultura;2002;Brasil;mon;;ok;57.2706;2.6984;2
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2002;Brasil;mon;38001;ok;29.9403;12.6833;0.34225;0.3499;10.0014
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2002;Brasil;mon;38002;ok;12.4053;10.3693;0.27981;0.28606;8.1767
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2002;Brasil;mon;38003;ok;17.1925;17.3352;0.46778;0.47823;13.6696
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2002;Brasil;mon;38004;ok;31.8449;41.8875;1.13031;1.15556;33.0301
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2002;Brasil;mon;38005;ok;14.5978;15.8969;0.42897;0.43855;12.5354
+Despesas de consumo > Recreação e cultura > Outras recreações;2002;Brasil;mon;38005;ok;11.2622;12.1926;0.32901;0.33636;9.6144
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;2002;Brasil;mon;38007;ok;1.6912;1.8277;0.04932;0.05042;1.4413
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2002;Brasil;mon;38008;ok;19.161;21.8037;0.58836;0.6015;17.1932
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2002;Brasil;mon;38009;ok;8.9783;10.009;0.27009;0.27612;7.8925
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2002;Brasil;mon;38010;ok;18.3257;12.8763;0.34746;0.35522;10.1536
+Despesas de consumo > Recreação e cultura > Academia;2002;Brasil;mon;38011;ok;0.2979;0.9027;0.02436;0.0249;0.7118
 Despesas de consumo > Fumo;2002;Brasil;mon;39001;ok;30.2551;0.8125;0.81246;0.83061;23.7419
 Despesas de consumo > Serviços pessoais;2002;Brasil;mon;;ok;80.3885;1.2101;1.21014;1.23717;35.3629
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2002;Brasil;mon;39002;ok;77.1988;61.5494;0.74484;0.76147;21.7657
@@ -2176,9 +2191,12 @@ Despesas de consumo > Recreação e cultura;2002;Regiões metropolitanas;mon;;ok
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2002;Regiões metropolitanas;mon;38001;ok;32.7267;11.156;0.36101;0.37072;14.1739
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2002;Regiões metropolitanas;mon;38002;ok;19.1765;10.548;0.34134;0.35052;13.4014
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2002;Regiões metropolitanas;mon;38003;ok;28.6812;18.8931;0.61139;0.62783;24.0039
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2002;Regiões metropolitanas;mon;38004;ok;43.7811;42.817;1.38558;1.42284;54.3997
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2002;Regiões metropolitanas;mon;38005;ok;18.0598;14.7639;0.47776;0.49061;18.7577
+Despesas de consumo > Recreação e cultura > Outras recreações;2002;Regiões metropolitanas;mon;38005;ok;16.0221;12.464;0.40334;0.41419;15.8357
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;2002;Regiões metropolitanas;mon;38007;ok;2.4216;1.822;0.05896;0.06055;2.3149
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2002;Regiões metropolitanas;mon;38008;ok;26.9211;22.5557;0.72991;0.74954;28.6573
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2002;Regiões metropolitanas;mon;38009;ok;8.9186;7.8824;0.25508;0.26194;10.0147
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2002;Regiões metropolitanas;mon;38010;ok;27.6511;13.315;0.43088;0.44246;16.9169
+Despesas de consumo > Recreação e cultura > Academia;2002;Regiões metropolitanas;mon;38011;ok;0.4905;1.3638;0.04413;0.04532;1.7328
 Despesas de consumo > Fumo;2002;Regiões metropolitanas;mon;39001;ok;27.7051;0.7213;0.72131;0.74071;28.3196
 Despesas de consumo > Serviços pessoais;2002;Regiões metropolitanas;mon;;ok;84.8725;1.2943;1.29425;1.32906;50.8142
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2002;Regiões metropolitanas;mon;39002;ok;81.4802;61.3136;0.79355;0.81489;31.156
@@ -2542,9 +2560,12 @@ Despesas de consumo > Recreação e cultura;2002;Brasil;tot;;ok;59.3255;2.2936;2
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2002;Brasil;tot;38001;ok;32.4969;13.4843;0.30927;0.36794;11.0429
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2002;Brasil;tot;38002;ok;13.4092;11.1057;0.25472;0.30304;9.095
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2002;Brasil;tot;38003;ok;17.2897;16.7956;0.38522;0.4583;13.7548
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2002;Brasil;tot;38004;ok;32.1433;40.8577;0.93711;1.11487;33.4604
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2002;Brasil;tot;38005;ok;15.0155;15.8561;0.36367;0.43266;12.9853
+Despesas de consumo > Recreação e cultura > Outras recreações;2002;Brasil;tot;38005;ok;11.6245;12.0768;0.27699;0.32953;9.8903
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;2002;Brasil;tot;38007;ok;1.8273;1.9007;0.04359;0.05186;1.5565
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2002;Brasil;tot;38008;ok;19.161;20.9942;0.48152;0.57286;17.1932
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2002;Brasil;tot;38009;ok;9.1583;10.002;0.2294;0.27292;8.1912
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2002;Brasil;tot;38010;ok;18.6495;12.7716;0.29293;0.34849;10.4593
+Despesas de consumo > Recreação e cultura > Academia;2002;Brasil;tot;38011;ok;0.2979;0.8692;0.01993;0.02372;0.7118
 Despesas de consumo > Fumo;2002;Brasil;tot;39001;ok;30.812;0.6763;0.67633;0.80463;24.1493
 Despesas de consumo > Serviços pessoais;2002;Brasil;tot;;ok;80.3885;0.9904;0.99039;1.17826;35.3629
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2002;Brasil;tot;39002;ok;77.1988;61.5494;0.60958;0.72521;21.7657
@@ -2908,9 +2929,12 @@ Despesas de consumo > Recreação e cultura;2002;Regiões metropolitanas;tot;;ok
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2002;Regiões metropolitanas;tot;38001;ok;35.0541;11.6879;0.32174;0.39045;15.3991
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2002;Regiões metropolitanas;tot;38002;ok;20.8964;11.343;0.31225;0.37893;14.9446
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2002;Regiões metropolitanas;tot;38003;ok;28.7933;18.3013;0.50379;0.61138;24.1123
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2002;Regiões metropolitanas;tot;38004;ok;44.0866;41.7778;1.15004;1.39565;55.0431
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2002;Regiões metropolitanas;tot;38005;ok;18.602;15.0042;0.41303;0.50124;19.7683
+Despesas de consumo > Recreação e cultura > Outras recreações;2002;Regiões metropolitanas;tot;38005;ok;16.4385;12.3501;0.33997;0.41257;16.2715
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;2002;Regiões metropolitanas;tot;38007;ok;2.5786;1.8858;0.05191;0.063;2.4846
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2002;Regiões metropolitanas;tot;38008;ok;26.9211;21.751;0.59875;0.72662;28.6573
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2002;Regiões metropolitanas;tot;38009;ok;9.1516;8.1362;0.22397;0.2718;10.7196
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2002;Regiões metropolitanas;tot;38010;ok;28.0523;13.2296;0.36418;0.44195;17.4302
+Despesas de consumo > Recreação e cultura > Academia;2002;Regiões metropolitanas;tot;38011;ok;0.4905;1.3152;0.0362;0.04394;1.7328
 Despesas de consumo > Fumo;2002;Regiões metropolitanas;tot;39001;ok;28.1101;0.5985;0.59855;0.72638;28.6476
 Despesas de consumo > Serviços pessoais;2002;Regiões metropolitanas;tot;;ok;84.8725;1.0617;1.06169;1.28842;50.8142
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2002;Regiões metropolitanas;tot;39002;ok;81.4802;61.3136;0.65096;0.78998;31.156
@@ -3274,9 +3298,12 @@ Despesas de consumo > Recreação e cultura;2008;Brasil;mon;;ok;60.0056;2.2713;2
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2008;Brasil;mon;38001;ok;26.0241;14.8739;0.33783;0.34704;10.2574
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2008;Brasil;mon;38002;ok;24.9959;15.7359;0.35741;0.36716;10.8519
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2008;Brasil;mon;38003;ok;17.3142;16.8231;0.3821;0.39252;11.6017
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2008;Brasil;mon;38004;ok;23.4641;36.208;0.82239;0.84482;24.9701
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2008;Brasil;mon;38005;ok;18.5802;13.4661;0.30585;0.3142;9.2866
+Despesas de consumo > Recreação e cultura > Outras recreações;2008;Brasil;mon;38005;ok;5.8807;7.463;0.16951;0.17413;5.1467
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;2008;Brasil;mon;38007;ok;2.3439;2.893;0.06571;0.0675;1.9951
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2008;Brasil;mon;38008;ok;16.8539;21.7365;0.4937;0.50717;14.9901
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2008;Brasil;mon;38009;ok;6.5163;9.4064;0.21365;0.21947;6.4869
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2008;Brasil;mon;38010;ok;17.3502;8.4228;0.19131;0.19652;5.8086
+Despesas de consumo > Recreação e cultura > Academia;2008;Brasil;mon;38011;ok;0.9459;2.6455;0.06009;0.06173;1.8244
 Despesas de consumo > Fumo;2008;Brasil;mon;39001;ok;20.7584;0.64;0.63999;0.65745;19.4319
 Despesas de consumo > Serviços pessoais;2008;Brasil;mon;;ok;84.4485;1.3378;1.3378;1.37429;40.6195
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2008;Brasil;mon;39002;ok;81.7271;65.9106;0.88175;0.90581;26.7726
@@ -3640,9 +3667,12 @@ Despesas de consumo > Recreação e cultura;2008;Regiões metropolitanas;mon;;ok
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2008;Regiões metropolitanas;mon;38001;ok;26.3046;12.7628;0.3196;0.33037;12.3063
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2008;Regiões metropolitanas;mon;38002;ok;25.7849;12.0271;0.30118;0.31133;11.597
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2008;Regiões metropolitanas;mon;38003;ok;25.7124;20.1971;0.50578;0.52281;19.4749
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2008;Regiões metropolitanas;mon;38004;ok;27.8809;39.8909;0.99895;1.03259;38.4644
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2008;Regiões metropolitanas;mon;38005;ok;21.2758;12.5899;0.31528;0.3259;12.1397
+Despesas de consumo > Recreação e cultura > Outras recreações;2008;Regiões metropolitanas;mon;38005;ok;7.2933;8.1847;0.20496;0.21186;7.892
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;2008;Regiões metropolitanas;mon;38007;ok;2.8052;2.5322;0.06341;0.06555;2.4417
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2008;Regiões metropolitanas;mon;38008;ok;22.3525;24.5021;0.61358;0.63425;23.6259
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2008;Regiões metropolitanas;mon;38009;ok;5.8283;8.98;0.22488;0.23245;8.6588
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2008;Regiões metropolitanas;mon;38010;ok;19.3175;7.9289;0.19856;0.20524;7.6454
+Despesas de consumo > Recreação e cultura > Academia;2008;Regiões metropolitanas;mon;38011;ok;1.1086;2.8852;0.07225;0.07468;2.782
 Despesas de consumo > Fumo;2008;Regiões metropolitanas;mon;39001;ok;20.2117;0.6103;0.61033;0.63088;23.5005
 Despesas de consumo > Serviços pessoais;2008;Regiões metropolitanas;mon;;ok;85.9642;1.4138;1.41384;1.46146;54.4397
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2008;Regiões metropolitanas;mon;39002;ok;82.8599;64.9758;0.91865;0.9496;35.3726
@@ -4006,9 +4036,12 @@ Despesas de consumo > Recreação e cultura;2008;Brasil;tot;;ok;62.7489;1.9775;1
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2008;Brasil;tot;38001;ok;28.024;15.4753;0.30603;0.36148;11.3356
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2008;Brasil;tot;38002;ok;29.0355;17.9876;0.35571;0.42016;13.1758
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2008;Brasil;tot;38003;ok;17.7367;16.1432;0.31924;0.37708;11.8247
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2008;Brasil;tot;38004;ok;23.653;34.2611;0.67753;0.80028;25.096
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2008;Brasil;tot;38005;ok;18.9192;13.0735;0.25853;0.30538;9.5763
+Despesas de consumo > Recreação e cultura > Outras recreações;2008;Brasil;tot;38005;ok;6.0545;7.2117;0.14261;0.16845;5.2825
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;2008;Brasil;tot;38007;ok;2.7286;3.0593;0.0605;0.07146;2.2409
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2008;Brasil;tot;38008;ok;16.8539;20.4645;0.40469;0.47802;14.9901
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2008;Brasil;tot;38009;ok;6.6888;9.0896;0.17975;0.21232;6.6581
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2008;Brasil;tot;38010;ok;17.5784;8.0782;0.15975;0.18869;5.9172
+Despesas de consumo > Recreação e cultura > Academia;2008;Brasil;tot;38011;ok;0.9459;2.4907;0.04925;0.05818;1.8244
 Despesas de consumo > Fumo;2008;Brasil;tot;39001;ok;21.0523;0.5322;0.53222;0.62865;19.7137
 Despesas de consumo > Serviços pessoais;2008;Brasil;tot;;ok;84.4485;1.0966;1.09662;1.29531;40.6195
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2008;Brasil;tot;39002;ok;81.7271;65.9106;0.72279;0.85375;26.7726
@@ -4372,9 +4405,12 @@ Despesas de consumo > Recreação e cultura;2008;Regiões metropolitanas;tot;;ok
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2008;Regiões metropolitanas;tot;38001;ok;28.0925;13.1215;0.28449;0.34099;13.244
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2008;Regiões metropolitanas;tot;38002;ok;30.0933;14.1263;0.30627;0.3671;14.2582
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2008;Regiões metropolitanas;tot;38003;ok;26.083;19.596;0.42486;0.50924;19.7789
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2008;Regiões metropolitanas;tot;38004;ok;27.9928;38.2404;0.82909;0.99375;38.5973
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2008;Regiões metropolitanas;tot;38005;ok;21.6211;12.2994;0.26666;0.31962;12.4142
+Despesas de consumo > Recreação e cultura > Outras recreações;2008;Regiões metropolitanas;tot;38005;ok;7.5063;7.9759;0.17293;0.20727;8.0504
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;2008;Regiões metropolitanas;tot;38007;ok;3.254;2.6163;0.05672;0.06799;2.6407
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2008;Regiões metropolitanas;tot;38008;ok;22.3525;23.4074;0.5075;0.60828;23.6259
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2008;Regiões metropolitanas;tot;38009;ok;6.0072;8.7337;0.18936;0.22696;8.8153
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2008;Regiões metropolitanas;tot;38010;ok;19.4285;7.6665;0.16622;0.19923;7.738
+Despesas de consumo > Recreação e cultura > Academia;2008;Regiões metropolitanas;tot;38011;ok;1.1086;2.7563;0.05976;0.07163;2.782
 Despesas de consumo > Fumo;2008;Regiões metropolitanas;tot;39001;ok;20.356;0.5082;0.5082;0.60912;23.6584
 Despesas de consumo > Serviços pessoais;2008;Regiões metropolitanas;tot;;ok;85.9642;1.1694;1.1694;1.40163;54.4397
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2008;Regiões metropolitanas;tot;39002;ok;82.8599;64.9758;0.75983;0.91072;35.3726
@@ -4738,9 +4774,12 @@ Despesas de consumo > Recreação e cultura;2017;Brasil;mon;;ok;60.738;2.8381;2.
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2017;Brasil;mon;38001;ok;31.8925;11.1559;0.31662;0.32691;9.5124
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2017;Brasil;mon;38002;ok;32.1342;41.8393;1.18744;1.22603;35.6754
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2017;Brasil;mon;38003;ok;11.9015;6.2342;0.17693;0.18268;5.3157
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2017;Brasil;mon;38004;ok;16.2192;15.4314;0.43796;0.45219;13.158
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2017;Brasil;mon;38005;ok;24.3227;23.6833;0.67216;0.694;20.1942
+Despesas de consumo > Recreação e cultura > Outras recreações;2017;Brasil;mon;38005;ok;4.2749;3.5835;0.1017;0.10501;3.0555
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;2017;Brasil;mon;38007;ok;2.5593;1.6559;0.047;0.04852;1.4119
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2017;Brasil;mon;38008;ok;19.9958;19.5762;0.55559;0.57365;16.6922
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2017;Brasil;mon;38009;ok;4.2607;3.7769;0.10719;0.11068;3.2205
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2017;Brasil;mon;38010;ok;11.1775;5.2333;0.14853;0.15335;4.4623
+Despesas de consumo > Recreação e cultura > Academia;2017;Brasil;mon;38011;ok;6.4651;6.9448;0.1971;0.20351;5.9217
 Despesas de consumo > Fumo;2017;Brasil;mon;39001;ok;15.4774;0.5714;0.57144;0.59001;17.1684
 Despesas de consumo > Serviços pessoais;2017;Brasil;mon;;ok;83.5385;1.6481;1.6481;1.70166;49.5153
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2017;Brasil;mon;39002;ok;78.5588;53.5448;0.88247;0.91115;26.5129
@@ -5104,9 +5143,12 @@ Despesas de consumo > Recreação e cultura;2017;Regiões metropolitanas;mon;;ok
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2017;Regiões metropolitanas;mon;38001;ok;34.3571;10.5492;0.32999;0.34239;12.9858
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2017;Regiões metropolitanas;mon;38002;ok;35.2238;36.4879;1.14137;1.18428;44.9155
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2017;Regiões metropolitanas;mon;38003;ok;18.6228;7.2941;0.22817;0.23674;8.9789
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2017;Regiões metropolitanas;mon;38004;ok;21.0023;16.9131;0.52905;0.54894;20.8195
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2017;Regiões metropolitanas;mon;38005;ok;32.4814;27.1557;0.84945;0.88139;33.4279
+Despesas de consumo > Recreação e cultura > Outras recreações;2017;Regiões metropolitanas;mon;38005;ok;5.8386;4.4666;0.13972;0.14497;5.4982
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;2017;Regiões metropolitanas;mon;38007;ok;3.2288;1.6;0.05005;0.05193;1.9696
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2017;Regiões metropolitanas;mon;38008;ok;27.7813;22.2625;0.69639;0.72257;27.4045
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2017;Regiões metropolitanas;mon;38009;ok;4.9561;4.1839;0.13087;0.1358;5.1502
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2017;Regiões metropolitanas;mon;38010;ok;14.7121;5.3748;0.16813;0.17445;6.6162
+Despesas de consumo > Recreação e cultura > Academia;2017;Regiões metropolitanas;mon;38011;ok;8.6966;7.781;0.24339;0.25254;9.5781
 Despesas de consumo > Fumo;2017;Regiões metropolitanas;mon;39001;ok;15.8208;0.5377;0.53771;0.55793;21.1601
 Despesas de consumo > Serviços pessoais;2017;Regiões metropolitanas;mon;;ok;84.3009;1.6886;1.68856;1.75204;66.4487
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2017;Regiões metropolitanas;mon;39002;ok;78.5593;50.5128;0.85294;0.885;33.5651
@@ -5470,9 +5512,12 @@ Despesas de consumo > Recreação e cultura;2017;Brasil;tot;;ok;64.3179;2.3848;2
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2017;Brasil;tot;38001;ok;35.2652;11.7424;0.28003;0.34273;10.725
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2017;Brasil;tot;38002;ok;35.5185;43.4689;1.03662;1.26875;39.7026
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2017;Brasil;tot;38003;ok;13.2589;6.3572;0.1516;0.18555;5.8064
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2017;Brasil;tot;38004;ok;16.3038;14.4674;0.34501;0.42227;13.2139
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2017;Brasil;tot;38005;ok;24.6073;22.2048;0.52953;0.6481;20.2809
+Despesas de consumo > Recreação e cultura > Outras recreações;2017;Brasil;tot;38005;ok;4.4634;3.3835;0.08069;0.09876;3.0904
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;2017;Brasil;tot;38007;ok;2.9039;1.7594;0.04196;0.05135;1.607
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2017;Brasil;tot;38008;ok;19.9958;18.2757;0.43583;0.53342;16.6922
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2017;Brasil;tot;38009;ok;4.3548;3.5501;0.08466;0.10362;3.2425
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2017;Brasil;tot;38010;ok;11.3509;4.9795;0.11875;0.14534;4.548
+Despesas de consumo > Recreação e cultura > Academia;2017;Brasil;tot;38011;ok;6.4651;6.4834;0.15461;0.18924;5.9217
 Despesas de consumo > Fumo;2017;Brasil;tot;39001;ok;15.7346;0.4542;0.45422;0.55593;17.3966
 Despesas de consumo > Serviços pessoais;2017;Brasil;tot;;ok;83.5385;1.2928;1.29283;1.58232;49.5153
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2017;Brasil;tot;39002;ok;78.5588;53.5448;0.69224;0.84725;26.5129
@@ -5836,9 +5881,12 @@ Despesas de consumo > Recreação e cultura;2017;Regiões metropolitanas;tot;;ok
 Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2017;Regiões metropolitanas;tot;38001;ok;37.438;11.1136;0.2897;0.3623;14.4398
 Despesas de consumo > Recreação e cultura > Celular e acessorios;2017;Regiões metropolitanas;tot;38002;ok;38.5677;38.0268;0.99125;1.23965;49.4077
 Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2017;Regiões metropolitanas;tot;38003;ok;20.1573;7.3435;0.19142;0.23939;9.5413
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2017;Regiões metropolitanas;tot;38004;ok;21.0633;16.0611;0.41867;0.52358;20.868
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2017;Regiões metropolitanas;tot;38005;ok;32.6631;25.7855;0.67215;0.84059;33.5028
+Despesas de consumo > Recreação e cultura > Outras recreações;2017;Regiões metropolitanas;tot;38005;ok;6.0274;4.257;0.11097;0.13878;5.5311
 Despesas de consumo > Recreação e cultura > Instrumentos musicais;2017;Regiões metropolitanas;tot;38007;ok;3.5593;1.6694;0.04352;0.05442;2.169
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2017;Regiões metropolitanas;tot;38008;ok;27.7813;21.092;0.54981;0.68759;27.4045
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2017;Regiões metropolitanas;tot;38009;ok;5.0069;3.9872;0.10393;0.12998;5.1805
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2017;Regiões metropolitanas;tot;38010;ok;14.8072;5.1387;0.13395;0.16752;6.6766
+Despesas de consumo > Recreação e cultura > Academia;2017;Regiões metropolitanas;tot;38011;ok;8.6966;7.3718;0.19216;0.24032;9.5781
 Despesas de consumo > Fumo;2017;Regiões metropolitanas;tot;39001;ok;16.0248;0.4285;0.42846;0.53583;21.3561
 Despesas de consumo > Serviços pessoais;2017;Regiões metropolitanas;tot;;ok;84.3009;1.3331;1.33313;1.66721;66.4487
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2017;Regiões metropolitanas;tot;39002;ok;78.5593;50.5128;0.6734;0.84216;33.5651
@@ -6161,18 +6209,18 @@ Despesas de consumo > Vestuário > Roupa de crianca;2024;Brasil;mon;33003;ok;24.
 Despesas de consumo > Vestuário > Calcados e apetrechos;2024;Brasil;mon;33004;ok;44.2812;25.8078;0.89267;0.93254;28.096
 Despesas de consumo > Vestuário > Joias e bijuterias;2024;Brasil;mon;33005;ok;11.8278;4.9265;0.1704;0.17801;5.3633
 Despesas de consumo > Vestuário > Tecidos e armarinhos;2024;Brasil;mon;33006;ok;3.853;0.7646;0.02645;0.02763;0.8324
-Despesas de consumo > Transporte;2024;Brasil;mon;;ok;75.7676;22.5298;22.52982;23.53602;709.1061
-Despesas de consumo > Transporte > Urbano;2024;Brasil;mon;34001;ok;31.015;9.2016;2.0731;2.16569;65.2491
-Despesas de consumo > Transporte > Gasolina para veiculo proprio;2024;Brasil;mon;34002;ok;36.1702;21.6256;4.87222;5.08982;153.3488
-Despesas de consumo > Transporte > Alcool para veiculo proprio;2024;Brasil;mon;34003;ok;4.3322;2.4944;0.56198;0.58708;17.6879
-Despesas de consumo > Transporte > Manutencao de veiculo proprio;2024;Brasil;mon;34004;ok;31.9597;11.9391;2.68986;2.80999;84.6608
-Despesas de consumo > Transporte > Aquisicao de veiculos;2024;Brasil;mon;34005;ok;11.231;35.1928;7.92886;8.28297;249.5539
-Despesas de consumo > Transporte > Outros transporte;2024;Brasil;mon;34007;ok;25.3602;5.6752;1.27862;1.33572;40.2434
-Despesas de consumo > Transporte > Bicicleta;2024;Brasil;mon;34008;ok;2.9403;0.2207;0.04973;0.05196;1.5653
-Despesas de consumo > Transporte > Estacionamento e vaga cativa de estacionamento;2024;Brasil;mon;34009;ok;1.9012;0.3025;0.06815;0.0712;2.1451
-Despesas de consumo > Transporte > Oleo diesel;2024;Brasil;mon;34010;ok;1.1187;1.498;0.33749;0.35257;10.6223
-Despesas de consumo > Transporte > Pedagio;2024;Brasil;mon;34011;ok;1.1423;0.2209;0.04977;0.05199;1.5665
-Despesas de consumo > Transporte > Gastos com viagens;2024;Brasil;mon;38006;ok;22.0657;11.6292;2.62003;2.73704;82.4631
+Despesas de consumo > Transporte;2024;Brasil;mon;;ok;75.7698;22.5408;22.54082;23.54751;709.4524
+Despesas de consumo > Transporte > Urbano;2024;Brasil;mon;34001;ok;31.015;9.1971;2.0731;2.16569;65.2491
+Despesas de consumo > Transporte > Gasolina para veiculo proprio;2024;Brasil;mon;34002;ok;36.1702;21.6151;4.87222;5.08982;153.3488
+Despesas de consumo > Transporte > Alcool para veiculo proprio;2024;Brasil;mon;34003;ok;4.3322;2.4932;0.56198;0.58708;17.6879
+Despesas de consumo > Transporte > Manutencao de veiculo proprio;2024;Brasil;mon;34004;ok;31.9597;11.9333;2.68986;2.80999;84.6608
+Despesas de consumo > Transporte > Aquisicao de veiculos;2024;Brasil;mon;34005;ok;11.231;35.1756;7.92886;8.28297;249.5539
+Despesas de consumo > Transporte > Outros transporte;2024;Brasil;mon;34007;ok;25.3602;5.6725;1.27862;1.33572;40.2434
+Despesas de consumo > Transporte > Bicicleta;2024;Brasil;mon;34008;ok;2.9403;0.2206;0.04973;0.05196;1.5653
+Despesas de consumo > Transporte > Estacionamento e vaga cativa de estacionamento;2024;Brasil;mon;34009;ok;1.9012;0.3024;0.06815;0.0712;2.1451
+Despesas de consumo > Transporte > Oleo diesel;2024;Brasil;mon;34010;ok;1.1187;1.4973;0.33749;0.35257;10.6223
+Despesas de consumo > Transporte > Pedagio;2024;Brasil;mon;34011;ok;1.1423;0.2208;0.04977;0.05199;1.5665
+Despesas de consumo > Transporte > Gastos com viagens;2024;Brasil;mon;38006;ok;22.0829;11.6723;2.63103;2.74854;82.8095
 Despesas de consumo > Higiene e cuidados pessoais;2024;Brasil;mon;;ok;87.8886;3.6049;3.60494;3.76594;113.4623
 Despesas de consumo > Higiene e cuidados pessoais > Perfume;2024;Brasil;mon;35001;ok;17.796;20.9105;0.75381;0.78748;23.7255
 Despesas de consumo > Higiene e cuidados pessoais > Produtos para cabelo;2024;Brasil;mon;35002;ok;44.9425;14.4516;0.52097;0.54424;16.3972
@@ -6198,13 +6246,16 @@ Despesas de consumo > Educação > Outros cursos;2024;Brasil;mon;37003;ok;10.574
 Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Brasil;mon;37004;ok;3.3976;4.2336;0.20016;0.2091;6.2999
 Despesas de consumo > Educação > Artigos escolares;2024;Brasil;mon;37005;ok;21.0901;3.073;0.14529;0.15178;4.5728
 Despesas de consumo > Educação > Outras educacao;2024;Brasil;mon;37006;ok;10.6874;5.983;0.28287;0.2955;8.9031
-Despesas de consumo > Recreação e cultura;2024;Brasil;mon;;ok;62.8486;2.754;2.75398;2.87697;86.679
-Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Brasil;mon;38001;ok;25.2978;8.6037;0.23694;0.24753;7.4576
-Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Brasil;mon;38002;ok;29.3623;31.5533;0.86897;0.90778;27.3501
-Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2024;Brasil;mon;38003;ok;9.5906;3.9833;0.1097;0.1146;3.4527
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2024;Brasil;mon;38004;ok;41.4433;41.4734;1.14217;1.19318;35.9487
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2024;Brasil;mon;38005;ok;12.1766;13.4495;0.3704;0.38694;11.6579
-Despesas de consumo > Recreação e cultura > Instrumentos musicais;2024;Brasil;mon;38007;ok;1.3638;0.9368;0.0258;0.02695;0.812
+Despesas de consumo > Recreação e cultura;2024;Brasil;mon;;ok;62.8269;2.743;2.74298;2.86548;86.3327
+Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Brasil;mon;38001;ok;25.2978;8.6382;0.23694;0.24753;7.4576
+Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Brasil;mon;38002;ok;29.3623;31.6799;0.86897;0.90778;27.3501
+Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2024;Brasil;mon;38003;ok;9.5906;3.9993;0.1097;0.1146;3.4527
+Despesas de consumo > Recreação e cultura > Outras recreações;2024;Brasil;mon;38005;ok;1.6221;0.922;0.02529;0.02642;0.796
+Despesas de consumo > Recreação e cultura > Instrumentos musicais;2024;Brasil;mon;38007;ok;1.3638;0.9405;0.0258;0.02695;0.812
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2024;Brasil;mon;38008;ok;8.8868;10.7934;0.29606;0.30928;9.3182
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2024;Brasil;mon;38009;ok;2.538;2.1475;0.0589;0.06154;1.854
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2024;Brasil;mon;38010;ok;31.3554;17.7405;0.48662;0.50835;15.3159
+Despesas de consumo > Recreação e cultura > Academia;2024;Brasil;mon;38011;ok;22.965;23.1386;0.63469;0.66303;19.9762
 Despesas de consumo > Fumo;2024;Brasil;mon;39001;ok;11.2822;0.4667;0.46673;0.48757;14.6898
 Despesas de consumo > Serviços pessoais;2024;Brasil;mon;;ok;71.5804;1.9958;1.99577;2.0849;62.8149
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2024;Brasil;mon;39002;ok;62.0626;56.2981;1.12358;1.17376;35.3636
@@ -6527,18 +6578,18 @@ Despesas de consumo > Vestuário > Roupa de crianca;2024;Regiões metropolitanas
 Despesas de consumo > Vestuário > Calcados e apetrechos;2024;Regiões metropolitanas;mon;33004;ok;41.857;26.6066;0.79927;0.84104;30.6108
 Despesas de consumo > Vestuário > Joias e bijuterias;2024;Regiões metropolitanas;mon;33005;ok;12.6417;5.7806;0.17365;0.18273;6.6506
 Despesas de consumo > Vestuário > Tecidos e armarinhos;2024;Regiões metropolitanas;mon;33006;ok;3.3673;0.6943;0.02086;0.02195;0.7988
-Despesas de consumo > Transporte;2024;Regiões metropolitanas;mon;;ok;78.9617;21.4301;21.43011;22.55002;820.7372
-Despesas de consumo > Transporte > Urbano;2024;Regiões metropolitanas;mon;34001;ok;46.9327;13.6863;2.93299;3.08627;112.3286
-Despesas de consumo > Transporte > Gasolina para veiculo proprio;2024;Regiões metropolitanas;mon;34002;ok;31.6419;19.9829;4.28235;4.50614;164.0068
-Despesas de consumo > Transporte > Alcool para veiculo proprio;2024;Regiões metropolitanas;mon;34003;ok;3.8126;1.845;0.39539;0.41605;15.1426
-Despesas de consumo > Transporte > Manutencao de veiculo proprio;2024;Regiões metropolitanas;mon;34004;ok;25.8253;9.4612;2.02755;2.13351;77.6519
-Despesas de consumo > Transporte > Aquisicao de veiculos;2024;Regiões metropolitanas;mon;34005;ok;9.5589;32.1826;6.89678;7.2572;264.135
-Despesas de consumo > Transporte > Outros transporte;2024;Regiões metropolitanas;mon;34007;ok;26.2934;7.005;1.50118;1.57963;57.4927
-Despesas de consumo > Transporte > Bicicleta;2024;Regiões metropolitanas;mon;34008;ok;2.405;0.1468;0.03146;0.03311;1.205
-Despesas de consumo > Transporte > Estacionamento e vaga cativa de estacionamento;2024;Regiões metropolitanas;mon;34009;ok;3.4456;0.5518;0.11826;0.12444;4.5291
-Despesas de consumo > Transporte > Oleo diesel;2024;Regiões metropolitanas;mon;34010;ok;0.5026;0.7149;0.15321;0.16121;5.8676
-Despesas de consumo > Transporte > Pedagio;2024;Regiões metropolitanas;mon;34011;ok;1.6348;0.2208;0.04733;0.0498;1.8125
-Despesas de consumo > Transporte > Gastos com viagens;2024;Regiões metropolitanas;mon;38006;ok;22.1855;14.2025;3.04362;3.20267;116.5654
+Despesas de consumo > Transporte;2024;Regiões metropolitanas;mon;;ok;78.9617;21.4468;21.4468;22.56759;821.3763
+Despesas de consumo > Transporte > Urbano;2024;Regiões metropolitanas;mon;34001;ok;46.9327;13.6757;2.93299;3.08627;112.3286
+Despesas de consumo > Transporte > Gasolina para veiculo proprio;2024;Regiões metropolitanas;mon;34002;ok;31.6419;19.9673;4.28235;4.50614;164.0068
+Despesas de consumo > Transporte > Alcool para veiculo proprio;2024;Regiões metropolitanas;mon;34003;ok;3.8126;1.8436;0.39539;0.41605;15.1426
+Despesas de consumo > Transporte > Manutencao de veiculo proprio;2024;Regiões metropolitanas;mon;34004;ok;25.8253;9.4539;2.02755;2.13351;77.6519
+Despesas de consumo > Transporte > Aquisicao de veiculos;2024;Regiões metropolitanas;mon;34005;ok;9.5589;32.1576;6.89678;7.2572;264.135
+Despesas de consumo > Transporte > Outros transporte;2024;Regiões metropolitanas;mon;34007;ok;26.2934;6.9996;1.50118;1.57963;57.4927
+Despesas de consumo > Transporte > Bicicleta;2024;Regiões metropolitanas;mon;34008;ok;2.405;0.1467;0.03146;0.03311;1.205
+Despesas de consumo > Transporte > Estacionamento e vaga cativa de estacionamento;2024;Regiões metropolitanas;mon;34009;ok;3.4456;0.5514;0.11826;0.12444;4.5291
+Despesas de consumo > Transporte > Oleo diesel;2024;Regiões metropolitanas;mon;34010;ok;0.5026;0.7144;0.15321;0.16121;5.8676
+Despesas de consumo > Transporte > Pedagio;2024;Regiões metropolitanas;mon;34011;ok;1.6348;0.2207;0.04733;0.0498;1.8125
+Despesas de consumo > Transporte > Gastos com viagens;2024;Regiões metropolitanas;mon;38006;ok;22.2006;14.2693;3.06031;3.22023;117.2046
 Despesas de consumo > Higiene e cuidados pessoais;2024;Regiões metropolitanas;mon;;ok;86.4799;2.9137;2.91374;3.066;111.5912
 Despesas de consumo > Higiene e cuidados pessoais > Perfume;2024;Regiões metropolitanas;mon;35001;ok;15.1034;18.8388;0.54891;0.5776;21.0225
 Despesas de consumo > Higiene e cuidados pessoais > Produtos para cabelo;2024;Regiões metropolitanas;mon;35002;ok;43.1322;14.8322;0.43217;0.45476;16.5514
@@ -6564,13 +6615,16 @@ Despesas de consumo > Educação > Outros cursos;2024;Regiões metropolitanas;mo
 Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Regiões metropolitanas;mon;37004;ok;4.0969;4.152;0.2376;0.25001;9.0995
 Despesas de consumo > Educação > Artigos escolares;2024;Regiões metropolitanas;mon;37005;ok;19.2264;2.0289;0.1161;0.12217;4.4466
 Despesas de consumo > Educação > Outras educacao;2024;Regiões metropolitanas;mon;37006;ok;10.1167;4.5349;0.25951;0.27307;9.9386
-Despesas de consumo > Recreação e cultura;2024;Regiões metropolitanas;mon;;ok;66.4769;3.0154;3.01541;3.173;115.4853
-Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Regiões metropolitanas;mon;38001;ok;24.5606;8.0201;0.24184;0.25448;9.262
-Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Regiões metropolitanas;mon;38002;ok;28.8638;26.1536;0.78864;0.82985;30.2036
-Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2024;Regiões metropolitanas;mon;38003;ok;13.5159;4.6717;0.14087;0.14823;5.3952
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2024;Regiões metropolitanas;mon;38004;ok;48.526;42.7779;1.28993;1.35734;49.4022
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2024;Regiões metropolitanas;mon;38005;ok;17.2339;17.1776;0.51798;0.54504;19.8376
-Despesas de consumo > Recreação e cultura > Instrumentos musicais;2024;Regiões metropolitanas;mon;38007;ok;1.8115;1.199;0.03615;0.03804;1.3847
+Despesas de consumo > Recreação e cultura;2024;Regiões metropolitanas;mon;;ok;66.4594;2.9987;2.99872;3.15543;114.8461
+Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Regiões metropolitanas;mon;38001;ok;24.5606;8.0647;0.24184;0.25448;9.262
+Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Regiões metropolitanas;mon;38002;ok;28.8638;26.2992;0.78864;0.82985;30.2036
+Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2024;Regiões metropolitanas;mon;38003;ok;13.5159;4.6977;0.14087;0.14823;5.3952
+Despesas de consumo > Recreação e cultura > Outras recreações;2024;Regiões metropolitanas;mon;38005;ok;2.1258;1.1721;0.03515;0.03699;1.3461
+Despesas de consumo > Recreação e cultura > Instrumentos musicais;2024;Regiões metropolitanas;mon;38007;ok;1.8115;1.2057;0.03615;0.03804;1.3847
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2024;Regiões metropolitanas;mon;38008;ok;13.5721;14.0954;0.42268;0.44477;16.188
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2024;Regiões metropolitanas;mon;38009;ok;3.1121;2.4664;0.07396;0.07782;2.8325
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2024;Regiões metropolitanas;mon;38010;ok;36.9533;18.0909;0.5425;0.57085;20.7767
+Despesas de consumo > Recreação e cultura > Academia;2024;Regiões metropolitanas;mon;38011;ok;28.4202;23.9079;0.71693;0.7544;27.4572
 Despesas de consumo > Fumo;2024;Regiões metropolitanas;mon;39001;ok;11.2051;0.4482;0.44821;0.47163;17.1656
 Despesas de consumo > Serviços pessoais;2024;Regiões metropolitanas;mon;;ok;70.0835;1.9054;1.9054;2.00498;72.9738
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2024;Regiões metropolitanas;mon;39002;ok;59.2924;53.8946;1.02691;1.08057;39.3289
@@ -6893,18 +6947,18 @@ Despesas de consumo > Vestuário > Roupa de crianca;2024;Brasil;tot;33003;ok;26.
 Despesas de consumo > Vestuário > Calcados e apetrechos;2024;Brasil;tot;33004;ok;47.5655;25.87;0.71363;0.85152;30.6982
 Despesas de consumo > Vestuário > Joias e bijuterias;2024;Brasil;tot;33005;ok;13.3916;5.1285;0.14147;0.16881;6.0856
 Despesas de consumo > Vestuário > Tecidos e armarinhos;2024;Brasil;tot;33006;ok;3.9768;0.7243;0.01998;0.02384;0.8595
-Despesas de consumo > Transporte;2024;Brasil;tot;;ok;78.7547;17.731;17.73096;21.15687;762.7293
-Despesas de consumo > Transporte > Urbano;2024;Brasil;tot;34001;ok;35.3358;10.3315;1.83187;2.18582;78.8012
-Despesas de consumo > Transporte > Gasolina para veiculo proprio;2024;Brasil;tot;34002;ok;36.4252;20.3133;3.60174;4.29765;154.9352
-Despesas de consumo > Transporte > Alcool para veiculo proprio;2024;Brasil;tot;34003;ok;4.3925;2.3758;0.42125;0.50265;18.121
-Despesas de consumo > Transporte > Manutencao de veiculo proprio;2024;Brasil;tot;34004;ok;32.2477;11.2434;1.99356;2.37875;85.7565
-Despesas de consumo > Transporte > Aquisicao de veiculos;2024;Brasil;tot;34005;ok;12.0662;35.4493;6.2855;7.49995;270.382
-Despesas de consumo > Transporte > Outros transporte;2024;Brasil;tot;34007;ok;25.6773;5.4992;0.97506;1.16346;41.944
-Despesas de consumo > Transporte > Bicicleta;2024;Brasil;tot;34008;ok;3.8582;0.2566;0.0455;0.05429;1.9572
-Despesas de consumo > Transporte > Estacionamento e vaga cativa de estacionamento;2024;Brasil;tot;34009;ok;1.9125;0.283;0.05018;0.05987;2.1585
-Despesas de consumo > Transporte > Oleo diesel;2024;Brasil;tot;34010;ok;1.1462;1.4349;0.25443;0.30359;10.9446
-Despesas de consumo > Transporte > Pedagio;2024;Brasil;tot;34011;ok;1.1661;0.2148;0.03808;0.04544;1.6381
-Despesas de consumo > Transporte > Gastos com viagens;2024;Brasil;tot;38006;ok;23.6769;12.5983;2.2338;2.66541;96.0911
+Despesas de consumo > Transporte;2024;Brasil;tot;;ok;78.7563;17.7397;17.73965;21.16724;763.1031
+Despesas de consumo > Transporte > Urbano;2024;Brasil;tot;34001;ok;35.3358;10.3264;1.83187;2.18582;78.8012
+Despesas de consumo > Transporte > Gasolina para veiculo proprio;2024;Brasil;tot;34002;ok;36.4252;20.3033;3.60174;4.29765;154.9352
+Despesas de consumo > Transporte > Alcool para veiculo proprio;2024;Brasil;tot;34003;ok;4.3925;2.3746;0.42125;0.50265;18.121
+Despesas de consumo > Transporte > Manutencao de veiculo proprio;2024;Brasil;tot;34004;ok;32.2477;11.2379;1.99356;2.37875;85.7565
+Despesas de consumo > Transporte > Aquisicao de veiculos;2024;Brasil;tot;34005;ok;12.0662;35.4319;6.2855;7.49995;270.382
+Despesas de consumo > Transporte > Outros transporte;2024;Brasil;tot;34007;ok;25.6773;5.4965;0.97506;1.16346;41.944
+Despesas de consumo > Transporte > Bicicleta;2024;Brasil;tot;34008;ok;3.8582;0.2565;0.0455;0.05429;1.9572
+Despesas de consumo > Transporte > Estacionamento e vaga cativa de estacionamento;2024;Brasil;tot;34009;ok;1.9125;0.2829;0.05018;0.05987;2.1585
+Despesas de consumo > Transporte > Oleo diesel;2024;Brasil;tot;34010;ok;1.1462;1.4342;0.25443;0.30359;10.9446
+Despesas de consumo > Transporte > Pedagio;2024;Brasil;tot;34011;ok;1.1661;0.2147;0.03808;0.04544;1.6381
+Despesas de consumo > Transporte > Gastos com viagens;2024;Brasil;tot;38006;ok;23.692;12.6411;2.24249;2.67578;96.4649
 Despesas de consumo > Higiene e cuidados pessoais;2024;Brasil;tot;;ok;88.7595;2.7696;2.76959;3.30472;119.139
 Despesas de consumo > Higiene e cuidados pessoais > Perfume;2024;Brasil;tot;35001;ok;19.7651;22.4332;0.62131;0.74136;26.7268
 Despesas de consumo > Higiene e cuidados pessoais > Produtos para cabelo;2024;Brasil;tot;35002;ok;45.6939;14.0277;0.38851;0.46358;16.7125
@@ -6930,13 +6984,16 @@ Despesas de consumo > Educação > Outros cursos;2024;Brasil;tot;37003;ok;13.420
 Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Brasil;tot;37004;ok;9.5196;3.6776;0.32846;0.39192;14.1292
 Despesas de consumo > Educação > Artigos escolares;2024;Brasil;tot;37005;ok;22.7577;1.3646;0.12188;0.14543;5.2428
 Despesas de consumo > Educação > Outras educacao;2024;Brasil;tot;37006;ok;18.1749;4.8521;0.43336;0.5171;18.6419
-Despesas de consumo > Recreação e cultura;2024;Brasil;tot;;ok;65.7387;2.1867;2.18666;2.60916;94.0633
-Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Brasil;tot;38001;ok;27.1933;8.6282;0.18867;0.22512;8.116
-Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Brasil;tot;38002;ok;31.48;32.4886;0.71042;0.84768;30.5598
-Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2024;Brasil;tot;38003;ok;10.4646;4.0938;0.08952;0.10681;3.8507
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2024;Brasil;tot;38004;ok;43.3188;40.3093;0.88143;1.05173;37.9162
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2024;Brasil;tot;38005;ok;13.1019;13.5214;0.29567;0.3528;12.7187
-Despesas de consumo > Recreação e cultura > Instrumentos musicais;2024;Brasil;tot;38007;ok;1.4878;0.9587;0.02096;0.02501;0.9018
+Despesas de consumo > Recreação e cultura;2024;Brasil;tot;;ok;65.7166;2.178;2.17797;2.59879;93.6894
+Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Brasil;tot;38001;ok;27.1933;8.6626;0.18867;0.22512;8.116
+Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Brasil;tot;38002;ok;31.48;32.6182;0.71042;0.84768;30.5598
+Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2024;Brasil;tot;38003;ok;10.4646;4.1101;0.08952;0.10681;3.8507
+Despesas de consumo > Recreação e cultura > Outras recreações;2024;Brasil;tot;38005;ok;1.6957;0.8942;0.01948;0.02324;0.8378
+Despesas de consumo > Recreação e cultura > Instrumentos musicais;2024;Brasil;tot;38007;ok;1.4878;0.9625;0.02096;0.02501;0.9018
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2024;Brasil;tot;38008;ok;9.764;10.9513;0.23852;0.2846;10.2602
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2024;Brasil;tot;38009;ok;2.649;2.0722;0.04513;0.05385;1.9414
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2024;Brasil;tot;38010;ok;32.9214;17.1214;0.3729;0.44495;16.0409
+Despesas de consumo > Recreação e cultura > Academia;2024;Brasil;tot;38011;ok;24.2;22.6074;0.49238;0.58752;21.1808
 Despesas de consumo > Fumo;2024;Brasil;tot;39001;ok;11.4023;0.3449;0.34494;0.41159;14.8383
 Despesas de consumo > Serviços pessoais;2024;Brasil;tot;;ok;73.9831;1.549;1.549;1.84829;66.633
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2024;Brasil;tot;39002;ok;64.6773;56.3845;0.8734;1.04215;37.5707
@@ -7259,18 +7316,18 @@ Despesas de consumo > Vestuário > Roupa de crianca;2024;Regiões metropolitanas
 Despesas de consumo > Vestuário > Calcados e apetrechos;2024;Regiões metropolitanas;tot;33004;ok;44.7185;26.5564;0.64551;0.78402;33.0313
 Despesas de consumo > Vestuário > Joias e bijuterias;2024;Regiões metropolitanas;tot;33005;ok;14.125;5.9202;0.1439;0.17478;7.3636
 Despesas de consumo > Vestuário > Tecidos e armarinhos;2024;Regiões metropolitanas;tot;33006;ok;3.4613;0.6632;0.01612;0.01958;0.8249
-Despesas de consumo > Transporte;2024;Regiões metropolitanas;tot;;ok;82.5804;17.0484;17.04836;20.70631;872.3724
-Despesas de consumo > Transporte > Urbano;2024;Regiões metropolitanas;tot;34001;ok;52.1109;14.4746;2.46769;2.99716;126.2727
-Despesas de consumo > Transporte > Gasolina para veiculo proprio;2024;Regiões metropolitanas;tot;34002;ok;31.8515;18.9845;3.23654;3.93099;165.6154
-Despesas de consumo > Transporte > Alcool para veiculo proprio;2024;Regiões metropolitanas;tot;34003;ok;3.8458;1.7514;0.29859;0.36266;15.2791
-Despesas de consumo > Transporte > Manutencao de veiculo proprio;2024;Regiões metropolitanas;tot;34004;ok;26.0556;9.0246;1.53854;1.86866;78.728
-Despesas de consumo > Transporte > Aquisicao de veiculos;2024;Regiões metropolitanas;tot;34005;ok;10.0303;31.7562;5.41391;6.57554;277.0324
-Despesas de consumo > Transporte > Outros transporte;2024;Regiões metropolitanas;tot;34007;ok;26.7662;6.8229;1.1632;1.41277;59.5212
-Despesas de consumo > Transporte > Bicicleta;2024;Regiões metropolitanas;tot;34008;ok;3.0704;0.1661;0.02832;0.03439;1.449
-Despesas de consumo > Transporte > Estacionamento e vaga cativa de estacionamento;2024;Regiões metropolitanas;tot;34009;ok;3.4682;0.5226;0.0891;0.10821;4.5591
-Despesas de consumo > Transporte > Oleo diesel;2024;Regiões metropolitanas;tot;34010;ok;0.5026;0.6726;0.11467;0.13927;5.8676
-Despesas de consumo > Transporte > Pedagio;2024;Regiões metropolitanas;tot;34011;ok;1.6411;0.2095;0.03571;0.04338;1.8275
-Despesas de consumo > Transporte > Gastos com viagens;2024;Regiões metropolitanas;tot;38006;ok;23.479;15.6149;2.66209;3.23328;136.2204
+Despesas de consumo > Transporte;2024;Regiões metropolitanas;tot;;ok;82.5804;17.0613;17.06134;20.72207;873.0362
+Despesas de consumo > Transporte > Urbano;2024;Regiões metropolitanas;tot;34001;ok;52.1109;14.4636;2.46769;2.99716;126.2727
+Despesas de consumo > Transporte > Gasolina para veiculo proprio;2024;Regiões metropolitanas;tot;34002;ok;31.8515;18.97;3.23654;3.93099;165.6154
+Despesas de consumo > Transporte > Alcool para veiculo proprio;2024;Regiões metropolitanas;tot;34003;ok;3.8458;1.7501;0.29859;0.36266;15.2791
+Despesas de consumo > Transporte > Manutencao de veiculo proprio;2024;Regiões metropolitanas;tot;34004;ok;26.0556;9.0177;1.53854;1.86866;78.728
+Despesas de consumo > Transporte > Aquisicao de veiculos;2024;Regiões metropolitanas;tot;34005;ok;10.0303;31.7321;5.41391;6.57554;277.0324
+Despesas de consumo > Transporte > Outros transporte;2024;Regiões metropolitanas;tot;34007;ok;26.7662;6.8177;1.1632;1.41277;59.5212
+Despesas de consumo > Transporte > Bicicleta;2024;Regiões metropolitanas;tot;34008;ok;3.0704;0.166;0.02832;0.03439;1.449
+Despesas de consumo > Transporte > Estacionamento e vaga cativa de estacionamento;2024;Regiões metropolitanas;tot;34009;ok;3.4682;0.5222;0.0891;0.10821;4.5591
+Despesas de consumo > Transporte > Oleo diesel;2024;Regiões metropolitanas;tot;34010;ok;0.5026;0.6721;0.11467;0.13927;5.8676
+Despesas de consumo > Transporte > Pedagio;2024;Regiões metropolitanas;tot;34011;ok;1.6411;0.2093;0.03571;0.04338;1.8275
+Despesas de consumo > Transporte > Gastos com viagens;2024;Regiões metropolitanas;tot;38006;ok;23.4924;15.6791;2.67506;3.24903;136.8842
 Despesas de consumo > Higiene e cuidados pessoais;2024;Regiões metropolitanas;tot;;ok;87.4188;2.2633;2.26329;2.74891;115.8135
 Despesas de consumo > Higiene e cuidados pessoais > Perfume;2024;Regiões metropolitanas;tot;35001;ok;16.6715;19.7917;0.44794;0.54406;22.9215
 Despesas de consumo > Higiene e cuidados pessoais > Produtos para cabelo;2024;Regiões metropolitanas;tot;35002;ok;43.8269;14.5214;0.32866;0.39918;16.8177
@@ -7296,13 +7353,16 @@ Despesas de consumo > Educação > Outros cursos;2024;Regiões metropolitanas;to
 Despesas de consumo > Educação > Livros e revistas tecnicas;2024;Regiões metropolitanas;tot;37004;ok;8.7098;3.4296;0.29485;0.35811;15.0876
 Despesas de consumo > Educação > Artigos escolares;2024;Regiões metropolitanas;tot;37005;ok;20.8836;1.1494;0.09882;0.12002;5.0566
 Despesas de consumo > Educação > Outras educacao;2024;Regiões metropolitanas;tot;37006;ok;15.3972;3.5137;0.30209;0.36691;15.4581
-Despesas de consumo > Recreação e cultura;2024;Regiões metropolitanas;tot;;ok;69.4628;2.4185;2.41855;2.93748;123.7581
-Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Regiões metropolitanas;tot;38001;ok;26.3851;7.9545;0.19238;0.23366;9.8443
-Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Regiões metropolitanas;tot;38002;ok;30.9197;26.9999;0.65301;0.79312;33.4146
-Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2024;Regiões metropolitanas;tot;38003;ok;14.4343;4.7925;0.11591;0.14078;5.9311
-Despesas de consumo > Recreação e cultura > Diversoes e esportes;2024;Regiões metropolitanas;tot;38004;ok;50.6541;41.8841;1.01299;1.23034;51.835
-Despesas de consumo > Recreação e cultura > Outras recreacao etc;2024;Regiões metropolitanas;tot;38005;ok;18.4229;17.1691;0.41524;0.50434;21.2482
-Despesas de consumo > Recreação e cultura > Instrumentos musicais;2024;Regiões metropolitanas;tot;38007;ok;1.933;1.1999;0.02902;0.03525;1.4849
+Despesas de consumo > Recreação e cultura;2024;Regiões metropolitanas;tot;;ok;69.4486;2.4056;2.40557;2.92172;123.0943
+Despesas de consumo > Recreação e cultura > Brinquedos e jogos;2024;Regiões metropolitanas;tot;38001;ok;26.3851;7.9974;0.19238;0.23366;9.8443
+Despesas de consumo > Recreação e cultura > Celular e acessorios;2024;Regiões metropolitanas;tot;38002;ok;30.9197;27.1455;0.65301;0.79312;33.4146
+Despesas de consumo > Recreação e cultura > Periodicos livros e revistas;2024;Regiões metropolitanas;tot;38003;ok;14.4343;4.8183;0.11591;0.14078;5.9311
+Despesas de consumo > Recreação e cultura > Outras recreações;2024;Regiões metropolitanas;tot;38005;ok;2.199;1.1192;0.02692;0.0327;1.3777
+Despesas de consumo > Recreação e cultura > Instrumentos musicais;2024;Regiões metropolitanas;tot;38007;ok;1.933;1.2063;0.02902;0.03525;1.4849
+Despesas de consumo > Recreação e cultura > Espetáculos, eventos e passeios;2024;Regiões metropolitanas;tot;38008;ok;14.7898;14.1952;0.34148;0.41474;17.4734
+Despesas de consumo > Recreação e cultura > Esporte e lazer ativo;2024;Regiões metropolitanas;tot;38009;ok;3.2335;2.3407;0.05631;0.06839;2.8813
+Despesas de consumo > Recreação e cultura > Mídia, streaming e jogos eletrônicos;2024;Regiões metropolitanas;tot;38010;ok;38.5167;17.5252;0.42158;0.51204;21.5725
+Despesas de consumo > Recreação e cultura > Academia;2024;Regiões metropolitanas;tot;38011;ok;30.0962;23.6521;0.56897;0.69105;29.1144
 Despesas de consumo > Fumo;2024;Regiões metropolitanas;tot;39001;ok;11.3045;0.3372;0.33725;0.40961;17.257
 Despesas de consumo > Serviços pessoais;2024;Regiões metropolitanas;tot;;ok;72.5152;1.5097;1.50975;1.83368;77.2545
 Despesas de consumo > Serviços pessoais > Cabeleireiro;2024;Regiões metropolitanas;tot;39002;ok;61.8832;53.9036;0.81381;0.98842;41.643

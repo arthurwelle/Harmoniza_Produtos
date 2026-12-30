@@ -285,10 +285,14 @@ Cod_harmo,nome,nivel1,nivel2,status,criado_em,extinto_em,substituido_por,nome_or
 38001,Brinquedos e jogos,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,base,,,Brinquedos_e_jogos
 38002,Celular e acessorios,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,base,,,Celular_e_acessorios
 38003,Periodicos livros e revistas,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,base,,,Periodicos_livros_e_revistas
-38004,Diversoes e esportes,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,base,,,Diversoes_e_esportes
-38005,Outras recreacao etc,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,base,,,Outras_recreacao_etc
+38004,Diversoes e esportes,38. Recreacao_e_cultura,Recreacao_e_cultura,extinto,base,2026-12-30_arthurwelle_recreacao-assistir-praticar,38005,Diversoes_e_esportes
+38005,Outras recreações,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,base,,,Outras_recreacao_etc
 38006,Gastos com viagens,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,base,,,Gastos com viagens
 38007,Instrumentos musicais,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,2026-12-28_arthurwelle_fila-revisao,,,
+38008,"Espetáculos, eventos e passeios",38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,2026-12-30_arthurwelle_recreacao-assistir-praticar,,,
+38009,Esporte e lazer ativo,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,2026-12-30_arthurwelle_recreacao-assistir-praticar,,,
+38010,"Mídia, streaming e jogos eletrônicos",38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,2026-12-30_arthurwelle_recreacao-assistir-praticar,,,
+38011,Academia,38. Recreacao_e_cultura,Recreacao_e_cultura,ativo,2026-12-30_arthurwelle_recreacao-assistir-praticar,,,
 39001,Fumo,39. Servicos_pessoais,Servicos_pessoais,ativo,base,,,Fumo
 39002,Cabeleireiro,39. Servicos_pessoais,Servicos_pessoais,ativo,base,,,Cabeleireiro
 39003,Manicuro e pedicuro,39. Servicos_pessoais,Servicos_pessoais,ativo,base,,,Manicuro_e_pedicuro

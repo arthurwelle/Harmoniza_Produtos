@@ -285,10 +285,14 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,276,75,6,,,outros
 38002,38. Recreacao_e_cultura,Recreacao_e_cultura,Celular e acessorios,ativo,50,20,5,1987,2026-10-16_claude-v4_recreacao-e-telefonia#r1 (ausencia_estrutural),outros
 38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,145,99,6,,,outros
-38004,38. Recreacao_e_cultura,Recreacao_e_cultura,Diversoes e esportes,ativo,558,292,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
-38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreacao etc,ativo,473,340,6,,,outros
-38006,38. Recreacao_e_cultura,Recreacao_e_cultura,Gastos com viagens,ativo,333,234,6,,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
+38004,38. Recreacao_e_cultura,Recreacao_e_cultura,Diversoes e esportes,extinto,0,0,0,1987;1995;2002;2008;2017;2024,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
+38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreações,ativo,255,180,6,,,outros
+38006,38. Recreacao_e_cultura,Recreacao_e_cultura,Gastos com viagens,ativo,399,300,6,,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
 38007,38. Recreacao_e_cultura,Recreacao_e_cultura,Instrumentos musicais,ativo,129,105,6,,,outros
+38008,38. Recreacao_e_cultura,Recreacao_e_cultura,"Espetáculos, eventos e passeios",ativo,188,135,6,,,outros
+38009,38. Recreacao_e_cultura,Recreacao_e_cultura,Esporte e lazer ativo,ativo,366,158,6,,,outros
+38010,38. Recreacao_e_cultura,Recreacao_e_cultura,"Mídia, streaming e jogos eletrônicos",ativo,143,87,6,,,outros
+38011,38. Recreacao_e_cultura,Recreacao_e_cultura,Academia,ativo,13,6,4,1987;1995,,outros
 39001,39. Servicos_pessoais,Servicos_pessoais,Fumo,ativo,167,152,6,,,outros
 39002,39. Servicos_pessoais,Servicos_pessoais,Cabeleireiro,ativo,75,28,6,,,outros
 39003,39. Servicos_pessoais,Servicos_pessoais,Manicuro e pedicuro,ativo,17,8,6,,,outros
