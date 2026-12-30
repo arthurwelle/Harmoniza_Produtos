@@ -1,6 +1,6 @@
 # 0017 — Conceitos rotulados e cor de comparabilidade na árvore de grupos
 
-Onda: nenhuma (decisão de método) · Decisões: nenhuma · Status: **proposta** · Data: 2026-12-29
+Onda: nenhuma (decisão de método) · Decisões: nenhuma · Status: aceita · Data: 2026-12-29 (aceita em 2026-12-30)
 
 ## Contexto
 
@@ -271,5 +271,5 @@ Falta revisar os cortes de cor, os pilotos e a regra para célula sem valor na a
 - **Estrutura atual:** a árvore, os grupos, o de-para e os valores publicados não mudam com esta ADR.
 - **Onda pendente:** a onda 2026-12-29_arthurwelle_cursos-e-esporte (ADR 0016) fica fora da main até o piloto 37+38.
   Depois, ela entra como está ou vira o primeiro caso da ADR futura sobre grupos vermelhos.
-- **Aprovação:** é decisão estrutural de método. Entra na main com a aprovação de outro membro ou com a dispensa
-  expressa do dono do projeto.
+- **Aprovação:** é decisão estrutural de método. O dono do projeto dispensou a aprovação de outro membro em
+  2026-12-30.

@@ -384,10 +384,11 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 36010 Outras assistencia saude | ve 6/0/2 | az 0/0/3 | ve 0/56/39 | ve 18/0/0 | ve 13/0/0 | az 0/0/9 | 100 |
 | 37001 Cursos regulares | ve 96/3/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 37002 Curso superior | ve 0/99/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 37003 Outros cursos | ve 89/0/0 | az 0/0/0 | az 0/0/2 | az 0/0/0 | az 0/0/12 | az 0/0/4 | 100 |
+| 37003 Outros cursos | ve 89/0/0 | az 0/0/0 | ve 23/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 37004 Livros e revistas tecnicas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 37005 Artigos escolares | ve 38/0/1 | az 0/0/1 | ve 22/0/0 | ve 42/0/1 | az 0/0/0 | az 0/0/7 | 100 |
-| 37006 Outras educacao | az 0/0/1 | az 0/0/1 | az 0/0/8 | az 0/0/1 | az 0/0/19 | az 0/0/13 | 100 |
+| 37006 Outras educacao | az 0/0/1 | az 0/0/1 | az 0/0/0 | az 0/0/1 | az 0/0/0 | az 0/0/0 | 100 |
+| 37007 Aulas de esporte e atividade fisica | ve 0/100/0 | az 0/0/0 | ve 0/26/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38001 Brinquedos e jogos | am 5/0/2 | az 0/0/0 | ve 6/0/0 | az 0/0/0 | ve 11/0/10 | az 0/0/6 | 100 |
 | 38002 Celular e acessorios | — 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38003 Periodicos livros e revistas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/2 | az 0/0/0 | az 0/0/0 | 100 |
@@ -452,13 +453,14 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 2002:91051 [11104] outros=11106 val=0.788 · ~especificado leite nao;~leite pasteurizado vaca;~desnatado leite;~especial leite;~esterilizado leite;~glut leite longa vida;~integral leite;~leite longa vida;~leite pasteurizado;~desnatado leite semi;~leite;~b leite;~c leite · LEITE (NAO ESPECIFICADO) / LEITE DE VACA PASTEURIZADO / LEITE DESNATADO / LEITE ESPECIAL / LEITE ESTERILIZADO / LEITE GLUT (LONGA VIDA) / LEITE INTEGRAL / LEITE
 - **E** 2002:30002 [35001] outros=35004 val=0.758 · perfume;leite_colonia;barba · AGUA DE COLONIA / COLONIA / LAVANDA / LEITE DE COLONIA / LEITE DE ROSAS / LOCAO APOS BARBA / PERFUME
 - **E** 2008:11013 [32001] outros=39005 val=0.568 · ~eletricista;?32001;~marceneiro;~pedreiro;~pintor;~vidraceiro · ELETRICISTA / MAO-DE-OBRA (PEDREIRO, MARCENEIRO, ELETRICISTA, PINTOR, ETC.) / MARCENEIRO / PEDREIRO / PINTOR / VIDRACEIRO
-- **E** 1987:4302 [37003] outros=37001 val=0.473 · autoescola;aula_esporte;curso_informatica;curso_artes;supletivo · AUTO-ESCOLA / CURSO DE BALE / CURSO DE DATILOGRAFIA / CURSO DE DIREÇÃO DE VEICULOS / CURSO DE GINASTICA / CURSO DE IOGA / CURSO DE MOTORISTA / CURSO DE MUSICA /
+- **E** 1987:4302 [37003] outros=37001;37007 val=0.473 · autoescola;aula_esporte;curso_informatica;curso_artes;supletivo · AUTO-ESCOLA / CURSO DE BALE / CURSO DE DATILOGRAFIA / CURSO DE DIREÇÃO DE VEICULOS / CURSO DE GINASTICA / CURSO DE IOGA / CURSO DE MOTORISTA / CURSO DE MUSICA /
 - **E** 1987:3205 [38009] outros=38010 val=0.410 · clube_mensalidade;aluguel_midia · ASSOCIAÇÃO RECREATIVA / CLUBE (MENSALIDADE, TAXA) / VIDEO CLUBE (TAXA)
 - **E** 2008:30005 [35004] outros=35001;36009 val=0.315 · uso_pessoal;leite_colonia;labial · BLOQUEADOR SOLAR / BRONZEADOR / CREME ANTI-RUGAS / CREME DE PELE / CREME DE PELE E BRONZEADOR / CREME HIDRATANTE / CREME PARA AXILAS / CREME PARA MAOS / CREME P
 - **E** 2002:48008 [40005] outros=41006 val=0.268 · ~coleta imovel lixo outro;~extincao imovel incendio outro prevencao;seguro_outro;~incendio lixo taxa;~hidrometro imovel instalacao outro taxa;~agua imovel instalacao outro relogio taxa;~imovel lixo outro taxa;~imovel melhoramento outro taxa;~imovel outro seguranca taxa · COLETA DE LIXO (OUTROS IMOVEIS) / PREVENCAO E EXTINCAO DE INCENDIO (OUTROS IMOVEIS) / SEGURO DE VIDA / TAXA (INCENDIO, LIXO, ETC.) / TAXA DE INSTALACAO DE HIDRO
 - **E** 2002:30005 [35004] outros=36009 val=0.248 · uso_pessoal;barba;labial · BLOQUEADOR SOLAR / BRONZEADOR / CREME ANTI-RUGAS / CREME DE BARBEAR / CREME DE PELE / CREME DE PELE E BRONZEADOR / CREME DESODORANTE / CREME HIDRATANTE / CREME 
 - **E** 2017:30006 [35004] outros=35001;36009 val=0.212 · uso_pessoal;leite_colonia;pele_limpeza;labial · CREME ANTI-RUGAS / CREME HIDRATANTE PARA PELE / CREME PARA AXILAS / CREME PARA MAOS / CREME PARA O ROSTO / CREME PARA OS PES / ESFOLIANTE PARA O CORPO E PARA O 
 - **E** 2002:67001 [12102] outros=12204 val=0.172 · ~acucar refinado;~acucar trifiltrado;~confete · ACUCAR REFINADO / ACUCAR TRIFILTRADO / CONFETE
+- **E** 2002:49040 [37003] outros=37007 val=0.170 · autoescola;aula_esporte;curso_profissional;curso_artes;curso_preparatorio · AUTO-ESCOLA (CURSO) / BASQUETEBOL (ESCOLINHA OU CURSO) / CURSO DE CABELEIREIRO / CURSO DE CAPACITACAO / CURSO DE CORTE E COSTURA / CURSO DE CULINARIA / CURSO DE
 - **E** 2002:28005 [38009] outros=38010 val=0.163 · clube_mensalidade;aluguel_midia · ASSOCIACAO RECREATIVA (MENSALIDADE E TAXA) / CLUBE ( MENSALIDADE E TAXA ) / CLUBE (MENSALIDADE E TAXA) / VIDEOCLUBE (TAXA)
 - **E** 2002:47007 [40005] outros=31002 val=0.160 · ~agua carro pipa;~agua esgoto imovel outro;energia_eletrica;~bujao gas imovel outro;~encanado gas imovel outro;~gasolina gerador;~imovel internet outro;~imovel lenha outro;~imovel luz outro;~40005:diesel oleo;~assinatura taxa televisao;~imovel outro residencial telefone · AGUA (CARRO PIPA) / AGUA E ESGOTO (OUTROS IMOVEIS) / ENERGIA ELETRICA, GAS, ETC. / ENERGIA ELETRICA,GAS ENCANADO,GAS DE BUJAO,LENHA,ETC. (OUTROS IMOVEIS) / GAS 
 - **E** 2002:28009 [38010] outros=38009 val=0.141 · aluguel_midia;aluguel_lazer · ALUGUEL DE FITA DE VIDEOCASSETE / ALUGUEL DE FITA VIDEOCASSETE
@@ -594,4 +596,3 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 1987:6536 [02201] outros=02202 val=0.001 · ~abobora agua d;~abobora praia;~abobora verde · ABOBORA D'AGUA / ABOBORA DA PRAIA / ABOBORA VERDE
 - **E** 1987:9289 [07506] outros=16104 val=0.000 · ~pele porco preparada;~pururuca · PELE DE PORCO PREPARADA / PURURUCA
 - **E** 2002:64013 [05105] outros=05103;16113 val=0.000 · ~cereal fibra;~fibra soja;~fibra trigo;~fibra germe glutem trigo;~gluten · FIBRA DE CEREAIS / FIBRA DE SOJA / FIBRA DE TRIGO / GERME,GLUTEM E FIBRA DE TRIGO / GLUTEN
-- **E** 2002:95038 [33006] outros=32003 val=0.000 · ~corda roupa;~corda varal · CORDA DE ROUPA / CORDA DE VARAL

@@ -1662,16 +1662,16 @@ g:37002,g,37002 Curso superior,2008,1.6108,0.3,0.0,0.0,0.0,15.38,0.0,100.0,0,azu
 g:37002,g,37002 Curso superior,2017,2.1518,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:37002,g,37002 Curso superior,2024,1.8338,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:37003,g,37003 Outros cursos,1987,0.5316,89.0,0.0,0.0,0.0,69.23,0.0,100.0,0,vermelho
-g:37003,g,37003 Outros cursos,1995,0.2276,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
-g:37003,g,37003 Outros cursos,2002,0.8743,0.0,0.0,0.0,2.42,0.0,0.0,100.0,0,azul
-g:37003,g,37003 Outros cursos,2008,0.6863,0.0,0.35,0.0,0.0,0.0,0.0,100.0,0,azul
-g:37003,g,37003 Outros cursos,2017,0.6743,0.0,0.0,0.0,11.58,0.0,0.0,100.0,0,azul
-g:37003,g,37003 Outros cursos,2024,0.7908,0.0,0.0,0.0,4.15,0.0,0.0,100.0,0,azul
+g:37003,g,37003 Outros cursos,1995,0.1535,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:37003,g,37003 Outros cursos,2002,0.7264,23.4,0.0,0.0,0.0,53.19,0.0,100.0,0,vermelho
+g:37003,g,37003 Outros cursos,2008,0.5073,0.0,0.47,0.0,0.0,0.0,0.0,100.0,0,azul
+g:37003,g,37003 Outros cursos,2017,0.6199,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:37003,g,37003 Outros cursos,2024,0.5597,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:37004,g,37004 Livros e revistas tecnicas,1987,0.2832,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:37004,g,37004 Livros e revistas tecnicas,1995,0.1545,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:37004,g,37004 Livros e revistas tecnicas,2002,0.2132,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:37004,g,37004 Livros e revistas tecnicas,2008,0.1493,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
-g:37004,g,37004 Livros e revistas tecnicas,2017,0.2251,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:37004,g,37004 Livros e revistas tecnicas,2017,0.2251,0.0,0.0,0.0,0.19,0.0,0.0,100.0,0,azul
 g:37004,g,37004 Livros e revistas tecnicas,2024,0.2376,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:37005,g,37005 Artigos escolares,1987,0.3131,38.46,0.0,0.3,1.09,47.37,15.79,100.0,0,vermelho
 g:37005,g,37005 Artigos escolares,1995,0.2246,0.0,0.0,1.1,0.0,0.0,15.0,100.0,0,azul
@@ -1681,10 +1681,16 @@ g:37005,g,37005 Artigos escolares,2017,0.1024,0.0,0.0,0.0,0.26,0.0,0.86,100.0,0,
 g:37005,g,37005 Artigos escolares,2024,0.082,0.0,0.0,0.0,7.28,0.0,0.0,100.0,0,azul
 g:37006,g,37006 Outras educacao,1987,0.2986,0.0,0.0,0.61,0.31,0.0,7.69,100.0,0,azul
 g:37006,g,37006 Outras educacao,1995,0.1892,0.0,0.0,0.0,1.29,0.0,0.0,100.0,0,azul
-g:37006,g,37006 Outras educacao,2002,0.2831,0.0,0.0,7.64,0.0,3.45,8.62,100.0,0,azul
-g:37006,g,37006 Outras educacao,2008,0.1911,0.0,0.0,1.33,0.0,0.0,10.53,100.0,0,azul
-g:37006,g,37006 Outras educacao,2017,0.4769,0.0,0.0,18.51,0.0,0.0,26.47,100.0,0,azul
-g:37006,g,37006 Outras educacao,2024,0.2543,0.0,0.0,13.47,0.0,0.0,23.81,100.0,0,azul
+g:37006,g,37006 Outras educacao,2002,0.2575,0.0,0.0,0.0,0.0,3.77,0.0,100.0,0,azul
+g:37006,g,37006 Outras educacao,2008,0.1911,0.0,0.0,1.33,0.0,0.0,3.77,100.0,0,azul
+g:37006,g,37006 Outras educacao,2017,0.3734,0.0,0.0,0.11,0.0,0.0,3.85,100.0,0,azul
+g:37006,g,37006 Outras educacao,2024,0.1936,0.0,0.0,0.0,0.0,0.0,5.88,100.0,0,azul
+g:37007,g,37007 Aulas de esporte e atividade fisica,1987,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0,vermelho
+g:37007,g,37007 Aulas de esporte e atividade fisica,1995,0.0753,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:37007,g,37007 Aulas de esporte e atividade fisica,2002,0.1743,0.0,25.99,0.0,0.0,0.0,0.0,100.0,0,vermelho
+g:37007,g,37007 Aulas de esporte e atividade fisica,2008,0.1807,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:37007,g,37007 Aulas de esporte e atividade fisica,2017,0.158,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:37007,g,37007 Aulas de esporte e atividade fisica,2024,0.2927,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38001,g,38001 Brinquedos e jogos,1987,0.88,4.8,0.0,1.7,0.0,16.67,11.11,100.0,0,amarelo
 g:38001,g,38001 Brinquedos e jogos,1995,0.4675,0.0,0.0,0.0,0.0,0.0,25.0,100.0,0,azul
 g:38001,g,38001 Brinquedos e jogos,2002,0.3606,5.51,0.44,0.3,0.0,22.73,6.82,100.0,0,vermelho
@@ -2094,11 +2100,11 @@ n1:36. Assistencia_a_saude,n1,36. Assistencia_a_saude,2008,7.7698,0.0,0.3,0.0,0.
 n1:36. Assistencia_a_saude,n1,36. Assistencia_a_saude,2017,9.0071,0.0,0.12,0.0,0.0,0.0,0.0,100.0,0,azul
 n1:36. Assistencia_a_saude,n1,36. Assistencia_a_saude,2024,11.9949,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 n1:37. Educacao,n1,37. Educacao,1987,2.9823,4.04,0.0,0.0,0.05,23.08,0.0,100.0,0,amarelo
-n1:37. Educacao,n1,37. Educacao,1995,3.543,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
-n1:37. Educacao,n1,37. Educacao,2002,5.9573,1.12,0.0,0.0,0.01,14.1,0.0,100.0,0,amarelo
-n1:37. Educacao,n1,37. Educacao,2008,4.2034,2.29,0.0,0.0,0.0,20.62,0.0,100.0,0,amarelo
-n1:37. Educacao,n1,37. Educacao,2017,6.5358,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
-n1:37. Educacao,n1,37. Educacao,2024,5.6813,0.0,0.0,0.0,0.11,0.0,0.0,100.0,0,azul
+n1:37. Educacao,n1,37. Educacao,1995,3.5441,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+n1:37. Educacao,n1,37. Educacao,2002,5.9582,1.12,0.0,0.0,0.01,14.1,0.0,100.0,0,amarelo
+n1:37. Educacao,n1,37. Educacao,2008,4.2051,2.29,0.0,0.0,0.0,20.62,0.0,100.0,0,amarelo
+n1:37. Educacao,n1,37. Educacao,2017,6.536,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+n1:37. Educacao,n1,37. Educacao,2024,5.6822,0.0,0.0,0.0,0.11,0.0,0.0,100.0,0,azul
 n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,1987,6.6564,0.0,0.07,0.02,1.23,0.0,1.97,100.0,0,azul
 n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,1995,4.9027,0.0,0.0,0.0,0.49,0.0,0.0,100.0,0,azul
 n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,2002,5.5801,0.0,0.08,0.0,0.29,0.0,0.0,100.0,0,azul
@@ -2382,11 +2388,11 @@ n2:36. Assistencia_a_saude|Assistencia_a_saude,n2,Assistencia_a_saude,2008,7.769
 n2:36. Assistencia_a_saude|Assistencia_a_saude,n2,Assistencia_a_saude,2017,9.0071,0.0,0.12,0.0,0.0,0.0,0.0,100.0,0,azul
 n2:36. Assistencia_a_saude|Assistencia_a_saude,n2,Assistencia_a_saude,2024,11.9949,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 n2:37. Educacao|Educacao,n2,Educacao,1987,2.9823,4.04,0.0,0.0,0.05,23.08,0.0,100.0,0,amarelo
-n2:37. Educacao|Educacao,n2,Educacao,1995,3.543,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
-n2:37. Educacao|Educacao,n2,Educacao,2002,5.9573,1.12,0.0,0.0,0.01,14.1,0.0,100.0,0,amarelo
-n2:37. Educacao|Educacao,n2,Educacao,2008,4.2034,2.29,0.0,0.0,0.0,20.62,0.0,100.0,0,amarelo
-n2:37. Educacao|Educacao,n2,Educacao,2017,6.5358,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
-n2:37. Educacao|Educacao,n2,Educacao,2024,5.6813,0.0,0.0,0.0,0.11,0.0,0.0,100.0,0,azul
+n2:37. Educacao|Educacao,n2,Educacao,1995,3.5441,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+n2:37. Educacao|Educacao,n2,Educacao,2002,5.9582,1.12,0.0,0.0,0.01,14.1,0.0,100.0,0,amarelo
+n2:37. Educacao|Educacao,n2,Educacao,2008,4.2051,2.29,0.0,0.0,0.0,20.62,0.0,100.0,0,amarelo
+n2:37. Educacao|Educacao,n2,Educacao,2017,6.536,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+n2:37. Educacao|Educacao,n2,Educacao,2024,5.6822,0.0,0.0,0.0,0.11,0.0,0.0,100.0,0,azul
 n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,1987,6.6564,0.0,0.07,0.02,1.23,0.0,1.97,100.0,0,azul
 n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,1995,4.9027,0.0,0.0,0.0,0.49,0.0,0.0,100.0,0,azul
 n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,2002,5.5801,0.0,0.08,0.0,0.29,0.0,0.0,100.0,0,azul
