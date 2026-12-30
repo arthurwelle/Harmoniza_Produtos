@@ -283,10 +283,13 @@ Cod_harmo,nome,n1,h0,h1,h2,h3,h4,h5
 38001,Brinquedos e jogos,38,Despesas de consumo,Recreação e cultura,,,,38001 Brinquedos e jogos
 38002,Celular e acessorios,38,Despesas de consumo,Recreação e cultura,,,,38002 Celular e acessorios
 38003,Periodicos livros e revistas,38,Despesas de consumo,Recreação e cultura,,,,38003 Periodicos livros e revistas
-38004,Diversoes e esportes,38,Despesas de consumo,Recreação e cultura,,,,38004 Diversoes e esportes
-38005,Outras recreacao etc,38,Despesas de consumo,Recreação e cultura,,,,38005 Outras recreacao etc
+38005,Outras recreações,38,Despesas de consumo,Recreação e cultura,,,,38005 Outras recreações
 38006,Gastos com viagens,38,Despesas de consumo,Transporte,,,,38006 Gastos com viagens
 38007,Instrumentos musicais,38,Despesas de consumo,Recreação e cultura,,,,38007 Instrumentos musicais
+38008,"Espetáculos, eventos e passeios",38,Despesas de consumo,Recreação e cultura,,,,"38008 Espetáculos, eventos e passeios"
+38009,Esporte e lazer ativo,38,Despesas de consumo,Recreação e cultura,,,,38009 Esporte e lazer ativo
+38010,"Mídia, streaming e jogos eletrônicos",38,Despesas de consumo,Recreação e cultura,,,,"38010 Mídia, streaming e jogos eletrônicos"
+38011,Academia,38,Despesas de consumo,Recreação e cultura,,,,38011 Academia
 39001,Fumo,39,Despesas de consumo,Fumo,,,,39001 Fumo
 39002,Cabeleireiro,39,Despesas de consumo,Serviços pessoais,,,,39002 Cabeleireiro
 39003,Manicuro e pedicuro,39,Despesas de consumo,Serviços pessoais,,,,39003 Manicuro e pedicuro

@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-29",
-  "commit": "b29ea72 2026-12-28 revisao_fila: itens do PR #2 já tratados saem da fila",
-  "folhas": 332,
+  "gerado_em": "2026-12-30",
+  "commit": "abc18e5 2026-12-30 onda recreacao: academia em grupo próprio, couvert documentado",
+  "folhas": 336,
   "produtos": 53758,
   "celulas": 25683,
-  "decisoes_aplicadas": 7631,
+  "decisoes_aplicadas": 7927,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -279,6 +279,11 @@
     {
       "onda": "2026-12-29_arthurwelle_alimentacao-escolar",
       "tipo": "pendencia",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-30_arthurwelle_recreacao-assistir-praticar",
+      "tipo": "taxonomia",
       "autor": "arthurwelle"
     }
   ]
