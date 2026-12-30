@@ -1673,7 +1673,7 @@ g:37004,g,37004 Livros e revistas tecnicas,2002,0.2132,0.0,0.0,0.0,0.0,0.0,0.0,1
 g:37004,g,37004 Livros e revistas tecnicas,2008,0.1493,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:37004,g,37004 Livros e revistas tecnicas,2017,0.2251,0.0,0.0,0.0,0.19,0.0,0.0,100.0,0,azul
 g:37004,g,37004 Livros e revistas tecnicas,2024,0.2376,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
-g:37005,g,37005 Artigos escolares,1987,0.3131,38.46,0.0,0.3,1.09,47.37,15.79,100.0,0,vermelho
+g:37005,g,37005 Artigos escolares,1987,0.3131,38.46,0.0,0.3,1.05,47.37,15.79,100.0,0,vermelho
 g:37005,g,37005 Artigos escolares,1995,0.2246,0.0,0.0,1.1,0.0,0.0,15.0,100.0,0,azul
 g:37005,g,37005 Artigos escolares,2002,0.3084,21.58,0.0,0.0,0.12,38.96,0.0,100.0,0,vermelho
 g:37005,g,37005 Artigos escolares,2008,0.2316,41.64,0.0,0.0,1.08,67.09,0.0,100.0,0,vermelho
@@ -1695,8 +1695,8 @@ g:38001,g,38001 Brinquedos e jogos,1987,0.88,4.8,0.0,1.7,0.0,16.67,11.11,100.0,0
 g:38001,g,38001 Brinquedos e jogos,1995,0.4675,0.0,0.0,0.0,0.0,0.0,25.0,100.0,0,azul
 g:38001,g,38001 Brinquedos e jogos,2002,0.3606,5.51,0.44,0.3,0.0,22.73,6.82,100.0,0,vermelho
 g:38001,g,38001 Brinquedos e jogos,2008,0.3196,0.0,0.0,0.2,0.0,0.0,5.66,100.0,0,azul
-g:38001,g,38001 Brinquedos e jogos,2017,0.325,10.86,0.0,9.85,0.0,29.91,21.5,100.0,0,vermelho
-g:38001,g,38001 Brinquedos e jogos,2024,0.2392,0.0,0.0,6.37,0.0,0.0,34.78,100.0,0,azul
+g:38001,g,38001 Brinquedos e jogos,2017,0.3188,11.57,0.0,3.55,0.0,35.96,5.62,100.0,0,vermelho
+g:38001,g,38001 Brinquedos e jogos,2024,0.231,0.0,0.0,1.11,0.0,0.0,28.57,100.0,0,azul
 g:38002,g,38002 Celular e acessorios,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
 g:38002,g,38002 Celular e acessorios,1995,0.0086,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38002,g,38002 Celular e acessorios,2002,0.3413,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
@@ -1709,48 +1709,54 @@ g:38003,g,38003 Periodicos livros e revistas,2002,0.6114,0.0,0.0,0.0,0.0,0.0,4.0
 g:38003,g,38003 Periodicos livros e revistas,2008,0.5053,0.0,0.0,1.5,0.0,0.0,16.13,100.0,0,azul
 g:38003,g,38003 Periodicos livros e revistas,2017,0.2252,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38003,g,38003 Periodicos livros e revistas,2024,0.1404,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
-g:38005,g,38005 Outras recreações,1987,0.5243,0.0,0.84,4.81,7.78,0.0,23.33,100.0,0,azul
-g:38005,g,38005 Outras recreações,1995,0.2604,0.0,0.0,11.83,14.86,0.0,20.0,100.0,0,azul
-g:38005,g,38005 Outras recreações,2002,0.3941,0.0,0.56,4.81,1.4,0.0,15.91,100.0,0,azul
-g:38005,g,38005 Outras recreações,2008,0.1935,0.0,0.99,0.0,4.06,0.0,20.75,100.0,0,azul
-g:38005,g,38005 Outras recreações,2017,0.1041,0.0,0.0,0.54,25.27,0.0,3.7,100.0,0,azul
-g:38005,g,38005 Outras recreações,2024,0.0338,0.0,0.0,1.25,14.79,0.0,6.45,100.0,0,azul
+g:38005,g,38005 Outras recreações,1987,0.4638,0.0,0.95,5.37,8.71,0.0,35.0,100.0,0,azul
+g:38005,g,38005 Outras recreações,1995,0.25,0.0,0.0,12.07,8.86,0.0,5.88,100.0,0,azul
+g:38005,g,38005 Outras recreações,2002,0.3903,0.0,0.57,4.71,0.0,0.0,8.82,100.0,0,azul
+g:38005,g,38005 Outras recreações,2008,0.1904,0.0,1.01,0.0,3.83,0.0,16.28,100.0,0,amarelo
+g:38005,g,38005 Outras recreações,2017,0.1041,0.0,0.0,0.0,9.82,0.0,0.0,100.0,0,azul
+g:38005,g,38005 Outras recreações,2024,0.0338,0.0,0.0,0.0,8.14,0.0,0.0,100.0,0,azul
 g:38006,g,38006 Gastos com viagens,1987,2.9773,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38006,g,38006 Gastos com viagens,1995,1.9716,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38006,g,38006 Gastos com viagens,2002,2.354,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38006,g,38006 Gastos com viagens,2008,2.8663,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38006,g,38006 Gastos com viagens,2017,3.8145,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38006,g,38006 Gastos com viagens,2024,2.9899,0.0,0.0,0.0,0.0,0.0,3.45,100.0,0,azul
-g:38007,g,38007 Instrumentos musicais,1987,0.031,0.0,0.0,0.0,43.22,0.0,0.0,100.0,0,azul
-g:38007,g,38007 Instrumentos musicais,1995,0.0152,0.0,0.0,0.0,66.32,0.0,0.0,100.0,0,azul
-g:38007,g,38007 Instrumentos musicais,2002,0.059,0.0,0.0,0.0,23.94,0.0,0.0,100.0,0,azul
+g:38007,g,38007 Instrumentos musicais,1987,0.031,0.0,0.0,0.0,43.01,0.0,0.0,100.0,0,azul
+g:38007,g,38007 Instrumentos musicais,1995,0.0152,0.0,0.0,0.0,66.54,0.0,0.0,100.0,0,azul
+g:38007,g,38007 Instrumentos musicais,2002,0.059,0.0,0.0,0.0,23.76,0.0,0.0,100.0,0,azul
 g:38007,g,38007 Instrumentos musicais,2008,0.0632,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38007,g,38007 Instrumentos musicais,2017,0.0501,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38007,g,38007 Instrumentos musicais,2024,0.0362,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38008,g,"38008 Espetáculos, eventos e passeios",1987,0.5687,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38008,g,"38008 Espetáculos, eventos e passeios",1995,0.5894,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
-g:38008,g,"38008 Espetáculos, eventos e passeios",2002,0.7292,0.0,0.0,0.2,2.19,0.0,2.86,100.0,0,azul
+g:38008,g,"38008 Espetáculos, eventos e passeios",2002,0.7292,0.0,0.0,0.0,2.19,0.0,0.0,100.0,0,azul
 g:38008,g,"38008 Espetáculos, eventos e passeios",2008,0.613,0.1,0.0,0.0,0.0,11.9,0.0,100.0,0,azul
-g:38008,g,"38008 Espetáculos, eventos e passeios",2017,0.6957,0.0,0.0,0.0,0.0,0.0,2.78,100.0,0,azul
-g:38008,g,"38008 Espetáculos, eventos e passeios",2024,0.4223,0.0,0.0,0.1,0.16,0.0,8.82,100.0,0,azul
-g:38009,g,38009 Esporte e lazer ativo,1987,0.4608,88.89,4.38,0.0,10.41,6.25,0.0,100.0,0,vermelho
-g:38009,g,38009 Esporte e lazer ativo,1995,0.3162,0.0,0.0,0.0,1.36,0.0,0.0,100.0,0,azul
-g:38009,g,38009 Esporte e lazer ativo,2002,0.2551,76.3,23.68,0.0,2.2,24.24,0.0,100.0,0,vermelho
-g:38009,g,38009 Esporte e lazer ativo,2008,0.2244,60.62,14.86,0.0,0.7,4.59,0.0,100.0,0,vermelho
-g:38009,g,38009 Esporte e lazer ativo,2017,0.1307,0.0,24.59,0.0,12.13,0.0,1.96,100.0,0,vermelho
-g:38009,g,38009 Esporte e lazer ativo,2024,0.074,0.0,0.0,0.9,14.88,0.0,24.32,100.0,0,azul
-g:38010,g,"38010 Mídia, streaming e jogos eletrônicos",1987,0.5216,0.0,20.74,0.0,0.0,0.0,0.0,100.0,0,vermelho
-g:38010,g,"38010 Mídia, streaming e jogos eletrônicos",1995,0.6814,0.0,0.0,3.6,0.0,0.0,25.0,100.0,0,azul
-g:38010,g,"38010 Mídia, streaming e jogos eletrônicos",2002,0.4313,32.77,8.62,2.2,0.25,8.0,28.0,100.0,0,vermelho
-g:38010,g,"38010 Mídia, streaming e jogos eletrônicos",2008,0.1988,0.0,12.04,1.1,0.32,0.0,35.0,100.0,0,vermelho
-g:38010,g,"38010 Mídia, streaming e jogos eletrônicos",2017,0.1678,2.61,0.0,12.32,0.0,7.27,16.36,100.0,0,amarelo
-g:38010,g,"38010 Mídia, streaming e jogos eletrônicos",2024,0.542,0.0,0.0,0.5,0.0,0.0,25.0,100.0,0,azul
+g:38008,g,"38008 Espetáculos, eventos e passeios",2017,0.6957,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:38008,g,"38008 Espetáculos, eventos e passeios",2024,0.4223,0.0,0.0,0.1,0.0,0.0,5.88,100.0,0,azul
+g:38009,g,38009 Esporte e lazer ativo,1987,0.4608,88.89,4.38,0.0,9.48,6.25,0.0,100.0,0,vermelho
+g:38009,g,38009 Esporte e lazer ativo,1995,0.3162,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:38009,g,38009 Esporte e lazer ativo,2002,0.2551,76.3,3.22,0.0,0.0,24.24,0.0,100.0,0,vermelho
+g:38009,g,38009 Esporte e lazer ativo,2008,0.2244,60.62,14.86,0.0,0.0,4.59,0.0,100.0,0,vermelho
+g:38009,g,38009 Esporte e lazer ativo,2017,0.1352,0.0,23.05,0.0,0.0,0.0,1.56,100.0,0,vermelho
+g:38009,g,38009 Esporte e lazer ativo,2024,0.0809,0.0,0.0,0.0,0.0,0.0,2.63,100.0,0,azul
+g:38010,g,"38010 Mídia, streaming e jogos eletrônicos",1987,0.5216,0.0,20.74,0.0,1.0,0.0,0.0,100.0,0,vermelho
+g:38010,g,"38010 Mídia, streaming e jogos eletrônicos",1995,0.6814,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:38010,g,"38010 Mídia, streaming e jogos eletrônicos",2002,0.4313,0.0,8.62,0.0,0.25,0.0,0.0,100.0,0,vermelho
+g:38010,g,"38010 Mídia, streaming e jogos eletrônicos",2008,0.1988,0.0,12.04,0.0,0.32,0.0,0.0,100.0,0,vermelho
+g:38010,g,"38010 Mídia, streaming e jogos eletrônicos",2017,0.1678,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:38010,g,"38010 Mídia, streaming e jogos eletrônicos",2024,0.542,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38011,g,38011 Academia,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
 g:38011,g,38011 Academia,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
 g:38011,g,38011 Academia,2002,0.0441,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38011,g,38011 Academia,2008,0.0722,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38011,g,38011 Academia,2017,0.2434,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:38011,g,38011 Academia,2024,0.7169,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:38012,g,"38012 Armas de fogo, munição, porte e registro",1987,0.0588,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:38012,g,"38012 Armas de fogo, munição, porte e registro",1995,0.0097,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:38012,g,"38012 Armas de fogo, munição, porte e registro",2002,0.0039,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:38012,g,"38012 Armas de fogo, munição, porte e registro",2008,0.0033,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:38012,g,"38012 Armas de fogo, munição, porte e registro",2017,0.0018,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+g:38012,g,"38012 Armas de fogo, munição, porte e registro",2024,0.0013,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:39001,g,39001 Fumo,1987,1.3844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:39001,g,39001 Fumo,1995,1.1959,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:39001,g,39001 Fumo,2002,0.7206,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -2105,12 +2111,12 @@ n1:37. Educacao,n1,37. Educacao,2002,5.9582,1.12,0.0,0.0,0.01,14.1,0.0,100.0,0,a
 n1:37. Educacao,n1,37. Educacao,2008,4.2051,2.29,0.0,0.0,0.0,20.62,0.0,100.0,0,amarelo
 n1:37. Educacao,n1,37. Educacao,2017,6.536,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 n1:37. Educacao,n1,37. Educacao,2024,5.6822,0.0,0.0,0.0,0.11,0.0,0.0,100.0,0,azul
-n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,1987,6.6564,0.0,0.07,0.02,1.23,0.0,1.97,100.0,0,azul
-n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,1995,4.9027,0.0,0.0,0.0,0.49,0.0,0.0,100.0,0,azul
-n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,2002,5.5801,0.0,0.08,0.0,0.29,0.0,0.0,100.0,0,azul
-n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,2008,5.3574,0.0,0.76,0.0,0.0,0.0,0.0,100.0,0,azul
-n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,2017,6.898,0.0,0.2,0.0,0.0,0.0,0.0,100.0,0,azul
-n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,2024,5.9816,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,1987,6.6546,0.0,0.07,0.02,1.23,0.0,1.97,100.0,0,azul
+n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,1995,4.902,0.0,0.0,0.0,0.49,0.0,0.0,100.0,0,azul
+n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,2002,5.5802,0.0,0.08,0.0,0.29,0.0,0.0,100.0,0,azul
+n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,2008,5.3576,0.0,0.76,0.0,0.0,0.0,0.0,100.0,0,azul
+n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,2017,6.8981,0.0,0.2,0.0,0.0,0.0,0.0,100.0,0,azul
+n1:38. Recreacao_e_cultura,n1,38. Recreacao_e_cultura,2024,5.9817,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 n1:39. Servicos_pessoais,n1,39. Servicos_pessoais,1987,2.7852,0.0,0.0,0.0,0.06,0.0,0.0,0.0,0,azul
 n1:39. Servicos_pessoais,n1,39. Servicos_pessoais,1995,2.5725,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:39. Servicos_pessoais,n1,39. Servicos_pessoais,2002,2.0107,0.0,0.0,0.02,0.0,0.0,0.8,0.8,0,azul
@@ -2393,12 +2399,12 @@ n2:37. Educacao|Educacao,n2,Educacao,2002,5.9582,1.12,0.0,0.0,0.01,14.1,0.0,100.
 n2:37. Educacao|Educacao,n2,Educacao,2008,4.2051,2.29,0.0,0.0,0.0,20.62,0.0,100.0,0,amarelo
 n2:37. Educacao|Educacao,n2,Educacao,2017,6.536,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 n2:37. Educacao|Educacao,n2,Educacao,2024,5.6822,0.0,0.0,0.0,0.11,0.0,0.0,100.0,0,azul
-n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,1987,6.6564,0.0,0.07,0.02,1.23,0.0,1.97,100.0,0,azul
-n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,1995,4.9027,0.0,0.0,0.0,0.49,0.0,0.0,100.0,0,azul
-n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,2002,5.5801,0.0,0.08,0.0,0.29,0.0,0.0,100.0,0,azul
-n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,2008,5.3574,0.0,0.76,0.0,0.0,0.0,0.0,100.0,0,azul
-n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,2017,6.898,0.0,0.2,0.0,0.0,0.0,0.0,100.0,0,azul
-n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,2024,5.9816,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
+n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,1987,6.6546,0.0,0.07,0.02,1.23,0.0,1.97,100.0,0,azul
+n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,1995,4.902,0.0,0.0,0.0,0.49,0.0,0.0,100.0,0,azul
+n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,2002,5.5802,0.0,0.08,0.0,0.29,0.0,0.0,100.0,0,azul
+n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,2008,5.3576,0.0,0.76,0.0,0.0,0.0,0.0,100.0,0,azul
+n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,2017,6.8981,0.0,0.2,0.0,0.0,0.0,0.0,100.0,0,azul
+n2:38. Recreacao_e_cultura|Recreacao_e_cultura,n2,Recreacao_e_cultura,2024,5.9817,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 n2:39. Servicos_pessoais|Servicos_pessoais,n2,Servicos_pessoais,1987,2.7852,0.0,0.0,0.0,0.06,0.0,0.0,0.0,0,azul
 n2:39. Servicos_pessoais|Servicos_pessoais,n2,Servicos_pessoais,1995,2.5725,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:39. Servicos_pessoais|Servicos_pessoais,n2,Servicos_pessoais,2002,2.0107,0.0,0.0,0.02,0.0,0.0,0.8,0.8,0,azul

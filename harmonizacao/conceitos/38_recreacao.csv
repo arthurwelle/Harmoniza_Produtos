@@ -13,9 +13,10 @@ revista de (animais|artesanato|saude),revista_tematica_38005,,,"revistas que 201
 aluguel .*(sob demanda|on line),aluguel_digital,,,"aluguel de filme, música ou jogo digital"
 aquisicao .*(sob demanda|on line)|download de jogos|in game|arquivos de musica,compra_digital,,,"compra de filme, música ou jogo digital"
 jogos eletronicos internet,jogo_online,,,
-fliperama|fichas?$|videogame aluguel da hora|sinuca toto (e )?boliche|^sinuca$|^toto$|^boliche|^pebolim|^bocha$,jogo_ficha,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"fichas e uso de sinuca, totó, boliche, fliperama, jogos eletrônicos"
+fliperama|jogos eletronicos ficha|videogame ficha|videogame aluguel da hora,jogo_eletronico_ficha,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"ficha de fliperama e jogo eletrônico (38010)"
+fichas?$|sinuca toto (e )?boliche|^sinuca$|^toto$|^boliche|^pebolim|^bocha$,jogo_mesa_ficha,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"ficha e uso de sinuca, totó, boliche, pebolim (38009)"
 aluguel .*(jogos|games|fita de video ?game)|aluguel fita videogame|aluguel de fitas para video cassete e video game,aluguel_jogo,,,"aluguel de jogos (1987 junta com vídeo)"
-aluguel de (fitas? de video|filmes?|dvd|cd|compact|blu ray|musicas?)|aluguel fita videocassete|locacao de compact|video ?clube,aluguel_midia,,,"aluguel de filme ou música em mídia"
+aluguel (de )?(fitas? (de |para )?video|filmes?|dvd|cd|compact|blu ray|musicas?)|locacao de compact|video ?clube,aluguel_midia,,,"aluguel de filme ou música em mídia"
 console de video ?game|acessorios de video ?game|nintendo wii|^playstation$|^xbox$,videogame_equip,,,
 soft(ware)? de jogo|fita de video ?game|cartucho de jogos|cd de jogos|dvd de jogos|cd de videogame|games cd dvd|cd dvd ou cartucho de jogos,jogo_midia,,,"jogo em mídia"
 sistema operacional|softwares programas,software,,,
@@ -28,10 +29,12 @@ acessorio|bateria de telefone|capa de|carregador de energia|chip de|antena para|
 pager|pagers|^bip|mobi|telefone virtual|telefonico virtual,pager_bip,1995:16;2002:46;2008:46;2017:44;2024:425,,
 ^(?!.*(nao celular|linha telefonica)).*(celular|telefone movel),celular_aparelho,1995:16;2002:46;2008:46;2017:44;2024:425,,
 ^academia|treino funcional,academia,,,
-para quedismo|paraquedismo|parquedismo|aluguel de (quadra|campo)|pista de|paintball|rapel|patinacao|passeio de bugue|inscricao para eventos esportivos,pratica_esportiva_servico,,,"serviço para praticar esporte ou aventura"
-clube mensalidade|mensalidade de clube|taxa de clube|associacao recreativa|titulo de turismo,clube_mensalidade,,,
+para quedismo|paraquedismo|parquedismo|aluguel de (quadra|campo)|pista de|paintball|rapel|patinacao|passeio de bugue|inscricao para eventos esportivos|outra atividade esportiva|(natacao|ginastica|skate|surfe|bocha|boliche|beach tenis|tenis de praia) ingresso,pratica_esportiva_servico,,,"serviço para praticar esporte ou aventura"
+titulo de turismo,titulo_turismo,,,
+clube mensalidade|mensalidade de clube|taxa de clube|associacao recreativa,clube_mensalidade,,,
 aluguel de clube|locacao de clube,aluguel_espaco,,,
 aluguel de estudio|gravacao (de musicas|em midias),servico_gravacao,,,
+(aluguel|alugel) de brinquedo,aluguel_brinquedo,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"aluguel de brinquedo (38005)"
 aluguel de|locacao de|alugel de,aluguel_lazer,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"aluguel de bicicleta, bote, cavalo, charrete, cadeira de praia, brinquedo, bola etc."
 prostituta,servico_sexual,,,
 ^motel,motel,,,
@@ -46,8 +49,10 @@ circo,circo,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
 museu|exposicao|feira|planetario|hidreletrica|pontos? turistic|jardim zoologico,museu_exposicao,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
 parque de divers|pescaria,parque_diversao,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
 rodeio|rinha|vaquejada,rodeio,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
-piscina|piquenique|pic nic|balneario|retiro|passeio,lazer_natureza,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
-futebol|basquet|volei|tenis|automobilismo|automobilistica|motociclismo|luta ingresso|atletismo|ginastica ingresso|natacao ingresso|handebol|skate ingresso|surfe ingresso|eventos esportivos|socio torcedor|atividade esportiva|evento esportivo|kart|bocha ingresso|boliche ingresso|golfe ingresso|hipodromo|hoquei|triatlo|eventos de jogos eletronicos,evento_esportivo,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"ingresso para evento esportivo"
+piscina|piquenique|pic nic,lazer_ativo,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"piscina e piquenique (38009)"
+balneario|passeio,passeio_visita,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"balneário e passeio (38008)"
+retiro,retiro,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
+futebol|basquet|volei|tenis|automobilismo|automobilistica|motociclismo|luta ingresso|atletismo|handebol|eventos esportivos|socio torcedor|evento esportivo|golfe ingresso|hipodromo|hoquei|triatlo|eventos de jogos eletronicos,evento_esportivo,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"ingresso para evento esportivo"
 pesque pague|pesca paga|taxa de pesca,pesque_pague,,,
 fogos,fogos,,,
 licenca de radio amador,licenca_radio,,,
@@ -62,7 +67,8 @@ cela de cavalo|cela para cavalo|redea de cavalo,equitacao,,,
 binoculo|luneta|telescopio|lupa|monoculo|microscopio,optica,,,
 revelacao|copia de filme|copia de fotografias|ampliacao de fotografias|aquisicao de fotografias|aquisicao revelacao,foto_servico,,,"revelação e cópia de fotografias"
 maquina fotografica|camera fotografica|equipamento fotografico|filme de maquina|filme e flash|flash (eletronico|descartavel|de maquina)|cartao de memoria|fotometro|materiais para fotografia|acessorios (de|para) maquina fotografica,foto_equip,,,"câmera, filme, flash, cartão, acessórios"
-disquete|pen drive|hd externo|(cd|dvd|blu ray|fita|videocassete).*virgem|cartucho (de|ou|para) .*impressora|cartucho de impressora|tonner|fita (de|para) impressora|acessorios de impressora|recarga de cartucho|espaco de dados|fita de filmadora,midia_informatica,,,"mídia virgem e suprimento de informática"
+disquete|cartucho (de|ou|para) .*impressora|cartucho de impressora|tonner|fita (de|para) impressora|acessorios de impressora|recarga de cartucho,suprimento_informatica,,,"disquete e suprimento de impressora (38005)"
+pen drive|hd externo|(cd|dvd|blu ray|fita|videocassete).*virgem|espaco de dados|fita de filmadora,midia_virgem,,,"mídia virgem e armazenamento (38010)"
 ^(?!.*(desmagnetizador|porta|player)).*(disco de vinil|disco e fita|fita cassete|compact disc|cd de musica|disco laser|^cd disco$|^dvd (compra|disco)$|aquisicao de (musicas|filmes|blu|cd|dvd)|fita de videocassete|cd ro+m disco),midia_gravada,,,"filme ou música em mídia, compra"
 para artesanato|biscuit|espuma vinilica,artesanato,,,
 selos? hobby|album de selos|moeda hobby|cartao telefonico hobby|album de cartoes|outros hobby,colecionismo,,,
