@@ -1,0 +1,82 @@
+padrao,conceito,escopo,classe,nota
+alimentacao|bebidas|^bares$|restaurantes|lanchonetes|quiosques|tendas|carrocinhas|^trailers$,viagem_alimentacao,1987:46;1995:41;2002:41;2008:41;2017:41;2024:421,,"alimentação em viagem"
+hospedagem|hotel|hoteis|pousada|pensao|pensoes|motel|moteis|albergue|dormitorio|camping|acampamento|barraca|igloo|trail|alojamento|apart|imoveis por temporada|colonia de ferias,viagem_hospedagem,1987:46;1995:41;2002:41;2008:41;2017:41;2024:421,,"hospedagem em viagem"
+pacote|excursao|guia turistico|agencia,viagem_pacote,1987:46;1995:41;2002:41;2008:41;2017:41;2024:421,,"pacote, excursão, guia"
+alfandega|documentacao|visto|emprestimo compulsorio,viagem_taxas,1987:46;1995:41;2002:41;2008:41;2017:41;2024:421,,"taxas e documentos de viagem"
+onibus|aviao|trem|metro|navio|barco|balsa|barca|ferry|taxi|uber|aplicativo|caminhao|kombi|^van$|pau de arara|automovel|transporte|veiculo|combustivel|conbustivel|pedagio|estacionamento|garagem|helicoptero|jato|integrac|bagagem|guarda volumes,viagem_transporte,1987:46;1995:41;2002:41;2008:41;2017:41;2024:421,,"transporte em viagem"
+.,viagem_lazer,1987:46;1995:41;2002:41;2008:41;2017:41;2024:421,,"diversão, ingressos e outros gastos em viagem"
+passatempo|palavra cruzada|cruzadinha|gibi|quebra cabeca,passatempo_revista,1987:27;1995:27;2002:27;2008:27;2017:27;2024:406,,"revista de passatempo"
+album e figurinhas|figurinhas|album de figurinhas,figurinhas,,,
+revista de (animais|artesanato|saude),revista_tematica_38005,,,"revistas que 2017 e 2024 põem em 38005"
+^(?!.*(porta jornal|suporte|promessa|pacote de servicos)).*(jornal|jornais|revista|fotonovela|folheto|periodic|livros? nao didatico|colecao de livros|romance|biblia|catecismo|fasciculo),leitura,,,"jornal, revista, livro não didático"
+^(?!.*pacote de servicos).*(streaming|netflix|spotify|deezer|^amazon$|apple music|globo play|looke|tidal|^steam$|gamefly|nba league|tennis tv|xbox live|playstation now|nintendo twitch|redes sociais),streaming,,,"assinatura de streaming"
+aluguel .*(sob demanda|on line),aluguel_digital,,,"aluguel de filme, música ou jogo digital"
+aquisicao .*(sob demanda|on line)|download de jogos|in game|arquivos de musica,compra_digital,,,"compra de filme, música ou jogo digital"
+jogos eletronicos internet,jogo_online,,,
+fliperama|fichas?$|videogame aluguel da hora|sinuca toto (e )?boliche|^sinuca$|^toto$|^boliche|^pebolim|^bocha$,jogo_ficha,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"fichas e uso de sinuca, totó, boliche, fliperama, jogos eletrônicos"
+aluguel .*(jogos|games|fita de video ?game)|aluguel fita videogame|aluguel de fitas para video cassete e video game,aluguel_jogo,,,"aluguel de jogos (1987 junta com vídeo)"
+aluguel de (fitas? de video|filmes?|dvd|cd|compact|blu ray|musicas?)|aluguel fita videocassete|locacao de compact|video ?clube,aluguel_midia,,,"aluguel de filme ou música em mídia"
+console de video ?game|acessorios de video ?game|nintendo wii|^playstation$|^xbox$,videogame_equip,,,
+soft(ware)? de jogo|fita de video ?game|cartucho de jogos|cd de jogos|dvd de jogos|cd de videogame|games cd dvd|cd dvd ou cartucho de jogos,jogo_midia,,,"jogo em mídia"
+sistema operacional|softwares programas,software,,,
+cartao de telefon|recarga de (celular|telefonia)|pre pago|conta de (telefon|aparelho nextel)|pacote de servicos,servico_telefonia,,,"conta, recarga e cartão de celular (família 31)"
+acessorios (de|para) instrumentos|corda para instrumentos,instrumento_acessorio,,,
+instrumentos? musicais|instrumentos de bateria,instrumento_musical,,,
+aplicativos para telefone celular,celular_app,,,
+seguro .*celular,celular_seguro,,,
+acessorio|bateria de telefone|capa de|carregador de energia|chip de|antena para|cabo para|fone de ouvido para celular|pelicula|tela para telefone,celular_acessorio,1995:16;2002:46;2008:46;2017:44;2024:425,,
+pager|pagers|^bip|mobi|telefone virtual|telefonico virtual,pager_bip,1995:16;2002:46;2008:46;2017:44;2024:425,,
+^(?!.*(nao celular|linha telefonica)).*(celular|telefone movel),celular_aparelho,1995:16;2002:46;2008:46;2017:44;2024:425,,
+^academia|treino funcional,academia,,,
+para quedismo|paraquedismo|parquedismo|aluguel de (quadra|campo)|pista de|paintball|rapel|patinacao|passeio de bugue|inscricao para eventos esportivos,pratica_esportiva_servico,,,"serviço para praticar esporte ou aventura"
+clube mensalidade|mensalidade de clube|taxa de clube|associacao recreativa|titulo de turismo,clube_mensalidade,,,
+aluguel de clube|locacao de clube,aluguel_espaco,,,
+aluguel de estudio|gravacao (de musicas|em midias),servico_gravacao,,,
+aluguel de|locacao de|alugel de,aluguel_lazer,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"aluguel de bicicleta, bote, cavalo, charrete, cadeira de praia, brinquedo, bola etc."
+prostituta,servico_sexual,,,
+^motel,motel,,,
+^hotel,hotel_local,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"hotel fora de viagem"
+abada|desfile de escola de samba|carnaval ingresso|baile de carnaval|festa comunitaria,festa_baile,2008:45,,
+cinema,cinema,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
+teatro|opera|danca classica,teatro_danca,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
+seresta|forro|couvert|karaoke|videoke|^show,show_musica,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
+boite|boate|danceteria|discoteca|casa noturna,danceteria,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
+baile|festa|clube ingresso|clube baile|carnaval|quermesse,festa_baile,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
+circo,circo,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
+museu|exposicao|feira|planetario|hidreletrica|pontos? turistic|jardim zoologico,museu_exposicao,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
+parque de divers|pescaria,parque_diversao,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
+rodeio|rinha|vaquejada,rodeio,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
+piscina|piquenique|pic nic|balneario|retiro|passeio,lazer_natureza,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
+futebol|basquet|volei|tenis|automobilismo|automobilistica|motociclismo|luta ingresso|atletismo|ginastica ingresso|natacao ingresso|handebol|skate ingresso|surfe ingresso|eventos esportivos|socio torcedor|atividade esportiva|evento esportivo|kart|bocha ingresso|boliche ingresso|golfe ingresso|hipodromo|hoquei|triatlo|eventos de jogos eletronicos,evento_esportivo,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,"ingresso para evento esportivo"
+pesque pague|pesca paga|taxa de pesca,pesque_pague,,,
+fogos,fogos,,,
+licenca de radio amador,licenca_radio,,,
+(licenca|autorizacao) (de|para) caca\b|caca e pesca licenca,licenca_caca_pesca,,,
+porte de arma|registro de arma,documento_arma,,,
+exceto de caca\b|nao para caca\b|^revolver$|^pistola$|^rifle$|^carabina$|^espingarda$|^mausa$|armas de fogo e municao exceto,arma_fogo,,,"arma de fogo não de caça"
+cantil|squeeze,cantil,,,
+anzol|\bpesca\b|tarrafa|chumbo (de|para) pesca|peso de chumbo|isca artificial|\bpuca\b|sambura|arrastao|\bcanico\b|\barpao|(de|para) caca\b(?! niquel)|caca ou pesca,caca_pesca,,,"material de caça e pesca, inclui arma de caça"
+erotic|calcinha comestivel|boneca inflavel|algema,erotico,,,
+^vibrador$,erotico,1987:33;1995:33;2002:33;2008:33;2017:43;2024:424,,
+cela de cavalo|cela para cavalo|redea de cavalo,equitacao,,,
+binoculo|luneta|telescopio|lupa|monoculo|microscopio,optica,,,
+revelacao|copia de filme|copia de fotografias|ampliacao de fotografias|aquisicao de fotografias|aquisicao revelacao,foto_servico,,,"revelação e cópia de fotografias"
+maquina fotografica|camera fotografica|equipamento fotografico|filme de maquina|filme e flash|flash (eletronico|descartavel|de maquina)|cartao de memoria|fotometro|materiais para fotografia|acessorios (de|para) maquina fotografica,foto_equip,,,"câmera, filme, flash, cartão, acessórios"
+disquete|pen drive|hd externo|(cd|dvd|blu ray|fita|videocassete).*virgem|cartucho (de|ou|para) .*impressora|cartucho de impressora|tonner|fita (de|para) impressora|acessorios de impressora|recarga de cartucho|espaco de dados|fita de filmadora,midia_informatica,,,"mídia virgem e suprimento de informática"
+^(?!.*(desmagnetizador|porta|player)).*(disco de vinil|disco e fita|fita cassete|compact disc|cd de musica|disco laser|^cd disco$|^dvd (compra|disco)$|aquisicao de (musicas|filmes|blu|cd|dvd)|fita de videocassete|cd ro+m disco),midia_gravada,,,"filme ou música em mídia, compra"
+para artesanato|biscuit|espuma vinilica,artesanato,,,
+selos? hobby|album de selos|moeda hobby|cartao telefonico hobby|album de cartoes|outros hobby,colecionismo,,,
+^(?!gravacao).*(trofeu|\bmedalha\b|escudo de time),trofeu,,,
+mp[345]|tocador|drone|^karaoke$|^videoke$,eletronico_lazer,2017:43;2024:424,,
+aparelho de abdominal|aparelho de musculacao|halteres|estepe aparelho|\bremo\b.*ginastica|ergometrica|esteira (de ginastica|mecanica|de caminhar)|bicicleta (de|para) ginastica|pedalete|aparelho de ginastica|equipamentos de ginastica,ginastica_equip,,,
+(barraca|cadeira|guarda sol|esteira|artigos?) (de|para|ou guarda sol de) praia|guarda sol de praia,praia_artigo,,,"barraca, cadeira, guarda-sol, esteira de praia"
+acampamento|camping|saco de dormir|colchao (de ar|inflavel)|bote inflavel,camping_artigo,,,
+patins|patim|skate|patinete|velocipede|triciclo,patins_skate,1987:33;1995:33;2002:33;2008:33;2017:43;2024:424,,
+mesa de (sinuca|toto|ping|pingue|pebolin),mesa_jogo,,,
+bola de (futebol|tenis|voleibol|basquetebol|sinuca|ping|pingue)|bola exceto de crianca|raquete(?! de matar)|chuteira|caneleira(?! polaina)|tornozeleira(?! ortoped)|rede de (voleibol|tenis|futebol)|luva de (boxe|couro para goleiro)|touca (de|para) natacao|oculos (de|para) natacao|pe de pato|boia de braco|^strap$|trava de chuteira|equipamentos? (de|para) esporte|equipamentos esportivos|prancha de surf|body boarding|morey|material esportivo|sapatilha de ginastica|bola raquete,equip_esportivo,,,"equipamento esportivo"
+calcados esportivos,calcado_esportivo,,,
+brinquedo|boneca|bola de crianca|bola para crianca|bola de soprar|balao|bexiga|baralho|xadrez|dama|quebra cabeca|pelucia|carrinho|pipa|peteca|cerol|xique|quadro negro|chapeuzinho|infantil|baldinho|hand spinner|minigame|jogo|materiais recreativos,brinquedo,1987:33;1995:33;2002:33;2008:33;2017:43;2024:424,,"brinquedos e jogos"
+acordeao|atabaque|banjo|bateria musical|^bateria$|berimbau|berrante|bongo|bumbo|^caixa$|cavaquinho|chocalho|citara|clarinete|conga|contra ?baixo|djembe|flauta|gaita|guitarra|maraca|orgao|pandeiro|piano|repinique|sanfona|saxofone|surdo|tam tam|^tambor$|tamborim|^teclado$|trombone|trompete|ukulele|viola|violino|violoncelo,instrumento_musical,1987:16;1995:16;2002:16;2008:15;2008:16;2017:43;2024:424,,
+carregador de tacos de golfe,pratica_esportiva_servico,,,
+guia turistico,viagem_pacote,,,"guia turístico fora do quadro de viagem (2024)"
+brinquedo ingresso|outra atividade (cultural|recreativa)|outro servico relacionado a diversao,lazer_outro,1987:32;1995:28;2002:28;2008:28;2017:28;2024:407,,
