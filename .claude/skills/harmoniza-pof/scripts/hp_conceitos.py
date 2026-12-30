@@ -15,12 +15,15 @@ Dicionário: `harmonizacao/conceitos/<NN>_<slug>.csv`, colunas `padrao,conceito,
   conceito. Listado no relatório, não resolvido: o autor decide a ordem ou estreita o padrão.
 - Conceito `-`: a regra decide a linha mas não a rotula (termo genérico entre famílias, como conserto); a linha
   fica como sem conceito.
-- Linha sem regra fica com conceito vazio e recebe `conceito_auto`: `~FF:chave`, onde FF é a família dominante do
-  quadro da linha (contexto: no domicílio, fora dele, bens, inventário) e a chave é a descrição normalizada, sem
-  palavras vazias, no singular aproximado e com as palavras em ordem alfabética. Descrição genérica (outros,
-  diversos, não especificado, código truncado) fica sem chave. Se a chave aparece na mesma edição em quadros
-  diferentes e em grupos diferentes, o quadro dá o sentido e o contexto passa a incluir o grupo dominante do quadro. `hp_cores.py` usa o conceito do dicionário, senão o
-  automático, senão trata a linha como conceito próprio do seu grupo atual.
+- Linha sem regra fica com conceito vazio e recebe `conceito_auto`: `~chave`, onde a chave é a descrição
+  normalizada, sem palavras vazias, no singular aproximado e com as palavras em ordem alfabética. Descrição genérica
+  (outros, diversos, não especificado, código truncado) fica sem chave. A chave não leva a família do quadro: essa
+  família sai da classificação atual e, quando o quadro muda de família entre edições, partiria o conceito e
+  esconderia o erro de alocação. Leva só a classe do quadro, quando o quadro é de alimentação fora do domicílio
+  (`~fora:`) ou de inventário de bens (`~inv:`): ali o mesmo texto é outra despesa, não outro grupo. Se a chave
+  aparece na mesma edição em quadros diferentes e em grupos diferentes, o quadro dá o sentido e o conceito passa a
+  levar o grupo dominante do quadro (`~GGGGG:chave`). `hp_cores.py` usa o
+  conceito do dicionário, senão o automático, senão trata a linha como conceito próprio do seu grupo atual.
 """
 from __future__ import annotations
 
@@ -125,22 +128,24 @@ def aplica(est: dict, regras: list[dict]) -> pd.DataFrame:
     dep["conceito"], dep["arquivo_regra"], dep["conflito"] = conc, arq, conf
     decidida_traco = dep["conceito"] == "-"
     dep.loc[decidida_traco, "conceito"] = ""
-    # conceito automático: contexto = família dominante do quadro (por nº de linhas)
+    # conceito automático: chave da descrição, sem contexto de família (ver docstring)
     q = dep["Ano"] + ":" + dep["Quadro_H"].str.lstrip("0")
-    fam_q = dep[dep["familia_grupo"] != ""].groupby(q[dep["familia_grupo"] != ""])["familia_grupo"].agg(
-        lambda x: x.mode().iloc[0])
     ch = dep["Descri_Item"].map(lambda d: chave(norm_texto(d)))
-    ctx = q.map(fam_q).fillna("")
     sem = (dep["conceito"] == "") & ~decidida_traco & (ch != "")
     # chave que aparece na mesma edição em quadros diferentes e em grupos diferentes: o quadro dá o sentido
-    # (conserto de, transporte por, fora do domicílio); o contexto passa a ser o grupo dominante do quadro
+    # (conserto de, transporte por, fora do domicílio); o conceito passa a levar o grupo dominante do quadro
     grp_q = dep.groupby(q)["Cod_harmo"].agg(lambda x: x.mode().iloc[0])
-    b = pd.DataFrame({"k": ctx + ":" + ch, "ano": dep["Ano"], "q": q, "g": dep["Cod_harmo"]})[sem]
+    # classe do quadro: alimentação fora do domicílio ou inventário de bens (o texto muda de sentido)
+    n2 = g["nivel2"].astype(str)
+    cls_g = {c: ("fora:" if n2.get(c, "").startswith("16.2") else "inv:" if c == "88888" else "") for c in grp_q.unique()}
+    cls = q.map(grp_q).map(cls_g).fillna("")
+    ch = cls.where(ch == "", cls + ch)
+    b = pd.DataFrame({"k": ch, "ano": dep["Ano"], "q": q, "g": dep["Cod_harmo"]})[sem]
     por_ano = b.groupby(["k", "ano"]).agg(nq=("q", "nunique"), ng=("g", "nunique"))
     dup = set(por_ano[(por_ano.nq > 1) & (por_ano.ng > 1)].index.get_level_values(0))
-    ctx = ctx.where(~(ctx + ":" + ch).isin(dup), ctx + "/" + q.map(grp_q))
+    ch = ch.where(~ch.isin(dup), q.map(grp_q) + ":" + ch.str.replace(r"^(fora|inv):", "", regex=True))
     dep["conceito_auto"] = ""
-    dep.loc[sem, "conceito_auto"] = "~" + ctx[sem] + ":" + ch[sem]
+    dep.loc[sem, "conceito_auto"] = "~" + ch[sem]
     return dep[COLS_SAIDA]
 
 

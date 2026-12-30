@@ -132,16 +132,22 @@ de itens. Sem isso, F compara o valor de células alheias com valor próprio zer
 
 ### Conceito automático
 
-Linha que nenhuma regra decide recebe um conceito automático, `~FF:chave`:
+Linha que nenhuma regra decide recebe um conceito automático, `~chave`:
 
 - **Chave.** A descrição normalizada, sem palavras vazias (artigos, preposições, "domicílio principal", unidades como
   kg e litro), com cada palavra no singular aproximado e as palavras em ordem alfabética. "CAJU" e "CAJÚ" dão a mesma
   chave; "CALÇA COMPRIDA (HOMEM)" e "CALÇA COMPRIDA" não.
-- **Contexto.** FF é a família dominante do quadro da linha. Assim "refrigerante de limão" no quadro de alimentação
-  fora do domicílio não se confunde com o do quadro de bebidas no domicílio.
+- **Sem família no contexto.** A chave não leva a família do quadro. Essa família sai da classificação atual: quando o
+  quadro muda de família entre edições, o mesmo produto viraria dois conceitos e o erro de alocação sumiria. A primeira
+  execução fazia isso e partia 813 chaves entre edições, entre elas walkman, filmadora e veterinário, que passam da
+  família 32 para a 38 ou a 40 em 2017, e o coco bacabuçu, cujo quadro tinha mais itens da família 5 em 1987 e 2002 e
+  da família 4 depois.
+- **Classe do quadro.** Leva só a classe do quadro quando o texto muda de despesa: alimentação fora do domicílio
+  (`~fora:chave`) e inventário de bens (`~inv:chave`). Sem isso, "LEITE" fora de casa se juntaria ao leite para casa e
+  "AUTOMÓVEL" do inventário à compra de automóvel.
 - **Quadro que dá o sentido.** Se a chave aparece na mesma edição em quadros diferentes e em grupos diferentes, o
-  quadro carrega parte do significado (conserto de microcomputador, transporte por bicicleta, lanche fora de casa). O
-  contexto passa a incluir o grupo dominante do quadro.
+  quadro carrega parte do significado (conserto de microcomputador, transporte por bicicleta). O conceito passa a
+  levar o grupo dominante do quadro, `~GGGGG:chave`.
 - **Descrição genérica.** "Outros", "diversos", "não especificado", "código truncado" e semelhantes ficam sem chave e
   viram conceito próprio do grupo atual.
 
