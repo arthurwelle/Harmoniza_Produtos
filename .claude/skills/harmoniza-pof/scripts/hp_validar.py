@@ -150,7 +150,7 @@ def valida_ledger(grupo_cel: dict[str, str], A: Achados) -> None:
 
     # E06: última decisão aplicada sobre cada célula precisa estar refletida no de-para
     esperado: dict[str, tuple[str, str]] = {}
-    aplicadas = dec[dec["veredito"].isin(["aceita", "modificada"])].sort_values(["onda", "_ordem"])
+    aplicadas = dec[dec["veredito"].isin(["aceita", "modificada"])].sort_values("_seq")
     for r in aplicadas.itertuples():
         for mov in txt_movimentos(r.movimentos):
             for c in mov["celulas"]:

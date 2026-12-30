@@ -62,6 +62,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2026-12-28_arthurwelle_incorpora-pr2-pr3 | global | 17 | 17 |  |
 | 2026-12-29_arthurwelle_alimentacao-escolar | pendencia | 1 | 1 |  |
 | 2026-12-29_arthurwelle_cursos-e-esporte | pendencia | 4 | 4 |  |
+| 2026-12-30_arthurwelle_armas | familia | 3 | 3 |  |
 | 2026-12-30_arthurwelle_recreacao-assistir-praticar | taxonomia | 7 | 6 |  |
 
 ## Regras ativas
@@ -85,7 +86,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2026-12-29_arthurwelle_cursos-e-esporte#r1 | excecao_r1 | 1987:4302 reúne cursos livres (auto-escola, datilografia, música, supletivo, motorista) e aulas de ginástica, balé e ioga. Fica em 37003 pelo conceito dominante (curso) e não propaga a R1 entre curso e esporte; as aulas de esporte de 1987 são contaminação documentada de 37003 e 37007 fica vazio em 1987. | 37003;37007 | 1987 |
 | 2026-12-29_arthurwelle_cursos-e-esporte#r2 | excecao_r1 | 2002:49040 reúne cursos livres, técnicos e profissionalizantes e escolinhas de esporte (futebol, vôlei, basquete, handebol, tênis, lutas) e curso de dança. Fica em 37003 pelo conceito dominante (curso) e não propaga a R1 entre curso e esporte; 37007 fica subestimado em 2002. | 37003;37007 | 2002 |
 
-## Grupos (334 ativos, 3 extintos)
+## Grupos (335 ativos, 3 extintos)
 
 ### 1. Cereais e leguminosas
 
@@ -7352,7 +7353,7 @@ Células por ano: 1987: 0 · 1995: 4 · 2002: 5 · 2008: 13 · 2017: 21 · 2024:
 
 #### 38001 — Brinquedos e jogos
 Recreacao_e_cultura · status **ativo** · criado em base
-Células por ano: 1987: 8 · 1995: 9 · 2002: 8 · 2008: 8 · 2017: 17 · 2024: 25 (padrão 111111)
+Células por ano: 1987: 8 · 1995: 9 · 2002: 8 · 2008: 8 · 2017: 15 · 2024: 23 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_cynthia-folha-38#p04 REVISAR **aceita**. IA: A revisão manual aponta outlier pontual, mas o detector não o confirmou: a célula tem itens sem histórico ou de outro conceito, ou o histórico não é unânime (R1). Precisa olhar a célula inteira. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_cynthia-folha-38#p05 REVISAR **aceita**. IA: A revisão manual aponta outlier pontual, mas o detector não o confirmou: a célula tem itens sem histórico ou de outro conceito, ou o histórico não é unânime (R1). Precisa olhar a célula inteira. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_cynthia-folha-38#p06 REVISAR **aceita**. IA: A revisão manual aponta outlier pontual, mas o detector não o confirmou: a célula tem itens sem histórico ou de outro conceito, ou o histórico não é unânime (R1). Precisa olhar a célula inteira. Humano (claude-ia (ADR 0005)): —
@@ -7422,6 +7423,8 @@ Células por ano: 1987: 8 · 1995: 9 · 2002: 8 · 2008: 8 · 2017: 17 · 2024: 
 - Decisão 2026-12-28_arthurwelle_fila-revisao#p05 MANTER **aceita**. IA: Baldinho de praia de 2002 divide célula com artigos esportivos (R1). Humano (arthur): Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_cynthia-folha-38#p05
 - Decisão 2026-12-28_arthurwelle_fila-revisao#p06 MOVER **aceita** (38001 → 38005). IA: Desvio de uma edição. Humano (arthur): Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_cynthia-folha-38#p06. Usou a sugestão.
 - Decisão 2026-12-28_arthurwelle_fila-revisao#p19 CRIAR **aceita** (38001;38005 → 38007). IA: Distinção observável nos seis anos (R2). Ficam fora: aluguel e conserto de instrumentos (32005, 39004), cabeçalho de 1987/1995 (1600, que junta fotografia e acampamento) e software 2017:43020-43021. Humano (arthur): Arthur, fila de revisão (artefato), item 2026-12-06_claude-ia#q1: 'Quero mover todos para instrumentos musicais, mas não encontrei o grupo, ele existe? Pandeiro tb é instrumento' Pediu o grupo próprio, com o pandeiro.
+- Decisão 2026-12-30_arthurwelle_armas#p01 CRIAR **aceita** (38001;38005 → 38012). IA: Tira armas do resto (38005) e de brinquedos (38001, em 2017 e 2024) e dá uma série própria. Fica em Recreação, como no IBGE. Humano (arthur): Arthur, conversa de 2026-12-30 (perguntas da onda): criar 38012; arma de caça fica com caça e pesca; taxa de manutenção fica em 41006.
+- Decisão 2026-12-30_arthurwelle_armas#p02 MOVER **aceita** (38001 → 38009). IA: Série prevalece: caça e pesca é prática esportiva (ADR 0018), não brinquedo. Humano (arthur): Arthur, conversa de 2026-12-30 (perguntas da onda): 'Sim, corrigir junto' (armas para 38012, caça e pesca para 38009).
 
 #### 38002 — Celular e acessorios
 Recreacao_e_cultura · status **ativo** · criado em base
@@ -7592,7 +7595,7 @@ Células por ano: 1987: 0 · 1995: 0 · 2002: 0 · 2008: 0 · 2017: 0 · 2024: 0
 
 #### 38005 — Outras recreações
 Recreacao_e_cultura · status **ativo** · criado em base
-Células por ano: 1987: 26 · 1995: 27 · 2002: 31 · 2008: 32 · 2017: 32 · 2024: 32 (padrão 111111)
+Células por ano: 1987: 23 · 1995: 24 · 2002: 28 · 2008: 29 · 2017: 32 · 2024: 32 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_1995-copia-de-1987#p01 MANTER **aceita**. IA: A coincidência de grupo com 1987 não é erro quando as edições seguintes confirmam. Nada a mudar. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_1995-copia-de-1987#p02 REVISAR **aceita**. IA: O padrão confirma a suspeita da pendência q3. O histórico dessas células vem de palavra-chave (descrições diferem), o que não basta para mover pela ADR 0005. Recomendação da IA: revisar a lista com o questionário de 1995 aberto; os casos evidentes acima podem ir para o grupo das edições seguintes. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_2017-quadros-deslocados#p01 MOVER **aceita** (38005 → 32004). IA: Utensílio doméstico em recreação só em 2017, no bloco do quadro 16 que a aba de 2017 deslocou. Outras edições e IBGE concordam no grupo: duas fontes ⇒ ALTA (ADR 0005). Humano (claude-ia (ADR 0005)): —
@@ -7811,6 +7814,7 @@ Células por ano: 1987: 26 · 1995: 27 · 2002: 31 · 2008: 32 · 2017: 32 · 20
 - Decisão 2026-12-30_arthurwelle_recreacao-assistir-praticar#p04 MOVER **aceita** (38004;38005 → 38006). IA: Série prevalece; o quadro de viagem 2024 fica inteiro em 38006 (salvo os itens de 34001). Humano (arthur): —
 - Decisão 2026-12-30_arthurwelle_recreacao-assistir-praticar#p05 UNIR **aceita** (38004 → 38005). IA: Sem 38004 não sobra grupo de nome enganoso. As pendências do Form sobre 38004/38005 ficam superadas: a fronteira entre os dois grupos deixa de existir. Humano (arthur): —
 - Decisão 2026-12-30_arthurwelle_recreacao-assistir-praticar#p06 REVISAR **rejeitada**. IA: Ficam em Outras recreações nesta onda para não abrir outras famílias; corrigir numa onda própria. Humano (arthur): Acho q vale um grupo para arma, porte e etc relacionado a armas de fogo
+- Decisão 2026-12-30_arthurwelle_armas#p01 CRIAR **aceita** (38001;38005 → 38012). IA: Tira armas do resto (38005) e de brinquedos (38001, em 2017 e 2024) e dá uma série própria. Fica em Recreação, como no IBGE. Humano (arthur): Arthur, conversa de 2026-12-30 (perguntas da onda): criar 38012; arma de caça fica com caça e pesca; taxa de manutenção fica em 41006.
 
 #### 38006 — Gastos com viagens
 Recreacao_e_cultura · status **ativo** · criado em base
@@ -8047,7 +8051,7 @@ Células por ano: 1987: 16 · 1995: 17 · 2002: 19 · 2008: 23 · 2017: 26 · 20
 
 #### 38009 — Esporte e lazer ativo
 Recreacao_e_cultura · status **ativo** · criado em 2026-12-30_arthurwelle_recreacao-assistir-praticar
-Células por ano: 1987: 12 · 1995: 22 · 2002: 30 · 2008: 27 · 2017: 30 · 2024: 37 (padrão 111111)
+Células por ano: 1987: 12 · 1995: 22 · 2002: 30 · 2008: 27 · 2017: 31 · 2024: 38 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_cynthia-folha-38#p05 REVISAR **aceita**. IA: A revisão manual aponta outlier pontual, mas o detector não o confirmou: a célula tem itens sem histórico ou de outro conceito, ou o histórico não é unânime (R1). Precisa olhar a célula inteira. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_cynthia-folha-38#p06 REVISAR **aceita**. IA: A revisão manual aponta outlier pontual, mas o detector não o confirmou: a célula tem itens sem histórico ou de outro conceito, ou o histórico não é unânime (R1). Precisa olhar a célula inteira. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_cynthia-folha-38#p11 REVISAR **aceita**. IA: A revisão manual aponta outlier pontual, mas o detector não o confirmou: a célula tem itens sem histórico ou de outro conceito, ou o histórico não é unânime (R1). Precisa olhar a célula inteira. Humano (claude-ia (ADR 0005)): —
@@ -8100,8 +8104,11 @@ Células por ano: 1987: 12 · 1995: 22 · 2002: 30 · 2008: 27 · 2017: 30 · 20
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5031 ATRIBUIR **aceita** ( → 38005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5032 ATRIBUIR **aceita** ( → 38005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5033 ATRIBUIR **aceita** ( → 38005). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38005 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-11-27_arthurwelle_entrada-2024#a5035 ATRIBUIR **aceita** ( → 38001). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38001 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-12-28_arthurwelle_fila-revisao#p05 MANTER **aceita**. IA: Baldinho de praia de 2002 divide célula com artigos esportivos (R1). Humano (arthur): Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_cynthia-folha-38#p05
 - Decisão 2026-12-30_arthurwelle_recreacao-assistir-praticar#p02 CRIAR **aceita** (38004;38005 → 38009). IA: Separa a prática do espetáculo. A academia de 2024 (quadro 429) pesa 39% de 38004+38005 e explica o salto do grupo; a série de academia começa em 2002. Humano (arthur): —
+- Decisão 2026-12-30_arthurwelle_armas#p02 MOVER **aceita** (38001 → 38009). IA: Série prevalece: caça e pesca é prática esportiva (ADR 0018), não brinquedo. Humano (arthur): Arthur, conversa de 2026-12-30 (perguntas da onda): 'Sim, corrigir junto' (armas para 38012, caça e pesca para 38009).
+- Decisão 2026-12-30_arthurwelle_armas#p03 MANTER **aceita**. IA: Arma de caça em 38012 quebraria a série em 2017. A taxa fora do consumo segue o IBGE. Humano (arthur): Arthur, conversa de 2026-12-30 (perguntas da onda): 'Fica com caça e pesca' e 'Fica em 41006'.
 
 #### 38010 — Mídia, streaming e jogos eletrônicos
 Recreacao_e_cultura · status **ativo** · criado em 2026-12-30_arthurwelle_recreacao-assistir-praticar
@@ -8153,6 +8160,14 @@ Células por ano: 1987: 0 · 1995: 0 · 2002: 2 · 2008: 1 · 2017: 1 · 2024: 2
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5175 ATRIBUIR **aceita** ( → 38004). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38004; o IBGE mudou o nível 3 do tradutor entre 2017 e 2024 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5177 ATRIBUIR **aceita** ( → 38004). IA: [decisão explícita] treino funcional ≈ academia; 2017:49024 ACADEMIA → 38004 (e 2024:429001 ACADEMIA → 38004) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-12-30_arthurwelle_recreacao-assistir-praticar#p07 CRIAR **aceita** (38004 → 38011). IA: A academia é 0,70 de 0,79 de Esporte e lazer ativo em 2024 e muda de quadro e de período de referência duas vezes. Em grupo próprio a quebra de coleta fica num nó só e o resto da prática esportiva fica comparável. Humano (arthur): —
+
+#### 38012 — Armas de fogo, munição, porte e registro
+Recreacao_e_cultura · status **ativo** · criado em 2026-12-30_arthurwelle_armas
+Células por ano: 1987: 3 · 1995: 3 · 2002: 3 · 2008: 3 · 2017: 1 · 2024: 1 (padrão 111111)
+- Decisão 2026-11-27_arthurwelle_entrada-2024#a5034 ATRIBUIR **aceita** ( → 38001). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38001 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2026-12-30_arthurwelle_recreacao-assistir-praticar#p05 UNIR **aceita** (38004 → 38005). IA: Sem 38004 não sobra grupo de nome enganoso. As pendências do Form sobre 38004/38005 ficam superadas: a fronteira entre os dois grupos deixa de existir. Humano (arthur): —
+- Decisão 2026-12-30_arthurwelle_recreacao-assistir-praticar#p06 REVISAR **rejeitada**. IA: Ficam em Outras recreações nesta onda para não abrir outras famílias; corrigir numa onda própria. Humano (arthur): Acho q vale um grupo para arma, porte e etc relacionado a armas de fogo
+- Decisão 2026-12-30_arthurwelle_armas#p01 CRIAR **aceita** (38001;38005 → 38012). IA: Tira armas do resto (38005) e de brinquedos (38001, em 2017 e 2024) e dá uma série própria. Fica em Recreação, como no IBGE. Humano (arthur): Arthur, conversa de 2026-12-30 (perguntas da onda): criar 38012; arma de caça fica com caça e pesca; taxa de manutenção fica em 41006.
 
 ### 39. Servicos_pessoais
 
@@ -8763,6 +8778,7 @@ Células por ano: 1987: 9 · 1995: 13 · 2002: 16 · 2008: 83 · 2017: 17 · 202
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5376 ATRIBUIR **aceita** ( → 41006). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 41006 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5378 ATRIBUIR **aceita** ( → 41006). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 41006 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-12-28_arthurwelle_incorpora-pr2-pr3#p04 MOVER **aceita** (41006 → 41004). IA: Vem do p09 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada). Humano (arthur): Arthur aprovou a incorporação do que restava dos PRs #2 e #3 (conversa de 2026-12-28).
+- Decisão 2026-12-30_arthurwelle_armas#p03 MANTER **aceita**. IA: Arma de caça em 38012 quebraria a série em 2017. A taxa fora do consumo segue o IBGE. Humano (arthur): Arthur, conversa de 2026-12-30 (perguntas da onda): 'Fica com caça e pesca' e 'Fica em 41006'.
 
 ### 42. Aumento_do_ativo
 

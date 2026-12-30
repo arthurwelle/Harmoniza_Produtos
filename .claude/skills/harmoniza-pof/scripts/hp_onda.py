@@ -444,6 +444,11 @@ def cmd_fechar(a) -> None:
     dec_path = od / "decisoes.csv"
     dec_antigo = dec_path.read_bytes() if dec_path.exists() else None
     grava_csv(pd.DataFrame(linhas_dec), dec_path, COLS_DECISOES)
+    # ordem de fechamento: desempata ondas abertas no mesmo dia (carrega_decisoes_todas)
+    esc_path = od / "escopo.json"
+    esc = le_json(esc_path) if esc_path.exists() else {"onda": a.onda}
+    esc["fechada_em"] = agora()
+    grava_json(esc, esc_path)
 
     est2 = carrega_estado()
     A = hp_validar.Achados()
@@ -517,7 +522,7 @@ def cmd_consolidar(a) -> None:
                 grava_texto(t.rstrip() + f"\n\nMesclado via PR #{a.pr}.\n", adr)
     est = carrega_estado()
     dec = carrega_decisoes_todas()
-    grava_csv(dec.drop(columns=["_ordem"]), dir_h() / "decisoes_todas.csv", ["onda", *COLS_DECISOES])
+    grava_csv(dec.drop(columns=["_ordem", "_seq"]), dir_h() / "decisoes_todas.csv", ["onda", *COLS_DECISOES])
 
     grp, dep, reg = est["grupos"], est["depara"], est["regras"]
     m = matriz_cobertura(dep, grp)

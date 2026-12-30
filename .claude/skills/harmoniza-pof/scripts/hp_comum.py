@@ -266,16 +266,27 @@ def txt_movimentos(s: str) -> list[dict]:
 
 
 def carrega_decisoes_todas() -> pd.DataFrame:
-    """Concatena ondas/*/decisoes.csv em ordem de onda (id começa com data)."""
+    """Concatena ondas/*/decisoes.csv em ordem de onda: data do id, depois ordem de fechamento.
+
+    Ondas do mesmo dia seguem `fechada_em` do escopo.json (gravado por `hp_onda.py fechar`); onda sem esse
+    campo vem antes, e o empate restante cai na ordem alfabética do id.
+    """
+    def chave(p: Path) -> tuple[str, str, str]:
+        e = p.parent / "escopo.json"
+        f = (le_json(e).get("fechada_em") or "") if e.exists() else ""
+        return (p.parent.name[:10], f, p.parent.name)
+
     dfs = []
-    for p in sorted(dir_ondas().glob("*/decisoes.csv")):
+    for p in sorted(dir_ondas().glob("*/decisoes.csv"), key=chave):
         d = le_csv(p, COLS_DECISOES)
         d.insert(0, "onda", p.parent.name)
         d["_ordem"] = range(len(d))
         dfs.append(d)
     if not dfs:
-        return pd.DataFrame(columns=["onda", *COLS_DECISOES, "_ordem"])
-    return pd.concat(dfs, ignore_index=True)
+        return pd.DataFrame(columns=["onda", *COLS_DECISOES, "_ordem", "_seq"])
+    todas = pd.concat(dfs, ignore_index=True)
+    todas["_seq"] = range(len(todas))  # ordem cronológica das decisões
+    return todas
 
 
 # ---------------------------------------------------------------- git
