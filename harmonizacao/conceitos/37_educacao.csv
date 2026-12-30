@@ -1,0 +1,50 @@
+padrao,conceito,escopo,classe,nota
+^academia|treino funcional,academia,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"academia e treino funcional (família 38), aqui só para vencer a regra de esporte no quadro de educação"
+teoria esportiva,curso_profissional,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"curso técnico sobre esporte, não aula"
+^outros cursos( supletivo ginastica datilografia etc)?$|^curso regular de 1o 2o 3o graus e pre escolar$|^materiais didaticos e escolares$,agregado,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"título de célula que só lista o conteúdo"
+periodico tecnico|revista tecnica|livro tecnico,livro_didatico,,,"livro, revista ou periódico técnico"
+livro|apostila|dicionario|enciclopedia|manual (de )?vestibular|guia (manual )?de vestibular|didatic|didadito|soft(ware)? de curso|programa computacional de curso,livro_didatico,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"livro escolar, didático, técnico, apostila, dicionário, software de curso"
+taxa de material escolar,taxa_escolar,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"taxa, não material"
+material escolar|kit escolar|mochila|pasta escolar|merendeira|lancheira|mapa escolar|agenda escolar|aparelhos?|instrumentos?|estetoscopio|tensiometro|bussola|aerografo,material_escolar,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"material e equipamento escolar comprado no quadro de educação"
+creche|bercario,creche,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,
+pre escolar,pre_escola,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,
+supletivo|jovens e adultos,supletivo,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"supletivo e EJA"
+1o grau|primeiro grau|fundamental,ensino_fundamental,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"inclui a distância"
+2o grau|segundo grau|ensino medio,ensino_medio,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"inclui a distância"
+pos graduacao|mestrado|doutorado|especializacao,pos_graduacao,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,
+3o grau|terceiro grau|superior graduacao|graduacao tecnologica,superior_graduacao,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,
+extensao|atualizacao aperfeicoamento,extensao,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"extensão e aperfeiçoamento"
+ginast|natac|bale|^baile$|ioga|pilates|futebol|futsal|volei|basquet|tenis|handeb|judo|karate|boxe|luta|capoeira|jiu|muay|taekw|skate|surf|atletismo|corrida|vela$|xadrez|esportiv|danca|canoagem|remo|escolinha,aula_esporte,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"aula de esporte ou atividade física (fronteira do quadro 29 de 2024)"
+em disco|em fita|linguafone|cd dvd|blu ray|blue ray|pre gravado de cursos|sob demanda|on line|assinatura de cursos|educacao a distancia cursos,curso_midia,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"curso em disco, fita, mídia ou internet"
+idioma|ingles|espanhol|frances|alemao|italiano|japones|libras,curso_idioma,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,
+auto escola|direcao de|motorista,autoescola,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"inclui direção de outros veículos"
+sistema operacional|softwares programas,software,,,"software (família 38)"
+informatica|computador|digitacao|datilografia,curso_informatica,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"inclui datilografia e digitação"
+musica|teatro|pintura|desenho|\bartes|artistico|artesanato|bordado|fotografia|\bmoda$,curso_artes,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"música, artes, artesanato"
+aula particular|reforco escolar,aula_particular,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,
+pre vestibular|preparatorio|pre tecnico,curso_preparatorio,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"pré-vestibular, concurso, OAB, escola militar"
+inscricao (de |do |para )?(vestibular|enem|concurso)|vestibular taxa|vestibular$,inscricao_exame,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"taxa de vestibular, ENEM, concurso"
+tecnico|profissionalizante|capacitacao|cabeleireiro|costura|culinaria|eletr[ie]cista|enfermagem|secretariado|vigilante|mecanica|manicure|depilacao|esteticista|maquiagem|massagem|massoterapia|promotor de vendas|telemarketing|atendimento|portaria|empreendedorismo|coaching|assistente administrativo|protese|primeiros socorros|bombeiro|cuidador|terapia alternativa,curso_profissional,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"curso técnico ou profissionalizante"
+pais e mestres|gremio estudantil|caixa escolar,associacao_escolar,,,"APM, CPM, grêmio, caixa escolar"
+congresso|seminario|palestra,congresso_seminario,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,
+formatura|colacao de grau|\bbeca\b,formatura,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,
+biblioteca,biblioteca,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,
+excursao escolar|excrusao escolar|festa escolar|colonia de ferias educacao,atividade_escolar,,,
+transporte escolar,transporte_escolar,,,
+uniforme escolar,uniforme_escolar,,,
+alojamento estudantil|locacao de quarto|locacao de vaga,moradia_estudantil,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,
+seguro educacao|credito educativo|auxilio educacao|fies|financiamento estudantil,financiamento_educacao,1987:48;1995:48;2002:48;2008:48;2017:48;2024:430,,"seguro-educação, crédito educativo, FIES, auxílio"
+^tradutor$,tradutor,,,
+revisao de teses,servico_academico,,,
+instituicao beneficente de educacao,doacao_educacao,,,
+taxa|emolumento|documentacao escolar|declaracao escolar|diploma|certificado de conclusao|ficha modelo|matricula|transferencia escolar|caderneta escolar|cartao( magnetico)? escolar|cartao escolar|carteira de estudante|cota extra|exame biomedico,taxa_escolar,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,,"taxas e documentação escolar"
+\bcurso|\baula|cursos diversos,curso_livre_outro,1987:43;1995:49;2002:49;2008:49;2017:49;2024:429;2024:430,resto,"curso ou aula sem outra classificação (religioso, excepcional, não especificado)"
+album (de|com) fotografias?,album_foto,,,"álbum de fotografias"
+para carnaval|carnavalesco|produtos de carnaval,carnaval_artigo,,,"artigo de carnaval"
+confete|serpentina|gliter|lantejoula,carnaval_artigo,1987:28;1995:32;2002:32;2008:32;2017:32;2024:412,,"artigo de carnaval"
+papel de presente|caixa de presente|embalagem para presente,embalagem_presente,,,
+digitacao|impressao,digitacao_impressao,1987:28;1995:32;2002:32;2008:32;2017:32;2024:412,,"serviço de digitação e impressão"
+xerox|^fotocopia$|copia xerox|encadernacao|plastificacao,copia_encadernacao,,,"fotocópia, encadernação, plastificação"
+adesivo plastico|panfleto|calendario|decalques,papelaria,2002:40;2008:40,,"artigo de papelaria fora do quadro de papelaria"
+^mudanca$,mudanca,,,"serviço de mudança"
+.,papelaria,1987:28;1995:32;2002:32;2008:32;2017:32;2024:412,resto,"artigo de papelaria (resto dos quadros de papelaria)"

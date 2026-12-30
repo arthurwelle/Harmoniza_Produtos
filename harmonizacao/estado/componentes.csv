@@ -1,0 +1,435 @@
+conceito,grupo_nativo,componente,familias_do_componente
+?01101,01101,K0214,1. Cereais e leguminosas
+?01102,01102,K0212,1. Cereais e leguminosas
+?01103,01103,K0204,1. Cereais e leguminosas
+?01104,01104,K0297,1. Cereais e leguminosas
+?01105,01105,K0097,1. Cereais e leguminosas
+?01199,01199,K0192,1. Cereais e leguminosas
+?01201,01201,K0114,1. Cereais e leguminosas
+?01202,01202,K0153,1. Cereais e leguminosas
+?01203,01203,K0082,1. Cereais e leguminosas
+?01204,01204,K0083,1. Cereais e leguminosas
+?01205,01205,K0363,1. Cereais e leguminosas
+?01206,01206,K0225,1. Cereais e leguminosas
+?01207,01207,K0287,1. Cereais e leguminosas
+?01208,01208,K0268,1. Cereais e leguminosas
+?01209,01209,K0230,1. Cereais e leguminosas
+?01210,01210,K0158,1. Cereais e leguminosas
+?01211,01211,K0293,1. Cereais e leguminosas
+?01212,01212,K0288,1. Cereais e leguminosas
+?01213,01213,K0071,1. Cereais e leguminosas
+?01299,01299,K0362,1. Cereais e leguminosas
+?02101,02101,K0392,2. Hortaliças
+?02102,02102,K0122,2. Hortaliças
+?02103,02103,K0299,2. Hortaliças
+?02104,02104,K0324,2. Hortaliças
+?02105,02105,K0199,2. Hortaliças
+?02106,02106,K0381,2. Hortaliças
+?02107,02107,K0291,2. Hortaliças
+?02201,02201,K0220,2. Hortaliças
+?02202,02202,K0103,2. Hortaliças
+?02203,02203,K0136,2. Hortaliças
+?02204,02204,K0105,2. Hortaliças
+?02205,02205,K0096,2. Hortaliças
+?02206,02206,K0038,2. Hortaliças
+?02207,02207,K0196,2. Hortaliças
+?02208,02208,K0279,2. Hortaliças
+?02209,02209,K0356,2. Hortaliças
+?02210,02210,K0026,2. Hortaliças
+?02211,02211,K0135,2. Hortaliças
+?02212,02212,K0167,2. Hortaliças
+?02301,02301,K0133,2. Hortaliças
+?02302,02302,K0171,2. Hortaliças
+?02303,02303,K0124,2. Hortaliças
+?02304,02304,K0044,2. Hortaliças
+?02305,02305,K0146,2. Hortaliças
+?02306,02306,K0028,2. Hortaliças
+?02307,02307,K0250,2. Hortaliças
+?02308,02308,K0317,2. Hortaliças
+?02309,02309,K0109,2. Hortaliças
+?03101,03101,K0086,3. Frutas
+?03102,03102,K0305,3. Frutas
+?03103,03103,K0295,3. Frutas
+?03104,03104,K0334,3. Frutas
+?03105,03105,K0150,3. Frutas
+?03106,03106,K0043,3. Frutas
+?03107,03107,K0342,3. Frutas
+?03108,03108,K0383,3. Frutas
+?03109,03109,K0121,3. Frutas
+?03110,03110,K0102,3. Frutas
+?03111,03111,K0274,3. Frutas
+?03112,03112,K0023,3. Frutas
+?03113,03113,K0319,3. Frutas
+?03114,03114,K0245,3. Frutas
+?03115,03115,K0063,3. Frutas
+?03116,03116,K0066,3. Frutas
+?03117,03117,K0100,3. Frutas
+?03118,03118,K0249,3. Frutas
+?03119,03119,K0385,3. Frutas
+?03201,03201,K0168,3. Frutas
+?03202,03202,K0286,3. Frutas
+?03203,03203,K0076,3. Frutas
+?03204,03204,K0185,3. Frutas
+?03205,03205,K0258,3. Frutas
+?04101,04101,K0142,"4. Cocos, castanhas e nozes"
+?04103,04103,K0344,"4. Cocos, castanhas e nozes"
+?04104,04104,K0302,"4. Cocos, castanhas e nozes"
+?05101,05101,K0376,"5. Farinhas, féculas e massas"
+?05102,05102,K0081,"5. Farinhas, féculas e massas"
+?05103,05103,K0148,"5. Farinhas, féculas e massas"
+?05104,05104,K0275,"5. Farinhas, féculas e massas"
+?05105,05105,K0183,"5. Farinhas, féculas e massas"
+?05201,05201,K0251,"5. Farinhas, féculas e massas"
+?05202,05202,K0372,"5. Farinhas, féculas e massas"
+?05203,05203,K0325,"5. Farinhas, féculas e massas"
+?05204,05204,K0181,"5. Farinhas, féculas e massas"
+?05206,05206,K0393,"5. Farinhas, féculas e massas"
+?05301,05301,K0046,"5. Farinhas, féculas e massas"
+?05302,05302,K0380,"5. Farinhas, féculas e massas"
+?05303,05303,K0030,"5. Farinhas, féculas e massas"
+?06101,06101,K0329,6. Panificados
+?06102,06102,K0055,6. Panificados
+?06103,06103,K0341,6. Panificados
+?06104,06104,K0170,6. Panificados
+?06201,06201,K0300,6. Panificados
+?06202,06202,K0233,6. Panificados
+?06301,06301,K0216,6. Panificados
+?06302,06302,K0052,6. Panificados
+?06303,06303,K0101,6. Panificados
+?07101,07101,K0190,7. Carnes
+?07102,07102,K0276,7. Carnes
+?07103,07103,K0157,7. Carnes
+?07104,07104,K0253,7. Carnes
+?07105,07105,K0239,7. Carnes
+?07106,07106,K0087,7. Carnes
+?07107,07107,K0352,7. Carnes
+?07108,07108,K0226,7. Carnes
+?07109,07109,K0272,7. Carnes
+?07201,07201,K0159,7. Carnes
+?07203,07203,K0332,7. Carnes
+?07204,07204,K0098,7. Carnes
+?07205,07205,K0209,7. Carnes
+?07206,07206,K0213,7. Carnes
+?07207,07207,K0068,7. Carnes
+?07208,07208,K0049,7. Carnes
+?07401,07401,K0016,7. Carnes
+?07402,07402,K0355,7. Carnes
+?07403,07403,K0218,7. Carnes
+?07404,07404,K0215,7. Carnes
+?07405,07405,K0321,7. Carnes
+?07501,07501,K0033,7. Carnes
+?07502,07502,K0164,7. Carnes
+?07503,07503,K0067,7. Carnes
+?07504,07504,K0277,7. Carnes
+?07506,07506,K0247,7. Carnes
+?07601,07601,K0257,7. Carnes
+?07602,07602,K0237,7. Carnes
+?08101,08101,K0050,7. Carnes
+?08102,08102,K0333,7. Carnes
+?08103,08103,K0269,7. Carnes
+?08104,08104,K0264,7. Carnes
+?09101,09101,K0367,9. Pescados
+?09102,09102,K0137,9. Pescados
+?09103,09103,K0282,9. Pescados
+?09104,09104,K0057,9. Pescados
+?09107,09107,K0042,9. Pescados
+?09108,09108,K0201,9. Pescados
+?09109,09109,K0149,9. Pescados
+?09201,09201,K0330,9. Pescados
+?10101,10101,K0152,10. Aves e ovos
+?10102,10102,K0162,10. Aves e ovos
+?10103,10103,K0241,10. Aves e ovos
+?10104,10104,K0384,10. Aves e ovos
+?10105,10105,K0236,10. Aves e ovos
+?10106,10106,K0318,10. Aves e ovos
+?10107,10107,K0197,10. Aves e ovos
+?10201,10201,K0289,10. Aves e ovos
+?10202,10202,K0242,10. Aves e ovos
+?11101,11101,K0040,11. Laticínios
+?11102,11102,K0308,11. Laticínios
+?11103,11103,K0357,11. Laticínios
+?11104,11104,K0017,11. Laticínios
+?11105,11105,K0281,11. Laticínios
+?11106,11106,K0025,11. Laticínios
+?11107,11107,K0128,11. Laticínios
+?11201,11201,K0134,11. Laticínios
+?11202,11202,K0377,11. Laticínios
+?11203,11203,K0203,11. Laticínios
+?11204,11204,K0234,11. Laticínios
+?11205,11205,K0248,11. Laticínios
+?11301,11301,K0270,11. Laticínios
+?11302,11302,K0129,11. Laticínios
+?11303,11303,K0174,11. Laticínios
+?11304,11304,K0262,11. Laticínios
+?12101,12101,K0378,12. Açúcares e produtos de confeitaria
+?12102,12102,K0350,12. Açúcares e produtos de confeitaria
+?12103,12103,K0351,12. Açúcares e produtos de confeitaria
+?12201,12201,K0227,12. Açúcares e produtos de confeitaria
+?12202,12202,K0261,12. Açúcares e produtos de confeitaria
+?12203,12203,K0021,12. Açúcares e produtos de confeitaria
+?12204,12204,K0349,12. Açúcares e produtos de confeitaria
+?12205,12205,K0027,12. Açúcares e produtos de confeitaria
+?12301,12301,K0280,12. Açúcares e produtos de confeitaria
+?12302,12302,K0198,12. Açúcares e produtos de confeitaria
+?12303,12303,K0090,12. Açúcares e produtos de confeitaria
+?12304,12304,K0311,12. Açúcares e produtos de confeitaria
+?12305,12305,K0019,12. Açúcares e produtos de confeitaria
+?13101,13101,K0139,13. Sais e condimentos
+?13102,13102,K0035,13. Sais e condimentos
+?13103,13103,K0084,13. Sais e condimentos
+?13201,13201,K0370,13. Sais e condimentos
+?13202,13202,K0265,13. Sais e condimentos
+?13203,13203,K0387,13. Sais e condimentos
+?13204,13204,K0165,13. Sais e condimentos
+?13205,13205,K0191,13. Sais e condimentos
+?13206,13206,K0353,13. Sais e condimentos
+?13207,13207,K0088,13. Sais e condimentos
+?13208,13208,K0343,13. Sais e condimentos
+?13209,13209,K0064,13. Sais e condimentos
+?13210,13210,K0219,13. Sais e condimentos
+?13211,13211,K0169,13. Sais e condimentos
+?14101,14101,K0031,14. Óleos e gorduras
+?14102,14102,K0391,14. Óleos e gorduras
+?14103,14103,K0366,14. Óleos e gorduras
+?14104,14104,K0022,14. Óleos e gorduras
+?14201,14201,K0312,14. Óleos e gorduras
+?14202,14202,K0194,14. Óleos e gorduras
+?15101,15101,K0322,15. Bebidas e infusões
+?15102,15102,K0208,15. Bebidas e infusões
+?15103,15103,K0048,15. Bebidas e infusões
+?15104,15104,K0041,15. Bebidas e infusões
+?15201,15201,K0151,15. Bebidas e infusões
+?15202,15202,K0323,15. Bebidas e infusões
+?15203,15203,K0310,15. Bebidas e infusões
+?15204,15204,K0077,15. Bebidas e infusões
+?15205,15205,K0224,15. Bebidas e infusões
+?15206,15206,K0314,15. Bebidas e infusões
+?15207,15207,K0161,15. Bebidas e infusões
+?15208,15208,K0238,15. Bebidas e infusões
+?15209,15209,K0290,15. Bebidas e infusões
+?15210,15210,K0260,15. Bebidas e infusões
+?15211,15211,K0278,15. Bebidas e infusões
+?15212,15212,K0232,15. Bebidas e infusões
+?15301,15301,K0069,15. Bebidas e infusões
+?15302,15302,K0180,15. Bebidas e infusões
+?15303,15303,K0205,15. Bebidas e infusões
+?15304,15304,K0195,15. Bebidas e infusões
+?15401,15401,K0110,15. Bebidas e infusões
+?15402,15402,K0336,15. Bebidas e infusões
+?16101,16101,K0263,16. Outros produtos
+?16102,16102,K0364,16. Outros produtos
+?16103,16103,K0112,16. Outros produtos
+?16104,16104,K0207,16. Outros produtos
+?16105,16105,K0382,16. Outros produtos
+?16106,16106,K0106,16. Outros produtos
+?16107,16107,K0243,16. Outros produtos
+?16108,16108,K0337,16. Outros produtos
+?16109,16109,K0058,16. Outros produtos
+?16110,16110,K0125,16. Outros produtos
+?16111,16111,K0320,16. Outros produtos
+?16112,16112,K0037,16. Outros produtos
+?16113,16113,K0104,16. Outros produtos
+?16201,16201,K0211,16. Outros produtos
+?16202,16202,K0202,16. Outros produtos
+?31001,31001,K0053,31. Servicos_e_taxas
+?31002,31002,K0365,31. Servicos_e_taxas
+?31003,31003,K0014,31. Servicos_e_taxas
+?31005,31005,K0127,31. Servicos_e_taxas
+?31006,31006,K0309,31. Servicos_e_taxas
+?31007,31007,K0047,31. Servicos_e_taxas
+?32001,32001,K0221,32. Habitacao
+?32002,32002,K0200,32. Habitacao
+?32003,32003,K0006,32. Habitacao | 38. Recreacao_e_cultura
+?32004,32004,K0078,32. Habitacao
+?32005,32005,K0145,32. Habitacao
+?33001,33001,K0070,33. Vestuario
+?33002,33002,K0140,33. Vestuario
+?33003,33003,K0354,33. Vestuario
+?33004,33004,K0003,33. Vestuario | 38. Recreacao_e_cultura
+?33005,33005,K0091,33. Vestuario
+?33006,33006,K0246,33. Vestuario
+?34001,34001,K0375,34. Transporte
+?34002,34002,K0255,34. Transporte
+?34003,34003,K0374,34. Transporte
+?34004,34004,K0095,34. Transporte
+?34005,34005,K0111,34. Transporte
+?34007,34007,K0186,34. Transporte
+?34008,34008,K0369,34. Transporte
+?34009,34009,K0056,34. Transporte
+?34010,34010,K0116,34. Transporte
+?34011,34011,K0298,34. Transporte
+?35001,35001,K0301,35. Higiene_e_cuidados_pessoais
+?35002,35002,K0138,35. Higiene_e_cuidados_pessoais
+?35003,35003,K0273,35. Higiene_e_cuidados_pessoais
+?35004,35004,K0034,35. Higiene_e_cuidados_pessoais
+?35005,35005,K0360,35. Higiene_e_cuidados_pessoais
+?35006,35006,K0177,35. Higiene_e_cuidados_pessoais
+?36001,36001,K0147,36. Assistencia_a_saude
+?36002,36002,K0143,36. Assistencia_a_saude
+?36003,36003,K0024,36. Assistencia_a_saude
+?36004,36004,K0132,36. Assistencia_a_saude
+?36005,36005,K0187,36. Assistencia_a_saude
+?36006,36006,K0339,36. Assistencia_a_saude
+?36007,36007,K0075,36. Assistencia_a_saude
+?36008,36008,K0051,36. Assistencia_a_saude
+?36009,36009,K0178,36. Assistencia_a_saude
+?36010,36010,K0256,36. Assistencia_a_saude
+?39001,39001,K0156,39. Servicos_pessoais
+?39002,39002,K0154,39. Servicos_pessoais
+?39003,39003,K0331,39. Servicos_pessoais
+?39004,39004,K0173,39. Servicos_pessoais
+?39005,39005,K0259,39. Servicos_pessoais
+?40001,40001,K0254,40. Despesas_diversas
+?40002,40002,K0065,40. Despesas_diversas
+?40003,40003,K0163,40. Despesas_diversas
+?40004,40004,K0189,40. Despesas_diversas
+?40005,40005,K0004,37. Educacao | 40. Despesas_diversas | 43. Diminuicao_do_passivo
+?40006,40006,K0004,37. Educacao | 40. Despesas_diversas | 43. Diminuicao_do_passivo
+?40007,40007,K0228,40. Despesas_diversas
+?41001,41001,K0358,41. Outras_despesas_correntes
+?41002,41002,K0059,41. Outras_despesas_correntes
+?41003,41003,K0307,41. Outras_despesas_correntes
+?41004,41004,K0107,41. Outras_despesas_correntes
+?41005,41005,K0335,41. Outras_despesas_correntes
+?41006,41006,K0388,41. Outras_despesas_correntes
+?42001,42001,K0345,42. Aumento_do_ativo
+?42002,42002,K0359,42. Aumento_do_ativo
+?42003,42003,K0340,42. Aumento_do_ativo
+?43001,43001,K0004,37. Educacao | 40. Despesas_diversas | 43. Diminuicao_do_passivo
+?43002,43002,K0039,43. Diminuicao_do_passivo
+?44001,44001,K0094,44. Rendimento_do_trabalho
+?44002,44002,K0361,44. Rendimento_do_trabalho
+?44003,44003,K0032,44. Rendimento_do_trabalho
+?44004,44004,K0074,44. Rendimento_do_trabalho
+?45001,45001,K0389,45. Transferencia
+?45002,45002,K0089,45. Transferencia
+?45003,45003,K0346,45. Transferencia
+?45004,45004,K0371,45. Transferencia
+?45005,45005,K0296,45. Transferencia
+?46001,46001,K0130,46. Rendimento_de_aluguel
+?46002,46002,K0252,46. Rendimento_de_aluguel
+?47001,47001,K0155,47. Outros_rendimentos
+?47002,47002,K0379,47. Outros_rendimentos
+?47003,47003,K0184,47. Outros_rendimentos
+?47004,47004,K0175,47. Outros_rendimentos
+?48001,48001,K0210,40. Despesas_diversas
+?48002,48002,K0119,40. Despesas_diversas
+?88888,88888,K0313,88. Inventário
+?89001,89001,K0217,42. Aumento_do_ativo
+academia,38004,K0179,38. Recreacao_e_cultura
+album_foto,37005,K0002,37. Educacao | 38. Recreacao_e_cultura
+aluguel_digital,38004,K0005,38. Recreacao_e_cultura
+aluguel_espaco,38004,K0235,38. Recreacao_e_cultura
+aluguel_jogo,38005,K0240,38. Recreacao_e_cultura
+aluguel_lazer,38004,K0005,38. Recreacao_e_cultura
+aluguel_midia,38004,K0005,38. Recreacao_e_cultura
+arma_fogo,38004,K0285,38. Recreacao_e_cultura
+artesanato,38005,K0172,38. Recreacao_e_cultura
+associacao_escolar,37006,K0113,37. Educacao
+atividade_escolar,37006,K0015,37. Educacao
+aula_esporte,37003,K0001,37. Educacao
+aula_particular,37003,K0131,37. Educacao
+autoescola,37003,K0001,37. Educacao
+biblioteca,37006,K0223,37. Educacao
+brinquedo,38001,K0003,33. Vestuario | 38. Recreacao_e_cultura
+caca_pesca,38004,K0012,38. Recreacao_e_cultura
+calcado_esportivo,38001,K0267,38. Recreacao_e_cultura
+camping_artigo,38005,K0006,32. Habitacao | 38. Recreacao_e_cultura
+cantil,38004,K0012,38. Recreacao_e_cultura
+carnaval_artigo,37005,K0002,37. Educacao | 38. Recreacao_e_cultura
+celular_acessorio,38002,K0390,38. Recreacao_e_cultura
+celular_aparelho,38002,K0231,38. Recreacao_e_cultura
+celular_app,38002,K0072,38. Recreacao_e_cultura
+celular_seguro,38002,K0347,38. Recreacao_e_cultura
+cinema,38004,K0079,38. Recreacao_e_cultura
+circo,38004,K0338,38. Recreacao_e_cultura
+clube_mensalidade,38004,K0005,38. Recreacao_e_cultura
+colecionismo,38001,K0115,38. Recreacao_e_cultura
+compra_digital,38005,K0008,38. Recreacao_e_cultura
+congresso_seminario,37006,K0010,37. Educacao
+copia_encadernacao,37005,K0062,37. Educacao
+creche,37001,K0029,37. Educacao
+curso_artes,37003,K0001,37. Educacao
+curso_idioma,37003,K0013,37. Educacao
+curso_informatica,37003,K0001,37. Educacao
+curso_livre_outro,37003,K0093,37. Educacao
+curso_midia,37003,K0013,37. Educacao
+curso_preparatorio,37003,K0001,37. Educacao
+curso_profissional,37003,K0001,37. Educacao
+danceteria,38004,K0002,37. Educacao | 38. Recreacao_e_cultura
+digitacao_impressao,37005,K0085,37. Educacao
+doacao_educacao,41004,K0060,41. Outras_despesas_correntes
+documento_arma,38005,K0182,38. Recreacao_e_cultura
+eletronico_lazer,38001,K0160,38. Recreacao_e_cultura
+embalagem_presente,38005,K0018,38. Recreacao_e_cultura
+ensino_fundamental,37001,K0007,37. Educacao
+ensino_medio,37001,K0007,37. Educacao
+equip_esportivo,38004,K0003,33. Vestuario | 38. Recreacao_e_cultura
+equitacao,38005,K0003,33. Vestuario | 38. Recreacao_e_cultura
+erotico,38001,K0176,38. Recreacao_e_cultura
+evento_esportivo,38004,K0327,38. Recreacao_e_cultura
+extensao,37002,K0001,37. Educacao
+festa_baile,38005,K0002,37. Educacao | 38. Recreacao_e_cultura
+figurinhas,38005,K0292,38. Recreacao_e_cultura
+financiamento_educacao,37006,K0004,37. Educacao | 40. Despesas_diversas | 43. Diminuicao_do_passivo
+fogos,38004,K0222,38. Recreacao_e_cultura
+formatura,37006,K0015,37. Educacao
+foto_equip,38005,K0061,38. Recreacao_e_cultura
+foto_servico,38005,K0092,38. Recreacao_e_cultura
+ginastica_equip,38005,K0080,38. Recreacao_e_cultura
+hotel_local,38004,K0306,38. Recreacao_e_cultura
+inscricao_exame,37006,K0229,37. Educacao
+instrumento_acessorio,38007,K0316,38. Recreacao_e_cultura
+instrumento_musical,38007,K0284,38. Recreacao_e_cultura
+jogo_ficha,38004,K0011,38. Recreacao_e_cultura
+jogo_midia,38004,K0008,38. Recreacao_e_cultura
+jogo_online,38004,K0011,38. Recreacao_e_cultura
+lazer_natureza,38005,K0073,38. Recreacao_e_cultura
+lazer_outro,38005,K0036,38. Recreacao_e_cultura
+leitura,38003,K0006,32. Habitacao | 38. Recreacao_e_cultura
+licenca_caca_pesca,38005,K0294,38. Recreacao_e_cultura
+licenca_radio,38005,K0120,38. Recreacao_e_cultura
+livro_didatico,37004,K0271,37. Educacao
+material_escolar,37005,K0266,37. Educacao
+mesa_jogo,38001,K0003,33. Vestuario | 38. Recreacao_e_cultura
+midia_gravada,38004,K0008,38. Recreacao_e_cultura
+midia_informatica,38004,K0045,38. Recreacao_e_cultura
+moradia_estudantil,37006,K0099,37. Educacao
+motel,38004,K0303,38. Recreacao_e_cultura
+mudanca,40006,K0004,37. Educacao | 40. Despesas_diversas | 43. Diminuicao_do_passivo
+museu_exposicao,38004,K0326,38. Recreacao_e_cultura
+optica,38005,K0141,38. Recreacao_e_cultura
+pager_bip,38002,K0206,38. Recreacao_e_cultura
+papelaria,37005,K0002,37. Educacao | 38. Recreacao_e_cultura
+parque_diversao,38004,K0002,37. Educacao | 38. Recreacao_e_cultura
+passatempo_revista,38005,K0328,38. Recreacao_e_cultura
+patins_skate,38001,K0003,33. Vestuario | 38. Recreacao_e_cultura
+pesque_pague,38004,K0283,38. Recreacao_e_cultura
+pos_graduacao,37002,K0304,37. Educacao
+praia_artigo,38005,K0006,32. Habitacao | 38. Recreacao_e_cultura
+pratica_esportiva_servico,38004,K0144,38. Recreacao_e_cultura
+pre_escola,37001,K0007,37. Educacao
+revista_tematica_38005,38005,K0123,38. Recreacao_e_cultura
+rodeio,38004,K0315,38. Recreacao_e_cultura
+servico_academico,37006,K0166,37. Educacao
+servico_gravacao,38005,K0348,38. Recreacao_e_cultura
+servico_sexual,38004,K0117,38. Recreacao_e_cultura
+servico_telefonia,31003,K0014,31. Servicos_e_taxas
+show_musica,38004,K0002,37. Educacao | 38. Recreacao_e_cultura
+software,38001,K0118,38. Recreacao_e_cultura
+streaming,38004,K0368,38. Recreacao_e_cultura
+superior_graduacao,37002,K0007,37. Educacao
+supletivo,37001,K0001,37. Educacao
+taxa_escolar,37006,K0010,37. Educacao
+teatro_danca,38004,K0188,38. Recreacao_e_cultura
+tradutor,37006,K0193,37. Educacao
+transporte_escolar,37006,K0244,37. Educacao
+trofeu,38005,K0054,38. Recreacao_e_cultura
+uniforme_escolar,37006,K0108,37. Educacao
+viagem_alimentacao,38006,K0020,38. Recreacao_e_cultura
+viagem_hospedagem,38006,K0009,38. Recreacao_e_cultura
+viagem_lazer,38006,K0009,38. Recreacao_e_cultura
+viagem_pacote,38006,K0009,38. Recreacao_e_cultura
+viagem_taxas,38006,K0126,38. Recreacao_e_cultura
+viagem_transporte,38006,K0373,38. Recreacao_e_cultura
+videogame_equip,38001,K0386,38. Recreacao_e_cultura
