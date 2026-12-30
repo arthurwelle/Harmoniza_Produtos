@@ -1,6 +1,6 @@
 # 0018 — Recreação: assistir, praticar, mídia e outras
 
-Onda: 2026-12-30_arthurwelle_recreacao-assistir-praticar · Decisões: #p01–#p06 · Status: proposta
+Onda: 2026-12-30_arthurwelle_recreacao-assistir-praticar · Decisões: #p01–#p07 · Status: proposta
 
 ## Contexto
 
@@ -17,16 +17,17 @@ A pendência 2026-11-21_arthurwelle#q3 já pedia regra única para ingressos.
 
 1. Devolver os ingressos de 2017 e 2024 para 38004 e manter os dois grupos.
 2. Unir 38004 e 38005.
-3. Reclassificar pelo tipo de uso: assistir, praticar, mídia e jogos, outras.
+3. Reclassificar pelo tipo de uso: assistir, praticar, mídia e jogos, outras; academia à parte.
 
 ## Decisão
 
-Opção 3, pedida pelo dono do projeto na conversa de 2026-12-30.
+Opção 3, pedida pelo dono do projeto na conversa de 2026-12-30. A academia ganhou grupo próprio na mesma conversa, depois de ver a série.
 
 | Código | Grupo | Conteúdo |
 |---|---|---|
 | 38008 | Espetáculos, eventos e passeios | Pagar para assistir ou visitar: cinema, teatro, show, circo, museu, exposição, rodeio, boate e danceteria, couvert artístico, parque, zoológico, ponto turístico e ingresso de evento esportivo (futebol, vôlei, basquete, automobilismo, luta, atletismo, tênis) |
-| 38009 | Esporte e lazer ativo | Pagar para praticar: clube e associação recreativa, academia, aluguel de quadra, bicicleta e bote, ingresso para usar o espaço (natação, boliche, kart, patinação, paintball, surfe), artigos esportivos, ginástica em casa, caça e pesca, camping e praia |
+| 38009 | Esporte e lazer ativo | Pagar para praticar: clube e associação recreativa, aluguel de quadra, bicicleta e bote, ingresso para usar o espaço (natação, boliche, kart, patinação, paintball, surfe), artigos esportivos, ginástica em casa, caça e pesca, camping e praia |
+| 38011 | Academia | Academia, ginástica e musculação em academia, treino funcional (2002 em diante) |
 | 38010 | Mídia, streaming e jogos eletrônicos | Disco, fita, CD, DVD, blu-ray, aluguel de fita e videoclube, streaming, download, jogos eletrônicos, mídia virgem e armazenamento |
 | 38005 | Outras recreações | Fotografia, artesanato, carnaval, passatempos, óptica de hobby, artigos eróticos e itens sem classe de recreação |
 
@@ -39,7 +40,8 @@ Parte de cada classe no valor monetário de 38004 + 38005 (regiões metropolitan
 | Classe | 1987 | 1995 | 2002 | 2008 | 2017 | 2024 |
 |---|---|---|---|---|---|---|
 | Espetáculos | 24,0 | 28,8 | 36,0 | 45,3 | 50,8 | 23,1 |
-| Esporte e lazer ativo | 19,5 | 15,4 | 19,5 | 25,1 | 26,6 | 43,7 |
+| Esporte e lazer ativo | 19,5 | 15,4 | 17,9 | 19,5 | 9,4 | 3,7 |
+| Academia | – | – | 1,6 | 5,6 | 17,2 | 40,0 |
 | Mídia e jogos | 22,1 | 33,3 | 23,3 | 15,6 | 13,3 | 30,7 |
 | Outras | 34,4 | 22,6 | 21,2 | 14,0 | 9,3 | 1,8 |
 | Viagem 2024 (para 38006) | – | – | – | – | – | 0,8 |
@@ -56,7 +58,9 @@ _Revisor na página de revisão; aprovador do PR._
 
 ## Consequências
 
-- **Academia.** Existe como item de recreação só de 2002 em diante; em 1987 e 1995 está em cursos (37003). Em 2024 tem quadro próprio (q429) e pesa 39% de 38004 + 38005. O salto de Esporte e lazer ativo em 2024 é sobretudo isso.
+- **Academia (38011).** Tem código próprio só de 2002 em diante; em 1987 e 1995 a ginástica aparece só como curso (37003), e o grupo fica sem dado nessas edições (alerta A01 esperado). A coleta muda duas vezes: 2002 e 2008 no quadro de diversões, com 30 dias de referência (170 e 468 registros); 2017 no quadro de educação, com 12 meses (3.996); 2024 em quadro próprio, com 12 meses (19.265). O valor vai de 0,07 (2008) a 0,24 (2017) e 0,70 (2024), na unidade de `valores.csv`. Parte do aumento é real; o resto é efeito do quadro. Personal trainer continua em 39005, onde está em 2008, 2017 e 2024.
+- **Couvert artístico.** BAR (COUVERT ARTISTICO) existe de 1987 a 2017 e não existe no questionário de 2024. Valia 0,27 em 2008 e 0,18 em 2017 (em 2008 e 2017 divide célula com boate e forró). Explica cerca de metade da queda de Espetáculos em 2024 (de 0,70 para 0,42); a outra metade é o cinema (de 0,24 para 0,08). Em 2024 o gasto deve estar na conta do bar, em alimentação fora, sem como separar. Não há correção possível pelo de-para: a célula de 2008 e 2017 é indivisível. A série de Espetáculos tem quebra de coleta em 2024.
+- **Esporte e lazer ativo sem academia** cai de 0,26 (2008) para 0,13 (2017) e 0,07 (2024), sobretudo por clube e associação recreativa (0,16; 0,09; 0,04).
 - **Mídia e jogos em 1987.** Tem só duas células: disco e fita, e aluguel de fita de vídeo.
 - **Outras recreações.** Cai de 34% para 2% porque revelação de fotografia e os agregados de quadro somem. É resíduo; não serve como série.
 - **Ambiguidade.** Linhas antigas sem "ingresso" nos quadros de diversões (FUTEBOL, VOLEIBOL, BASQUETEBOL ETC.) foram lidas como ingresso. Em 2008 o quadro diz explicitamente "ingressos para eventos esportivos".

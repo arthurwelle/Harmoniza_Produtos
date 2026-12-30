@@ -230,7 +230,6 @@
       "2002:28037",
       "2002:28049",
       "2002:28051",
-      "2002:28056",
       "2002:28061",
       "2002:33002",
       "2002:33006",
@@ -248,7 +247,6 @@
       "2002:33025",
       "2002:33026",
       "2002:33027",
-      "2002:49056",
       "2008:16020",
       "2008:16021",
       "2008:16022",
@@ -262,7 +260,6 @@
       "2008:28037",
       "2008:28049",
       "2008:28051",
-      "2008:28055",
       "2008:28058",
       "2008:33001",
       "2008:33005",
@@ -307,7 +304,6 @@
       "2017:43009",
       "2017:43010",
       "2017:43043",
-      "2017:49024",
       "2024:212003",
       "2024:407021",
       "2024:407022",
@@ -344,9 +340,7 @@
       "2024:424004",
       "2024:424010",
       "2024:424011",
-      "2024:424012",
-      "2024:429001",
-      "2024:429003"
+      "2024:424012"
      ],
      "para": "NOVO:esporte"
     }
@@ -370,7 +364,7 @@
    "motivo_ia": "Separa a prática do espetáculo. A academia de 2024 (quadro 429) pesa 39% de 38004+38005 e explica o salto do grupo; a série de academia começa em 2002.",
    "conflito": null,
    "pendencias": [],
-   "impacto": "164 células; grupo novo com dado nas 6 edições."
+   "impacto": "158 células; grupo novo com dado nas 6 edições."
   },
   {
    "id": "p03",
@@ -689,6 +683,44 @@
     "form#08522172"
    ],
    "impacto": "38004 extinto (substituído por 38005); 38005 renomeado."
+  },
+  {
+   "id": "p07",
+   "tipo": "CRIAR",
+   "titulo": "Academia em grupo próprio",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:28056",
+      "2002:49056",
+      "2008:28055",
+      "2017:49024",
+      "2024:429001",
+      "2024:429003"
+     ],
+     "para": "NOVO:academia"
+    }
+   ],
+   "novos_grupos": {
+    "academia": {
+     "nome": "Academia",
+     "nivel1": "38. Recreacao_e_cultura",
+     "nivel2": "Recreacao_e_cultura",
+     "codigo_sugerido": "38011"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R3"
+   ],
+   "evidencia": "Academia tem código próprio de 2002 em diante: 2002 q28 e q49, 2008 q28 (30 dias), 2017 q49 (educação, 12 meses), 2024 q29 (quadro próprio, 12 meses; inclui treino funcional). Registros: 170 (2002), 468 (2008), 3.996 (2017), 19.265 (2024). Em 1987 e 1995 não há item de academia; a ginástica aparece só como curso (37003). Personal trainer fica em 39005, onde está em 2008, 2017 e 2024.",
+   "motivo_ia": "A academia é 0,70 de 0,79 de Esporte e lazer ativo em 2024 e muda de quadro e de período de referência duas vezes. Em grupo próprio a quebra de coleta fica num nó só e o resto da prática esportiva fica comparável.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "6 células; grupo sem dado em 1987 e 1995 (alerta A01 esperado)."
   },
   {
    "id": "p06",

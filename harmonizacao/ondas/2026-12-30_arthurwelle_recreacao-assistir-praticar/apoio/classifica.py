@@ -1,4 +1,5 @@
-"""Classifica as células de 38004/38005 em A assistir, B praticar, C mídia e jogos, D outras; V viagem 2024.
+"""Classifica as células de 38004/38005 em A assistir, B praticar, C mídia e jogos, D outras, G academia;
+V viagem 2024.
 
 Uso: python classifica.py WEB_DIR SAIDA_DIR
 """
@@ -24,6 +25,8 @@ def norm(t: str) -> str:
 REGRAS = [
     # --- D antes de tudo: itens que não são recreação ou que carregam palavra enganosa
     ("D", r"AGREGADO|^DESPESAS COM (DIVERSOES|INSTRUMENTOS|ARTIGOS)|^DESPESA COM"),
+    # academia: grupo próprio (quebra de coleta em 2017 e 2024)
+    ("G", r"ACADEMIA|TREINO FUNCIONAL"),
     ("D", r"MOTEL|HOTEL|PROSTITUTA|RETIRO|TITULO DE TURISMO"),
     ("D", r"IMPRESSORA|TONNER|TONER|DISQUETE|PAPELARIA|PASTA |FICHARIO"),
     ("D", r"FOTOGRAF|REVELACAO|FILME DE MAQUINA|FLASH|FOTOMETRO|CARTAO DE MEMORIA|ADAPTADOR DE CARTAO"),

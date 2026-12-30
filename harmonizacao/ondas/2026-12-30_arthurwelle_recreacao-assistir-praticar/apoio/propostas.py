@@ -100,6 +100,22 @@ P.append({
     "conflito": None, "pendencias": FORM,
     "impacto": "38004 extinto (substituído por 38005); 38005 renomeado.",
 })
+P.append({
+    "id": "p07", "tipo": "CRIAR", "titulo": "Academia em grupo próprio",
+    "movimentos": [{"celulas": cels("G"), "para": "NOVO:academia"}],
+    "novos_grupos": {"academia": {"nome": "Academia", "nivel1": N1, "nivel2": N2, "codigo_sugerido": "38011"}},
+    "regra_nova": None, "revoga": [], "confianca": "ALTA", "regras_ref": ["R2", "R3"],
+    "evidencia": "Academia tem código próprio de 2002 em diante: 2002 q28 e q49, 2008 q28 (30 dias), 2017 q49 "
+                 "(educação, 12 meses), 2024 q29 (quadro próprio, 12 meses; inclui treino funcional). Registros: "
+                 "170 (2002), 468 (2008), 3.996 (2017), 19.265 (2024). Em 1987 e 1995 não há item de academia; "
+                 "a ginástica aparece só como curso (37003). Personal trainer fica em 39005, onde está em 2008, "
+                 "2017 e 2024.",
+    "motivo_ia": "A academia é 0,70 de 0,79 de Esporte e lazer ativo em 2024 e muda de quadro e de período de "
+                 "referência duas vezes. Em grupo próprio a quebra de coleta fica num nó só e o resto da prática "
+                 "esportiva fica comparável.",
+    "conflito": None, "pendencias": [],
+    "impacto": f"{len(cels('G'))} células; grupo sem dado em 1987 e 1995 (alerta A01 esperado).",
+})
 lixo = c[(c.classe == "D") & c.itens.str.contains(
     "MOTEL|HOTEL|PROSTITUTA|IMPRESSORA|TONNER|DISQUETE|PAPELARIA|PASTA |REVOLVER|PISTOLA|RIFLE|MAUSA|ARMA", regex=True)]
 P.append({

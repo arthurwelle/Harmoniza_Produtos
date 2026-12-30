@@ -11,7 +11,7 @@ regra única para ingressos.
 
 ## Por que esta onda agora (humano)
 Arthur, conversa de 2026-12-30: "Quero que vc faça essa nova classificação usando critério A assistir e praticar."
-Classes propostas: A espetáculos (assistir, incluindo evento esportivo), B esporte e lazer ativo (praticar),
+Classes propostas: A espetáculos (assistir, incluindo evento esportivo), B esporte e lazer ativo (praticar), G academia (pedida depois de ver a série),
 C mídia e jogos, D outras. Vereditos das propostas: na página de revisão.
 
 ## Hipóteses iniciais
