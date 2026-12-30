@@ -62,7 +62,7 @@ def calcula(est: dict, tab: pd.DataFrame, vcel: dict[str, float]):
         nome[f"g:{h}"] = f"{h} {r.nome}"
     t = tab[tab.Cod_harmo.isin(caminho)].copy()
     t["cel"] = t.Ano + ":" + t.Codigo
-    t["k"] = t.conceito.where(t.conceito != "", "?" + t.Cod_harmo)
+    t["k"] = t.conceito.where(t.conceito != "", t.conceito_auto.where(t.conceito_auto != "", "?" + t.Cod_harmo))
     t["real"] = t.conceito != ""
     grupo_cel = t.groupby("cel").Cod_harmo.agg(lambda s: s.mode().iloc[0])
     t = t[t.k != "agregado"]
@@ -125,8 +125,9 @@ def calcula(est: dict, tab: pd.DataFrame, vcel: dict[str, float]):
             E = 100 * vE / v if v > 0 else (100 * kE / k if k else 0.0)
             M = 100 * vM / v if v > 0 else (100 * kM / k if k else 0.0)
             vF, vFa, kF, kFa = fora.get((n, ano), [0.0, 0.0, 0, 0])
-            F = 100 * vF / (v + vF) if v + vF > 0 else (100 * kF / (k + kF) if k + kF else 0.0)
-            Fa = 100 * vFa / (v + vFa) if v + vFa > 0 else (100 * kFa / (k + kFa) if k + kFa else 0.0)
+            # nó sem valor próprio (rendas, ativo/passivo, sem valor no recorte): F por itens, não por valor
+            F = 100 * vF / (v + vF) if v > 0 else (100 * kF / (k + kF) if k + kF else 0.0)
+            Fa = 100 * vFa / (v + vFa) if v > 0 else (100 * kFa / (k + kFa) if k + kFa else 0.0)
             rows.append({"no": n, "nivel": n.split(":")[0], "nome": nome.get(n, n), "ano": ano,
                          "valor": round(v, 4), "E": round(E, 2), "F": round(F, 2), "M": round(M, 2),
                          "F_aloc": round(Fa, 2),

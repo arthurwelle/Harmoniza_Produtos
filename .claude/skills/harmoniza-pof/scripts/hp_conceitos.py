@@ -15,7 +15,12 @@ Dicionário: `harmonizacao/conceitos/<NN>_<slug>.csv`, colunas `padrao,conceito,
   conceito. Listado no relatório, não resolvido: o autor decide a ordem ou estreita o padrão.
 - Conceito `-`: a regra decide a linha mas não a rotula (termo genérico entre famílias, como conserto); a linha
   fica como sem conceito.
-- Linha sem regra fica com conceito vazio. `hp_cores.py` a trata como conceito próprio do seu grupo atual.
+- Linha sem regra fica com conceito vazio e recebe `conceito_auto`: `~FF:chave`, onde FF é a família dominante do
+  quadro da linha (contexto: no domicílio, fora dele, bens, inventário) e a chave é a descrição normalizada, sem
+  palavras vazias, no singular aproximado e com as palavras em ordem alfabética. Descrição genérica (outros,
+  diversos, não especificado, código truncado) fica sem chave. Se a chave aparece na mesma edição em quadros
+  diferentes e em grupos diferentes, o quadro dá o sentido e o contexto passa a incluir o grupo dominante do quadro. `hp_cores.py` usa o conceito do dicionário, senão o
+  automático, senão trata a linha como conceito próprio do seu grupo atual.
 """
 from __future__ import annotations
 
@@ -30,7 +35,28 @@ from hp_comum import carrega_estado, dir_estado, dir_h, grava_csv, grava_texto, 
 
 COLS_DIC = ["padrao", "conceito", "escopo", "classe", "nota"]
 COLS_SAIDA = ["Ano", "Quadro_H", "Codigo", "Descri_Item", "Cod_harmo", "familia_grupo", "conceito",
-              "arquivo_regra", "conflito"]
+              "arquivo_regra", "conflito", "conceito_auto"]
+
+VAZIAS = set("de da do das dos para com e em a o as os ou por tipo etc no na nos nas ao sem "
+             "domicilio principal kg litro kwh".split())
+GENERICAS = set("outro outra diverso diversa especificado especificada nao codigo truncado item produto "
+                "indeterminado indeterminada geral qualquer artigo servico demais".split())
+
+
+def singular(w: str) -> str:
+    if len(w) <= 3:
+        return w
+    for a, b in (("oes", "ao"), ("aes", "ao"), ("ais", "al"), ("eis", "el"), ("ns", "m"), ("res", "r"),
+                 ("zes", "z")):
+        if w.endswith(a):
+            return w[: -len(a)] + b
+    return w[:-1] if w.endswith("s") else w
+
+
+def chave(t: str) -> str:
+    """Chave automática de uma descrição já normalizada; vazia se a descrição for genérica."""
+    ws = sorted({singular(w) for w in t.split() if w not in VAZIAS and not w.isdigit()})
+    return "" if not ws or set(ws) <= GENERICAS else " ".join(ws)
 
 
 def dir_conceitos() -> Path:
@@ -97,7 +123,24 @@ def aplica(est: dict, regras: list[dict]) -> pd.DataFrame:
         arq.append(a)
         conf.append(o)
     dep["conceito"], dep["arquivo_regra"], dep["conflito"] = conc, arq, conf
-    dep.loc[dep["conceito"] == "-", "conceito"] = ""
+    decidida_traco = dep["conceito"] == "-"
+    dep.loc[decidida_traco, "conceito"] = ""
+    # conceito automático: contexto = família dominante do quadro (por nº de linhas)
+    q = dep["Ano"] + ":" + dep["Quadro_H"].str.lstrip("0")
+    fam_q = dep[dep["familia_grupo"] != ""].groupby(q[dep["familia_grupo"] != ""])["familia_grupo"].agg(
+        lambda x: x.mode().iloc[0])
+    ch = dep["Descri_Item"].map(lambda d: chave(norm_texto(d)))
+    ctx = q.map(fam_q).fillna("")
+    sem = (dep["conceito"] == "") & ~decidida_traco & (ch != "")
+    # chave que aparece na mesma edição em quadros diferentes e em grupos diferentes: o quadro dá o sentido
+    # (conserto de, transporte por, fora do domicílio); o contexto passa a ser o grupo dominante do quadro
+    grp_q = dep.groupby(q)["Cod_harmo"].agg(lambda x: x.mode().iloc[0])
+    b = pd.DataFrame({"k": ctx + ":" + ch, "ano": dep["Ano"], "q": q, "g": dep["Cod_harmo"]})[sem]
+    por_ano = b.groupby(["k", "ano"]).agg(nq=("q", "nunique"), ng=("g", "nunique"))
+    dup = set(por_ano[(por_ano.nq > 1) & (por_ano.ng > 1)].index.get_level_values(0))
+    ctx = ctx.where(~(ctx + ":" + ch).isin(dup), ctx + "/" + q.map(grp_q))
+    dep["conceito_auto"] = ""
+    dep.loc[sem, "conceito_auto"] = "~" + ctx[sem] + ":" + ch[sem]
     return dep[COLS_SAIDA]
 
 

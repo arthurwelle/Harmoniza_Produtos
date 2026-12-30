@@ -1,4 +1,4 @@
 padrao,conceito,escopo,classe,nota
-^conserto|mao de obra,-,,,"conserto e mão de obra (família 39); evita que o objeto consertado receba o conceito do objeto"
+^conserto(?!.*medic)|mao de obra,-,,,"conserto e mão de obra (família 39); evita que o objeto consertado receba o conceito do objeto"
 ^agregado( \d+)?$|^despesas? com ,agregado,,,"código-total ou agregado do quadro, sem conteúdo próprio"
 ^frete$,agregado,,,"frete (2024) tem código próprio em cada quadro; neutro para a medida"

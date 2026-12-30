@@ -127,8 +127,36 @@ A base de valor é `valores.csv`, com despesa monetária das regiões metropolit
 `coleta_celulas.csv`. Dentro da célula, o valor se divide entre os conceitos pelo número de linhas de cada um, porque
 não há valor por item. Célula sem valor na amostra entra pela contagem de itens, com aviso.
 
-Linha sem conceito vira o conceito próprio do seu grupo atual. Família não rotulada sai limpa por construção. A
-coluna `rotulado` diz quanto do nó tem conceito de verdade, e a cor só vale para nó rotulado.
+Nó sem valor próprio na edição (rendas, ativo e passivo, nó sem valor no recorte) mede E, M, F e F_aloc pela contagem
+de itens. Sem isso, F compara o valor de células alheias com valor próprio zero e sai 100.
+
+### Conceito automático
+
+Linha que nenhuma regra decide recebe um conceito automático, `~FF:chave`:
+
+- **Chave.** A descrição normalizada, sem palavras vazias (artigos, preposições, "domicílio principal", unidades como
+  kg e litro), com cada palavra no singular aproximado e as palavras em ordem alfabética. "CAJU" e "CAJÚ" dão a mesma
+  chave; "CALÇA COMPRIDA (HOMEM)" e "CALÇA COMPRIDA" não.
+- **Contexto.** FF é a família dominante do quadro da linha. Assim "refrigerante de limão" no quadro de alimentação
+  fora do domicílio não se confunde com o do quadro de bebidas no domicílio.
+- **Quadro que dá o sentido.** Se a chave aparece na mesma edição em quadros diferentes e em grupos diferentes, o
+  quadro carrega parte do significado (conserto de microcomputador, transporte por bicicleta, lanche fora de casa). O
+  contexto passa a incluir o grupo dominante do quadro.
+- **Descrição genérica.** "Outros", "diversos", "não especificado", "código truncado" e semelhantes ficam sem chave e
+  viram conceito próprio do grupo atual.
+
+O conceito automático liga a mesma descrição entre edições. Ele acha o item que o IBGE manteve com o mesmo nome e que a
+harmonização pôs em grupos diferentes, como caju em 03205 em 1987 e 1995 e em 03118 depois. Ele não liga sinônimos nem
+descrições reescritas. Por isso é um piso da mistura, não uma medida completa. A parcela de linhas cuja chave aparece em
+uma só edição mede a falta de ligação: é baixa em alimentos (até 7%) e alta em rendas e despesas não monetárias, onde a
+redação muda a cada edição. Nessas famílias o dicionário escrito é necessário.
+
+O dicionário escrito vale sobre o automático. O automático também erra onde o quadro define o produto e o texto não: a
+mesma "calça comprida" está nos quadros de roupa de homem, de mulher e de criança. Para isso, o dicionário de vestuário
+rotula pelo quadro.
+
+Linha sem conceito do dicionário e sem chave automática vira o conceito próprio do seu grupo atual. A coluna `rotulado`
+diz quanto do nó tem conceito do dicionário.
 
 ### Cor
 
@@ -177,6 +205,11 @@ candidata a `excecao_r1` ou a pendência.
   - 6 Panificados + 12 Açúcares e confeitaria: pão francês, biscoitos e pior caso do componente gigante.
 - **Calibração.** Os pilotos medem quanto da mistura apontada pela identidade de texto era ruído. Essa medida ordena as
   outras famílias pelo peso no consumo vezes a mistura estimada.
+- **Execução.** Depois dos pilotos 35+36 e 37+38, todas as famílias passaram a ter cor pelo conceito automático.
+  Ganharam dicionário escrito as famílias em que o automático falhava: vestuário (33, pelo quadro), serviços e taxas
+  (31), outras despesas correntes (41), ativo e passivo (42 e 43) e rendas (44 a 47, com as deduções de 1995 e 2008
+  separadas dos rendimentos). Alimentos, habitação, transporte e despesas diversas seguem no automático até a revisão
+  humana.
 
 ### Correção dos erros de alocação
 

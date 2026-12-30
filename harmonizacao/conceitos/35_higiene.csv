@@ -1,0 +1,27 @@
+padrao,conceito,escopo,classe,nota
+fralda geriatrica|absorvente geriatrico|cuidados com idosos,fralda_geriatrica,,,"fralda e absorvente geriátrico (família 36)"
+^troca fraldas,troca_fraldas,,,
+fralda descartavel|fraldas descartaveis,fralda_infantil,,,
+(sabonete|shampoo|shampu|xampu).*(medicinal|anti ?caspa|piolho|anti ?alergico)|(medicinal|anti caspa|anti piolho)$|^(sabonete|shampoo|shampu) e (sabonete|shampoo|shampu) medicinal|remedio para (queda de )?cabelos|sabonete para piolhos|remedio para piolho sabonete|^anti caspa$|creme dental medicinal,higiene_medicinal,,,"sabonete, xampu e creme dental medicinais"
+cotonete,cotonete,,,
+alcool em gel para maos,alcool_gel_maos,,,
+anti ?septico bucal|antiseptico bucal|desodorante bucal|cepacol|halitol|plax,antisseptico_bucal,,,
+fixador de dentadura|corega,fixador_dentadura,,,
+^odontologicos?$|produtos para cuidados bucais,odontologico_farmacia,,,
+bala de gengibre|balas de gengibre,bala_gengibre,,,
+manteiga de cacau|protetor labial,labial,,,
+^estojo|estojo$|etc estojo,estojo_higiene,1987:30;1987:96;1995:30;1995:96;2002:30;2002:96;2008:30;2008:89;2017:30;2017:89;2024:409,,"estojos de perfume, talco, sabonete, manicure, barbear"
+leite de colonia|leite de rosas,leite_colonia,,,
+barba|barbear|barbeador|gilete|prestobarba|lamina de barbear|^atra$|^g ii$|agua velva|agua nova,barba,1987:30;1987:96;1995:30;1995:96;2002:30;2002:96;2008:30;2008:89;2017:30;2017:89;2024:409,,
+perfume|colonia|lavanda,perfume,1987:30;1987:96;1995:30;1995:96;2002:30;2002:96;2008:30;2008:89;2017:30;2017:89;2024:409,,
+chapinha,chapinha,,,
+grampo|\bbob\b|pregador|prendedor|tiara|touca|rede (de|para) cabelo|pente|escova (de|para) cabelo|escova de cabelos|aplique|peruca|acessorios para cabelo|maquina de cortar cabelo|porta secador,acessorio_cabelo,1987:30;1987:96;1995:30;1995:96;2002:30;2002:96;2008:30;2008:89;2017:30;2017:89;2024:409,,
+limpeza de pele,pele_limpeza,1987:30;1987:96;1995:30;1995:96;2002:30;2002:96;2008:30;2008:89;2017:30;2017:89;2024:409,,
+cabelo|capilar|shampoo|shampu|xampu|condicionador|creme rinse|neutrox|\bhene\b|laque|brilhantina|bilcrem|agua de quina|reparador de pontas|definidor de cachos|alisante|creme amaciante|creme para pentear|tintura|cachos,cabelo_produto,1987:30;1987:96;1995:30;1995:96;2002:30;2002:96;2008:30;2008:89;2017:30;2017:89;2024:409,,
+sabonete,sabonete,1987:30;1987:96;1995:30;1995:96;2002:30;2002:96;2008:30;2008:89;2017:30;2017:89;2024:409,,
+pasta de dente|pasta dental|creme dental|gel dental|fio dental|fita dental,dental,,,
+^escova (de dente|dental|de dentes),escova_dente,,,
+^papel higienico$,papel_higienico,,,
+^absorvente( feminino| higienico)?$|coletor menstrual,absorvente,,,
+.,uso_pessoal,1987:30;1987:96;1995:30;1995:96;2002:30;2008:30;2008:89;2017:30;2017:89;2024:409,resto,"artigo de higiene e uso pessoal (resto dos quadros de higiene)"
+bucha|banho|pedra pome|desodorante|lenco|almiscar,uso_pessoal,2002:96,,"higiene em 2002:96, quadro que também tem bebidas"

@@ -1,0 +1,12 @@
+padrao,conceito,escopo,classe,nota
+"prestacao do imovel",prestacao_imovel,,,
+"terrenos? ou lotes?|lote doado",aquisicao_terreno,,,
+"aquisicao (do|de) (imovel|outros imoveis)|aquiscao de imovel|(entrada|parcelas|taxas|impostos) para aquisicao|imposto de transmissao|consorcio de (imovel|outros imoveis)|escritura de|outros impostos de outros imoveis",aquisicao_imovel,,,
+"^manutencao de jazigo",jazigo_manutencao,,,
+"construcao de jazigo|jazigo construcao|reforma de jazigo|sepultura|placa para jazigo",jazigo,,,
+"aquisicao de titulo de capitalizacao|titulo de capitalizacao aquisicao",titulo_capitalizacao_compra,,,
+"titulo de clube|cadeira cativa",titulo_clube,,,
+"^peculio( domiciliar)?$",peculio_compra,,,
+"carne(t)? de m[ae]s?rcadorias|carnet de mescadorias",carne_mercadoria,,,
+"protest",titulo_protestado,,,
+"pagamento de emprestimo|emprestimo pagamento|emprestimo consignado|pagamento de emprestimos|seguro de emprestimo|encargos financeiros de financiamento|emprestimo a terceiros|outros encargos financeiros",emprestimo_pagamento,,,
