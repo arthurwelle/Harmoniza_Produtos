@@ -1,0 +1,27 @@
+{
+ "onda": "2026-12-30_arthurwelle_armas",
+ "modo": "conversa",
+ "decisoes": {
+  "p01": {
+   "veredito": "aceita",
+   "motivo": "Arthur, conversa de 2026-12-30 (perguntas da onda): criar 38012; arma de caça fica com caça e pesca; taxa de manutenção fica em 41006.",
+   "revisor": "arthur",
+   "ts": "2026-12-30T19:40:00Z",
+   "movimentos": null
+  },
+  "p02": {
+   "veredito": "aceita",
+   "motivo": "Arthur, conversa de 2026-12-30 (perguntas da onda): 'Sim, corrigir junto' (armas para 38012, caça e pesca para 38009).",
+   "revisor": "arthur",
+   "ts": "2026-12-30T19:40:00Z",
+   "movimentos": null
+  },
+  "p03": {
+   "veredito": "aceita",
+   "motivo": "Arthur, conversa de 2026-12-30 (perguntas da onda): 'Fica com caça e pesca' e 'Fica em 41006'.",
+   "revisor": "arthur",
+   "ts": "2026-12-30T19:40:00Z",
+   "movimentos": null
+  }
+ }
+}

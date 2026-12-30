@@ -389,16 +389,17 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 37005 Artigos escolares | ve 38/0/1 | az 0/0/1 | ve 22/0/0 | ve 42/0/1 | az 0/0/0 | az 0/0/7 | 100 |
 | 37006 Outras educacao | az 0/0/1 | az 0/0/1 | az 0/0/0 | az 0/0/1 | az 0/0/0 | az 0/0/0 | 100 |
 | 37007 Aulas de esporte e atividade fisica | ve 0/100/0 | az 0/0/0 | ve 0/26/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 38001 Brinquedos e jogos | am 5/0/2 | az 0/0/0 | ve 6/0/0 | az 0/0/0 | ve 11/0/10 | az 0/0/6 | 100 |
+| 38001 Brinquedos e jogos | am 5/0/2 | az 0/0/0 | ve 6/0/0 | az 0/0/0 | ve 12/0/4 | az 0/0/1 | 100 |
 | 38002 Celular e acessorios | — 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38003 Periodicos livros e revistas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/2 | az 0/0/0 | az 0/0/0 | 100 |
-| 38005 Outras recreações | az 0/1/13 | az 0/0/27 | az 0/1/6 | az 0/1/4 | az 0/0/26 | az 0/0/16 | 100 |
+| 38005 Outras recreações | az 0/1/14 | az 0/0/21 | az 0/1/5 | am 0/1/4 | az 0/0/10 | az 0/0/8 | 100 |
 | 38006 Gastos com viagens | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 38007 Instrumentos musicais | az 0/0/43 | az 0/0/66 | az 0/0/24 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 38007 Instrumentos musicais | az 0/0/43 | az 0/0/67 | az 0/0/24 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38008 Espetáculos, eventos e passeios | az 0/0/0 | az 0/0/0 | az 0/0/2 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 38009 Esporte e lazer ativo | ve 89/4/10 | az 0/0/1 | ve 76/24/2 | ve 61/15/1 | ve 0/25/12 | az 0/0/16 | 100 |
-| 38010 Mídia, streaming e jogos eletrônicos | ve 0/21/0 | az 0/0/4 | ve 33/9/2 | ve 0/12/1 | am 3/0/12 | az 0/0/0 | 100 |
+| 38009 Esporte e lazer ativo | ve 89/4/9 | az 0/0/0 | ve 76/3/0 | ve 61/15/0 | ve 0/23/0 | az 0/0/0 | 100 |
+| 38010 Mídia, streaming e jogos eletrônicos | ve 0/21/1 | az 0/0/0 | ve 0/9/0 | ve 0/12/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38011 Academia | — 0/0/0 | — 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 38012 Armas de fogo, munição, porte e registr | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 39001 Fumo | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 39002 Cabeleireiro | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 39003 Manicuro e pedicuro | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -463,7 +464,6 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 2002:49040 [37003] outros=37007 val=0.170 · autoescola;aula_esporte;curso_profissional;curso_artes;curso_preparatorio · AUTO-ESCOLA (CURSO) / BASQUETEBOL (ESCOLINHA OU CURSO) / CURSO DE CABELEIREIRO / CURSO DE CAPACITACAO / CURSO DE CORTE E COSTURA / CURSO DE CULINARIA / CURSO DE
 - **E** 2002:28005 [38009] outros=38010 val=0.163 · clube_mensalidade;aluguel_midia · ASSOCIACAO RECREATIVA (MENSALIDADE E TAXA) / CLUBE ( MENSALIDADE E TAXA ) / CLUBE (MENSALIDADE E TAXA) / VIDEOCLUBE (TAXA)
 - **E** 2002:47007 [40005] outros=31002 val=0.160 · ~agua carro pipa;~agua esgoto imovel outro;energia_eletrica;~bujao gas imovel outro;~encanado gas imovel outro;~gasolina gerador;~imovel internet outro;~imovel lenha outro;~imovel luz outro;~40005:diesel oleo;~assinatura taxa televisao;~imovel outro residencial telefone · AGUA (CARRO PIPA) / AGUA E ESGOTO (OUTROS IMOVEIS) / ENERGIA ELETRICA, GAS, ETC. / ENERGIA ELETRICA,GAS ENCANADO,GAS DE BUJAO,LENHA,ETC. (OUTROS IMOVEIS) / GAS 
-- **E** 2002:28009 [38010] outros=38009 val=0.141 · aluguel_midia;aluguel_lazer · ALUGUEL DE FITA DE VIDEOCASSETE / ALUGUEL DE FITA VIDEOCASSETE
 - **E** 2008:28005 [38009] outros=38010 val=0.136 · clube_mensalidade;aluguel_midia · ASSOCIACAO RECREATIVA (MENSALIDADE E TAXA) / CLUBE (MENSALIDADE E TAXA) / MENSALIDADE DE CLUBE / TAXA DE CLUBE / VIDEOCLUBE (TAXA)
 - **E** 1987:2803 [37005] outros=38005 val=0.120 · papelaria;carnaval_artigo · AGENDA / ARRANJO PARA BOLO / BANDEIRINHAS PARA FESTA / BLOCO DE PAPEL / CARTOLINA / CARTÃO DE ANIVERSARIO / CARTÃO DE NATAL / CARTÃO DE VISITA / CLIPS / COLA / 
 - **E** 2002:29015 [36001] outros=36009 val=0.118 · remedio;massagem_estetica · ANTIFUNGICO / ANTIMICOTICO / CREME ANTIMICOTICO / CREME DERMATOLOGICO / CREME PARA O CORPO (MAO,PE, ETC.) / CREME PARA QUEIMADURAS / DERMATOLOGICO / GEL MASSAGE
@@ -493,7 +493,7 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 1987:6406 [05202] outros=05104 val=0.043 · ~creme milho;~farinha milho;~flor milho;~fuba;~fuba milho;~massa milho;~canjica massa;~milharina;~fuba puba;~milho puba;~milho semola · CREME DE MILHO / FARINHA DE MILHO / FLOR DE MILHO / FUBA / FUBA DE MILHO / MASSA DE MILHO / MASSA PARA CANJICA / MILHARINA / PUBA DE FUBA / PUBA DE MILHO / SEMO
 - **E** 1987:3305 [38001] outros=38009 val=0.042 · equip_esportivo;patins_skate · BODY BOARDING (PRANCHA DE SURF) / MOREY BOGGIES (PRANCHA DE SURF) / PATINS, SKATES, VELOCIPEDES, ETC. / PRANCHA DE SURF / SKATE / VELOCIPEDE
 - **E** 2017:17042 [32003] outros=38009 val=0.042 · ~colchao;camping_artigo;~colchonete · COLCHAO / COLCHAO INFLAVEL / COLCHONETE
-- **E** 2017:43006 [38001] outros=38009 val=0.035 · patins_skate;equip_esportivo;equitacao;mesa_jogo · ACESSORIOS PARA SKATE / BOIA DE BRACO / BOLA DE BASQUETEBOL / BOLA DE FUTEBOL / BOLA DE PINGUE-PONGUE / BOLA DE SINUCA / BOLA DE TENIS / BOLA DE VOLEIBOL / CANE
+- **E** 2017:43006 [38001] outros=38009 val=0.037 · patins_skate;equip_esportivo;equitacao;mesa_jogo · ACESSORIOS PARA SKATE / BOIA DE BRACO / BOLA DE BASQUETEBOL / BOLA DE FUTEBOL / BOLA DE PINGUE-PONGUE / BOLA DE SINUCA / BOLA DE TENIS / BOLA DE VOLEIBOL / CANE
 - **E** 2002:12004 [40006] outros=31007 val=0.035 · mudanca;~mudanca · MUDANCA / MUDANCA (DOMICILIO PRINCIPAL)
 - **E** 2002:33002 [38009] outros=38001 val=0.032 · brinquedo;equip_esportivo · BALDINHO DE PRAIA / BOIA DE BRACO / BOLA (EXCETO DE CRIANCA) / BOLA DE PINGUE-PONGUE / BOLA DE SINUCA / BOLA DE TENIS / CANELEIRA / CHUTEIRA / EQUIPAMENTOS DE E
 - **E** 2002:69037 [07403] outros=08103 val=0.032 · ~carne especificada nao porco primeira;~carne especificada nao osso porco;~lombinho porco;~lombo porco;~lombo porco recheado temperado · CARNE DE PORCO DE PRIMEIRA (NAO ESPECIFICADA) / CARNE DE PORCO SEM OSSO (NAO ESPECIFICADA) / LOMBINHO DE PORCO / LOMBO DE PORCO / LOMBO DE PORCO RECHEADO E TEMP
@@ -548,7 +548,6 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 1987:6741 [12204] outros=12201;12302 val=0.005 · ~cacarola italiana;~base doce ovo;~doce ovo;~amendoa doce ovo;~fio ovo;~anjo papo;~clara pastel santa;~quindim;~ovo schimier;~suspiro · CAÇAROLA ITALIANA / DOCE A BASE DE OVOS / DOCE DE OVOS / DOCE DE OVOS COM AMENDOA / FIOS DE OVOS / PAPO DE ANJO / PASTEIS DE SANTA CLARA / QUINDIM / SCHIMIER DE
 - **E** 2008:49091 [37002] outros=37003 val=0.005 · extensao;curso_profissional · OUTROS CURSOS DE ATUALIZACAO, APERFEICOAMENTO OU EXTENSAO / OUTROS CURSOS DE CAPACITACAO PROFISSIONAL
 - **E** 1987:6621 [03118] outros=03111 val=0.004 · ~galego laranja limao sanguinea;~balao limao;~bergamota limao;~boi limao;~galego limao;~limao verdadeiro;~limao vermelho;~03205:limao vinagre · LARANJA SANGUINEA (LIMÃO GALEGO) / LIMÃO BALÃO / LIMÃO BERGAMOTA / LIMÃO BOI / LIMÃO GALEGO / LIMÃO VERDADEIRO / LIMÃO VERMELHO / LIMÃO VINAGRE
-- **E** 2017:28013 [38010] outros=38009 val=0.004 · jogo_ficha;jogo_online · FLIPERAMA (FICHA) / JOGOS ELETRONICOS (FICHA) / JOGOS ELETRONICOS (INTERNET) / VIDEOGAME (FICHA)
 - **E** 2008:50017 [34007] outros=41004 val=0.004 · ~satelite seguranca veicular via;~satelite seguranca servico via · SEGURANCA VEICULAR VIA SATELITE / SERVICO DE SEGURANCA VIA SATELITE
 - **E** 2002:65011 [02103] outros=13210 val=0.004 · ~ano cebola cebolinha todo verde;~cebolinha;~ano cebolinha todo;~cebolinha desidratada;~cebolinha verde · CEBOLA DE TODO O ANO (CEBOLINHA VERDE) / CEBOLINHA / CEBOLINHA DE TODO O ANO / CEBOLINHA DESIDRATADA / CEBOLINHA VERDE
 - **E** 2017:70012 [13207] outros=13210 val=0.004 · ~colorau;~colorau pimenta;~colorifico;~urucu;~urucum · COLORAU / COLORAU COM PIMENTA / COLORIFICO / URUCU / URUCUM
@@ -596,3 +595,5 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 1987:6536 [02201] outros=02202 val=0.001 · ~abobora agua d;~abobora praia;~abobora verde · ABOBORA D'AGUA / ABOBORA DA PRAIA / ABOBORA VERDE
 - **E** 1987:9289 [07506] outros=16104 val=0.000 · ~pele porco preparada;~pururuca · PELE DE PORCO PREPARADA / PURURUCA
 - **E** 2002:64013 [05105] outros=05103;16113 val=0.000 · ~cereal fibra;~fibra soja;~fibra trigo;~fibra germe glutem trigo;~gluten · FIBRA DE CEREAIS / FIBRA DE SOJA / FIBRA DE TRIGO / GERME,GLUTEM E FIBRA DE TRIGO / GLUTEN
+- **E** 2002:95038 [33006] outros=32003 val=0.000 · ~corda roupa;~corda varal · CORDA DE ROUPA / CORDA DE VARAL
+- **E** 2017:65056 [16113] outros=05104 val=0.000 · ~complemento soja vitaminico;~proteina soja;~proteina vegetal · COMPLEMENTO VITAMINICO DE SOJA / PROTEINA DE SOJA / PROTEINA VEGETAL

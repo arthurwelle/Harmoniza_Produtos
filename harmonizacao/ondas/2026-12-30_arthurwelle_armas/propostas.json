@@ -1,0 +1,108 @@
+{
+ "onda": "2026-12-30_arthurwelle_armas",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Grupo próprio para armas de fogo, munição, porte e registro (38012); caça e pesca de 2017/2024 sai de brinquedos.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "CRIAR",
+   "titulo": "Armas de fogo, munição, porte e registro",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:3307",
+      "1995:3307",
+      "2002:33007",
+      "2008:33004",
+      "2017:43011",
+      "2024:424013",
+      "1987:3309",
+      "1987:3310",
+      "1995:3309",
+      "1995:3310",
+      "2002:33009",
+      "2002:33010",
+      "2008:33006",
+      "2008:33007"
+     ],
+     "para": "NOVO:armas"
+    }
+   ],
+   "novos_grupos": {
+    "armas": {
+     "nome": "Armas de fogo, munição, porte e registro",
+     "nivel1": "38. Recreacao_e_cultura",
+     "nivel2": "Recreacao_e_cultura",
+     "codigo_sugerido": "38012"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Arma de fogo e munição fora de caça tem código próprio nas seis edições: 1987/1995 q33 3307, 2002 33007, 2008 33004 (em 38005), 2017 43011 e 2024 424013 (em 38001 Brinquedos e jogos). Porte e registro de arma: 1987 a 2008, q33 (38005); não existem em 2017 e 2024. Tradutor do IBGE: 2008 33004/33006/33007 e 2017 43011 em Recreação e cultura (8.5 Outras).",
+   "motivo_ia": "Tira armas do resto (38005) e de brinquedos (38001, em 2017 e 2024) e dá uma série própria. Fica em Recreação, como no IBGE.",
+   "conflito": null,
+   "pendencias": [
+    "2026-12-30_arthurwelle#q1"
+   ],
+   "impacto": "14 células; grupo com dado nas 6 edições (porte e registro só até 2008)."
+  },
+  {
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "Caça e pesca de 2017 e 2024 para Esporte e lazer ativo",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:43012",
+      "2024:424014"
+     ],
+     "para": "38009"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "2017 43012 e 2024 424014 juntam arma de caça e material de pesca e estão em 38001 Brinquedos e jogos. De 1987 a 2008 caça e pesca estão em 38009 (1987:3308, 2002:33008, 2008:33005 e as células de pesca).",
+   "motivo_ia": "Série prevalece: caça e pesca é prática esportiva (ADR 0018), não brinquedo.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células de 38001 para 38009."
+  },
+  {
+   "id": "p03",
+   "tipo": "MANTER",
+   "titulo": "Arma de caça com caça e pesca; taxa de manutenção em 41006",
+   "movimentos": [],
+   "celulas_analisadas": [
+    "1987:3308",
+    "2002:33008",
+    "2008:33005",
+    "1995:4830",
+    "2002:48030",
+    "2008:48030"
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1",
+    "R6"
+   ],
+   "evidencia": "Arma de caça tem célula própria só em 1987, 2002 e 2008; em 2017 e 2024 divide célula com material de pesca. Taxa de manutenção de armas (1995 a 2008, q48) está em 41006 e o tradutor do IBGE 2008 a põe em Outras despesas correntes.",
+   "motivo_ia": "Arma de caça em 38012 quebraria a série em 2017. A taxa fora do consumo segue o IBGE.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "nenhuma mudança."
+  }
+ ]
+}

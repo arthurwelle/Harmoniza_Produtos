@@ -60,7 +60,7 @@ def main() -> None:
                         ctx_cache[onda][f"{pr['id']}|{x['cel']}"] = x.get("grupo", "")
         return ctx_cache[onda].get(f"{pid}|{c}", "")
     if not dec.empty:
-        aplicadas = dec[dec["veredito"].isin(["aceita", "modificada"])].sort_values(["onda", "_ordem"])
+        aplicadas = dec[dec["veredito"].isin(["aceita", "modificada"])].sort_values("_seq")
         for r in aplicadas.itertuples():
             de_unico = separa(r.de)[0] if len(separa(r.de)) == 1 else ""
             for mov in txt_movimentos(r.movimentos):

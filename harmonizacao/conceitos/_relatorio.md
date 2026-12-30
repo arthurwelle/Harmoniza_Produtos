@@ -1,6 +1,6 @@
 # Conceitos — aplicação do dicionário (ADR 0017)
 
-343 regras em 10 arquivos · 53758 linhas · 9650 com conceito · 319 conceitos
+349 regras em 10 arquivos · 53758 linhas · 9650 com conceito · 325 conceitos
 
 ## Cobertura por família (grupo atual da linha)
 
@@ -13,7 +13,7 @@
 | 34 | 1078 | 45 | 4.2 | 0 | — |
 | 35 | 728 | 728 | 100.0 | 1 | sim |
 | 36 | 2012 | 2012 | 100.0 | 0 | sim |
-| 37 | 1161 | 1161 | 100.0 | 28 | sim |
+| 37 | 1161 | 1161 | 100.0 | 29 | sim |
 | 38 | 1964 | 1964 | 100.0 | 0 | sim |
 | 39 | 580 | 23 | 4.0 | 0 | — |
 | 40 | 1272 | 110 | 8.6 | 0 | — |
@@ -60,19 +60,20 @@ Candidatas a erro de alocação, ou regra larga demais (usar escopo).
 - regra 37_educacao:50 → linhas da família 38: 3 · 1987:2808 PASTA DE PLASTICO (NÃO ESCOLAR) [38005]; 1987:2810 FICHARIO PARA CARTAS [38005]; 1987:2811 PASTA SUSPENSA [38005]
 - regra 37_educacao:50 → linhas da família 40: 11 · 2017:32051 TELA PARA PINTURA [40006]; 2017:32052 CAVALETE DE PINTURA DE TELA [40006]; 2017:32072 DIARIO [40006]; 2017:32074 NAO TECIDO [40006]; 2017:32074 TECIDO TNT [40006]; 2017:32086 CRACHA [40006]
 - regra 38_recreacao:11 → linhas da família 32: 1 · 2008:17012 PORTA-REVISTA [32003]
-- regra 38_recreacao:19 → linhas da família 32: 2 · 2008:15123 ACESSORIOS DE VIDEO GAME [32004]; 2017:9015 ALUGUEL DE CONSOLE DE VIDEO GAME [32005]
-- regra 38_recreacao:22 → linhas da família 31: 11 · 2002:28055 CARTAO DE TELEFONE CELULAR [31003]; 2008:28023 CARTAO DE TELEFONE CELULAR [31003]; 2008:28024 CONTA DE APARELHO NEXTEL [31003]; 2008:28024 CONTA DE TELEFONE CELULAR [31003]; 2017:44001 CARTAO DE TELEFONIA CELULAR [31003]; 2017:44001 RECARGA DE CELULAR [31003]
-- regra 38_recreacao:22 → linhas da família 40: 1 · 2024:428015 PACOTE DE SERVICOS DE OUTROS IMOVEIS (FI [40005]
-- regra 38_recreacao:44 → linhas da família 40: 4 · 2002:28012 FESTA JUNINA (INGRESSO) [40003]; 2002:28012 INGRESSO EM FESTA JUNINA [40003]; 2002:28012 INGRESSO EM QUERMESSE [40003]; 2002:28012 QUERMESSE (INGRESSO) [40003]
-- regra 38_recreacao:47 → linhas da família 40: 2 · 2002:28012 PARQUE DE DIVERSOES [40003]; 2002:28012 PESCARIA (EM PARQUE DE DIVERSOES) [40003]
+- regra 38_recreacao:20 → linhas da família 32: 2 · 2008:15123 ACESSORIOS DE VIDEO GAME [32004]; 2017:9015 ALUGUEL DE CONSOLE DE VIDEO GAME [32005]
+- regra 38_recreacao:23 → linhas da família 31: 11 · 2002:28055 CARTAO DE TELEFONE CELULAR [31003]; 2008:28023 CARTAO DE TELEFONE CELULAR [31003]; 2008:28024 CONTA DE APARELHO NEXTEL [31003]; 2008:28024 CONTA DE TELEFONE CELULAR [31003]; 2017:44001 CARTAO DE TELEFONIA CELULAR [31003]; 2017:44001 RECARGA DE CELULAR [31003]
+- regra 38_recreacao:23 → linhas da família 40: 1 · 2024:428015 PACOTE DE SERVICOS DE OUTROS IMOVEIS (FI [40005]
+- regra 38_recreacao:47 → linhas da família 40: 4 · 2002:28012 FESTA JUNINA (INGRESSO) [40003]; 2002:28012 INGRESSO EM FESTA JUNINA [40003]; 2002:28012 INGRESSO EM QUERMESSE [40003]; 2002:28012 QUERMESSE (INGRESSO) [40003]
+- regra 38_recreacao:50 → linhas da família 40: 2 · 2002:28012 PARQUE DE DIVERSOES [40003]; 2002:28012 PESCARIA (EM PARQUE DE DIVERSOES) [40003]
 - regra 38_recreacao:6 → linhas da família 34: 6 · 2024:421041 INTEGRACAO TREM-METRO [34001]; 2024:421042 INTEGRACAO TREM-ONIBUS [34001]; 2024:421043 INTEGRACAO METRO-ONIBUS [34001]; 2024:421044 INTEGRACAO BARCA-TREM [34001]; 2024:421045 INTEGRACAO BARCA-ONIBUS [34001]; 2024:421046 INTEGRACAO BARCA-METRO [34001]
-- regra 38_recreacao:62 → linhas da família 32: 2 · 1987:1651 LUNETA [32003]; 1987:1651 TELESCOPIO [32003]
-- regra 38_recreacao:63 → linhas da família 32: 1 · 1995:1684 MATERIAL OU INSTRUMENTO PARA REVELAÇÃO F [32003]
-- regra 38_recreacao:64 → linhas da família 32: 4 · 1987:1610 FLASH ELETRONICO [32004]; 1987:1611 MAQUINA FOTOGRAFICA [32004]; 1995:1610 FLASH ELETRÔNICO [32004]; 1995:1611 MÁQUINA FOTOGRAFICA [32004]
-- regra 38_recreacao:65 → linhas da família 32: 4 · 2002:15081 ACESSORIOS DE IMPRESSORA [32004]; 2008:28047 FITA DE FILMADORA [32004]; 2017:28038 FITA DE FILMADORA [32004]; 2024:412096 FITA DE FILMADORA [32004]
-- regra 38_recreacao:68 → linhas da família 40: 6 · 1987:4025 ALBUM DE SELOS [40006]; 1987:4025 SELOS (HOBBY) [40006]; 1995:4025 SELO (HOBBY) [40006]; 2002:40025 ALBUM DE CARTOES [40006]; 2002:40025 ALBUM DE SELOS [40006]; 2002:40025 SELO (HOBBY) [40006]
-- regra 38_recreacao:73 → linhas da família 32: 2 · 2008:17024 COLCHAO INFLAVEL [32003]; 2017:17042 COLCHAO INFLAVEL [32003]
-- regra 38_recreacao:76 → linhas da família 33: 18 · 1987:3302 BOLA DE PING-PONG [33004]; 1987:3302 BOLA DE SINUCA [33004]; 1987:3302 BOLA DE TENIS [33004]; 1987:3302 BOLA,RAQUETE E OUTROS EQUIPAMENTOS PARA  [33004]; 1987:3302 CANELEIRA (FUTEBOL) [33004]; 1987:3302 CHUTEIRA [33004]
+- regra 38_recreacao:67 → linhas da família 32: 2 · 1987:1651 LUNETA [32003]; 1987:1651 TELESCOPIO [32003]
+- regra 38_recreacao:68 → linhas da família 32: 1 · 1995:1684 MATERIAL OU INSTRUMENTO PARA REVELAÇÃO F [32003]
+- regra 38_recreacao:69 → linhas da família 32: 4 · 1987:1610 FLASH ELETRONICO [32004]; 1987:1611 MAQUINA FOTOGRAFICA [32004]; 1995:1610 FLASH ELETRÔNICO [32004]; 1995:1611 MÁQUINA FOTOGRAFICA [32004]
+- regra 38_recreacao:70 → linhas da família 32: 1 · 2002:15081 ACESSORIOS DE IMPRESSORA [32004]
+- regra 38_recreacao:71 → linhas da família 32: 3 · 2008:28047 FITA DE FILMADORA [32004]; 2017:28038 FITA DE FILMADORA [32004]; 2024:412096 FITA DE FILMADORA [32004]
+- regra 38_recreacao:74 → linhas da família 40: 6 · 1987:4025 ALBUM DE SELOS [40006]; 1987:4025 SELOS (HOBBY) [40006]; 1995:4025 SELO (HOBBY) [40006]; 2002:40025 ALBUM DE CARTOES [40006]; 2002:40025 ALBUM DE SELOS [40006]; 2002:40025 SELO (HOBBY) [40006]
+- regra 38_recreacao:79 → linhas da família 32: 2 · 2008:17024 COLCHAO INFLAVEL [32003]; 2017:17042 COLCHAO INFLAVEL [32003]
+- regra 38_recreacao:82 → linhas da família 33: 18 · 1987:3302 BOLA DE PING-PONG [33004]; 1987:3302 BOLA DE SINUCA [33004]; 1987:3302 BOLA DE TENIS [33004]; 1987:3302 BOLA,RAQUETE E OUTROS EQUIPAMENTOS PARA  [33004]; 1987:3302 CANELEIRA (FUTEBOL) [33004]; 1987:3302 CHUTEIRA [33004]
 - regra 41_outras_correntes:10 → linhas da família 43: 1 · 2024:433036 OUTROS ENCARGOS FINANCEIROS, SEGUROS, CO [43001]
 - regra 41_outras_correntes:13 → linhas da família 40: 6 · 2002:44001 CERTIDAO DE CASAMENTO [40004]; 2002:44001 CERTIDAO DE NASCIMENTO [40004]; 2002:44007 CERTIDAO DA POLINTER [40004]; 2008:44001 CERTIDAO DE CASAMENTO [40004]; 2008:44001 CERTIDAO DE NASCIMENTO [40004]; 2008:44007 CERTIDAO DA POLINTER [40004]
 - regra 41_outras_correntes:15 → linhas da família 40: 2 · 2002:48007 SEGURO DE ACIDENTES PESSOAIS [40005]; 2002:48008 SEGURO DE VIDA [40005]
@@ -183,9 +184,9 @@ Candidatas a erro de alocação, ou regra larga demais (usar escopo).
 - regra 44_rendas:8 → linhas da família 47: 1 · 1995:5400 OUTROS RECEBIMENTOS, RECEITAS, EMPRESTIM [47004]
 - regra 44_rendas:9 → linhas da família 47: 4 · 1987:5401 IMPOSTO DE RENDA RETIDO NA FONTE [47004]; 1987:5402 IMPOSTO DE RENDA ANTECIPADO (CARNET-LEÃO [47004]; 1987:5601 IMPOSTO DE RENDA RETIDO NA FONTE E ANTEC [47004]; 1995:5490 IMPOSTO DE RENDA RETIDO NA FONTE E ANTEC [47004]
 
-## Conflitos de precedência (34)
+## Conflitos de precedência (35)
 
-- 1987:4304 `CURSO EM FITA CASSETE` → curso_midia (37_educacao:18) × 38_recreacao:66=midia_gravada
+- 1987:4304 `CURSO EM FITA CASSETE` → curso_midia (37_educacao:18) × 38_recreacao:72=midia_gravada
 - 1987:4306 `ASSINATURA DE PERIODICO TECNICO` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
 - 1987:4308 `LIVROS E REVISTAS TECNICAS E OUTROS LIVROS DIDATICOS` → livro_didatico (37_educacao:6) × 38_recreacao:11=leitura
 - 1987:4308 `REVISTA TECNICA` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
@@ -195,13 +196,13 @@ Candidatas a erro de alocação, ou regra larga demais (usar escopo).
 - 1995:4908 `LIVRO E REVISTA TECNICA E OUTROS LIVROS DIDATICOS` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
 - 2002:29091 `ANTI-SEPTICO BUCAL` → antisseptico_bucal (35_higiene:8) × 36_saude:8=antisseptico
 - 2002:48013 `SEGURO-EDUCACAO` → financiamento_educacao (37_educacao:36) × 41_outras_correntes:15=seguro_outro
-- 2002:49004 `CURSO EM FITA CASSETE` → curso_midia (37_educacao:18) × 38_recreacao:66=midia_gravada
+- 2002:49004 `CURSO EM FITA CASSETE` → curso_midia (37_educacao:18) × 38_recreacao:72=midia_gravada
 - 2002:49006 `ASSINATURA DE PERIODICO TECNICO` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
 - 2002:49008 `LIVRO E REVISTA TECNICA` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
 - 2002:49008 `LIVRO E REVISTA TECNICA E OUTROS LIVROS DIDATICOS` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
 - 2002:49008 `REVISTA TECNICA` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
 - 2008:48013 `SEGURO-EDUCACAO` → financiamento_educacao (37_educacao:36) × 41_outras_correntes:15=seguro_outro
-- 2008:49004 `CURSO EM FITA CASSETE` → curso_midia (37_educacao:18) × 38_recreacao:66=midia_gravada
+- 2008:49004 `CURSO EM FITA CASSETE` → curso_midia (37_educacao:18) × 38_recreacao:72=midia_gravada
 - 2008:49006 `ASSINATURA DE PERIODICO TECNICO` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
 - 2008:49008 `LIVRO E REVISTA TECNICA` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
 - 2008:49008 `LIVRO TECNICO, REVISTA TECNICA E OUTROS LIVROS DIDATICOS` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
@@ -212,7 +213,8 @@ Candidatas a erro de alocação, ou regra larga demais (usar escopo).
 - 2017:49032 `REVISTA TECNICA IMPRESSA` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
 - 2017:49033 `LIVRO TECNICO, REVISTA TECNICA OU OUTRO LIVRO DIDATICO DIGITAL` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
 - 2017:49076 `ASSINATURA DE PERIODICO TECNICO` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
-- 2024:201005 `PACOTE DE SERVICOS (FIXO E/OU CELULAR E/OU INTERNET E/OU TV POR ASSINATURA E/OU STREAMING)` → pacote_telecom (31_servicos:7) × 38_recreacao:22=servico_telefonia
+- 2024:201005 `PACOTE DE SERVICOS (FIXO E/OU CELULAR E/OU INTERNET E/OU TV POR ASSINATURA E/OU STREAMING)` → pacote_telecom (31_servicos:7) × 38_recreacao:23=servico_telefonia
+- 2024:429032 `AULA DE OUTRA ATIVIDADE ESPORTIVA` → aula_esporte (37_educacao:17) × 38_recreacao:32=pratica_esportiva_servico
 - 2024:430034 `AQUISICAO DE CURSOS (SOB DEMANDA OU ON-LINE)` → curso_midia (37_educacao:18) × 38_recreacao:14=compra_digital
 - 2024:430037 `LIVRO TECNICO, REVISTA TECNICA OU OUTRO LIVRO DIDATICO IMPRESSO` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
 - 2024:430038 `LIVRO TECNICO, REVISTA TECNICA OU OUTRO LIVRO DIDATICO DIGITAL` → livro_didatico (37_educacao:5) × 38_recreacao:11=leitura
@@ -224,4 +226,4 @@ Candidatas a erro de alocação, ou regra larga demais (usar escopo).
 
 - 36_saude:68 `medicao de glicose`
 - 36_saude:69 `fralda geriatrica`
-- 38_recreacao:21 `sistema operacional|softwares programas`
+- 38_recreacao:22 `sistema operacional|softwares programas`
