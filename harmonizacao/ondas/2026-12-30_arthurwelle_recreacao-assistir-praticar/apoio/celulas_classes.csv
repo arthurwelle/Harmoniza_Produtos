@@ -1,0 +1,633 @@
+cel,Ano,Quadro_H,de,classe,nclasses,itens,valor,Desc_Quadro
+1987:3201,1987,32,38004,A,1,CINEMA,0.19496256,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3202,1987,32,38004,A,1,DANÇA CLASSICA | OPERA | TEATRO,0.10357386,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3203,1987,32,38004,A,1,FUTEBOL,0.06498752000000001,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3204,1987,32,38004,A,1,"BASQUETEBOL | CORRIDA AUTOMOBILISTICA | FUTEBOL DE SALÃO | TENIS (INGRESSO) | VOLEIBOL, BASQUETEBOL, ETC.",0.0040617200000000004,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3211,1987,32,38004,A,1,SHOW,0.044678920000000004,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3212,1987,32,38004,A,1,PARQUE DE DIVERSÕES,0.022339460000000002,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3213,1987,32,38004,A,1,JARDIM ZOOLOGICO,0.0,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3214,1987,32,38004,A,1,MUSEU,0.0,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3219,1987,32,38004,A,1,CIRCO,0.0040617200000000004,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3220,1987,32,38004,A,1,BOITE,0.02437032,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3223,1987,32,38004,A,1,BAR OU BARZINHO (COUVERT ARTISTICO),0.01218516,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3224,1987,32,38004,A,1,"CLUBE (INGRESSO PARA BAILE, FESTA, ETC.)",0.07108010000000001,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3226,1987,32,38004,A,1,DANCETERIA | DISCOTECA,0.020308600000000003,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3227,1987,32,38004,A,1,KARAOKE,0.0,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3228,1987,32,38004,A,1,"ALUGUEL DE CLUBE, TEATRO, ETC. PARA SHOW | LOCAÇÃO DE CLUBE, TEATRO, ETC. PARASHOW",0.0,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1995:2801,1995,28,38004,A,1,CINEMA,0.1429014,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2802,1995,28,38004,A,1,TEATRO,0.0463464,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2803,1995,28,38004,A,1,FUTEBOL,0.0560019,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2804,1995,28,38004,A,1,"VOLEIBOL, BASQUETEBOL, ETC.",0.0019311,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2811,1995,28,38004,A,1,SHOW,0.0115866,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2812,1995,28,38004,A,1,PARQUE DE DIVERSÕES,0.017379900000000004,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2813,1995,28,38004,A,1,JARDIM ZOOLÓGICO,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2814,1995,28,38004,A,1,MUSEU,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2818,1995,28,38004,A,1,EXPOSIÇÃO (INGRESSO),0.0038622,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2819,1995,28,38004,A,1,CIRCO,0.0019311,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2820,1995,28,38004,A,1,"BOITE, DANCETERIA E DISCOTECA",0.30897600000000003,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2828,1995,28,38004,A,1,"ALUGUEL DE CLUBE, TEATRO, ETC., PARA SHOW",0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2832,1995,28,38004,A,1,PLANETÁRIO,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2833,1995,28,38004,A,1,HIDRELÉTRICA,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2835,1995,28,38004,A,1,RINHA (INGRESSO),0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2836,1995,28,38004,A,1,RODEIO (INGRESSO),0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2838,1995,28,38004,A,1,SERESTA,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+2002:28001,2002,28,38004,A,1,CINEMA,0.20645142,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28002,2002,28,38004,A,1,DANCA CLASSICA | OPERA | TEATRO,0.04018182,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28003,2002,28,38004,A,1,FUTEBOL,0.06096552000000001,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28004,2002,28,38004,A,1,"BASQUETEBOL | CORRIDA AUTOMOBILISTICA | FUTEBOL DE SALAO | TENIS (INGRESSO) | VOLEIBOL,BASQUETEBOL,ETC.",0.00554232,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28011,2002,28,38004,A,1,SHOW,0.015241380000000002,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28013,2002,28,38004,A,1,JARDIM ZOOLOGICO,0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28014,2002,28,38004,A,1,MUSEU,0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28018,2002,28,38004,A,1,EXPOSICAO (INGRESSO) | FEIRA DE INFORMATICA (INGRESSO),0.00277116,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28019,2002,28,38004,A,1,CIRCO,0.00277116,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28020,2002,28,38005,A,1,"BAR (COUVERT ARTISTICO) | BOITE, DANCETERIA, DISCOTECA | BOITE,DANCETERIA E DISCOTECA | CLUBE (BAILE E FESTA) | DANCETERIA | DISCOTECA | FORRO (INGRESSO) | INGRESSO DE FORRO | KARAOKE",0.32535455999999996,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28028,2002,28,38004,A,1,"ALUGUEL DE CLUBE,TEATRO,ETC. PARA SHOW | LOCACAO DE CLUBE,TEATRO,ETC. PARA SHOW",0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28032,2002,28,38004,A,1,PLANETARIO,0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28033,2002,28,38004,A,1,HIDRELETRICA,0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28035,2002,28,38004,A,1,RINHA (INGRESSO),0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28036,2002,28,38004,A,1,RODEIO (INGRESSO),0.00277116,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28038,2002,28,38004,A,1,SERESTA,0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28057,2002,28,38004,A,1,FESTA COMUNITARIA,0.00415674,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28058,2002,28,38004,A,1,PASSEIO (INGRESSO),0.00138558,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28059,2002,28,38004,A,1,CARNAVAL (INGRESSO),0.00277116,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2008:28001,2008,28,38004,A,1,CINEMA (INGRESSO),0.15883305,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28002,2008,28,38004,A,1,TEATRO (INGRESSO),0.032965350000000004,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28003,2008,28,38004,A,1,FUTEBOL (INGRESSO),0.0379601,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28004,2008,28,38004,A,1,BASQUETEBOL (INGRESSO) | CORRIDA AUTOMOBILISTICA (INGRESSO) | FUTEBOL DE SALAO (INGRESSO) | OUTROS EVENTOS ESPORTIVOS (INGRESSO) | TENIS (INGRESSO) | VOLEIBOL (INGRESSO),0.00299685,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28011,2008,28,38004,A,1,SHOW (INGRESSO),0.0379601,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28012,2008,28,38004,A,1,PARQUE DE DIVERSOES (INGRESSO) | PESCARIA EM PARQUE DE DIVERSOES,0.01498425,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28013,2008,28,38004,A,1,JARDIM ZOOLOGICO (INGRESSO),0.00099895,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28014,2008,28,38004,A,1,MUSEU (INGRESSO),0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28018,2008,28,38005,A,1,EXPOSICAO OU FEIRA (INGRESSO) | FEIRA DE INFORMATICA (INGRESSO),0.00441392,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28019,2008,28,38004,A,1,CIRCO (INGRESSO),0.00299685,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28020,2008,28,38004,A,1,"BAR (COUVERT ARTISTICO) | BOITE (INGRESSO) | BOITE, DANCETERIA, DISCOTECA, ETC. | DANCETERIA (INGRESSO) | DISCOTECA (INGRESSO) | FORRO (INGRESSO) | KARAOKE (INGRESSO) | VIDEOKE (INGRESSO)",0.26871754999999997,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28027,2008,28,38004,A,1,PONTOS TURISTICOS (INGRESSO),0.00099895,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28028,2008,28,38004,A,1,"ALUGUEL DE CLUBE, TEATRO, ETC. PARA DIVERSAO | LOCACAO DE CLUBE, TEATRO, ETC. PARA DIVERSAO",0.0039958,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28032,2008,28,38004,A,1,PLANETARIO (INGRESSO),0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28033,2008,28,38004,A,1,HIDRELETRICA (INGRESSO),0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28035,2008,28,38004,A,1,RINHA (INGRESSO),0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28036,2008,28,38004,A,1,RODEIO (INGRESSO),0.0019979,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28038,2008,28,38004,A,1,SERESTA (INGRESSO),0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28046,2008,28,38004,A,1,OPERA (INGRESSO),0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28056,2008,28,38004,A,1,BAILE E FESTA EM CLUBE (INGRESSO),0.0239748,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28059,2008,28,38004,A,1,DANCA CLASSICA (INGRESSO),0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:45014,2008,45,38004,A,2,ABADA | BAILE DE CARNAVAL | CARNAVAL (INGRESSO) | DESFILE DE ESCOLA DE SAMBA | PRODUTOS DE CARNAVAL,0.0,"Quadro 45 - Cerimônias familiares, práticas religiosas, outras festas e recepções"
+2008:45016,2008,45,38004,A,1,FESTA COMUNITARIA,0.0,"Quadro 45 - Cerimônias familiares, práticas religiosas, outras festas e recepções"
+2017:28001,2017,28,38005,A,1,CINEMA (INGRESSO),0.24379214999999999,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28002,2017,28,38005,A,1,TEATRO (INGRESSO),0.03737580000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28003,2017,28,38005,A,1,MUSEU (INGRESSO),0.006795600000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28004,2017,28,38005,A,1,FEIRA DE INFORMATICA (INGRESSO) | FEIRA OU EXPOSICAO (INGRESSO),0.014440650000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28005,2017,28,38005,A,1,CIRCO (INGRESSO),0.0118923,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28006,2017,28,38005,A,1,PARQUE DE DIVERSAO (INGRESSO) | PESCARIA (PARQUE DE DIVERSAO),0.03312855,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28007,2017,28,38005,A,1,BAR (COUVERT ARTISTICO) | FORRO (INGRESSO) | SERESTA (INGRESSO) | SHOW (INGRESSO),0.18093285,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28008,2017,28,38005,A,1,BAILE OU FESTA (INGRESSO),0.07899885000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28009,2017,28,38005,A,1,"BOATE (INGRESSO) | CASA NOTURNA (INGRESSO) | DANCETERIA (INGRESSO) | DANCETERIA, BOATE OU CASA NOTURNA (INGRESSO) | DISCOTECA (INGRESSO)",0.057762600000000004,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28010,2017,28,38005,A,1,FUTEBOL DE CAMPO (INGRESSO),0.030580200000000005,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28011,2017,28,38004,A,1,VOLEIBOL (INGRESSO),0.00052905,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28012,2017,28,38004,A,1,AUTOMOBILISMO (INGRESSO),0.00052905,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28042,2017,28,38005,A,1,BASQUETEBOL (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28043,2017,28,38005,A,1,FUTEBOL DE SALAO (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28044,2017,28,38004,A,1,TENIS (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28045,2017,28,38004,A,1,RODEIO (INGRESSO),0.00052905,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28047,2017,28,38004,A,1,JARDIM ZOOLOGICO (INGRESSO),0.00052905,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28048,2017,28,38005,A,1,PONTO TURISTICO (INGRESSO),0.0008494500000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28049,2017,28,38004,A,1,OPERA (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28050,2017,28,38005,A,1,DANCA CLASSICA (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28053,2017,28,38004,A,1,USO DO KARAOKE | USO DO VIDEOKE,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28067,2017,28,38005,A,1,BALNEARIO (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28071,2017,28,38005,A,1,FUTEBOL AMERICANO (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28072,2017,28,38005,A,1,LUTA (INGRESSO),0.0008494500000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28073,2017,28,38005,A,1,MOTOCICLISMO (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28078,2017,28,38005,A,1,VAQUEJADA (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2024:407008,2024,407,38005,A,1,CINEMA (INGRESSO),0.07821498,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407009,2024,407,38005,A,1,TEATRO (INGRESSO),0.034186680000000004,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407010,2024,407,38005,A,1,MUSEU (INGRESSO),0.007251719999999999,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407011,2024,407,38005,A,1,FEIRA OU EXPOSICAO (INGRESSO),0.01139556,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407012,2024,407,38005,A,1,CIRCO (INGRESSO),0.0077697,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407013,2024,407,38005,A,1,PARQUE DE DIVERSAO (INGRESSO),0.02279112,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407014,2024,407,38005,A,1,SHOW (INGRESSO),0.17041541999999998,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407015,2024,407,38005,A,1,BAILE OU FESTA (INGRESSO),0.04040244,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407016,2024,407,38005,A,1,"DANCETERIA, BOATE OU CASA NOTURNA (INGRESSO)",0.013985460000000002,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407017,2024,407,38005,A,1,FUTEBOL DE CAMPO (INGRESSO),0.02538102,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407018,2024,407,38004,A,1,VOLEIBOL (INGRESSO),0.0012899300000000001,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407019,2024,407,38004,A,1,AUTOMOBILISMO (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407044,2024,407,38005,A,1,BASQUETEBOL (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407045,2024,407,38005,A,1,FUTEBOL DE SALAO (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407046,2024,407,38004,A,1,TENIS (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407047,2024,407,38004,A,1,RODEIO (INGRESSO),0.0012899300000000001,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407049,2024,407,38004,A,1,JARDIM ZOOLOGICO (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407050,2024,407,38004,A,1,OPERA (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407051,2024,407,38005,A,1,DANCA CLASSICA (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407054,2024,407,38004,A,1,USO DO VIDEOKE,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407064,2024,407,38005,A,1,BALNEARIO (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407065,2024,407,38005,A,1,FUTEBOL AMERICANO (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407066,2024,407,38005,A,1,LUTA (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407067,2024,407,38005,A,1,MOTOCICLISMO (INGRESSO),0.00051798,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407071,2024,407,38005,A,1,VAQUEJADA (INGRESSO),0.00051798,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407075,2024,407,38005,A,1,HANDEBOL (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407078,2024,407,38005,A,1,ATLETISMO (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407081,2024,407,38005,A,1,VOLEI DE PRAIA (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407082,2024,407,38005,A,1,FUTEBOL DE PRAIA (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407087,2024,407,38004,A,1,EVENTOS DE JOGOS ELETRONICOS (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407089,2024,407,38005,A,1,SOCIO TORCEDOR,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407090,2024,407,38005,A,1,PONTO TURISTICO (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407092,2024,407,38005,A,1,BRINQUEDO (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407100,2024,407,38005,A,1,OUTRA ATIVIDADE CULTURAL,0.00051798,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+1987:1618,1987,16,38005,B,1,BARRACA DE ACAMPAMENTO,0.01067584,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fo togrãficos, Artigos para Acampamento, Máquinas de Escritório e Uti lidades de Uso Doméstico no Periodo de Referência de 6 Meses; —"
+1987:1671,1987,16,38005,B,1,ARTIGOS DE LONA OU PLASTICO PARA ACAMPAMENTO | LONA OU PLASTICO PARA ACAMPAMENTO | PLASTICO OU LONA PARA ACAMPAMENTO | SACO DE DORMIR,0.00033362,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fo togrãficos, Artigos para Acampamento, Máquinas de Escritório e Uti lidades de Uso Doméstico no Periodo de Referência de 6 Meses; —"
+1987:3205,1987,32,38004,B,2,"ASSOCIAÇÃO RECREATIVA | CLUBE (MENSALIDADE, TAXA) | VIDEO CLUBE (TAXA)",0.41023371999999997,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3216,1987,32,38004,B,1,ALUGUEL DE BICICLETA PARA PASSEIO | ALUGUEL DE BOTE PARA PASSEIO | ALUGUEL DE CAVALO PARA PASSEIO | ALUGUEL DE CHARRETE PARA PASSEIO | LOCAÇÃO DE BICICLETA PARA PASSEIO | LOCAÇÃO DE BOTE PARA PASSEIO | LOCAÇÃO DE CAVALOS PARA PASSEIO | LOCAÇÃO DE CHARRETE PARA PASSEIO,0.0,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3217,1987,32,38004,B,1,ALUGUEL DE QUADRA E CAMPO,0.0040617200000000004,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3230,1987,32,38004,B,1,PIC-NIC (TAXA) | TAXA DE PIC-NIC,0.0,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3231,1987,32,38004,B,1,PARAQUEDISMO (TAXA DE SALTO) | TAXA DE SALTO (PARAQUEDISMO),0.0020308600000000002,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3306,1987,33,38005,B,1,BARRACA DE PRAIA,0.0036698200000000007,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no PerTodo de Re ferência de 90 Dias;
+1987:3308,1987,33,38004,B,1,ANZOL | ARMA PARA CAÇA | ARPÃO | ARRASTÃO | CANIÇO | CANTIL | CARABINA PARA CAÇA | CHUMBO PARA PESCA | CORDA PARA REDE DE PESCA | ESPINGARDA PARA CAÇA | ISCA ARTIFICIAL PARA PESCA | LINHA PARA PESCA | MATERIAL DE CAÇA E PESCA | MATERIAL DE PESCA | MUNIÇÃO PARA ARMA DE FOGO (PARA CAÇA) | PESO DE CHUMBO PARA PESCA | PUÇA | REDE DE PESCA | RIFLE PARA CAÇA | SAMBURA | TARRAFA | VARA DE PESCA,0.02437032,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no PerTodo de Re ferência de 90 Dias;
+1987:3311,1987,33,38005,B,1,CADEIRA DE PRAIA,0.005004300000000001,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no PerTodo de Re ferência de 90 Dias;
+1987:3312,1987,33,38005,B,1,CELA PARA CAVALO (RECREAÇÃO),0.0,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no PerTodo de Re ferência de 90 Dias;
+1987:3313,1987,33,38005,B,1,BICICLETA PARA GINASTICA | PEDALETE (BICICLETA PARA GINASTICA),0.0,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no PerTodo de Re ferência de 90 Dias;
+1995:1618,1995,16,38005,B,1,BARRACA DE ACAMPAMENTO,0.00061465,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fotográficos, Artigos para Acampamento, Máquinas de Escritório e Utilidades de Uso Doméstico no Período de Referência de 6 Meses;"
+1995:1671,1995,16,38005,B,1,ARTIGOS DE LONA OU PLÁSTICOS PAPA ACAMPAMENTO,0.00012293,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fotográficos, Artigos para Acampamento, Máquinas de Escritório e Utilidades de Uso Doméstico no Período de Referência de 6 Meses;"
+1995:2805,1995,28,38004,B,1,CLUBE (MENSALIDADE E TAXA),0.2413875,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2816,1995,28,38004,B,1,LOCAÇÃO DE CHARRETE (PASSEIO),0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2817,1995,28,38004,B,1,ALUGUEL DE QUADRA E CAMPO,0.0019311,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2821,1995,28,38004,B,1,"SINUCA, TOTO E BOLICHE",0.0019311,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2830,1995,28,38005,B,1,PIQUENIQUE (TAXA),0.0008605099999999999,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2831,1995,28,38004,B,1,TAXA DE SALTO (PARQUEDISMO),0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2834,1995,28,38005,B,1,"PISCINA EM PARQUE, RESERVA, ETC.",0.00012293,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2837,1995,28,38004,B,1,CARREGADOR DE TACOS DE GOLFE,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2849,1995,28,38004,B,1,PISTA DE PATINAÇÃO (INGRESSO),0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2851,1995,28,38004,B,1,PESQUE-PAGUE,0.0077244,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:3302,1995,33,38004,B,1,"EQUIPAMENTOS ESPORTIVOS (BOLA, RAQUETE, REDE, TORNOZELEIRA, CHUTEIRA, ETC.)",0.0231732,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3306,1995,33,38005,B,1,BARRACA DE PRAIA,0.0017210199999999998,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3308,1995,33,38004,B,1,MATERIAL DE CAÇA E PESCA,0.0057933,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3311,1995,33,38005,B,1,CADEIRA DE PRAIA,0.0024586,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3312,1995,33,38005,B,1,CELA DE CAVALO (RECREÇÃO),0.0008605099999999999,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3313,1995,33,38005,B,1,BICICLETA DE GINÁSTICA,0.024463069999999996,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3315,1995,33,38005,B,1,ESTEIRA DE GINÁSTICA,0.0024586,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3318,1995,33,38005,B,1,LICENÇA DE CAÇA E PESCA,0.00012293,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3319,1995,33,38005,B,1,REMO SECO (APARELHO DE GINÁSTICA),0.00012293,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3321,1995,33,38005,B,1,ESTEPE (APARELHO DE GINÁSTICA),0.0,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+2002:16018,2002,16,38005,B,1,BARRACA DE ACAMPAMENTO,0.0023888,Quadro 16 - Despesas com Aquisição de Instrumentos e Utilidades
+2002:16071,2002,16,38005,B,1,ARTIGOS DE LONA OU PLASTICO PARA ACAMPAMENTO | LONA OU PLASTICO PARA ACAMPAMENTO | PLASTICO OU LONA PARA ACAMPAMENTO | SACO DE DORMIR,0.0,Quadro 16 - Despesas com Aquisição de Instrumentos e Utilidades
+2002:16111,2002,16,38005,B,1,FOGAO PARA CAMPING,0.0,Quadro 16 - Despesas com Aquisição de Instrumentos e Utilidades
+2002:28005,2002,28,38004,B,2,ASSOCIACAO RECREATIVA (MENSALIDADE E TAXA) | CLUBE ( MENSALIDADE E TAXA ) | CLUBE (MENSALIDADE E TAXA) | VIDEOCLUBE (TAXA),0.21615048,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28016,2002,28,38004,B,1,ALUGUEL DE BICICLETA (PASSEIO) | ALUGUEL DE BOTE (PASSEIO) | ALUGUEL DE CAVALO (PASSEIO) | ALUGUEL DE CHARRETE (PASSEIO) | LOCACAO DE BICICLETA (PASSEIO) | LOCACAO DE BOTE (PASSEIO) | LOCACAO DE CAVALOS (PASSEIO) | LOCACAO DE CHARRETE (PASSEIO),0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28017,2002,28,38004,B,1,ALUGUEL DE QUADRA E CAMPO,0.00277116,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28021,2002,28,38004,B,1,"BOLICHE | SINUCA | SINUCA,TOTO E BOLICHE | TOTO",0.00554232,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28030,2002,28,38005,B,1,PIQUENIQUE (TAXA) | TAXA DE PIQUENIQUE,0.00047776000000000003,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28031,2002,28,38004,B,1,PARA-QUEDISMO (TAXA DE SALTO) | TAXA DE SALTO (PARA-QUEDISMO),0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28034,2002,28,38005,B,1,"PISCINA EM PARQUE,RESERVA,ETC.",0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28037,2002,28,38004,B,1,CARREGADOR DE TACOS DE GOLFE,0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28049,2002,28,38004,B,1,PISTA DE PATINACAO (INGRESSO),0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28051,2002,28,38004,B,1,PESCA PAGA | PESQUE-PAGUE | TAXA DE PESCA,0.00277116,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28056,2002,28,38004,B,1,ACADEMIA | ACADEMIA DE GINASTICA | ACADEMIA DE MUSCULACAO,0.029097180000000004,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28061,2002,28,38004,B,1,ALUGUEL DE CADEIRA DE PRAIA,0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:33002,2002,33,38004,B,1,"BALDINHO DE PRAIA | BOIA DE BRACO | BOLA (EXCETO DE CRIANCA) | BOLA DE PINGUE-PONGUE | BOLA DE SINUCA | BOLA DE TENIS | CANELEIRA | CHUTEIRA | EQUIPAMENTOS DE ESPORTE | EQUIPAMENTOS ESPORTIVOS | EQUIPAMENTOS ESPORTIVOS (BOLA,RAQUETE,REDE,TORNOZELEIRA,CHUTEIRA,ETC.) | LUVA DE COURO (PARA GOLEIRO) | OCULOS DE NATACAO | PE-DE-PATO | RAQUETE | REDE DE VOLEIBOL | STRAP | TORNOZELEIRA | TOUCA DE NATACAO | TRAVA DE CHUTEIRA",0.04295298,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33006,2002,33,38005,B,1,BARRACA DE PRAIA,0.0009555200000000001,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33008,2002,33,38004,B,1,ANZOL | ARMA DE CACA | ARPAO | ARRASTAO | CANICO | CANTIL | CARABINA DE CACA | CHUMBO DE PESCA | CORDA DE REDE DE PESCA | ESPINGARDA DE CACA | ISCA ARTIFICIAL DE PESCA | LINHA DE PESCA | MATERIAL DE CACA E PESCA | MATERIAL DE PESCA | MUNICAO DE ARMA DE FOGO (DE CACA) | PESO DE CHUMBO DE PESCA | PUCA | REDE DE PESCA | RIFLE DE CACA | SAMBURA | TARRAFA | VARA DE PESCA,0.03186834,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33011,2002,33,38005,B,1,CADEIRA DE PRAIA,0.0038220800000000003,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33012,2002,33,38005,B,1,CELA DE CAVALO (RECREACAO) | REDEA DE CAVALO,0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33013,2002,33,38005,B,1,BICICLETA DE GINASTICA | BICICLETA ERGOMETRICA | PEDALETE (BICICLETA DE GINASTICA),0.0033443199999999996,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33015,2002,33,38005,B,1,ESTEIRA DE CAMINHAR (GINASTICA) | ESTEIRA DE GINASTICA,0.020543679999999998,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33018,2002,33,38005,B,1,AUTORIZACAO DE CACA E PESCA | AUTORIZACAO PARA CACA E PESCA | CACA E PESCA (LICENCA OU AUTORIZACAO) | LICENCA DE CACA E PESCA | LICENCA PARA CACA E PESCA,0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33019,2002,33,38005,B,1,REMO (APARELHO DE GINASTICA) | REMO SECO (APARELHO DE GINASTICA),0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33021,2002,33,38005,B,1,ESTEPE (APARELHO DE GINASTICA),0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33022,2002,33,38005,B,1,APARELHO DE ABDOMINAL,0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33023,2002,33,38005,B,1,APARELHO DE GINASTICA NAO ESPECIFICADO,0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33024,2002,33,38005,B,1,APARELHO DE MUSCULACAO,0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33025,2002,33,38005,B,1,ARTIGOS PARA PRAIA,0.00047776000000000003,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33026,2002,33,38005,B,1,ESTEIRA DE PRAIA,0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33027,2002,33,38005,B,1,ESTEIRA MECANICA,0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:49056,2002,49,38004,B,1,ACADEMIA (MUSCULACAO),0.0,Quadro 49 - Despesas com Educação
+2008:16020,2008,16,38005,B,1,ARTIGOS DE LONA OU PLASTICO PARA ACAMPAMENTO | COLCHAO DE ACAMPAMENTO | COLCHAO DE AR | LONA PARA ACAMPAMENTO | PLASTICO PARA ACAMPAMENTO | SACO DE DORMIR,0.00094584,"Quadro 16 - Aquisição de ferramentas, animais domésticos, equipamentos musicais e de acampamento"
+2008:16021,2008,16,38005,B,1,FOGAO PARA CAMPING,0.0,"Quadro 16 - Aquisição de ferramentas, animais domésticos, equipamentos musicais e de acampamento"
+2008:16022,2008,16,38005,B,1,BARRACA DE ACAMPAMENTO,0.0031528000000000003,"Quadro 16 - Aquisição de ferramentas, animais domésticos, equipamentos musicais e de acampamento"
+2008:28005,2008,28,38004,B,2,ASSOCIACAO RECREATIVA (MENSALIDADE E TAXA) | CLUBE (MENSALIDADE E TAXA) | MENSALIDADE DE CLUBE | TAXA DE CLUBE | VIDEOCLUBE (TAXA),0.159832,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28016,2008,28,38004,B,1,ALUGUEL DE BICICLETA (PASSEIO) | ALUGUEL DE BOTE (PASSEIO) | ALUGUEL DE CAVALO (PASSEIO) | ALUGUEL DE CHARRETE (PASSEIO) | LOCACAO DE BICICLETA (PASSEIO) | LOCACAO DE BOTE (PASSEIO) | LOCACAO DE CAVALO (PASSEIO) | LOCACAO DE CHARRETE (PASSEIO),0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28017,2008,28,38004,B,1,ALUGUEL DE CAMPO | ALUGUEL DE QUADRA | ALUGUEL DE QUADRA E CAMPO,0.0039958,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28021,2008,28,38004,B,1,"BOLICHE | PEBOLIM | SINUCA | SINUCA,TOTO E BOLICHE | TOTO",0.00099895,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28030,2008,28,38005,B,1,PIQUENIQUE (TAXA) | TAXA DE PIQUENIQUE,0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28031,2008,28,38004,B,1,PARAQUEDISMO | TAXA DE SALTO (PARAQUEDISMO),0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28034,2008,28,38005,B,1,"PISCINA EM PARQUE, RESERVA, ETC.",0.00031528000000000003,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28037,2008,28,38004,B,1,CARREGADOR DE TACOS DE GOLFE,0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28049,2008,28,38004,B,1,PISTA DE KART (INGRESSO),0.00099895,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28051,2008,28,38004,B,1,PESCA PAGA | PESQUE-PAGUE (INGRESSO) | TAXA DE PESCA,0.0019979,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28055,2008,28,38004,B,1,ACADEMIA | ACADEMIA DE GINASTICA | ACADEMIA DE MUSCULACAO,0.07292335,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28058,2008,28,38004,B,1,ALUGUEL DE CADEIRA DE PRAIA,0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:33001,2008,33,38004,B,1,"BODY BOARDING (PRANCHA DE SURFE) | BOIA DE BRACO | BOLA (EXCETO DE CRIANCA) | BOLA DE PINGUE-PONGUE | BOLA DE SINUCA | BOLA DE TENIS | CANELEIRA | CHUTEIRA | EQUIPAMENTOS DE ESPORTE | EQUIPAMENTOS ESPORTIVOS | EQUIPAMENTOS ESPORTIVOS (BOLA, RAQUETE, REDE, TORNOZELEIRA, CHUTEIRA, ETC.) | LUVA DE COURO (PARA GOLEIRO) | MOREY BOGGIES (PRANCHA DE SURFE) | OCULOS DE NATACAO | PE-DE-PATO | PRANCHA DE SURFE | RAQUETE | REDE DE VOLEIBOL | STRAP | TORNOZELEIRA | TOUCA DE NATACAO | TRAVA DE CHUTEIRA",0.03096745,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33005,2008,33,38004,B,1,ANZOL | ARMA DE CACA | ARPAO | ARRASTAO | CANICO | CANTIL | CARABINA DE CACA | CHUMBO DE PESCA | CORDA DE REDE DE PESCA | ESPINGARDA DE CACA | ISCA ARTIFICIAL DE PESCA | LINHA DE PESCA | MATERIAL DE CACA E PESCA | MATERIAL DE PESCA | MUNICAO DE ARMA DE FOGO DE CACA | PESO DE CHUMBO DE PESCA | PUCA | REDE DE PESCA | RIFLE DE CACA | SAMBURA | TARRAFA | VARA DE PESCA,0.01898005,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33008,2008,33,38005,B,1,CELA DE CAVALO (RECREACAO) | REDEA DE CAVALO,0.00094584,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33009,2008,33,38005,B,1,BICICLETA DE GINASTICA | BICICLETA ERGOMETRICA | PEDALETE (BICICLETA DE GINASTICA),0.0050444800000000005,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33011,2008,33,38005,B,1,ESTEIRA DE CAMINHAR (GINASTICA) | ESTEIRA DE GINASTICA,0.006936160000000001,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33014,2008,33,38005,B,1,AUTORIZACAO DE CACA E PESCA | AUTORIZACAO PARA CACA E PESCA | CACA E PESCA (LICENCA OU AUTORIZACAO) | LICENCA DE CACA E PESCA | LICENCA PARA CACA E PESCA,0.0,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33015,2008,33,38005,B,1,REMO (APARELHO DE GINASTICA) | REMO SECO (APARELHO DE GINASTICA),0.0,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33017,2008,33,38005,B,1,ESTEPE (APARELHO DE GINASTICA),0.0,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33018,2008,33,38005,B,1,APARELHO DE ABDOMINAL,0.0,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33019,2008,33,38005,B,1,APARELHO DE GINASTICA NAO-ESPECIFICADO,0.00441392,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33020,2008,33,38005,B,1,APARELHO DE MUSCULACAO,0.00756672,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33021,2008,33,38005,B,1,ARTIGOS PARA PRAIA | BARRACA DE PRAIA | BOTE INFLAVEL | CADEIRA DE PRAIA | COLCHAO INFLAVEL | ESTEIRA DE PRAIA,0.00851256,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33022,2008,33,38005,B,1,ESTEIRA MECANICA,0.0,Quadro 33 - Aquisição de brinquedos e material de recreação
+2017:16003,2017,16,38005,B,1,FOGAO PARA ACAMPAMENTO,0.0,"Quadro 16 Aquisição de aparelhos, máquinas e outras utilidades não elétricas de uso doméstico no Período de Referência de 12 Meses;"
+2017:28014,2017,28,38004,B,1,SINUCA (FICHA),0.0084648,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28015,2017,28,38004,B,1,ALUGUEL DE BICICLETA,0.00052905,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28016,2017,28,38004,B,1,ALUGUEL DE CADEIRA DE PRAIA,0.00264525,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28017,2017,28,38004,B,1,ALUGUEL DE CAMPO | ALUGUEL DE QUADRA | ALUGUEL DE QUADRA OU CAMPO,0.0063486,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28018,2017,28,38004,B,1,ASSOCIACAO RECREATIVA (MENSALIDADE OU TAXA) | CLUBE (MENSALIDADE OU TAXA) | MENSALIDADE DE CLUBE | TAXA DE CLUBE,0.09364185,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28040,2017,28,38005,B,1,"PISCINA EM PARQUE, RESERVA, ETC.",0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28041,2017,28,38005,B,1,PIQUENIQUE (TAXA),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28046,2017,28,38004,B,1,PESCA PAGA | PESQUE-PAGUE (INGRESSO) | TAXA DE PESCA,0.00052905,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28051,2017,28,38004,B,1,PISTA DE KART (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28052,2017,28,38005,B,1,BOLICHE (INGRESSO),0.0008494500000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28054,2017,28,38004,B,1,PEBOLIM (FICHA) | TOTO (FICHA),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28056,2017,28,38004,B,1,ALUGUEL DE CAVALO | ALUGUEL DE CHARRETE,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28057,2017,28,38005,B,1,ALUGUEL DE BOTE,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28062,2017,28,38005,B,1,ALUGUEL DE BOLA DE FUTEBOL,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28063,2017,28,38005,B,1,BOCHA,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28064,2017,28,38005,B,1,ALUGUEL DE PEDALINHO,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28065,2017,28,38005,B,1,ALUGUEL DE PRANCHAS DE STAND UP,0.0008494500000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28066,2017,28,38005,B,1,ALUGUEL DE HOVERBOARD,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28068,2017,28,38005,B,1,INSCRICAO PARA EVENTOS ESPORTIVOS,0.0016989000000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28074,2017,28,38005,B,1,PASSEIO DE BUGUE (INGRESSO),0.0016989000000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28075,2017,28,38005,B,1,PATINACAO (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28076,2017,28,38005,B,1,RAPEL (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28081,2017,28,38005,B,1,CLUBE (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28082,2017,28,38005,B,1,PAINTBALL (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:43007,2017,43,38005,B,1,"APARELHO DE ABDOMINAL | APARELHO DE MUSCULACAO | BICICLETA DE GINASTICA | BICICLETA ERGOMETRICA | EQUIPAMENTOS DE GINASTICA (BICICLETA, ESTEIRA, HALTERES, ETC.) | ESTEIRA DE CAMINHAR (GINASTICA) | ESTEIRA DE GINASTICA | HALTERES",0.007645050000000001,"Quadro 43 Aquisição de brinquedos e jogos, material de caça e pesca, material esportivo e de recreação e instrumentos musicais no período de referência de 12 Meses;"
+2017:43008,2017,43,38005,B,1,BARRACA DE PRAIA | BARRACA OU GUARDA-SOL DE PRAIA | GUARDA-SOL DE PRAIA,0.0016989000000000001,"Quadro 43 Aquisição de brinquedos e jogos, material de caça e pesca, material esportivo e de recreação e instrumentos musicais no período de referência de 12 Meses;"
+2017:43009,2017,43,38005,B,1,CADEIRA DE PRAIA,0.0016989000000000001,"Quadro 43 Aquisição de brinquedos e jogos, material de caça e pesca, material esportivo e de recreação e instrumentos musicais no período de referência de 12 Meses;"
+2017:43010,2017,43,38005,B,1,ARTIGOS DE LONA OU PLASTICO PARA ACAMPAMENTO | BARRACA PARA ACAMPAMENTO | COLCHAO PARA ACAMPAMENTO | LONA PARA ACAMPAMENTO,0.0008494500000000001,"Quadro 43 Aquisição de brinquedos e jogos, material de caça e pesca, material esportivo e de recreação e instrumentos musicais no período de referência de 12 Meses;"
+2017:43043,2017,43,38005,B,1,ESTEIRA DE PRAIA,0.0,"Quadro 43 Aquisição de brinquedos e jogos, material de caça e pesca, material esportivo e de recreação e instrumentos musicais no período de referência de 12 Meses;"
+2017:49024,2017,49,38004,B,1,ACADEMIA | ACADEMIA DE GINASTICA | ACADEMIA DE MUSCULACAO,0.2370144,"Quadro 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes à educação no período de referência de 12 Meses;"
+2024:212003,2024,212,38005,B,1,FOGAO PARA ACAMPAMENTO,0.00051798,POF 2 (aquisição coletiva) · quadro 12 (2024-2025). Ex.: FOGAO A GAS; FOGAO A LENHA; FOGAO PARA ACAMPAMENTO
+2024:407021,2024,407,38004,B,1,SINUCA (FICHA),0.0025798600000000002,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407022,2024,407,38004,B,1,ALUGUEL DE BICICLETA,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407023,2024,407,38004,B,1,ALUGUEL DE CADEIRA DE PRAIA,0.0012899300000000001,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407024,2024,407,38004,B,1,ALUGUEL DE QUADRA OU CAMPO,0.0051597200000000005,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407026,2024,407,38004,B,1,CLUBE (MENSALIDADE OU TAXA),0.03998783,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407042,2024,407,38005,B,1,"PISCINA EM PARQUE, RESERVA, ETC.",0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407043,2024,407,38005,B,1,PIQUENIQUE (TAXA),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407048,2024,407,38004,B,1,PESQUE-PAGUE (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407052,2024,407,38004,B,1,PISTA DE KART (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407053,2024,407,38005,B,1,BOLICHE (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407055,2024,407,38004,B,1,TOTO (FICHA),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407056,2024,407,38004,B,1,ALUGUEL DE CHARRETE,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407057,2024,407,38005,B,1,ALUGUEL DE BOTE,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407059,2024,407,38005,B,1,ALUGUEL DE BOLA DE FUTEBOL,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407060,2024,407,38005,B,1,ALUGUEL DE PEDALINHO,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407061,2024,407,38005,B,1,ALUGUEL DE PRANCHAS DE STAND UP,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407062,2024,407,38005,B,1,ALUGUEL DE HOVERBOARD,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407063,2024,407,38005,B,1,BOCHA  (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407068,2024,407,38005,B,1,PASSEIO DE BUGUE (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407069,2024,407,38005,B,1,PATINACAO (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407070,2024,407,38005,B,1,RAPEL (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407072,2024,407,38005,B,1,CLUBE (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407073,2024,407,38005,B,1,PAINTBALL (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407076,2024,407,38005,B,1,GINASTICA (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407077,2024,407,38005,B,1,NATACAO (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407079,2024,407,38005,B,1,SKATE (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407080,2024,407,38005,B,1,SURFE (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407083,2024,407,38004,B,1,BEACH TENIS (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407084,2024,407,38004,B,1,TENIS DE PRAIA (INGRESSO),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407085,2024,407,38005,B,1,ALUGUEL DE PATINETE,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407086,2024,407,38005,B,1,INSCRICAO PARA EVENTOS ESPORTIVOS,0.00621576,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407101,2024,407,38005,B,1,OUTRA ATIVIDADE ESPORTIVA,0.00051798,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:424004,2024,424,38005,B,1,"EQUIPAMENTOS DE GINASTICA (BICICLETA, ESTEIRA, HALTERES, ETC.)",0.007251719999999999,"POF 4 (aquisição individual) · quadro 24 (2024-2025). Ex.: BRINQUEDOS OU JOGOS (BONECA, BOLA DE CRIANCA, BARALHO, ETC.); MATERIAL ESPORTIVO (BOLA, TORNOZELEIRA, PRANCHA, SKATE, ETC.); CALCADOS ESPORTIVOS (FUTE"
+2024:424010,2024,424,38005,B,1,BARRACA OU GUARDA-SOL DE PRAIA,0.00103596,"POF 4 (aquisição individual) · quadro 24 (2024-2025). Ex.: BRINQUEDOS OU JOGOS (BONECA, BOLA DE CRIANCA, BARALHO, ETC.); MATERIAL ESPORTIVO (BOLA, TORNOZELEIRA, PRANCHA, SKATE, ETC.); CALCADOS ESPORTIVOS (FUTE"
+2024:424011,2024,424,38005,B,1,CADEIRA DE PRAIA,0.00103596,"POF 4 (aquisição individual) · quadro 24 (2024-2025). Ex.: BRINQUEDOS OU JOGOS (BONECA, BOLA DE CRIANCA, BARALHO, ETC.); MATERIAL ESPORTIVO (BOLA, TORNOZELEIRA, PRANCHA, SKATE, ETC.); CALCADOS ESPORTIVOS (FUTE"
+2024:424012,2024,424,38005,B,1,ARTIGOS DE LONA OU PLASTICO PARA ACAMPAMENTO,0.00103596,"POF 4 (aquisição individual) · quadro 24 (2024-2025). Ex.: BRINQUEDOS OU JOGOS (BONECA, BOLA DE CRIANCA, BARALHO, ETC.); MATERIAL ESPORTIVO (BOLA, TORNOZELEIRA, PRANCHA, SKATE, ETC.); CALCADOS ESPORTIVOS (FUTE"
+2024:429001,2024,429,38004,B,1,ACADEMIA,0.6965622,POF 4 (aquisição individual) · quadro 29 (2024-2025). Ex.: ACADEMIA; PERSONAL TRAINER; TREINO FUNCIONAL
+2024:429003,2024,429,38004,B,1,TREINO FUNCIONAL,0.02450867,POF 4 (aquisição individual) · quadro 29 (2024-2025). Ex.: ACADEMIA; PERSONAL TRAINER; TREINO FUNCIONAL
+1987:3206,1987,32,38004,C,1,DISCO E FITA | FITA CASSETE,0.3675856600000001,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3209,1987,32,38005,C,1,ALUGUEL DE FITAS PARA VIDEO-CASSETE E VIDEO-GAME,0.15313158,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1995:2806,1995,28,38004,C,1,DISCO DE VINIL,0.0154488,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2809,1995,28,38004,C,1,ALUGUEL DE FITA DE VIDEOCASSETE,0.2645607,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2810,1995,28,38004,C,1,FITA DE VIDEOCASSETE GRAVADA,0.038622000000000004,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2815,1995,28,38004,C,1,JOGOS ELETRÔNICOS (FICHA),0.0038622,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2840,1995,28,38004,C,1,DISCO LASER,0.24911190000000002,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2841,1995,28,38004,C,1,FITA DE VIDEO GAME,0.0289665,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2842,1995,28,38004,C,1,ALUGUEL DE FITA DE VIDEO GAME,0.0289665,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2843,1995,28,38004,C,1,FITA CASSETE GRAVADA,0.027035399999999998,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2844,1995,28,38004,C,1,FITA CASSETE VIRGEM,0.009655500000000001,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2845,1995,28,38004,C,1,FITA DE VIDEOCASSETE VIRGEM,0.0115866,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2846,1995,28,38004,C,1,ALUGUEL DE COMPACT DISC,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2847,1995,28,38004,C,1,CD ROOM (DISCO),0.0057933,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+2002:28006,2002,28,38004,C,1,DISCO DE VINIL,0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28009,2002,28,38004,C,1,ALUGUEL DE FITA DE VIDEOCASSETE | ALUGUEL DE FITA VIDEOCASSETE,0.14271474,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28010,2002,28,38004,C,1,FITA DE VIDEOCASSETE GRAVADA,0.03602508,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28015,2002,28,38004,C,1,FLIPERAMA (FICHA) | JOGOS ELETRONICOS (FICHA) | VIDEOGAME (ALUGUEL DA HORA) | VIDEOGAME (FICHA),0.00415674,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28026,2002,28,38004,C,1,ALUGUEL DE DVD ( CD ) | ALUGUEL DE DVD (CD),0.038796239999999996,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28040,2002,28,38004,C,1,CD DE VIDEOGAME | COMPACT DISC | DISCO LASER,0.1593417,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28041,2002,28,38004,C,1,FITA DE VIDEOGAME,0.009699059999999999,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28042,2002,28,38004,C,1,ALUGUEL DE FITA DE VIDEOGAME | ALUGUEL FITA VIDEOGAME,0.01108464,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28043,2002,28,38004,C,1,FITA CASSETE GRAVADA,0.00831348,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28044,2002,28,38004,C,1,FITA CASSETE VIRGEM,0.00138558,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28045,2002,28,38004,C,1,FITA DE FILMADORA | FITA DE VIDEOCASSETE VIRGEM,0.00415674,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28046,2002,28,38004,C,1,ALUGUEL DE COMPACT DISC | LOCACAO DE COMPACT DISC,0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28047,2002,28,38004,C,1,CD-ROM (DISCO) | COMPACT DISC PARA CD-ROM,0.009699059999999999,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28060,2002,28,38004,C,1,DVD (COMPRA),0.00831348,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2008:15200,2008,15,38005,C,1,PEN DRIVE,0.00031528000000000003,"Quadro 15 - Aquisição de aparelhos, máquinas e outras utilidades de uso doméstico"
+2008:28006,2008,28,38004,C,1,DISCO DE VINIL,0.00099895,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28009,2008,28,38004,C,1,ALUGUEL DE FITA DE VIDEOCASSETE,0.0019979,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28010,2008,28,38004,C,1,FITA DE VIDEOCASSETE GRAVADA,0.00099895,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28015,2008,28,38004,C,1,FLIPERAMA (FICHA) | JOGOS ELETRONICOS (FICHA) | VIDEOGAME (ALUGUEL DA HORA) | VIDEOGAME (FICHA),0.0019979,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28026,2008,28,38005,C,1,ALUGUEL DE DVD (DISCO),0.10656463999999999,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28040,2008,28,38004,C,1,CD (DISCO) | CD DE MUSICA (DISCO) | CD DE VIDEOGAME (DISCO) | CD-ROM (DISCO) | DISCO LASER,0.0479496,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28041,2008,28,38005,C,1,FITA DE VIDEOGAME,0.005675040000000001,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28042,2008,28,38005,C,1,ALUGUEL DE FITA DE VIDEOGAME,0.00094584,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28043,2008,28,38004,C,1,FITA CASSETE GRAVADA,0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28044,2008,28,38004,C,1,FITA CASSETE VIRGEM,0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28045,2008,28,38004,C,1,FITA DE VIDEOCASSETE VIRGEM,0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28057,2008,28,38005,C,1,DVD (DISCO),0.03657248,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2017:28013,2017,28,38004,C,1,FLIPERAMA (FICHA) | JOGOS ELETRONICOS (FICHA) | JOGOS ELETRONICOS (INTERNET) | VIDEOGAME (FICHA),0.00476145,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28021,2017,28,38004,C,1,PEN-DRIVE,0.0169296,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28025,2017,28,38005,C,1,"BLU-RAY VIRGEM | CD VIRGEM | CD, DVD OU BLU-RAY VIRGEM | DVD VIRGEM",0.0033978000000000003,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28026,2017,28,38005,C,1,"AQUISICAO DE BLU-RAY DE MUSICAS OU FILMES | AQUISICAO DE CD DE MUSICAS OU FILMES | AQUISICAO DE DVD DE MUSICAS OU FILMES | AQUISICAO DE MUSICAS OU FILMES (CD, DVD, BLU-RAY OU SOB DEMANDA) | AQUISICAO DE MUSICAS OU FILMES SOB-DEMANDA",0.013591200000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28027,2017,28,38004,C,1,"ALUGUEL DE BLU-RAY DE MUSICAS OU FILMES | ALUGUEL DE CD DE MUSICAS OU FILMES | ALUGUEL DE DVD DE MUSICAS OU FILMES | ALUGUEL DE MUSICAS OU FILMES (CD, DVD, BLU-RAY, SOB-DEMANDA OU ON-LINE) | ALUGUEL DE MUSICAS OU FILMES ON-LINE | ALUGUEL DE MUSICAS OU FILMES SOB-DEMANDA",0.00370335,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28028,2017,28,38004,C,1,"CARTUCHO DE JOGOS | CD DE JOGOS | CD, DVD OU CARTUCHO DE JOGOS | DVD DE JOGOS",0.0402078,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28029,2017,28,38005,C,1,"ALUGUEL DE CARTUCHO DE JOGOS | ALUGUEL DE CD DE JOGOS | ALUGUEL DE CD, DVD OU CARTUCHO DE JOGOS | ALUGUEL DE DVD DE JOGOS",0.0016989000000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28030,2017,28,38004,C,1,"AMAZON | APPLE MUSIC | DEEZER | GAMEFLY | GLOBO PLAY | LOOKE | NBA LEAGUE PASS | NETFLIX | NETFLIX GAME | NINTENDO TWITCH | PLAYSTATION NOW | SERVICOS DE STREAMING DE FILMES, MUSICAS, JOGOS, ETC. | SPOTIFY | STEAM | TENNIS TV | TIDAL | XBOX LIVE",0.095229,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28031,2017,28,38004,C,1,FITA DE VIDEOCASSETE VIRGEM,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28032,2017,28,38004,C,1,FITA DE VIDEOCASSETE PRE-GRAVADA,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28033,2017,28,38004,C,1,ALUGUEL DE FITA DE VIDEOCASSETE,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28034,2017,28,38004,C,1,FITA CASSETE VIRGEM,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28035,2017,28,38004,C,1,FITA CASSETE PRE-GRAVADA,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28036,2017,28,38004,C,1,DISCO DE VINIL,0.00052905,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28059,2017,28,38004,C,1,ARQUIVOS DE MUSICA,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28069,2017,28,38005,C,1,HD EXTERNO,0.0016989000000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28070,2017,28,38005,C,1,DOWNLOAD DE JOGOS,0.0008494500000000001,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28077,2017,28,38005,C,1,ESPACO DE DADOS NA NUVEM,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2024:407001,2024,407,38004,C,1,"SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.",0.48759353999999994,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407002,2024,407,38004,C,1,ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE),0.00902951,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407003,2024,407,38005,C,1,AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE),0.0036258599999999994,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407004,2024,407,38005,C,1,AQUISICAO DE MUSICAS (SOB DEMANDA OU ON-LINE),0.00414384,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407005,2024,407,38005,C,1,ALUGUEL DE GAMES (SOB DEMANDA OU ON-LINE),0.0046618200000000005,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407006,2024,407,38005,C,1,AQUISICAO DE GAMES (SOB DEMANDA OU ON-LINE),0.0284889,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407007,2024,407,38005,C,1,AQUISICAO DE ITENS IN-GAME,0.009323640000000001,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407020,2024,407,38004,C,1,JOGOS ELETRONICOS (FICHA),0.0012899300000000001,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407028,2024,407,38004,C,1,"ALUGUEL DE FILMES (CD, DVD OU BLU-RAY)",0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407029,2024,407,38005,C,1,"AQUISICAO DE FILMES (CD, DVD OU BLU-RAY)",0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407030,2024,407,38004,C,1,ALUGUEL DE MUSICAS (SOB DEMANDA OU ON-LINE),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407031,2024,407,38004,C,1,"ALUGUEL DE MUSICAS (CD,DVD OU BLU-RAY)",0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407032,2024,407,38005,C,1,"AQUISICAO DE MUSICAS (CD, DVD OU BLU-RAY)",0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407033,2024,407,38005,C,1,"ALUGUEL DE GAMES (CD, DVD OU CARTUCHO)",0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407034,2024,407,38004,C,1,"AQUISICAO DE GAMES (CD, DVD OU CARTUCHO)",0.0012899300000000001,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407035,2024,407,38004,C,1,FITA DE VIDEOCASSETE PRE-GRAVADA,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407036,2024,407,38004,C,1,ALUGUEL DE FITA DE VIDEOCASSETE,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407037,2024,407,38004,C,1,FITA CASSETE PRE-GRAVADA,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407038,2024,407,38004,C,1,DISCO DE VINIL,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407039,2024,407,38004,C,1,ARQUIVOS DE MUSICA,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407091,2024,407,38004,C,1,JOGOS ELETRONICOS (INTERNET),0.0012899300000000001,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407094,2024,407,38005,C,1,ASSINATURA/DESPESAS ADICIONAIS COM REDES SOCIAIS OU CANAIS DE INTERNET.,0.00103596,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:412021,2024,412,38004,C,1,PEN-DRIVE,0.0012899300000000001,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412043,2024,412,38005,C,1,ESPACO DE DADOS NA NUVEM,0.0,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412092,2024,412,38005,C,1,"CD, DVD OU BLU-RAY VIRGEM",0.0,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412093,2024,412,38004,C,1,FITA DE VIDEOCASSETE VIRGEM,0.0,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412094,2024,412,38004,C,1,FITA CASSETE VIRGEM,0.0,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412097,2024,412,38005,C,1,HD EXTERNO,0.0,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+1987:1600,1987,16,38005,D,1,"DESPESAS COM INSTRUMENTOS E ACESSORIOS MUSICAIS, FOTOGRAFIA, ACAMPAMENTO, MAQUINA DE ESCRITORIO E UTILIDADE DOMESTICA",0.0,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fo togrãficos, Artigos para Acampamento, Máquinas de Escritório e Uti lidades de Uso Doméstico no Periodo de Referência de 6 Meses; —"
+1987:1608,1987,16,38005,D,1,BINOCULOS,0.00033362,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fo togrãficos, Artigos para Acampamento, Máquinas de Escritório e Uti lidades de Uso Doméstico no Periodo de Referência de 6 Meses; —"
+1987:1643,1987,16,38005,D,1,ORGÃO,0.02368702,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fo togrãficos, Artigos para Acampamento, Máquinas de Escritório e Uti lidades de Uso Doméstico no Periodo de Referência de 6 Meses; —"
+1987:1669,1987,16,38005,D,1,CONTRA-BAIXO,0.0,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fo togrãficos, Artigos para Acampamento, Máquinas de Escritório e Uti lidades de Uso Doméstico no Periodo de Referência de 6 Meses; —"
+1987:1672,1987,16,38005,D,1,CITARA,0.0,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fo togrãficos, Artigos para Acampamento, Máquinas de Escritório e Uti lidades de Uso Doméstico no Periodo de Referência de 6 Meses; —"
+1987:1678,1987,16,38005,D,1,MICROSCOPIO (HOBBY),0.0,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fo togrãficos, Artigos para Acampamento, Máquinas de Escritório e Uti lidades de Uso Doméstico no Periodo de Referência de 6 Meses; —"
+1987:1684,1987,16,38005,D,1,INSTRUMENTOS OU MATERIAL PARA REVELAÇÃO FOTOGRAFICA (HOBBY) | MATERIAL OU INSTRUMENTOS PARA REVELAÇÃO FOTOGRAFICA (HOBBY),0.004337060000000001,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fo togrãficos, Artigos para Acampamento, Máquinas de Escritório e Uti lidades de Uso Doméstico no Periodo de Referência de 6 Meses; —"
+1987:2704,1987,27,38005,D,1,ALBUM DE FIGURINHAS | FIGURINHAS PARA ALBUM,0.0036698200000000007,QUADRO 27 - Despesas com Leitura no PerTodo de Referência de 7 Dias;
+1987:2798,1987,27,38005,D,1,AGREGADO,0.01434566,QUADRO 27 - Despesas com Leitura no PerTodo de Referência de 7 Dias;
+1987:2800,1987,28,38005,D,1,"DESPESAS COM ARTIGOS DE PAPELARIA, LIVROS NÃO DIDATICOS E ASSINATURAS DE PERIODICOS",0.0,"QUADRO 28 - Despesas com Artigos de Papelaria, Livros Não-didáticos e Assina turas de Periódicos no PerTodo de Referência de 90 Dias;"
+1987:2807,1987,28,38004,D,1,ALBUM DE FOTOGRAFIAS,0.0020308600000000002,"QUADRO 28 - Despesas com Artigos de Papelaria, Livros Não-didáticos e Assina turas de Periódicos no PerTodo de Referência de 90 Dias;"
+1987:2808,1987,28,38004,D,1,PASTA DE PLASTICO (NÃO ESCOLAR),0.0,"QUADRO 28 - Despesas com Artigos de Papelaria, Livros Não-didáticos e Assina turas de Periódicos no PerTodo de Referência de 90 Dias;"
+1987:2810,1987,28,38004,D,1,FICHARIO PARA CARTAS,0.0,"QUADRO 28 - Despesas com Artigos de Papelaria, Livros Não-didáticos e Assina turas de Periódicos no PerTodo de Referência de 90 Dias;"
+1987:2811,1987,28,38004,D,1,PASTA SUSPENSA,0.0,"QUADRO 28 - Despesas com Artigos de Papelaria, Livros Não-didáticos e Assina turas de Periódicos no PerTodo de Referência de 90 Dias;"
+1987:2898,1987,28,38004,D,1,AGREGADO,0.21120944000000003,"QUADRO 28 - Despesas com Artigos de Papelaria, Livros Não-didáticos e Assina turas de Periódicos no PerTodo de Referência de 90 Dias;"
+1987:3200,1987,32,38004,D,1,DESPESAS COM DIVERSÕES E ESPORTES,0.0,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3207,1987,32,38005,D,1,FILME E FLASH DESCARTAVEL | FLASH DESCARTAVEL,0.08507310000000001,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3208,1987,32,38004,D,1,COPIA DE FILME | REVELAÇÃO E COPIA,0.28228954000000006,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3222,1987,32,38004,D,1,FOGOS E ARTEFATOS JUNINOS,0.0020308600000000002,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3225,1987,32,38004,D,1,MOTEL,0.05686408,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3229,1987,32,38004,D,1,PROSTITUTA,0.0020308600000000002,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3298,1987,32,38004,D,1,AGREGADO,0.03655548000000001,QUADRO 32 - Despesas com Diversões e Esportes no PerTodo de Referência de 30 Dias;
+1987:3307,1987,33,38004,D,2,ARMAS DE FOGO E MUNIÇÃO (NÃO PARA CAÇA) | CARABINA | ESPINGARDA | MAUSA | MUNIÇÃO PARA ARMA DE FOGO (NÃO PARA CAÇA) | PISTOLA | REVOLVER | RIFLE,0.05889494,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no PerTodo de Re ferência de 90 Dias;
+1987:3309,1987,33,38005,D,1,PORTE DE ARMA,0.0,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no PerTodo de Re ferência de 90 Dias;
+1987:3310,1987,33,38005,D,1,REGISTRO DE ARMA,0.0,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no PerTodo de Re ferência de 90 Dias;
+1987:3398,1987,33,38005,D,1,AGREGADO,0.02902494,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no PerTodo de Re ferência de 90 Dias;
+1995:1600,1995,16,38005,D,1,"DESPESAS COM INSTRUMENTOS E ACESSORIOS MUSICAIS, FOTOGRAFIAS, MAQUINA DE ESCREVER E UTILIDADES DOMESTICAS",0.0,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fotográficos, Artigos para Acampamento, Máquinas de Escritório e Utilidades de Uso Doméstico no Período de Referência de 6 Meses;"
+1995:1608,1995,16,38005,D,1,BINÓCULOS,0.0,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fotográficos, Artigos para Acampamento, Máquinas de Escritório e Utilidades de Uso Doméstico no Período de Referência de 6 Meses;"
+1995:1643,1995,16,38005,D,1,ORGÃO E TECLADO,0.029994919999999998,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fotográficos, Artigos para Acampamento, Máquinas de Escritório e Utilidades de Uso Doméstico no Período de Referência de 6 Meses;"
+1995:1651,1995,16,38005,D,1,LUNETA,0.00061465,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fotográficos, Artigos para Acampamento, Máquinas de Escritório e Utilidades de Uso Doméstico no Período de Referência de 6 Meses;"
+1995:1678,1995,16,38005,D,1,MICROSCÓPIO (HOBBY),0.0,"QUADRO 16 - Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fotográficos, Artigos para Acampamento, Máquinas de Escritório e Utilidades de Uso Doméstico no Período de Referência de 6 Meses;"
+1995:2704,1995,27,38005,D,1,ALBUM E FIGURINHAS,0.0098344,"QUADRO 27 - Despesas com Leitura no Período de Referência de 7 Dias,"
+1995:2798,1995,27,38005,D,1,AGREGADO 16,0.00061465,"QUADRO 27 - Despesas com Leitura no Período de Referência de 7 Dias,"
+1995:2800,1995,28,38005,D,1,DESPESAS COM DIVERSÕES E ESPORTES,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2807,1995,28,38005,D,1,FILME E FLASH DESCARTAVEL,0.030240780000000002,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2808,1995,28,38004,D,1,REVELAÇÃO E CÓPIA,0.10041720000000001,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2822,1995,28,38004,D,1,FOGOS E ARTEFATOS JUNINOS,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2825,1995,28,38004,D,1,MOTEL,0.07724400000000001,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2829,1995,28,38004,D,1,PROSTITUTA,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2839,1995,28,38004,D,1,ALUGUEL DE BRINQUEDO ELÉTRICO OU ELETRÔNICO,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2848,1995,28,38004,D,1,DISQUETE PARA COMPUTADOR,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2850,1995,28,38004,D,1,HOTEL (INGRESSO),0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2852,1995,28,38004,D,1,FITA DE IMPRESSORA PARA COMPUTADOR,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2853,1995,28,38004,D,1,TÍTULO DE TURISMO (MENSALIDADE),0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2854,1995,28,38004,D,1,ALUGEL DE BRINQUEDO NÃO ELÉTRICO OU NÃO ELETRÔNICO,0.0,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:2898,1995,28,38004,D,1,AGREGADO 17,0.0038622,QUADRO 28 - Despesas com Diversões e Esportes no Período de Referência de 30 Dias;
+1995:3200,1995,32,38004,D,1,"DESPESA COM ARTGIGOS DE PAPELARIA, LIVROS NÃO DIDATICOS, ASSINATURA DE PERIODICOS)",0.0,"QUADRO 32 - Despesas com Artigos de Papelaria, Livros não-didáticos e Assinatura de Periódicos no Período de Referência de 90 Dias;"
+1995:3298,1995,32,38004,D,1,AGREGADO 21,0.1834545,"QUADRO 32 - Despesas com Artigos de Papelaria, Livros não-didáticos e Assinatura de Periódicos no Período de Referência de 90 Dias;"
+1995:3307,1995,33,38004,D,1,ARMA DE FOGO E MUNIÇÃO (EXCETO DE CAÇA),0.009655500000000001,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3309,1995,33,38005,D,1,PORTE DE ARMA,0.0,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3310,1995,33,38005,D,1,REGISTRO DE ARMA,0.0,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3317,1995,33,38004,D,1,KIT CARNAVALESCO,0.0,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+1995:3398,1995,33,38005,D,1,AGREGADO 22,0.01745606,QUADRO 33 - Despesas com Brinquedos e Material de Recreação no Período de Referência de 90 Dias;
+2002:16008,2002,16,38005,D,1,"BINOCULOS,LUNETA E TELESCOPIO | LUNETA | LUPA | TELESCOPIO",0.0,Quadro 16 - Despesas com Aquisição de Instrumentos e Utilidades
+2002:16011,2002,16,38005,D,1,MAQUINA FOTOGRAFICA,0.039176319999999994,Quadro 16 - Despesas com Aquisição de Instrumentos e Utilidades
+2002:16043,2002,16,38005,D,1,ORGAO E TECLADO | TECLADO,0.016721600000000003,Quadro 16 - Despesas com Aquisição de Instrumentos e Utilidades
+2002:16078,2002,16,38005,D,1,MICROSCOPIO (HOBBY),0.0,Quadro 16 - Despesas com Aquisição de Instrumentos e Utilidades
+2002:16099,2002,16,38005,D,1,CORDA PARA INSTRUMENTOS MUSICAIS,0.0,Quadro 16 - Despesas com Aquisição de Instrumentos e Utilidades
+2002:16105,2002,16,38005,D,1,ACESSORIOS PARA MAQUINA FOTOGRAFICA,0.00047776000000000003,Quadro 16 - Despesas com Aquisição de Instrumentos e Utilidades
+2002:16106,2002,16,38005,D,1,FOTOMETRO,0.0,Quadro 16 - Despesas com Aquisição de Instrumentos e Utilidades
+2002:27004,2002,27,38005,D,1,ALBUM E FIGURINHAS | FIGURINHAS DE ALBUM,0.0047776,Quadro 27 - Despesas com Leitura
+2002:27098,2002,27,38005,D,1,AGREGADO,0.0,Quadro 27 - Despesas com Leitura
+2002:28007,2002,28,38005,D,1,FILME E FLASH DESCARTAVEL | FLASH DESCARTAVEL,0.056375680000000004,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28008,2002,28,38004,D,1,COPIA DE FILME | REVELACAO E COPIA,0.17181192,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28022,2002,28,38004,D,1,FOGOS E ARTEFATOS JUNINOS,0.00277116,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28025,2002,28,38004,D,1,MOTEL,0.06927900000000001,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28029,2002,28,38004,D,1,PROSTITUTA,0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28039,2002,28,38004,D,1,ALUGUEL DE BRINQUEDO ELETRICO OU ELETRONICO,0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28048,2002,28,38004,D,1,DISQUETE PARA COMPUTADOR,0.00138558,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28050,2002,28,38004,D,1,HOTEL (INGRESSO),0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28052,2002,28,38004,D,1,CARTUCHO DE IMPRESSORA DE COMPUTADOR | FITA DE IMPRESSORA PARA COMPUTADOR,0.015241380000000002,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28053,2002,28,38004,D,1,MENSALIDADE DE TITULO DE TURISMO | TITULO DE TURISMO (MENSALIDADE),0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28054,2002,28,38004,D,1,ALUGUEL DE BRINQUEDO NAO ELETRICO OU NAO ELETRONICO,0.0,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:28098,2002,28,38004,D,1,AGREGADO,0.006927900000000001,"Quadro 28 - Despesas com Diversões, Esportes e Apostas"
+2002:33007,2002,33,38004,D,1,ARMAS DE FOGO (EXCETO DE CACA) | CARABINA (EXCETO DE CACA) | ESPINGARDA (EXCETO DE CACA) | MAUSA (EXCETO DE CACA) | MUNICAO DE ARMA DE FOGO (EXCETO DE CACA) | PISTOLA (EXCETO DE CACA) | REVOLVER (EXCETO DE CACA) | RIFLE (EXCETO DE CACA),0.006927900000000001,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33009,2002,33,38005,D,1,PORTE DE ARMA,0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33010,2002,33,38005,D,1,REGISTRO DE ARMA,0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33017,2002,33,38004,D,1,KIT CARNAVALESCO,0.00138558,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33028,2002,33,38005,D,1,LICENCA DE RADIO AMADOR,0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33029,2002,33,38005,D,1,TROFEU,0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33030,2002,33,38005,D,1,ESCUDO DE TIME,0.0,Quadro 33 - Despesas com Brinquedos e recreação
+2002:33098,2002,33,38005,D,1,AGREGADO,0.0009555200000000001,Quadro 33 - Despesas com Brinquedos e recreação
+2002:37041,2002,37,38005,D,1,CAIXA DE PRESENTE,0.0,Quadro 37 - Despesas com Artigos de Armarinho
+2002:37042,2002,37,38005,D,1,PAPEL DE PRESENTE,0.0,Quadro 37 - Despesas com Artigos de Armarinho
+2008:15125,2008,15,38005,D,1,"BINOCULO | BINOCULO, LUNETA, TELESCOPIO E LUPA | LUNETA | LUPA | TELESCOPIO",0.0,"Quadro 15 - Aquisição de aparelhos, máquinas e outras utilidades de uso doméstico"
+2008:15127,2008,15,38005,D,1,CAMERA FOTOGRAFICA DIGITAL | MAQUINA FOTOGRAFICA,0.06873104000000001,"Quadro 15 - Aquisição de aparelhos, máquinas e outras utilidades de uso doméstico"
+2008:15167,2008,15,38005,D,1,MICROSCOPIO,0.0,"Quadro 15 - Aquisição de aparelhos, máquinas e outras utilidades de uso doméstico"
+2008:15178,2008,15,38005,D,1,ACESSORIOS PARA MAQUINA FOTOGRAFICA,0.0,"Quadro 15 - Aquisição de aparelhos, máquinas e outras utilidades de uso doméstico"
+2008:15179,2008,15,38005,D,1,FOTOMETRO,0.0,"Quadro 15 - Aquisição de aparelhos, máquinas e outras utilidades de uso doméstico"
+2008:15207,2008,15,38005,D,1,CARTAO DE MEMORIA,0.0,"Quadro 15 - Aquisição de aparelhos, máquinas e outras utilidades de uso doméstico"
+2008:16999,2008,16,38005,D,1,AGREGADO,0.0006305600000000001,"Quadro 16 - Aquisição de ferramentas, animais domésticos, equipamentos musicais e de acampamento"
+2008:27017,2008,27,38005,D,1,ALBUM E FIGURINHAS | FIGURINHAS DE ALBUM,0.00378336,"Quadro 27 - Aquisição de jornais, revistas e passatempos impressos"
+2008:28007,2008,28,38005,D,1,FILME E FLASH DESCARTAVEL | FLASH DESCARTAVEL,0.0031528000000000003,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28008,2008,28,38005,D,1,COPIA DE FILME | REVELACAO DE FILME | REVELACAO E COPIA,0.028059920000000002,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28022,2008,28,38004,D,1,FOGOS E ARTEFATOS JUNINOS,0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28025,2008,28,38004,D,1,MOTEL,0.05294435,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28029,2008,28,38005,D,1,PROSTITUTA,0.0006305600000000001,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28039,2008,28,38004,D,1,ALUGUEL DE BRINQUEDO ELETRICO OU ELETRONICO,0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28048,2008,28,38004,D,1,DISQUETE PARA COMPUTADOR,0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28050,2008,28,38005,D,1,HOTEL,0.004098640000000001,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28052,2008,28,38005,D,1,ACESSORIOS DE IMPRESSORA | CARTUCHO DE IMPRESSORA DE COMPUTADOR | RECARGA DE CARTUCHO PARA IMPRESSORA,0.006620880000000001,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28053,2008,28,38004,D,1,MENSALIDADE DE TITULO DE TURISMO | TITULO DE TURISMO (MENSALIDADE),0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28054,2008,28,38004,D,1,ALUGUEL DE BRINQUEDO NAO-ELETRICO OU NAO-ELETRONICO,0.0,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:28999,2008,28,38004,D,1,AGREGADO,0.0069926499999999996,"Quadro 28 - Diversões, ingressos para eventos esportivos e culturais e uso de celulares"
+2008:33004,2008,33,38005,D,1,ARMAS DE FOGO (EXCETO DE CACA) | CARABINA (EXCETO DE CACA) | ESPINGARDA (EXCETO DE CACA) | MAUSA (EXCETO DE CACA) | MUNICAO DE ARMA DE FOGO (EXCETO DE CACA) | PISTOLA (EXCETO DE CACA) | REVOLVER (EXCETO DE CACA) | RIFLE (EXCETO DE CACA),0.0047292,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33006,2008,33,38005,D,1,PORTE DE ARMA,0.0,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33007,2008,33,38005,D,1,REGISTRO DE ARMA,0.0,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33013,2008,33,38004,D,1,KIT CARNAVALESCO,0.0,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33023,2008,33,38005,D,1,LICENCA DE RADIO AMADOR,0.0,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33024,2008,33,38005,D,1,TROFEU,0.0,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33025,2008,33,38005,D,1,ESCUDO DE TIME,0.0,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33026,2008,33,38005,D,1,ALGEMA EROTICA | ARTIGOS EROTICOS | BONECA INFLAVEL | CALCINHA COMESTIVEL | CHICOTE EROTICO | VIBRADOR | VIBRADOR EROTICO,0.0,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:33999,2008,33,38005,D,1,AGREGADO,0.00189168,Quadro 33 - Aquisição de brinquedos e material de recreação
+2008:37041,2008,37,38005,D,1,CAIXA DE PRESENTE,0.00031528000000000003,"Quadro 37 - Aquisição de artigos de armarinho, tecidos e roupas de banho, cama e mesa"
+2008:37042,2008,37,38005,D,1,PAPEL DE PRESENTE,0.0,"Quadro 37 - Aquisição de artigos de armarinho, tecidos e roupas de banho, cama e mesa"
+2008:45999,2008,45,38004,D,1,AGREGADO,0.00099895,"Quadro 45 - Cerimônias familiares, práticas religiosas, outras festas e recepções"
+2017:27011,2017,27,38005,D,1,ALBUM E FIGURINHAS | FIGURINHAS DE ALBUM,0.013591200000000001,"Quadro 27 Aquisição de jornais, revistas não técnicas e passatempos impressos no período de referência de 30 Dias;"
+2017:27012,2017,27,38005,D,1,"CRUZADINHA | GIBI | PALAVRA CRUZADA | PASSATEMPOS (PALAVRA CRUZADAS, QUEBRA-CABECA, GIBI, ETC.) | QUEBRA-CABECA",0.007645050000000001,"Quadro 27 Aquisição de jornais, revistas não técnicas e passatempos impressos no período de referência de 30 Dias;"
+2017:27016,2017,27,38005,D,1,REVISTA DE ANIMAIS,0.0,"Quadro 27 Aquisição de jornais, revistas não técnicas e passatempos impressos no período de referência de 30 Dias;"
+2017:27017,2017,27,38005,D,1,REVISTA DE SAUDE,0.0008494500000000001,"Quadro 27 Aquisição de jornais, revistas não técnicas e passatempos impressos no período de referência de 30 Dias;"
+2017:27018,2017,27,38005,D,1,REVISTA DE ARTESANATO,0.0,"Quadro 27 Aquisição de jornais, revistas não técnicas e passatempos impressos no período de referência de 30 Dias;"
+2017:28019,2017,28,38004,D,1,MOTEL (EXCETO VIAGEM ESPORADICA),0.01005195,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28020,2017,28,38004,D,1,FOGOS E ARTEFATOS JUNINOS,0.0052905,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28022,2017,28,38005,D,1,CARTUCHO OU FITA PARA IMPRESSORA | TONNER PARA IMPRESSORA,0.035676900000000004,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28023,2017,28,38005,D,1,"ACESSORIOS DE MAQUINA FOTOGRAFICA (CARTAO DE MEMORIA, FILME, ETC.) | CARTAO DE MEMORIA DE MAQUINA FOTOGRAFICA | FILME DE MAQUINA FOTOGRAFICA | FLASH DE MAQUINA FOTOGRAFICA",0.00594615,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28024,2017,28,38005,D,1,"AMPLIACAO DE FOTOGRAFIAS | AQUISICAO DE FOTOGRAFIAS | AQUISICAO, REVELACAO, COPIA OU AMPLIACAO DE FOTOGRAFIAS | COPIA DE FOTOGRAFIAS | REVELACAO DE FOTOGRAFIAS",0.015290100000000003,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28037,2017,28,38004,D,1,DISQUETE PARA COMPUTADOR,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28039,2017,28,38004,D,1,HOTEL (EXCETO VIAGEM ESPORADICA),0.00052905,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28058,2017,28,38004,D,1,ALUGUEL DE BRINQUEDO (EXCETO PARA FESTAS),0.00052905,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28060,2017,28,38005,D,1,PROSTITUTA,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28061,2017,28,38005,D,1,ADAPTADOR DE CARTAO DE MEMORIA,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28079,2017,28,38005,D,1,GRAVACAO DE MUSICAS | GRAVACAO EM MIDIAS,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28080,2017,28,38005,D,1,ALUGUEL DE ESTUDIO PARA ENSAIO E GRAVACAO,0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28083,2017,28,38005,D,1,RETIRO (INGRESSO),0.0,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:28999,2017,28,38005,D,1,AGREGADO,0.03312855,"Quadro 28 Diversões, material para gravação, fotografia e outros no período de referência de 30 Dias;"
+2017:32047,2017,32,38005,D,1,BIGODE PARA CARNAVAL | CONFETE OU SERPENTINA PARA CARNAVAL | CONFETE PARA CARNAVAL | GLITER | LANTEJOULA | SERPENTINA PARA CARNAVAL,0.0,Quadro 32 Aquisição de artigos de papelaria e livros não didáticos no período de referência de 90 Dias;
+2017:32053,2017,32,38005,D,1,CAIXA DE PRESENTE,0.0,Quadro 32 Aquisição de artigos de papelaria e livros não didáticos no período de referência de 90 Dias;
+2017:32054,2017,32,38005,D,1,PAPEL DE PRESENTE,0.0,Quadro 32 Aquisição de artigos de papelaria e livros não didáticos no período de referência de 90 Dias;
+2017:32071,2017,32,38005,D,1,EMBALAGEM PARA PRESENTE,0.0,Quadro 32 Aquisição de artigos de papelaria e livros não didáticos no período de referência de 90 Dias;
+2017:37018,2017,37,38005,D,1,MASSA PARA BISCUIT,0.0,"Quadro 37 Aquisição de artigos de armarinho, tecidos e roupas de cama, mesa e banho no período de referência de 90 Dias;"
+2017:37019,2017,37,38005,D,1,COLA PARA ARTESANATO EM GERAL,0.0,"Quadro 37 Aquisição de artigos de armarinho, tecidos e roupas de cama, mesa e banho no período de referência de 90 Dias;"
+2017:37020,2017,37,38005,D,1,FELTRO PARA ARTESANATO EM GERAL,0.0,"Quadro 37 Aquisição de artigos de armarinho, tecidos e roupas de cama, mesa e banho no período de referência de 90 Dias;"
+2017:37021,2017,37,38005,D,1,EVA (ESPUMA VINILICA ACETINADA),0.0,"Quadro 37 Aquisição de artigos de armarinho, tecidos e roupas de cama, mesa e banho no período de referência de 90 Dias;"
+2017:37022,2017,37,38005,D,1,FRISADOR PARA ARTESANATO EM GERAL,0.0,"Quadro 37 Aquisição de artigos de armarinho, tecidos e roupas de cama, mesa e banho no período de referência de 90 Dias;"
+2017:37024,2017,37,38005,D,1,TINTA PARA ARTESANATO EM GERAL,0.0,"Quadro 37 Aquisição de artigos de armarinho, tecidos e roupas de cama, mesa e banho no período de referência de 90 Dias;"
+2017:43044,2017,43,38005,D,1,BINOCULO | LUNETA | LUPA | MONOCULO | TELESCOPIO,0.0,"Quadro 43 Aquisição de brinquedos e jogos, material de caça e pesca, material esportivo e de recreação e instrumentos musicais no período de referência de 12 Meses;"
+2017:43050,2017,43,38005,D,1,TROFEU,0.0,"Quadro 43 Aquisição de brinquedos e jogos, material de caça e pesca, material esportivo e de recreação e instrumentos musicais no período de referência de 12 Meses;"
+2017:43051,2017,43,38005,D,1,ESCUDO DE TIME,0.0,"Quadro 43 Aquisição de brinquedos e jogos, material de caça e pesca, material esportivo e de recreação e instrumentos musicais no período de referência de 12 Meses;"
+2024:406016,2024,406,38005,D,1,ALBUM E FIGURINHAS,0.00051798,"POF 4 (aquisição individual) · quadro 6 (2024-2025). Ex.: CORREIO (CARTA, SELO, TELEGRAMA COMUM OU FONADO, ETC.); ASSINATURA DE JORNAL OU REVISTA NAO TECNICA IMPRESSA; ASSINATURA DE JORNAL OU REVISTA NAO TECN"
+2024:406017,2024,406,38005,D,1,"PASSATEMPOS (PALAVRA CRUZADAS, QUEBRA-CABECA, GIBI, ETC.)",0.0036258599999999994,"POF 4 (aquisição individual) · quadro 6 (2024-2025). Ex.: CORREIO (CARTA, SELO, TELEGRAMA COMUM OU FONADO, ETC.); ASSINATURA DE JORNAL OU REVISTA NAO TECNICA IMPRESSA; ASSINATURA DE JORNAL OU REVISTA NAO TECN"
+2024:406018,2024,406,38005,D,1,REVISTA DE ARTESANATO,0.0,"POF 4 (aquisição individual) · quadro 6 (2024-2025). Ex.: CORREIO (CARTA, SELO, TELEGRAMA COMUM OU FONADO, ETC.); ASSINATURA DE JORNAL OU REVISTA NAO TECNICA IMPRESSA; ASSINATURA DE JORNAL OU REVISTA NAO TECN"
+2024:406019,2024,406,38005,D,1,REVISTA DE SAUDE,0.0,"POF 4 (aquisição individual) · quadro 6 (2024-2025). Ex.: CORREIO (CARTA, SELO, TELEGRAMA COMUM OU FONADO, ETC.); ASSINATURA DE JORNAL OU REVISTA NAO TECNICA IMPRESSA; ASSINATURA DE JORNAL OU REVISTA NAO TECN"
+2024:406028,2024,406,38005,D,1,REVISTA DE ANIMAIS,0.0,"POF 4 (aquisição individual) · quadro 6 (2024-2025). Ex.: CORREIO (CARTA, SELO, TELEGRAMA COMUM OU FONADO, ETC.); ASSINATURA DE JORNAL OU REVISTA NAO TECNICA IMPRESSA; ASSINATURA DE JORNAL OU REVISTA NAO TECN"
+2024:407027,2024,407,38004,D,1,MOTEL (EXCETO VIAGEM ESPORADICA),0.01160937,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407040,2024,407,38005,D,1,PROSTITUTA,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407041,2024,407,38004,D,1,HOTEL (EXCETO VIAGEM ESPORADICA),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407058,2024,407,38004,D,1,ALUGUEL DE BRINQUEDO (EXCETO PARA FESTAS),0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407074,2024,407,38005,D,1,RETIRO (INGRESSO),0.00051798,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407088,2024,407,38005,D,1,ALUGUEL DE ESTUDIO PARA ENSAIO E GRAVACAO,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407093,2024,407,38005,D,1,GRAVACAO DE MUSICAS,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407102,2024,407,38005,D,1,OUTRA ATIVIDADE RECREATIVA,0.0,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407103,2024,407,38005,D,1,OUTRO SERVICO RELACIONADO A DIVERSAO,0.00051798,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:407999,2024,407,38005,D,1,AGREGADO,0.00155394,"POF 4 (aquisição individual) · quadro 7 (2024-2025). Ex.: SERVICOS DE STREAMING DE FILMES, MUSICAS, GAMES, ETC.; ALUGUEL DE FILMES (SOB DEMANDA OU ON-LINE); AQUISICAO DE FILMES (SOB DEMANDA OU ON-LINE)"
+2024:412019,2024,412,38005,D,1,"ACESSORIOS DE MAQUINA FOTOGRAFICA (CARTAO DE MEMORIA, FILME, ETC.)",0.0051798,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412020,2024,412,38005,D,1,"AQUISICAO, REVELACAO, COPIA OU AMPLIACAO DE FOTOGRAFIAS",0.00414384,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412022,2024,412,38005,D,1,CARTUCHO OU FITA PARA IMPRESSORA,0.00414384,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412047,2024,412,38005,D,1,CONFETE OU SERPENTINA PARA CARNAVAL,0.0,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412053,2024,412,38005,D,1,CAIXA DE PRESENTE,0.0,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412054,2024,412,38005,D,1,PAPEL DE PRESENTE,0.0,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412071,2024,412,38005,D,1,EMBALAGEM PARA PRESENTE,0.0,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412095,2024,412,38004,D,1,DISQUETE PARA COMPUTADOR,0.0,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412098,2024,412,38005,D,1,ADAPTADOR DE CARTAO DE MEMORIA,0.0,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:412100,2024,412,38005,D,1,OUTROS MATERIAIS PARA FOTOGRAFIA OU GRAVACAO,0.0,POF 4 (aquisição individual) · quadro 12 (2024-2025). Ex.: LIVRO NAO DIDATICO IMPRESSO; LIVRO NAO DIDATICO DIGITAL; CANETA
+2024:418018,2024,418,38005,D,1,MASSA PARA BISCUIT,0.0,"POF 4 (aquisição individual) · quadro 18 (2024-2025). Ex.: ARTIGOS DE ARMARINHO (LINHA, AGULHA, BOTAO, ETC.); TECIDO PARA VESTUARIO; TECIDO PARA ARTIGOS DO LAR E CORTINADO"
+2024:418019,2024,418,38005,D,1,COLA PARA ARTESANATO EM GERAL,0.0,"POF 4 (aquisição individual) · quadro 18 (2024-2025). Ex.: ARTIGOS DE ARMARINHO (LINHA, AGULHA, BOTAO, ETC.); TECIDO PARA VESTUARIO; TECIDO PARA ARTIGOS DO LAR E CORTINADO"
+2024:418020,2024,418,38005,D,1,FELTRO PARA ARTESANATO EM GERAL,0.0,"POF 4 (aquisição individual) · quadro 18 (2024-2025). Ex.: ARTIGOS DE ARMARINHO (LINHA, AGULHA, BOTAO, ETC.); TECIDO PARA VESTUARIO; TECIDO PARA ARTIGOS DO LAR E CORTINADO"
+2024:418021,2024,418,38005,D,1,FRISADOR PARA ARTESANATO EM GERAL,0.0,"POF 4 (aquisição individual) · quadro 18 (2024-2025). Ex.: ARTIGOS DE ARMARINHO (LINHA, AGULHA, BOTAO, ETC.); TECIDO PARA VESTUARIO; TECIDO PARA ARTIGOS DO LAR E CORTINADO"
+2024:418023,2024,418,38005,D,1,TINTA PARA ARTESANATO EM GERAL,0.0,"POF 4 (aquisição individual) · quadro 18 (2024-2025). Ex.: ARTIGOS DE ARMARINHO (LINHA, AGULHA, BOTAO, ETC.); TECIDO PARA VESTUARIO; TECIDO PARA ARTIGOS DO LAR E CORTINADO"
+2024:424050,2024,424,38005,D,1,TROFEU,0.0,"POF 4 (aquisição individual) · quadro 24 (2024-2025). Ex.: BRINQUEDOS OU JOGOS (BONECA, BOLA DE CRIANCA, BARALHO, ETC.); MATERIAL ESPORTIVO (BOLA, TORNOZELEIRA, PRANCHA, SKATE, ETC.); CALCADOS ESPORTIVOS (FUTE"
+2024:424052,2024,424,38005,D,1,ESCUDO DE TIME,0.0,"POF 4 (aquisição individual) · quadro 24 (2024-2025). Ex.: BRINQUEDOS OU JOGOS (BONECA, BOLA DE CRIANCA, BARALHO, ETC.); MATERIAL ESPORTIVO (BOLA, TORNOZELEIRA, PRANCHA, SKATE, ETC.); CALCADOS ESPORTIVOS (FUTE"
+2024:421023,2024,421,38005,V,1,CINEMA (INGRESSO),0.00155394,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421024,2024,421,38005,V,1,TEATRO (INGRESSO),0.00103596,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421027,2024,421,38005,V,1,FUTEBOL DE CAMPO (INGRESSO),0.00155394,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421028,2024,421,38004,V,1,VOLEIBOL (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421029,2024,421,38004,V,1,AUTOMOBILISMO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421050,2024,421,38005,V,1,MUSEU (INGRESSO),0.00155394,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421051,2024,421,38005,V,1,FEIRA OU EXPOSICAO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421052,2024,421,38005,V,1,CIRCO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421053,2024,421,38005,V,1,BAILE OU FESTA (INGRESSO),0.00155394,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421054,2024,421,38005,V,1,"DANCETERIA, BOATE OU CASA NOTURNA (INGRESSO)",0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421055,2024,421,38004,V,1,JOGOS ELETRONICOS (FICHA),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421056,2024,421,38004,V,1,SINUCA (FICHA),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421057,2024,421,38004,V,1,ALUGUEL DE BICICLETA,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421058,2024,421,38004,V,1,ALUGUEL DE CADEIRA DE PRAIA,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421059,2024,421,38004,V,1,ALUGUEL DE QUADRA OU CAMPO,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421060,2024,421,38005,V,1,"PISCINA EM PARQUE, RESERVA, ETC.",0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421061,2024,421,38005,V,1,PIQUENIQUE (TAXA),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421063,2024,421,38005,V,1,FUTEBOL DE SALAO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421064,2024,421,38004,V,1,TENIS (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421065,2024,421,38004,V,1,RODEIO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421066,2024,421,38004,V,1,PESQUE-PAGUE (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421067,2024,421,38004,V,1,JARDIM ZOOLOGICO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421068,2024,421,38004,V,1,OPERA (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421069,2024,421,38005,V,1,DANCA CLASSICA (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421070,2024,421,38004,V,1,PISTA DE KART (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421071,2024,421,38005,V,1,BOLICHE (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421072,2024,421,38004,V,1,USO DO VIDEOKE,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421073,2024,421,38004,V,1,TOTO (FICHA),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421074,2024,421,38004,V,1,ALUGUEL DE CHARRETE,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421075,2024,421,38005,V,1,ALUGUEL DE BOTE,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421076,2024,421,38004,V,1,ALUGUEL DE BRINQUEDO (EXCETO PARA FESTAS),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421077,2024,421,38005,V,1,ALUGUEL DE BOLA DE FUTEBOL,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421078,2024,421,38005,V,1,ALUGUEL DE PEDALINHO,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421079,2024,421,38005,V,1,ALUGUEL DE PRANCHAS DE STAND UP,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421080,2024,421,38005,V,1,ALUGUEL DE HOVERBOARD,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421081,2024,421,38005,V,1,BOCHA  (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421082,2024,421,38005,V,1,BALNEARIO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421083,2024,421,38005,V,1,FUTEBOL AMERICANO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421084,2024,421,38005,V,1,LUTA (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421085,2024,421,38005,V,1,MOTOCICLISMO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421086,2024,421,38005,V,1,PASSEIO DE BUGUE (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421087,2024,421,38005,V,1,PATINACAO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421088,2024,421,38005,V,1,RAPEL (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421089,2024,421,38005,V,1,VAQUEJADA (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421090,2024,421,38005,V,1,CLUBE (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421091,2024,421,38005,V,1,PAINTBALL (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421092,2024,421,38005,V,1,RETIRO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421093,2024,421,38005,V,1,HANDEBOL (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421094,2024,421,38005,V,1,GINASTICA (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421095,2024,421,38005,V,1,NATACAO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421096,2024,421,38005,V,1,ATLETISMO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421097,2024,421,38005,V,1,SKATE (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421098,2024,421,38005,V,1,SURFE (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421099,2024,421,38005,V,1,VOLEI DE PRAIA (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421100,2024,421,38005,V,1,FUTEBOL DE PRAIA (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421101,2024,421,38004,V,1,BEACH TENIS (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421102,2024,421,38005,V,1,ALUGUEL DE PATINETE,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421103,2024,421,38004,V,1,EVENTOS DE JOGOS ELETRONICOS (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421104,2024,421,38005,V,1,PONTO TURISTICO (INGRESSO),0.00621576,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421105,2024,421,38004,V,1,JOGOS ELETRONICOS (INTERNET),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421106,2024,421,38005,V,1,BRINQUEDO (INGRESSO),0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421111,2024,421,38005,V,1,OUTRA ATIVIDADE CULTURAL,0.00051798,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421112,2024,421,38005,V,1,OUTRO EVENTO CULTURAL,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421113,2024,421,38005,V,1,OUTRA ATIVIDADE ESPORTIVA,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421114,2024,421,38005,V,1,OUTRO EVENTO ESPORTIVO,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421115,2024,421,38005,V,1,OUTRA ATIVIDADE RECREATIVA,0.00051798,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
+2024:421116,2024,421,38005,V,1,OUTRO SERVICO RELACIONADO A DIVERSAO,0.0,POF 4 (aquisição individual) · quadro 21 (2024-2025). Ex.: ALIMENTACAO; ONIBUS URBANO; ONIBUS INTERMUNICIPAL
