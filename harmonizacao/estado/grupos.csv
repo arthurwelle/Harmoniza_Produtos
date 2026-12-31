@@ -122,6 +122,7 @@ Cod_harmo,nome,nivel1,nivel2,status,criado_em,extinto_em,substituido_por,nome_or
 07503,Salsicha,7. Carnes,7.5 Carnes suínas outras,ativo,base,,,x.x.x Salsichax.x.x Salsicha comum
 07504,Toucinho,7. Carnes,7.5 Carnes suínas outras,ativo,base,,,x.x.x Toucinho frescox.x.x Toucinho defumadox.x.x Toucinho
 07506,Outras carnes suínas salgadas e embutidos,7. Carnes,7.5 Carnes suínas outras,ativo,base,,,x.x.xx Outrasx.x.x Cane salgada não especificadax.x.x Costela de porco salgadax.x.x Paiox.x.x Pé de porco salgadox.x.x Salame
+07507,Salame,7. Carnes,7.5 Carnes suínas outras,ativo,2026-12-30_arthurwelle_fila-m-consumo,,,
 07601,Linguiça,7. Carnes,7.6 Carnes de outros animais,ativo,base,,,x.x.x Linguiça
 07602,Carnes de outros animais,7. Carnes,7.6 Carnes de outros animais,ativo,base,,,x.x.x Outrasx.x.x Carne de cabritox.x.x Carne de carneiro
 08101,Bovina Fígado,7. Carnes,7.7 Vísceras,ativo,base,,,x.x.x Bovina Fígado
