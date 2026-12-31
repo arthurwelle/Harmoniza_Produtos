@@ -87,6 +87,7 @@ Cod_harmo,nome,n1,h0,h1,h2,h3,h4,h5
 05301,Macarrão,5,Despesas de consumo,Alimentação,No domicílio,"Farinhas, féculas e massas",Massas,05301 Macarrão
 05302,Massa de pastel,5,Despesas de consumo,Alimentação,No domicílio,"Farinhas, féculas e massas",Massas,05302 Massa de pastel
 05303,Outras massas,5,Despesas de consumo,Alimentação,No domicílio,"Farinhas, féculas e massas",Massas,05303 Outras massas
+05304,Cuscuz,5,Despesas de consumo,Alimentação,No domicílio,"Farinhas, féculas e massas",Massas,05304 Cuscuz
 06101,Pão de forma industrializado,6,Despesas de consumo,Alimentação,No domicílio,Panificados,Pães,06101 Pão de forma industrializado
 06102,Pão doce,6,Despesas de consumo,Alimentação,No domicílio,Panificados,Pães,06102 Pão doce
 06103,Pão francês,6,Despesas de consumo,Alimentação,No domicílio,Panificados,Pães,06103 Pão francês
@@ -124,6 +125,7 @@ Cod_harmo,nome,n1,h0,h1,h2,h3,h4,h5
 07504,Toucinho,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes suínas outras,07504 Toucinho
 07506,Outras carnes suínas salgadas e embutidos,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes suínas outras,07506 Outras carnes suínas salgadas e embutidos
 07507,Salame,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes suínas outras,07507 Salame
+07508,Patê de presunto,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes suínas outras,07508 Patê de presunto
 07601,Linguiça,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes de outros animais,07601 Linguiça
 07602,Carnes de outros animais,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes de outros animais,07602 Carnes de outros animais
 08101,Bovina Fígado,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Vísceras,08101 Bovina Fígado
@@ -278,6 +280,7 @@ Cod_harmo,nome,n1,h0,h1,h2,h3,h4,h5
 36008,Exames diversos,36,Despesas de consumo,Assistência à saúde,,,,36008 Exames diversos
 36009,Material de tratamento,36,Despesas de consumo,Assistência à saúde,,,,36009 Material de tratamento
 36010,Outras assistencia saude,36,Despesas de consumo,Assistência à saúde,,,,36010 Outras assistencia saude
+36011,Gel e produtos para massagem,36,Despesas de consumo,Assistência à saúde,,,,36011 Gel e produtos para massagem
 37001,Cursos regulares,37,Despesas de consumo,Educação,,,,37001 Cursos regulares
 37002,Curso superior,37,Despesas de consumo,Educação,,,,37002 Curso superior
 37003,Outros cursos,37,Despesas de consumo,Educação,,,,37003 Outros cursos

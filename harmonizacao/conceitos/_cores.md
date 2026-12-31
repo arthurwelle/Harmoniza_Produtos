@@ -26,14 +26,14 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 38. Recreacao_e_cultura | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/1/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 39. Servicos_pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 0/8/0 | az 0/0/0 | az 0/0/0 | 4 |
 | 4. Cocos, castanhas e nozes | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 40. Despesas_diversas | az 0/0/0 | az 0/0/0 | ve 9/0/0 | az 0/0/0 | am 1/0/0 | az 0/0/0 | 7 |
-| 41. Outras_despesas_correntes | az 0/0/0 | az 0/0/5 | am 0/4/0 | az 1/0/0 | az 0/1/6 | az 0/0/8 | 86 |
-| 42. Aumento_do_ativo | az 0/0/0 | az 0/0/0 | az 0/0/9 | az 0/0/6 | az 0/0/0 | az 0/0/0 | 100 |
-| 43. Diminuicao_do_passivo | ve 40/0/0 | az 0/0/0 | ve 40/0/0 | az 0/0/0 | az 0/0/12 | az 0/0/17 | 100 |
-| 44. Rendimento_do_trabalho | az 0/0/20 | az 0/0/7 | ve 35/0/5 | az 0/0/2 | az 0/0/0 | az 0/0/3 | 100 |
-| 45. Transferencia | am 0/5/10 | az 0/0/6 | ve 10/6/10 | am 0/2/10 | am 0/3/14 | az 0/0/29 | 100 |
+| 40. Despesas_diversas | az 0/0/0 | az 0/0/0 | ve 9/0/0 | az 0/0/0 | am 1/0/0 | az 0/0/0 | 6 |
+| 41. Outras_despesas_correntes | az 0/0/0 | az 0/0/4 | am 0/4/0 | az 1/0/0 | az 0/1/0 | az 0/0/0 | 86 |
+| 42. Aumento_do_ativo | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 43. Diminuicao_do_passivo | ve 40/0/0 | az 0/0/0 | ve 40/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 44. Rendimento_do_trabalho | az 0/0/0 | az 0/0/0 | ve 35/0/0 | az 0/0/2 | az 0/0/0 | az 0/0/0 | 100 |
+| 45. Transferencia | am 0/5/0 | az 0/0/0 | ve 11/6/0 | am 0/2/0 | am 0/3/0 | az 0/0/0 | 100 |
 | 46. Rendimento_de_aluguel | az 0/0/0 | az 0/0/60 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 47. Outros_rendimentos | ve 6/0/8 | az 0/0/9 | am 4/5/4 | am 4/0/5 | ve 7/0/8 | az 0/0/18 | 100 |
+| 47. Outros_rendimentos | ve 6/0/0 | az 0/0/4 | am 4/5/0 | am 4/0/1 | ve 8/0/0 | az 0/0/0 | 100 |
 | 5. Farinhas, féculas e massas | am 4/0/0 | az 0/0/0 | am 4/0/0 | az 0/0/0 | az 0/1/0 | az 0/0/0 | 0 |
 | 6. Panificados | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 7. Carnes | az 0/0/0 | az 0/0/0 | az 1/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -79,14 +79,14 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | Recreacao_e_cultura | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/1/0 | az 0/0/0 | az 0/0/0 | 100 |
 | Servicos_pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 0/8/0 | az 0/0/0 | az 0/0/0 | 4 |
 | 4.1 Cocos | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| Despesas_diversas | az 0/0/0 | az 0/0/0 | ve 9/0/0 | az 0/0/0 | am 1/0/0 | az 0/0/0 | 7 |
-| Outras_despesas_correntes | az 0/0/0 | az 0/0/5 | am 0/4/0 | az 1/0/0 | az 0/1/6 | az 0/0/8 | 86 |
-| Aumento_do_ativo | az 0/0/0 | az 0/0/0 | az 0/0/9 | az 0/0/6 | az 0/0/0 | az 0/0/0 | 100 |
-| Diminuicao_do_passivo | ve 40/0/0 | az 0/0/0 | ve 40/0/0 | az 0/0/0 | az 0/0/12 | az 0/0/17 | 100 |
-| Rendimento_do_trabalho | az 0/0/20 | az 0/0/7 | ve 35/0/5 | az 0/0/2 | az 0/0/0 | az 0/0/3 | 100 |
-| Transferencia | am 0/5/10 | az 0/0/6 | ve 10/6/10 | am 0/2/10 | am 0/3/14 | az 0/0/29 | 100 |
+| Despesas_diversas | az 0/0/0 | az 0/0/0 | ve 9/0/0 | az 0/0/0 | am 1/0/0 | az 0/0/0 | 6 |
+| Outras_despesas_correntes | az 0/0/0 | az 0/0/4 | am 0/4/0 | az 1/0/0 | az 0/1/0 | az 0/0/0 | 86 |
+| Aumento_do_ativo | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| Diminuicao_do_passivo | ve 40/0/0 | az 0/0/0 | ve 40/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| Rendimento_do_trabalho | az 0/0/0 | az 0/0/0 | ve 35/0/0 | az 0/0/2 | az 0/0/0 | az 0/0/0 | 100 |
+| Transferencia | am 0/5/0 | az 0/0/0 | ve 11/6/0 | am 0/2/0 | am 0/3/0 | az 0/0/0 | 100 |
 | Rendimento_de_aluguel | az 0/0/0 | az 0/0/60 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| Outros_rendimentos | ve 6/0/8 | az 0/0/9 | am 4/5/4 | am 4/0/5 | ve 7/0/8 | az 0/0/18 | 100 |
+| Outros_rendimentos | ve 6/0/0 | az 0/0/4 | am 4/5/0 | am 4/0/1 | ve 8/0/0 | az 0/0/0 | 100 |
 | 5.1 Farinhas | ve 14/10/0 | az 0/0/0 | ve 20/0/0 | az 1/0/0 | am 1/0/0 | az 0/0/0 | 0 |
 | 5.2 Féculas | ve 56/8/0 | az 0/0/0 | ve 0/9/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 5.3 Massas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | am 0/1/0 | az 0/0/0 | 0 |
@@ -96,8 +96,8 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 7.1 Carnes bovinas de primeira | az 0/0/0 | az 0/0/0 | am 3/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 7.2 Carnes bovinas de segunda | az 0/0/0 | az 0/0/0 | am 2/3/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 7.4 Carnes suínas com osso e sem osso | az 0/0/0 | az 0/0/0 | ve 24/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 7.5 Carnes suínas outras | az 0/0/2 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 7.6 Carnes de outros animais | az 0/0/3 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 7.5 Carnes suínas outras | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 7.6 Carnes de outros animais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 7.7 Vísceras | az 0/0/0 | az 0/0/0 | ve 0/7/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | Inventário | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | — 0/0/0 | 0 |
 | 9.1 Pescados de água salgada | az 0/0/0 | az 0/0/0 | az 1/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -108,7 +108,7 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | nó | 1987 | 1995 | 2002 | 2008 | 2017 | 2024 | rot |
 |---|---|---|---|---|---|---|---|
 | 01101 Arroz | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 01102 Milho | az 0/0/1 | az 0/0/0 | ve 66/0/4 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 01102 Milho | az 0/0/0 | az 0/0/0 | ve 66/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 01103 Aveia | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 01104 Cevada | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 01105 Trigo | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -165,14 +165,14 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 03108 Laranja-lima | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 03109 Laranja-pêra | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 03110 Laranja-seleta | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 03111 Limão comum | az 0/0/14 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 03111 Limão comum | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 03112 Mamão | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 03113 Manga | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 03114 Maracujá | az 0/0/0 | az 0/0/0 | ve 100/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 03115 Melancia | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 03116 Melão | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 03117 Tangerina | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 03118 Outras frutas tropicais | az 0/0/19 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 03118 Outras frutas tropicais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 03119 Outras laranjas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 03201 Caqui | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 03202 Maçã | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -184,9 +184,9 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 04104 Outros cocos, castanhas e nozes | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 05101 Farinha de mandioca | az 0/0/0 | az 0/0/0 | az 0/1/0 | am 2/0/0 | am 3/0/0 | az 0/0/0 | 0 |
 | 05102 Farinha de rosca | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 05103 Farinha de trigo | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 05103 Farinha de trigo | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/1/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 05104 Farinha vitaminada | ve 83/40/0 | az 0/0/0 | ve 80/0/0 | am 0/1/0 | am 0/1/0 | az 0/0/0 | 0 |
-| 05105 Outras farinhas | am 0/1/2 | az 0/0/1 | ve 26/3/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 05105 Outras farinhas | az 0/0/0 | az 0/0/0 | ve 26/0/0 | ve 23/0/0 | am 1/0/0 | az 0/0/0 | 0 |
 | 05201 Amido de milho | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 05202 Fubá e creme de milho | ve 100/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 05203 Fécula de mandioca | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -195,6 +195,7 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 05301 Macarrão | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 05302 Massa de pastel | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 05303 Outras massas | az 0/0/0 | az 0/0/0 | az 0/0/0 | am 0/2/0 | am 0/4/0 | az 0/0/0 | 0 |
+| 05304 Cuscuz | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 06101 Pão de forma industrializado | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 06102 Pão doce | az 0/0/0 | az 0/0/0 | ve 98/5/0 | ve 98/0/0 | ve 98/0/0 | az 0/0/0 | 0 |
 | 06103 Pão francês | ve 100/0/0 | az 0/0/0 | ve 100/1/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -227,12 +228,13 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 07404 Pernil | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07405 Outras carnes suínas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07501 Mortadela | az 0/0/0 | az 0/0/0 | ve 100/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 07502 Presunto | az 0/0/1 | az 0/0/1 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 07502 Presunto | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07503 Salsicha | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07504 Toucinho | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 07506 Outras carnes suínas salgadas e embutid | am 2/0/6 | az 0/0/4 | ve 0/16/0 | az 0/0/0 | am 2/0/0 | az 0/0/0 | 0 |
-| 07507 Salame | az 0/0/20 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 07601 Linguiça | az 0/0/3 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 07506 Outras carnes suínas salgadas e embutid | am 2/0/0 | az 0/0/0 | ve 0/16/0 | az 0/0/0 | am 2/0/0 | az 0/0/0 | 0 |
+| 07507 Salame | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 07508 Patê de presunto | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 07601 Linguiça | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07602 Carnes de outros animais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 08101 Bovina Fígado | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 08102 Outras vísceras bovinas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -249,12 +251,12 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 09201 Pescados de água doce | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 09202 Camarão de água doce | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 10101 Asa de frango (inclui coxa e asa juntas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 10102 Frango não especificado | az 0/0/0 | az 0/0/0 | am 0/5/4 | az 0/0/0 | az 1/0/0 | az 0/0/0 | 0 |
+| 10102 Frango não especificado | az 0/0/0 | az 0/0/0 | ve 0/5/0 | az 0/0/0 | az 1/0/0 | az 0/0/0 | 0 |
 | 10103 Coxa de frango | az 0/0/0 | az 0/0/0 | am 3/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 10104 Frango inteiro | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 10105 Frango vivo | az 0/0/0 | az 0/0/0 | az 0/0/0 | am 0/2/0 | ve 0/12/0 | az 0/0/0 | 0 |
 | 10106 Peito de frango | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 10107 Outras aves e cortes de frango | az 0/0/0 | az 0/0/0 | ve 0/21/2 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 10107 Outras aves e cortes de frango | az 0/0/0 | az 0/0/0 | ve 0/21/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 10201 Ovo de galinha | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 10202 Outros ovos | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 11101 Creme de leite | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -262,8 +264,8 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 11103 Leite de vaca fresco | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 11104 Leite de vaca pasteurizado | az 0/0/0 | az 0/0/0 | ve 100/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 11105 Leite em pó | az 0/0/0 | az 0/0/0 | am 0/1/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 11106 Outros leites | az 0/0/1 | az 0/0/0 | ve 0/91/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 11107 Leite com sabor e achocolatado | az 0/0/6 | az 0/0/0 | ve 100/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 11106 Outros leites | az 0/0/0 | az 0/0/0 | ve 0/91/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 11107 Leite com sabor e achocolatado | az 0/0/0 | az 0/0/0 | ve 100/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 11201 Queijo minas | az 0/0/0 | az 0/0/0 | az 0/0/0 | am 0/5/0 | am 0/5/0 | az 0/0/0 | 0 |
 | 11202 Queijo mozarela | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 11203 Queijo prato | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -275,11 +277,11 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 11304 Outros laticínios | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 12101 Açúcar cristal | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 12102 Açúcar | az 0/0/0 | az 0/0/0 | ve 99/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 12103 Outros açúcares e adoçantes | ve 76/0/4 | az 0/0/6 | ve 51/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 12201 Doce a base de leite | az 0/0/1 | az 0/0/1 | ve 0/39/2 | ve 15/0/0 | ve 29/0/0 | az 0/0/0 | 0 |
+| 12103 Outros açúcares e adoçantes | ve 79/0/0 | az 0/0/0 | ve 51/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 12201 Doce a base de leite | az 0/0/0 | az 0/0/0 | ve 0/40/0 | ve 15/0/0 | ve 29/0/0 | az 0/0/0 | 0 |
 | 12202 Doce de fruta | az 0/0/0 | az 0/0/0 | ve 13/3/0 | ve 0/6/0 | ve 0/12/0 | az 0/0/0 | 0 |
 | 12203 Sorvete | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 12204 Outros doces | am 4/0/0 | az 0/0/4 | ve 40/27/8 | az 0/1/0 | am 0/1/0 | az 0/0/0 | 0 |
+| 12204 Outros doces | am 4/0/0 | az 0/0/3 | ve 40/27/7 | az 0/1/0 | am 0/1/0 | az 0/0/0 | 0 |
 | 12205 Pamonha | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 12301 Chocolate em pó | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 12302 Outros produtos de confeitaria | ve 0/84/0 | az 0/0/80 | ve 12/35/70 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -350,7 +352,7 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 31006 Agua e esgoto | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 31007 Outros servicos etc | az 0/0/0 | az 0/0/0 | az 0/1/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 76 |
 | 32001 Manutencao do lar, reparos e reforma | az 1/0/0 | az 0/0/0 | az 0/0/0 | ve 19/0/0 | az 0/0/0 | az 0/0/0 | 1 |
-| 32002 Artigos de limpeza | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/1 | 0 |
+| 32002 Artigos de limpeza | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 32003 Mobiliarios e artigos do lar | am 0/1/0 | az 0/0/0 | az 0/0/0 | ve 5/0/0 | am 3/0/0 | az 0/0/0 | 0 |
 | 32004 Eletrodomesticos | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 32005 Consertos de artigos do lar | az 0/0/0 | az 0/0/0 | am 3/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -384,8 +386,9 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 36006 Servicos de cirurgia | az 0/0/0 | az 0/0/0 | ve 0/5/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 36007 Hospitalizacao | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 36008 Exames diversos | az 0/0/0 | az 0/0/0 | ve 53/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 36009 Material de tratamento | ve 0/40/0 | az 0/0/0 | ve 4/7/0 | ve 0/11/0 | am 0/2/0 | az 0/0/2 | 100 |
+| 36009 Material de tratamento | ve 0/40/0 | az 0/0/0 | ve 4/5/0 | ve 3/11/0 | am 4/2/0 | az 0/0/2 | 100 |
 | 36010 Outras assistencia saude | ve 6/0/0 | az 0/0/0 | ve 0/44/0 | ve 18/0/0 | ve 13/0/0 | az 0/0/6 | 100 |
+| 36011 Gel e produtos para massagem | — 0/0/0 | az 0/0/0 | ve 0/97/0 | ve 0/39/0 | ve 0/89/0 | az 0/0/0 | 100 |
 | 37001 Cursos regulares | ve 96/3/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 37002 Curso superior | ve 0/99/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 37003 Outros cursos | ve 89/0/0 | az 0/0/0 | ve 23/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
@@ -413,38 +416,38 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 40002 Comunicacao | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 40003 Cerimonias e festas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 8/0/0 | az 0/0/0 | 0 |
 | 40004 Servicos profissionais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 7 |
-| 40005 Imoveis de uso ocasional | az 0/0/0 | az 0/0/0 | ve 39/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/1 | 22 |
-| 40006 Outras despesas diversas | az 0/0/1 | az 0/0/0 | ve 99/7/0 | az 0/0/0 | az 0/0/1 | az 0/0/2 | 100 |
+| 40005 Imoveis de uso ocasional | az 0/0/0 | az 0/0/0 | ve 39/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/1 | 12 |
+| 40006 Outras despesas diversas | az 0/0/0 | az 0/0/0 | ve 99/7/0 | az 0/0/0 | az 0/0/1 | az 0/0/2 | 100 |
 | 40007 Apostas on-line (bets e jogos de azar o | — 0/0/0 | — 0/0/0 | — 0/0/0 | — 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 41001 Impostos | az 0/0/9 | az 0/0/26 | am 0/4/0 | az 0/0/0 | az 0/0/0 | az 0/0/6 | 97 |
+| 41001 Impostos | az 0/0/9 | az 0/0/23 | am 0/4/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 97 |
 | 41002 Contribuicoes trabalhistas | az 0/0/24 | az 0/0/14 | az 0/0/6 | az 0/0/4 | az 0/0/0 | az 0/0/0 | 94 |
-| 41003 Servicos bancarios | az 0/0/0 | az 0/0/0 | am 0/4/4 | am 0/3/3 | am 0/4/4 | az 0/0/6 | 100 |
-| 41004 Pensoes mesadas e doacoes | az 0/0/0 | az 0/0/18 | az 0/0/0 | am 0/3/0 | ve 0/8/8 | az 0/0/8 | 42 |
+| 41003 Servicos bancarios | az 0/0/0 | az 0/0/0 | am 0/4/0 | am 0/3/0 | am 0/4/0 | az 0/0/0 | 100 |
+| 41004 Pensoes mesadas e doacoes | az 0/0/0 | az 0/0/0 | az 0/0/0 | am 0/3/0 | am 0/4/4 | az 0/0/0 | 33 |
 | 41005 Previdencia privada | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 41006 Outras despesas | az 0/0/18 | az 0/0/23 | ve 14/19/18 | ve 27/0/13 | ve 28/0/20 | az 0/0/13 | 52 |
+| 41006 Outras despesas | az 0/0/18 | az 0/0/8 | ve 14/19/14 | ve 28/0/10 | ve 28/0/6 | az 0/0/0 | 46 |
 | 42001 Imovel aquisicao | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 42002 Jazigo e sepultura (construcao, reforma | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 42003 Outros investimentos | az 0/0/0 | az 0/0/0 | az 0/0/50 | az 0/0/33 | az 0/0/0 | az 0/0/0 | 100 |
-| 43001 Emprestimo e carne | ve 44/0/0 | az 0/0/0 | ve 60/0/0 | az 0/0/0 | az 0/0/17 | az 0/0/20 | 100 |
+| 42003 Outros investimentos | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 43001 Emprestimo e carne | ve 44/0/0 | az 0/0/0 | ve 60/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 43002 Prestacao de imovel | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 44001 Empregado | az 0/0/50 | az 0/0/0 | ve 43/0/4 | ve 26/0/4 | ve 32/0/0 | az 0/0/6 | 100 |
-| 44002 Empregador | az 0/0/0 | az 0/0/50 | az 0/0/50 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 44001 Empregado | az 0/0/0 | az 0/0/0 | ve 45/0/0 | ve 26/0/4 | ve 32/0/0 | az 0/0/0 | 100 |
+| 44002 Empregador | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 44003 Conta propria | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 44004 Trabalho Nao remunerado | — 0/0/0 | — 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 44005 Auxílios do empregador (alimentação, tr | — 0/0/0 | az 0/0/0 | ve 36/8/0 | ve 0/13/0 | ve 0/17/0 | az 0/0/0 | 100 |
 | 45001 Aposentadoria prev publica | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 45002 Aposentadoria prev privada | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 45003 Bolsa de estudo | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 45004 Pensao aliment mesada doacao | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/33 | az 0/0/0 | az 0/0/0 | 100 |
-| 45005 Transferencias transitorias | ve 0/12/27 | az 0/0/17 | ve 18/10/18 | am 0/4/33 | ve 0/6/23 | az 0/0/55 | 100 |
+| 45004 Pensao aliment mesada doacao | az 0/0/0 | az 0/0/0 | ve 0/50/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 45005 Transferencias transitorias | ve 0/12/0 | az 0/0/0 | ve 20/4/0 | am 0/5/0 | am 0/5/0 | az 0/0/0 | 100 |
 | 45006 Benefícios por doença, acidente e outro | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 46001 Aluguel de bens imoveis | az 0/0/0 | az 0/0/75 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 46002 Aluguel de bens moveis | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 47001 Vendas esporadicas | az 0/0/0 | az 0/0/0 | am 0/2/0 | am 0/2/0 | az 0/0/2 | az 0/0/11 | 100 |
-| 47002 Emprestimos | az 0/0/20 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 47003 Aplicacoes de capital | az 0/0/0 | az 0/0/9 | ve 20/0/4 | ve 21/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 47004 Outros renda | ve 10/0/10 | az 0/0/27 | ve 15/11/19 | ve 14/0/17 | ve 18/0/22 | az 0/0/32 | 100 |
-| 47005 PIS/PASEP, abono, FGTS, rescisão e inde | az 0/0/0 | az 0/0/0 | ve 0/27/11 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 47001 Vendas esporadicas | az 0/0/0 | az 0/0/0 | am 0/2/0 | am 0/2/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 47002 Emprestimos | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 47003 Aplicacoes de capital | az 0/0/0 | az 0/0/0 | ve 21/0/0 | ve 21/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 47004 Outros renda | ve 11/0/0 | az 0/0/11 | ve 14/10/3 | ve 12/0/2 | ve 22/0/0 | az 0/0/3 | 100 |
+| 47005 PIS/PASEP, abono, FGTS, rescisão e inde | az 0/0/0 | az 0/0/0 | ve 0/27/11 | az 0/0/0 | az 0/0/0 | az 0/0/11 | 100 |
 | 48001 Bens para animais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 48002 Serviços para animais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 88888 Inventário | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | — 0/0/0 | 0 |
@@ -454,7 +457,7 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 
 ## Células mistas ou mal alocadas (nível grupo)
 
-- **E** 1987:2901 [36001] outros=36009 val=2.129 · antisseptico;remedio · ALCOOL (MEDICAMENTO) (POF4) / ANALGESICO (COMPRIMIDO E LIQUIDO) / COMPRIMIDO (ANTIGRIPAL, ANTIACIDO, ANTITERMICO, ETC.) / INJEÇÃO / POMADA / REMEDIOS / XAROPE
+- **E** 1987:2901 [36001] outros=36009 val=2.130 · antisseptico;remedio · ALCOOL (MEDICAMENTO) (POF4) / ANALGESICO (COMPRIMIDO E LIQUIDO) / COMPRIMIDO (ANTIGRIPAL, ANTIACIDO, ANTITERMICO, ETC.) / INJEÇÃO / POMADA / REMEDIOS / XAROPE
 - **E** 1987:4301 [37001] outros=37002 val=1.491 · pre_escola;ensino_fundamental;ensino_medio;superior_graduacao · CURSO PRE-ESCOLAR / CURSO REGULAR DE 1º GRAU / CURSO REGULAR DE 2º GRAU / CURSO REGULAR DE 3º GRAU
 - **E** 2002:92001 [06103] outros=06104 val=1.022 · ~06301:bengala;~bisnaga;~baguete mini;~bengala mini;~mini pao;~france mini pao;~arabe pao;~baguete pao;~baiano pao;~banquete pao;~baquete pao;~bengala pao;~bisnaga pao;~cacetinho pao;~careca pao;~carioquinha pao;~carteira pao salgado;~cervejinha pao;~ciabata pao;~agua pao;~banha pao;~cara pao;~cha pao;~hamburguer pao;~pao sal;~pao semolina;~pao trigo;~filao pao;~france pao;~bisnaga france pao;~manual pao;~fina massa pao;~grossa massa pao;~palito pao;~pao pizza;~pao portugue;~pao presunto;~pao provencal;~pao provenco;~pao recheado salgado;~pao sacadura;~pao seda;~pao serido;~pao sirio;~pao sovado;~cabrito pao sovado;~pao suico;~pao tabica;~pao salgado vita · BENGALA / BISNAGA / MINI BAGUETE / MINI BENGALA / MINI PAO / MINI PAO FRANCES / PAO ARABE / PAO BAGUETE / PAO BAIANO / PAO BANQUETE / PAO BAQUETE / PAO BENGALA 
 - **E** 1987:9201 [06103] outros=06104 val=0.971 · ~06301:bengala;~bisnaga;~arabe pao;~baguete pao;~baiano pao;~banquete pao;~baquete pao;~bengala pao;~bisnaga pao;~cacetinho pao;~careca pao;~carioquinha pao;~carteira pao salgado;~agua pao;~banha pao;~cha pao;~hamburguer pao;~pao sal;~pao semolina;~pao trigo;~filao pao;~france pao;~bisnaga france pao;~fina massa pao;~palito pao;~pao presunto;~pao provencal;~pao provenco;~pao sacadura;~pao seda;~pao sirio;~pao sovado;~cabrito pao sovado;~pao suico;~pao tabica;~pao salgado vita · BENGALA / BISNAGA / PÃO ARABE / PÃO BAGUETE / PÃO BAIANO / PÃO BANQUETE / PÃO BAQUETE / PÃO BENGALA / PÃO BISNAGA / PÃO CACETINHO / PÃO CARECA / PÃO CARIOQUINHA
@@ -472,8 +475,8 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 2002:49040 [37003] outros=37007 val=0.170 · autoescola;aula_esporte;curso_profissional;curso_artes;curso_preparatorio · AUTO-ESCOLA (CURSO) / BASQUETEBOL (ESCOLINHA OU CURSO) / CURSO DE CABELEIREIRO / CURSO DE CAPACITACAO / CURSO DE CORTE E COSTURA / CURSO DE CULINARIA / CURSO DE
 - **E** 2002:28005 [38009] outros=38010 val=0.163 · clube_mensalidade;aluguel_midia · ASSOCIACAO RECREATIVA (MENSALIDADE E TAXA) / CLUBE ( MENSALIDADE E TAXA ) / CLUBE (MENSALIDADE E TAXA) / VIDEOCLUBE (TAXA)
 - **E** 2008:28005 [38009] outros=38010 val=0.136 · clube_mensalidade;aluguel_midia · ASSOCIACAO RECREATIVA (MENSALIDADE E TAXA) / CLUBE (MENSALIDADE E TAXA) / MENSALIDADE DE CLUBE / TAXA DE CLUBE / VIDEOCLUBE (TAXA)
-- **E** 1987:2803 [37005] outros=38005 val=0.120 · papelaria;carnaval_artigo · AGENDA / ARRANJO PARA BOLO / BANDEIRINHAS PARA FESTA / BLOCO DE PAPEL / CARTOLINA / CARTÃO DE ANIVERSARIO / CARTÃO DE NATAL / CARTÃO DE VISITA / CLIPS / COLA / 
-- **E** 2002:29015 [36001] outros=36009 val=0.118 · remedio;massagem_estetica · ANTIFUNGICO / ANTIMICOTICO / CREME ANTIMICOTICO / CREME DERMATOLOGICO / CREME PARA O CORPO (MAO,PE, ETC.) / CREME PARA QUEIMADURAS / DERMATOLOGICO / GEL MASSAGE
+- **E** 1987:2803 [37005] outros=38005 val=0.121 · papelaria;carnaval_artigo · AGENDA / ARRANJO PARA BOLO / BANDEIRINHAS PARA FESTA / BLOCO DE PAPEL / CARTOLINA / CARTÃO DE ANIVERSARIO / CARTÃO DE NATAL / CARTÃO DE VISITA / CLIPS / COLA / 
+- **E** 2002:29015 [36001] outros=36011 val=0.118 · remedio;massagem_estetica · ANTIFUNGICO / ANTIMICOTICO / CREME ANTIMICOTICO / CREME DERMATOLOGICO / CREME PARA O CORPO (MAO,PE, ETC.) / CREME PARA QUEIMADURAS / DERMATOLOGICO / GEL MASSAGE
 - **E** 1987:9451 [16104] outros=32003 val=0.111 · ~marmita;~marmitex quentinha;~quentinha;~pronta refeicao · MARMITA / MARMITEX (QUENTINHA) / QUENTINHA / REFEIÇÕES PRONTAS
 - **E** 2008:17024 [32003] outros=38009 val=0.108 · ~adulto colchao quarto;~adulto colchao;camping_artigo · COLCHAO (QUARTO ADULTO) / COLCHAO DE ADULTO / COLCHAO INFLAVEL
 - **E** 2008:43008 [34004] outros=34007 val=0.100 · ~34004:alarme;~alarme tranca;~aro farol;~cadeirinha carro infantil;~camioneta carroceria;~cd player;~cera;~compact disc player;~carro dvd;~estofamento;~estopa;~farol;~fluido freio;~gps veicular;~insulfilm;~brisa limpa;~34004:ferro lixa;~lanternagem massa;~lancha motor;~motocicleta motor;~freio oleo;~acessorio material motorizado outra peca veiculo;~choque;~plastic;~polidor;~radio;~34004:fita radio toca;~retrovisor;~shampoo;~34004:solvente;~tapete;~34004:tinta;~pintura tinta;~34004:fita toca;~tranca · ALARME / ALARME E TRANCA / ARO DE FAROL / CADEIRINHA INFANTIL PARA CARRO / CARROCERIA DE CAMIONETA / CD PLAYER / CERA / COMPACT DISC PLAYER / DVD PARA CARRO / E
@@ -511,12 +514,13 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 2002:69089 [07103] outros=07208 val=0.029 · ~carne especificada nao osso primeira;~carne especificada nao primeira;~carne especificada nao segunda;~carne especificada nao · CARNE DE PRIMEIRA COM OSSO NAO ESPECIFICADA / CARNE DE PRIMEIRA NAO ESPECIFICADA / CARNE DE SEGUNDA NAO ESPECIFICADA / CARNE NAO ESPECIFICADA
 - **E** 1987:6420 [05104] outros=05206;16113 val=0.029 · ~alimentar complemento qualquer sabor;~alimentar composto qualquer sabor;~farinha lactea;~farinha vitaminada;~gevral;~complemento lecitina soja vitaminico;~meritene;~proteina soja;~proteina vegetal;~proteinac;~sustagem · COMPLEMENTO ALIMENTAR DE QUALQUER SABOR / COMPOSTO ALIMENTAR DE QUALQUER SABOR / FARINHA LACTEA / FARINHA VITAMINADA / GEVRAL / LECITINA (COMPLEMENTO VITAMINICO
 - **E** 2002:42015 [36005] outros=36006 val=0.027 · acupuntura;hidroterapia;implante_cabelo;outros_tratamentos;enfermagem;nutricionista;massagem · ACUPUNTURA (TRATAMENTO) / HIDROTERAPIA (TRATAMENTO) / IMPLANTE DE CABELO (TRATAMENTO) / OUTROS TRATAMENTOS / TRATAMENTO ACUPUNTURAL / TRATAMENTO DE ENFERMAGEM /
-- **E** 2008:29038 [36001] outros=36009 val=0.023 · higiene_medicinal;remedio · AGUA MEDICINAL / CHA DE QUALQUER TIPO / CHAS E REMEDIOS ALTERNATIVOS / EXTRATOS DE QUALQUER TIPO / FLORAIS / GARRAFADA DE QUALQUER TIPO / GARRAFADA DE QUALQUER 
 - **E** 2002:67058 [12204] outros=06102 val=0.023 · ~chocolate coelhinho pascoa;~colomba pascoa;~chocolate kinder ovo;~ovo pascoa · CHOCOLATE (COELHINHO DA PASCOA) / COELHINHO DA PASCOA (CHOCOLATE) / COLOMBA DE PASCOA / KINDER OVO (CHOCOLATE) / OVO DE PASCOA
+- **E** 2008:29038 [36001] outros=36009 val=0.023 · higiene_medicinal;remedio · AGUA MEDICINAL / CHA DE QUALQUER TIPO / CHAS E REMEDIOS ALTERNATIVOS / EXTRATOS DE QUALQUER TIPO / FLORAIS / GARRAFADA DE QUALQUER TIPO / GARRAFADA DE QUALQUER 
 - **E** 1987:6421 [05206] outros=05104 val=0.023 · ~alimento cereal infanti quatro;~cereal extrato;~cereal floco;~cereal matinal musli;~neston;~vitafloco · ALIMENTOS INFANTIS QUATRO CEREAIS / EXTRATO DE CEREAIS / FLOCOS DE CEREAIS / MUSLI (CEREAL MATINAL) / NESTON / VITAFLOCOS
 - **E** 2002:64020 [05104] outros=05206;16103;16113 val=0.022 · ~alimentar complemento qualquer sabor;~alimentar composto qualquer sabor;~farinha lactea;~farinha vitaminada;~gevral;~complemento lecitina soja vitaminico;~meritene;~proteina soja;~proteina vegetal;~proteinac;~supligem;~sustagem · COMPLEMENTO ALIMENTAR DE QUALQUER SABOR / COMPOSTO ALIMENTAR DE QUALQUER SABOR / FARINHA LACTEA / FARINHA VITAMINADA / GEVRAL / LECITINA (COMPLEMENTO VITAMINICO
 - **E** 2002:33005 [38001] outros=38009 val=0.020 · patins_skate;equip_esportivo · ACESSORIOS PARA SKATE / BODY BOARDING (PRANCHA DE SURFE) / MOREY BOGGIES (PRANCHA DE SURFE) / PATINETE / PATINS, SKATES, VELOCIPEDES / PATINS,SKATES,VELOCIPEDES
 - **E** 2008:29308 [35004] outros=36009 val=0.017 · bala_gengibre;higiene_medicinal;fixador_dentadura;labial;odontologico_farmacia · BALA DE GENGIBRE / CREME DENTAL MEDICINAL / FIXADOR DE DENTADURA / MANTEIGA DE CACAU / ODONTOLOGICO / PRODUTOS PARA CUIDADOS BUCAIS E DENTAIS
+- **E** 2017:29031 [36009] outros=36011 val=0.017 · apoio_terapeutico;massagem_estetica · BOLSA DE AGUA QUENTE / BOLSA TERMICA PARA COMPRESSA / BOMBA PARA HIGIENE NASAL / BOMBA PARA INALACAO / EQUIPAMENTO DE MASSAGEM / MATERIAL PARA APOIO TERAPEUTICO
 - **E** 2002:48007 [40005] outros=41006 val=0.017 · ~agua esgoto imovel outro;energia_outros_imoveis;~bujao gas imovel outro;~encanado gas imovel outro;~imovel lenha outro;~imovel luz outro;seguro_outro;~imovel outro residencial telefone · AGUA E ESGOTO (OUTROS IMOVEIS) / ENERGIA ELETRICA, GAS, ETC. / GAS DE BUJAO (OUTROS IMOVEIS) / GAS ENCANADO (OUTROS IMOVEIS) / LENHA (OUTROS IMOVEIS) / LUZ (OUT
 - **E** 2002:29051 [36009] outros=36001 val=0.017 · antisseptico;material_curativo;remedio · AGUA DESTILADA / AGUA OXIGENADA / ALGODAO / ANTI-SEPTICO / ATADURA / BAN-DAID / DESINFETANTE FARMACEUTICO / ESPARADRAPO / FITA ADESIVA PARA CURATIVO / GAZE / LU
 - **E** 2002:94078 [16104] outros=10107 val=0.016 · ~empanado file frango;~empanado frango;~chicken mini;~empanado frango nugget · FILE DE FRANGO EMPANADO / FRANGO EMPANADO / MINI CHICKEN / NUGGETS DE FRANGO (EMPANADO)
@@ -527,6 +531,7 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 2002:66033 [03114] outros=12204 val=0.012 · ~maracuja;~maracuja polpa;~acu maracuja;~amarelo maracuja;~azedo maracuja;~azul maracuja;~branco maracuja;~comprido maracuja;~comum maracuja;~boi maracuja;~cobra maracuja;~doce maracuja;~encarnado maracuja;~escuro maracuja;~grande maracuja;~laranja maracuja;~mamao maracuja;~maracuja melao;~maracuja mirim;~maracuja peroba;~maracuja pintado;~maracuja preto;~maracuja redondo;~maracuja roxo;~maracuja suspiro;~maracuja vermelho;~maracujazinho;~fruto maracujina;~maracuja sururu · MARACUJA / MARACUJA (POLPA) / MARACUJA ACU / MARACUJA AMARELO / MARACUJA AZEDO / MARACUJA AZUL / MARACUJA BRANCO / MARACUJA COMPRIDO / MARACUJA COMUM / MARACUJA
 - **E** 2002:42016 [36005] outros=36006 val=0.012 · enfermagem;instrumentador · ENFERMEIRA / INSTRUMENTADOR CIRURGICO
 - **E** 2008:38030 [33004] outros=38009 val=0.011 · ~sapatilha;~bale sapatilha;equip_esportivo · SAPATILHA / SAPATILHA DE BALE / SAPATILHA DE GINASTICA
+- **E** 2008:29309 [36009] outros=36011 val=0.011 · apoio_terapeutico;massagem_estetica · BOLSA DE AGUA QUENTE / BOLSA TERMICA / BOMBA DE TIRAR LEITE HUMANO / BOMBA PARA HIGIENE NASAL / BOMBA PARA INALACAO / EQUIPAMENTO DE MASSAGEM / MATERIAL PARA AP
 - **E** 2002:92055 [07208] outros=10107;16104 val=0.011 · ~carne hamburguer;~frango hamburguer;~hamburguer peru;~especificado hamburguer nao · CARNE DE HAMBURGUER / HAMBURGUER DE CARNE / HAMBURGUER DE FRANGO / HAMBURGUER DE PERU / HAMBURGUER NAO ESPECIFICADO
 - **E** 2017:69033 [01199] outros=12204 val=0.010 · ~amendoim apimentado;~amendoim cozido;~amendoim doce;~amendoim japone;~amendoim salgado;~amendoim torrado · AMENDOIM APIMENTADO / AMENDOIM COZIDO / AMENDOIM DOCE / AMENDOIM JAPONES / AMENDOIM SALGADO / AMENDOIM TORRADO
 - **E** 2002:67018 [12103] outros=12302 val=0.010 · ~adocante artificial;~dextrosol;~nidex;~sacarina;~sucaril;~suita;~cal zero · ADOCANTES ARTIFICIAIS / DEXTROSOL / NIDEX / SACARINA / SUCARIL / SUITA / ZERO CAL
@@ -569,9 +574,10 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 2017:77026 [16104] outros=07208 val=0.002 · ~almondega conserva molho;~almondega conserva;~bovina carne conserva;~beef corned;~bovino kitute;~bovino quitute;~vitelada · ALMONDEGA AO MOLHO EM CONSERVA / ALMONDEGA EM CONSERVA / CARNE BOVINA EM CONSERVA / CORNED BEEF / KITUTE BOVINO / QUITUTE BOVINO / VITELADA
 - **E** 2002:68080 [13210] outros=13206 val=0.002 · ~especificado molho nao;~agridoce molho;~molho sugo;~barbecue molho;~alho molho;~frango molho;~funghi molho;~molho pimenta;~madeira molho;~carne molho;~molho salada;~molho sirio;~molho parmesao temperado;~erva molho tomate;~molho vegetal;~molho xadrez · MOLHO (NAO ESPECIFICADO) / MOLHO AGRIDOCE / MOLHO AO SUGO / MOLHO BARBECUE / MOLHO DE ALHO / MOLHO DE FRANGO / MOLHO DE FUNGHI / MOLHO DE PIMENTA / MOLHO MADEIR
 - **E** 2002:67045 [12204] outros=05101 val=0.002 · ~beiju;~beiju massa;~sarolho;~beiju tapioca · BEIJU / MASSA DE BEIJU / SAROLHO / TAPIOCA (BEIJU)
-- **E** 2002:90026 [07208] outros=16104 val=0.002 · ~almondega conserva molho;~almondega conserva;~boi carne conserva;~beef corned;~boi kitute;~boi quitute;~vitelada · ALMONDEGA AO MOLHO EM CONSERVA / ALMONDEGA EM CONSERVA / CARNE DE BOI EM CONSERVA / CORNED BEEF / KITUTE DE BOI / QUITUTE DE BOI / VITELADA
 - **E** 2002:67025 [12302] outros=12204 val=0.002 · ~doce infanti marca pote qualquer sabor;~infanti marca qualquer sabor sobremesa · DOCES INFANTIS EM POTE DE QUALQUER MARCA E SABOR / SOBREMESAS INFANTIS DE QUALQUER MARCA E SABOR
+- **E** 2002:90026 [07208] outros=16104 val=0.002 · ~almondega conserva molho;~almondega conserva;~boi carne conserva;~beef corned;~boi kitute;~boi quitute;~vitelada · ALMONDEGA AO MOLHO EM CONSERVA / ALMONDEGA EM CONSERVA / CARNE DE BOI EM CONSERVA / CORNED BEEF / KITUTE DE BOI / QUITUTE DE BOI / VITELADA
 - **E** 2017:80064 [06104] outros=06103 val=0.002 · ~arabe pao;~pao sirio · PAO ARABE / PAO SIRIO
+- **E** 2008:65013 [05105] outros=05103 val=0.001 · ~cereal fibra trigo;~fibra trigo;~germe trigo;~gluten · FIBRA DE CEREAL TRIGO / FIBRA DE TRIGO / GERME DE TRIGO / GLUTEN
 - **E** 2008:80064 [06104] outros=06103 val=0.001 · ~arabe pao;~pao sirio · PAO ARABE / PAO SIRIO
 - **E** 2008:81042 [16104] outros=05303 val=0.001 · ~croquete massa;~massa quibe;~croquete massa peixe quibe salgadinho;~massa peixe salgadinho;~quibe semipronto · MASSA DE CROQUETE / MASSA DE QUIBE / MASSA DE QUIBE, CROQUETE, SALGADINHO DE PEIXE, ETC. / MASSA DE SALGADINHO DE PEIXE / QUIBE SEMIPRONTO
 - **E** 2008:86009 [32002] outros=32003 val=0.001 · ~cesto lixo;~lata lixo;~lixeira;~lixo recipiente;~lata lixo suporte · CESTO DE LIXO / LATA DE LIXO / LIXEIRA / RECIPIENTE DE LIXO / SUPORTE DE LATA DE LIXO
@@ -590,17 +596,14 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 2017:71083 [07506] outros=08103 val=0.001 · ~joelho suino;~fresco pe porco;~fresco pe suino · JOELHO SUINO / PE DE PORCO FRESCO / PE SUINO FRESCO
 - **E** 1987:9289 [07506] outros=16104 val=0.000 · ~pele porco preparada;~pururuca · PELE DE PORCO PREPARADA / PURURUCA
 - **E** 2002:95038 [33006] outros=32003 val=0.000 · ~corda roupa;~corda varal · CORDA DE ROUPA / CORDA DE VARAL
-- **E** 2002:64013 [05105] outros=05103;16113 val=0.000 · ~cereal fibra;~fibra soja;~fibra trigo;~fibra germe glutem trigo;~gluten · FIBRA DE CEREAIS / FIBRA DE SOJA / FIBRA DE TRIGO / GERME,GLUTEM E FIBRA DE TRIGO / GLUTEN
+- **E** 2002:64013 [05105] outros=16113 val=0.000 · ~cereal fibra;~fibra soja;~fibra trigo;~fibra germe glutem trigo;~gluten · FIBRA DE CEREAIS / FIBRA DE SOJA / FIBRA DE TRIGO / GERME,GLUTEM E FIBRA DE TRIGO / GLUTEN
 - **E** 2017:65056 [16113] outros=05104 val=0.000 · ~complemento soja vitaminico;~proteina soja;~proteina vegetal · COMPLEMENTO VITAMINICO DE SOJA / PROTEINA DE SOJA / PROTEINA VEGETAL
 - **E** 2017:78009 [10102] outros=10105 val=0.000 · ~frango pe;~frango galinha pe · PE DE FRANGO / PE DE GALINHA OU FRANGO
 - **E** 2008:78009 [10102] outros=10105 val=0.000 · ~frango pe;~frango galinha pe · PE DE FRANGO / PE DE GALINHA OU FRANGO
 - **E** 2002:92089 [16104] outros=07506 val=0.000 · ~pele porco preparada;~pururuca · PELE DE PORCO PREPARADA / PURURUCA
 - **E** 2002:94074 [16104] outros=15103 val=0.000 · ~catuaba;~tacaca viagem · CATUABA / TACACA PARA VIAGEM
 - **E** 2002:65036 [02201] outros=02202 val=0.000 · ~abobora praia;~abobora agua;~abobora verde · ABOBORA DA PRAIA / ABOBORA DE AGUA / ABOBORA VERDE
-- **E** 2002:64002 [05206] outros=05105 val=0.000 · ~croquinho;~arroz floco · CROQUINHOS / FLOCOS DE ARROZ
 - **E** 2017:70028 [13210] outros=02204 val=0.000 · ~cebola desidratada;~cebola floco;~cebola po · CEBOLA DESIDRATADA / CEBOLA EM FLOCOS / CEBOLA EM PO
 - **E** 1987:6856 [13210] outros=16104 val=0.000 · ~cebola pate;~cebola pure · PATE DE CEBOLA / PURE DE CEBOLA
 - **E** 1987:6335 [01199] outros=13210 val=0.000 · ~gergelim grao;~gergelim semente · GERGELIM (GRÃO) / GERGELIM (SEMENTE) / SEMENTE DE GERGELIM
-- **E** 1987:6402 [05206] outros=05105 val=0.000 · ~croquinho;~arroz floco · CROQUINHOS / FLOCOS DE ARROZ
-- **E** 1987:1104 [32001] outros=40003 val=0.000 · ~exumacao;~osso transferencia · EXUMAÇÃO / TRANSFERENCIA DE OSSOS
-- **E** 1987:3012 [35004] outros=35002 val=0.000 · uso_pessoal;cabelo_produto · LOÇÃO TONICA OU TONIFICANTE / OLEO PARA CABELO / USO DIORF (PRODUTOS PARA CABELO - USO PESSOAL)
+- **E** 2017:65013 [05105] outros=05103 val=0.000 · ~cereal fibra trigo;~fibra trigo;~germe trigo;~gluten · FIBRA DE CEREAL TRIGO / FIBRA DE TRIGO / GERME DE TRIGO / GLUTEN

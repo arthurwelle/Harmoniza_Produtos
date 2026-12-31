@@ -1,10 +1,10 @@
 {
   "gerado_em": "2026-12-31",
-  "commit": "cf5ca6c 2026-12-31 Merge ondas 2026-12-30 fila-m-consumo e fila-m-rendas (ADR 0020, 0021)",
-  "folhas": 345,
+  "commit": "6247093 2026-12-31 Merge onda 2026-12-31 fila-m-3 (ADR 0022)",
+  "folhas": 348,
   "produtos": 53758,
   "celulas": 25683,
-  "decisoes_aplicadas": 8624,
+  "decisoes_aplicadas": 8728,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -308,6 +308,11 @@
     },
     {
       "onda": "2026-12-31_arthurwelle_fila-m-3",
+      "tipo": "global",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-31_arthurwelle_fila-m-4",
       "tipo": "global",
       "autor": "arthurwelle"
     }

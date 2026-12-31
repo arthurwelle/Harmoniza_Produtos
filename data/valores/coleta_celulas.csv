@@ -53,34 +53,30 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,6307,01102,Caderneta,67,14 dias,no período,0,1788,50
 1987,6308,01102,Caderneta,63,14 dias,no período,0,635,27.7
 1987,9004,01102,Caderneta,63,14 dias,no período,0,407,22.3
-1995,6307,01102,Caderneta,63,7 dias,no período,0,1006,50.5
-1995,9004,01102,Caderneta,90,7 dias,no período,0,454,29.7
-1995,6308,01102,Caderneta,63,7 dias,no período,0,330,19.1
-1995,6729,01102,Caderneta,67,7 dias,no período,0,31,0.7
+1995,6307,01102,Caderneta,63,7 dias,no período,0,1006,50.8
+1995,9004,01102,Caderneta,90,7 dias,no período,0,454,29.9
+1995,6308,01102,Caderneta,63,7 dias,no período,0,330,19.3
 2002,63007,01102,Caderneta,63,7 dias,no período,0,3941,65.6
 2002,63008,01102,Caderneta,63,7 dias,no período,0,1391,23.1
 2002,90004,01102,Caderneta,67,7 dias,no período,0,827,11.3
 2002,90015,01102,Caderneta,63,7 dias,no período,0,7,0
-2008,63007,01102,Caderneta,63,7 dias,no período,0,2545,47.3
-2008,77004,01102,Caderneta,63,7 dias,no período,0,1796,20.9
-2008,63008,01102,Caderneta,63,7 dias,no período,0,967,17.9
-2008,69029,01102,Caderneta,63,7 dias,no período,0,754,5.7
-2008,63036,01102,Caderneta,63,7 dias,no período,0,229,5.1
-2008,77015,01102,Caderneta,64,7 dias,no período,0,252,2.7
+2008,63007,01102,Caderneta,63,7 dias,no período,0,2545,50.2
+2008,77004,01102,Caderneta,63,7 dias,no período,0,1796,22.2
+2008,63008,01102,Caderneta,63,7 dias,no período,0,967,19
+2008,63036,01102,Caderneta,63,7 dias,no período,0,229,5.4
+2008,77015,01102,Caderneta,64,7 dias,no período,0,252,2.9
 2008,63042,01102,Caderneta,65,7 dias,no período,0,14,0.4
-2017,63007,01102,Caderneta,63,7 dias,no período,0,2623,39.7
-2017,77004,01102,Caderneta,67,7 dias,no período,0,1766,21.2
-2017,63008,01102,Caderneta,63,7 dias,no período,0,737,19.4
-2017,63036,01102,Caderneta,63,7 dias,no período,0,338,8.7
-2017,69029,01102,Caderneta,63,7 dias,no período,0,693,7.6
-2017,77015,01102,Caderneta,67,7 dias,no período,0,298,3.2
+2017,63007,01102,Caderneta,63,7 dias,no período,0,2623,43
+2017,77004,01102,Caderneta,67,7 dias,no período,0,1766,22.9
+2017,63008,01102,Caderneta,63,7 dias,no período,0,737,20.9
+2017,63036,01102,Caderneta,63,7 dias,no período,0,338,9.4
+2017,77015,01102,Caderneta,67,7 dias,no período,0,298,3.4
 2017,63042,01102,Caderneta,69,7 dias,no período,0,12,0.3
-2024,363007,01102,Caderneta,1,7 dias,no período,0,3893,42.2
-2024,377004,01102,Caderneta,1,7 dias,no período,0,2297,23.2
-2024,363008,01102,Caderneta,1,7 dias,no período,0,989,14.2
-2024,369029,01102,Caderneta,1,7 dias,no período,0,1425,11.2
-2024,363036,01102,Caderneta,2,7 dias,no período,0,325,5.8
-2024,377015,01102,Caderneta,1,7 dias,no período,0,415,3.4
+2024,363007,01102,Caderneta,1,7 dias,no período,0,3893,47.5
+2024,377004,01102,Caderneta,1,7 dias,no período,0,2297,26.1
+2024,363008,01102,Caderneta,1,7 dias,no período,0,989,16
+2024,363036,01102,Caderneta,2,7 dias,no período,0,325,6.6
+2024,377015,01102,Caderneta,1,7 dias,no período,0,415,3.8
 2024,363042,01102,Caderneta,6,7 dias,no período,0,9,0.1
 1987,6304,01103,Caderneta,72,14 dias,no período,0,4,100
 1995,6304,01103,Caderneta,63,7 dias,no período,0,5,100
@@ -780,7 +776,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,67085,02212,Caderneta,65,7 dias,no período,0,5,0.2
 2008,67056,02212,Caderneta,65,7 dias,no período,0,6,0.1
 2008,67061,02212,Caderneta,68,7 dias,no período,0,1,0.1
-2008,77017,02212,Caderneta,64,7 dias,no período,0,6,0.1
 2008,77073,02212,Caderneta,68,7 dias,no período,0,1,0.1
 2008,67059,02212,Caderneta,63,7 dias,no período,0,3,0
 2008,67060,02212,Caderneta,65,7 dias,no período,0,1,0
@@ -818,7 +813,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,77071,02212,Caderneta,67,7 dias,no período,0,3,0.1
 2017,77073,02212,Caderneta,64,7 dias,no período,0,5,0.1
 2017,67127,02212,Caderneta,64,7 dias,no período,0,2,0
-2017,77017,02212,Caderneta,68,7 dias,no período,0,1,0
 2017,77074,02212,Caderneta,63,7 dias,no período,0,2,0
 2024,377001,02212,Caderneta,1,7 dias,no período,0,1342,45.4
 2024,367044,02212,Caderneta,2,7 dias,no período,0,129,12.2
@@ -845,7 +839,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,367058,02212,Caderneta,5,7 dias,no período,0,5,0.2
 2024,367096,02212,Caderneta,4,7 dias,no período,0,25,0.2
 2024,377073,02212,Caderneta,1,7 dias,no período,0,8,0.2
-2024,377017,02212,Caderneta,5,7 dias,no período,0,3,0.1
 2024,377052,02212,Caderneta,3,7 dias,no período,0,1,0.1
 2024,377071,02212,Caderneta,2,7 dias,no período,0,1,0.1
 2024,367056,02212,Caderneta,4,7 dias,no período,0,2,0
@@ -1084,7 +1077,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,68013,03110,Caderneta,63,7 dias,no período,0,122,100
 2017,68013,03110,Caderneta,63,7 dias,no período,0,193,100
 2024,368013,03110,Caderneta,5,7 dias,no período,0,346,100
-1987,6620,03111,Caderneta,67,14 dias,no período,0,2820,100
+1987,6620,03111,Caderneta,67,14 dias,no período,0,2820,85.7
+1987,6621,03111,Caderneta,63,14 dias,no período,0,388,14.3
 1995,6620,03111,Caderneta,66,7 dias,no período,0,1050,96.2
 1995,6621,03111,Caderneta,66,7 dias,no período,0,82,3.8
 2002,66020,03111,Caderneta,67,7 dias,no período,0,2116,94.2
@@ -1149,37 +1143,36 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,68022,03117,Caderneta,63,7 dias,no período,0,2229,100
 2017,68022,03117,Caderneta,63,7 dias,no período,0,2062,100
 2024,368022,03117,Caderneta,1,7 dias,no período,0,2878,100
-1987,6642,03118,Caderneta,63,14 dias,no período,0,215,31
-1987,6629,03118,Caderneta,64,14 dias,no período,0,67,18.8
-1987,6621,03118,Caderneta,63,14 dias,no período,0,388,18.6
-1987,6644,03118,Caderneta,63,14 dias,no período,0,120,4.5
-1987,6649,03118,Caderneta,70,14 dias,no período,0,27,4.5
-1987,6619,03118,Caderneta,74,14 dias,no período,0,158,4.3
-1987,6641,03118,Caderneta,67,14 dias,no período,0,45,3
-1987,6667,03118,Caderneta,75,14 dias,no período,0,85,2.2
-1987,6660,03118,Caderneta,66,14 dias,no período,0,37,1.4
-1987,6673,03118,Caderneta,74,14 dias,no período,0,20,1.4
-1987,6653,03118,Caderneta,68,14 dias,no período,0,18,1.2
-1987,6647,03118,Caderneta,67,14 dias,no período,0,48,1.1
-1987,6671,03118,Caderneta,71,14 dias,no período,0,51,1.1
-1987,6648,03118,Caderneta,63,14 dias,no período,0,17,1
-1987,6623,03118,Caderneta,63,14 dias,no período,0,5,0.8
-1987,6650,03118,Caderneta,63,14 dias,no período,0,23,0.8
-1987,6669,03118,Caderneta,68,14 dias,no período,0,36,0.8
-1987,6625,03118,Caderneta,74,14 dias,no período,0,17,0.7
-1987,6656,03118,Caderneta,66,14 dias,no período,0,17,0.6
-1987,6665,03118,Caderneta,70,14 dias,no período,0,10,0.5
-1987,6670,03118,Caderneta,66,14 dias,no período,0,21,0.4
+1987,6642,03118,Caderneta,63,14 dias,no período,0,215,38.1
+1987,6629,03118,Caderneta,64,14 dias,no período,0,67,23.1
+1987,6644,03118,Caderneta,63,14 dias,no período,0,120,5.5
+1987,6649,03118,Caderneta,70,14 dias,no período,0,27,5.5
+1987,6619,03118,Caderneta,74,14 dias,no período,0,158,5.3
+1987,6641,03118,Caderneta,67,14 dias,no período,0,45,3.7
+1987,6667,03118,Caderneta,75,14 dias,no período,0,85,2.7
+1987,6660,03118,Caderneta,66,14 dias,no período,0,37,1.8
+1987,6673,03118,Caderneta,74,14 dias,no período,0,20,1.7
+1987,6653,03118,Caderneta,68,14 dias,no período,0,18,1.5
+1987,6647,03118,Caderneta,67,14 dias,no período,0,48,1.4
+1987,6671,03118,Caderneta,71,14 dias,no período,0,51,1.4
+1987,6648,03118,Caderneta,63,14 dias,no período,0,17,1.2
+1987,6623,03118,Caderneta,63,14 dias,no período,0,5,1
+1987,6650,03118,Caderneta,63,14 dias,no período,0,23,1
+1987,6669,03118,Caderneta,68,14 dias,no período,0,36,1
+1987,6625,03118,Caderneta,74,14 dias,no período,0,17,0.9
+1987,6656,03118,Caderneta,66,14 dias,no período,0,17,0.7
+1987,6665,03118,Caderneta,70,14 dias,no período,0,10,0.6
+1987,6670,03118,Caderneta,66,14 dias,no período,0,21,0.6
+1987,6646,03118,Caderneta,67,14 dias,no período,0,18,0.4
 1987,6640,03118,Caderneta,71,14 dias,no período,0,12,0.3
-1987,6646,03118,Caderneta,67,14 dias,no período,0,18,0.3
 1987,6659,03118,Caderneta,67,14 dias,no período,0,17,0.3
 1987,6661,03118,Caderneta,66,14 dias,no período,0,9,0.1
+1987,6663,03118,Caderneta,68,14 dias,no período,0,1,0.1
 1987,6664,03118,Caderneta,67,14 dias,no período,0,8,0.1
 1987,6668,03118,Caderneta,72,14 dias,no período,0,2,0.1
+1987,6672,03118,Caderneta,63,14 dias,no período,0,3,0.1
 1987,6657,03118,Caderneta,67,14 dias,no período,0,2,0
-1987,6663,03118,Caderneta,68,14 dias,no período,0,1,0
 1987,6666,03118,Caderneta,67,14 dias,no período,0,2,0
-1987,6672,03118,Caderneta,63,14 dias,no período,0,3,0
 1995,6642,03118,Caderneta,66,7 dias,no período,0,146,25.9
 1995,6688,03118,Caderneta,66,7 dias,no período,0,4,23
 1995,6629,03118,Caderneta,66,7 dias,no período,0,17,17.9
@@ -1681,10 +1674,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,6413,05103,Caderneta,66,14 dias,no período,0,40,2.2
 1995,6410,05103,Caderneta,64,7 dias,no período,0,1732,100
 2002,64010,05103,Caderneta,63,7 dias,no período,0,5292,100
-2008,65010,05103,Caderneta,63,7 dias,no período,0,4666,98.3
-2008,65013,05103,Caderneta,64,7 dias,no período,0,57,1.7
-2017,65010,05103,Caderneta,63,7 dias,no período,0,3524,99.9
-2017,65013,05103,Caderneta,64,7 dias,no período,0,3,0.1
+2008,65010,05103,Caderneta,63,7 dias,no período,0,4666,100
+2017,65010,05103,Caderneta,63,7 dias,no período,0,3524,100
 2024,365010,05103,Caderneta,1,7 dias,no período,0,4476,99
 2024,365013,05103,Caderneta,3,7 dias,no período,0,22,1
 1987,6420,05104,Caderneta,67,14 dias,no período,0,555,83.1
@@ -1732,53 +1723,52 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,64005,05105,Caderneta,64,7 dias,no período,0,3,2.8
 2002,64017,05105,Caderneta,67,7 dias,no período,0,4,2
 2002,64018,05105,Caderneta,64,7 dias,no período,0,10,1.8
-2008,65002,05105,Caderneta,63,7 dias,no período,0,260,35.2
-2008,65016,05105,Caderneta,67,7 dias,no período,0,155,21.4
-2008,65012,05105,Caderneta,63,7 dias,no período,0,65,12.5
-2008,65068,05105,Caderneta,63,7 dias,no período,0,19,9.9
-2008,65040,05105,Caderneta,63,7 dias,no período,0,3,4.2
-2008,65038,05105,Caderneta,63,7 dias,no período,0,16,3.1
-2008,65019,05105,Caderneta,64,7 dias,no período,0,16,2.6
-2008,65018,05105,Caderneta,65,7 dias,no período,0,4,2.4
-2008,65037,05105,Caderneta,63,7 dias,no período,0,12,2.3
-2008,65071,05105,Caderneta,63,7 dias,no período,0,1,2.3
-2008,65039,05105,Caderneta,66,7 dias,no período,0,12,2.2
-2008,65005,05105,Caderneta,65,7 dias,no período,0,9,1.5
+2008,65016,05105,Caderneta,67,7 dias,no período,0,155,25.3
+2008,65013,05105,Caderneta,64,7 dias,no período,0,57,23.4
+2008,65012,05105,Caderneta,63,7 dias,no período,0,65,14.8
+2008,65068,05105,Caderneta,63,7 dias,no período,0,19,11.7
+2008,65040,05105,Caderneta,63,7 dias,no período,0,3,5
+2008,65038,05105,Caderneta,63,7 dias,no período,0,16,3.7
+2008,65019,05105,Caderneta,64,7 dias,no período,0,16,3
+2008,65018,05105,Caderneta,65,7 dias,no período,0,4,2.9
+2008,65071,05105,Caderneta,63,7 dias,no período,0,1,2.8
+2008,65037,05105,Caderneta,63,7 dias,no período,0,12,2.7
+2008,65039,05105,Caderneta,66,7 dias,no período,0,12,2.6
+2008,65005,05105,Caderneta,65,7 dias,no período,0,9,1.8
 2008,65017,05105,Caderneta,63,7 dias,no período,0,2,0.4
-2017,65002,05105,Caderneta,64,7 dias,no período,0,312,47
-2017,65016,05105,Caderneta,63,7 dias,no período,0,118,19.2
-2017,65068,05105,Caderneta,64,7 dias,no período,0,36,10.6
-2017,65012,05105,Caderneta,63,7 dias,no período,0,64,9.5
-2017,65037,05105,Caderneta,67,7 dias,no período,0,15,3.4
-2017,65077,05105,Caderneta,69,7 dias,no período,0,4,2.7
-2017,65057,05105,Caderneta,68,7 dias,no período,0,5,1.4
-2017,65005,05105,Caderneta,64,7 dias,no período,0,4,1.3
-2017,65038,05105,Caderneta,63,7 dias,no período,0,9,1.1
-2017,65085,05105,Caderneta,69,7 dias,no período,0,1,0.7
-2017,65091,05105,Caderneta,65,7 dias,no período,0,6,0.6
-2017,65019,05105,Caderneta,63,7 dias,no período,0,3,0.5
-2017,65040,05105,Caderneta,66,7 dias,no período,0,2,0.4
-2017,65084,05105,Caderneta,64,7 dias,no período,0,2,0.4
-2017,65087,05105,Caderneta,67,7 dias,no período,0,1,0.4
-2017,65088,05105,Caderneta,68,7 dias,no período,0,1,0.4
-2017,65086,05105,Caderneta,67,7 dias,no período,0,2,0.2
-2017,65089,05105,Caderneta,64,7 dias,no período,0,1,0
-2024,365002,05105,Caderneta,1,7 dias,no período,0,439,48.2
-2024,365016,05105,Caderneta,1,7 dias,no período,0,143,19.4
-2024,365012,05105,Caderneta,3,7 dias,no período,0,75,9.8
-2024,365037,05105,Caderneta,5,7 dias,no período,0,26,6.5
-2024,365085,05105,Caderneta,3,7 dias,no período,0,13,6.4
-2024,365086,05105,Caderneta,3,7 dias,no período,0,8,2.9
-2024,365068,05105,Caderneta,1,7 dias,no período,0,26,2.7
-2024,365038,05105,Caderneta,3,7 dias,no período,0,6,1.2
-2024,365077,05105,Caderneta,1,7 dias,no período,0,7,0.7
-2024,365091,05105,Caderneta,7,7 dias,no período,0,6,0.7
-2024,365005,05105,Caderneta,1,7 dias,no período,0,5,0.5
-2024,365088,05105,Caderneta,3,7 dias,no período,0,4,0.4
-2024,365040,05105,Caderneta,1,7 dias,no período,0,2,0.2
-2024,365017,05105,Caderneta,3,7 dias,no período,0,1,0.1
-2024,365019,05105,Caderneta,1,7 dias,no período,0,4,0.1
-2024,365084,05105,Caderneta,7,7 dias,no período,0,1,0
+2017,65016,05105,Caderneta,63,7 dias,no período,0,118,35.9
+2017,65068,05105,Caderneta,64,7 dias,no período,0,36,19.8
+2017,65012,05105,Caderneta,63,7 dias,no período,0,64,17.7
+2017,65037,05105,Caderneta,67,7 dias,no período,0,15,6.3
+2017,65077,05105,Caderneta,69,7 dias,no período,0,4,5.1
+2017,65057,05105,Caderneta,68,7 dias,no período,0,5,2.7
+2017,65005,05105,Caderneta,64,7 dias,no período,0,4,2.4
+2017,65038,05105,Caderneta,63,7 dias,no período,0,9,2.1
+2017,65085,05105,Caderneta,69,7 dias,no período,0,1,1.3
+2017,65013,05105,Caderneta,64,7 dias,no período,0,3,1.2
+2017,65019,05105,Caderneta,63,7 dias,no período,0,3,1
+2017,65091,05105,Caderneta,65,7 dias,no período,0,6,1
+2017,65087,05105,Caderneta,67,7 dias,no período,0,1,0.8
+2017,65040,05105,Caderneta,66,7 dias,no período,0,2,0.7
+2017,65084,05105,Caderneta,64,7 dias,no período,0,2,0.7
+2017,65088,05105,Caderneta,68,7 dias,no período,0,1,0.7
+2017,65086,05105,Caderneta,67,7 dias,no período,0,2,0.3
+2017,65089,05105,Caderneta,64,7 dias,no período,0,1,0.1
+2024,365016,05105,Caderneta,1,7 dias,no período,0,143,37.5
+2024,365012,05105,Caderneta,3,7 dias,no período,0,75,19
+2024,365037,05105,Caderneta,5,7 dias,no período,0,26,12.6
+2024,365085,05105,Caderneta,3,7 dias,no período,0,13,12.3
+2024,365086,05105,Caderneta,3,7 dias,no período,0,8,5.5
+2024,365068,05105,Caderneta,1,7 dias,no período,0,26,5.3
+2024,365038,05105,Caderneta,3,7 dias,no período,0,6,2.4
+2024,365077,05105,Caderneta,1,7 dias,no período,0,7,1.4
+2024,365091,05105,Caderneta,7,7 dias,no período,0,6,1.4
+2024,365005,05105,Caderneta,1,7 dias,no período,0,5,1
+2024,365088,05105,Caderneta,3,7 dias,no período,0,4,0.7
+2024,365040,05105,Caderneta,1,7 dias,no período,0,2,0.4
+2024,365017,05105,Caderneta,3,7 dias,no período,0,1,0.2
+2024,365019,05105,Caderneta,1,7 dias,no período,0,4,0.2
+2024,365084,05105,Caderneta,7,7 dias,no período,0,1,0.1
 1987,6407,05201,Caderneta,63,14 dias,no período,0,1503,100
 1995,6407,05201,Caderneta,64,7 dias,no período,0,549,100
 2002,64007,05201,Caderneta,67,7 dias,no período,0,1067,100
@@ -1827,42 +1817,45 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,64044,05206,Caderneta,65,7 dias,no período,0,75,8.7
 2002,64003,05206,Caderneta,65,7 dias,no período,0,78,3.9
 2002,64002,05206,Caderneta,63,7 dias,no período,0,6,0.3
-2008,65001,05206,Caderneta,63,7 dias,no período,0,1269,50.5
-2008,65004,05206,Caderneta,63,7 dias,no período,0,586,18.8
-2008,65041,05206,Caderneta,63,7 dias,no período,0,134,12.1
-2008,65051,05206,Caderneta,63,7 dias,no período,0,58,11.6
-2008,65003,05206,Caderneta,63,7 dias,no período,0,141,5.5
-2008,65047,05206,Caderneta,64,7 dias,no período,0,14,0.9
+2008,65001,05206,Caderneta,63,7 dias,no período,0,1269,47.7
+2008,65004,05206,Caderneta,63,7 dias,no período,0,586,17.7
+2008,65041,05206,Caderneta,63,7 dias,no período,0,134,11.4
+2008,65051,05206,Caderneta,63,7 dias,no período,0,58,11
+2008,65002,05206,Caderneta,63,7 dias,no período,0,260,5.6
+2008,65003,05206,Caderneta,63,7 dias,no período,0,141,5.2
+2008,65047,05206,Caderneta,64,7 dias,no período,0,14,0.8
 2008,65065,05206,Caderneta,67,7 dias,no período,0,7,0.7
-2017,65001,05206,Caderneta,63,7 dias,no período,0,1046,44
-2017,65004,05206,Caderneta,63,7 dias,no período,0,587,19.5
-2017,65041,05206,Caderneta,63,7 dias,no período,0,198,15.7
-2017,65051,05206,Caderneta,63,7 dias,no período,0,45,10.4
-2017,65003,05206,Caderneta,66,7 dias,no período,0,149,4.5
-2017,65047,05206,Caderneta,63,7 dias,no período,0,16,2.3
-2017,65071,05206,Caderneta,69,7 dias,no período,0,18,1.8
-2017,65083,05206,Caderneta,63,7 dias,no período,0,13,0.6
-2017,65065,05206,Caderneta,68,7 dias,no período,0,2,0.4
+2017,65001,05206,Caderneta,63,7 dias,no período,0,1046,40.2
+2017,65004,05206,Caderneta,63,7 dias,no período,0,587,17.8
+2017,65041,05206,Caderneta,63,7 dias,no período,0,198,14.3
+2017,65051,05206,Caderneta,63,7 dias,no período,0,45,9.5
+2017,65002,05206,Caderneta,64,7 dias,no período,0,312,8.5
+2017,65003,05206,Caderneta,66,7 dias,no período,0,149,4.1
+2017,65047,05206,Caderneta,63,7 dias,no período,0,16,2.1
+2017,65071,05206,Caderneta,69,7 dias,no período,0,18,1.7
+2017,65083,05206,Caderneta,63,7 dias,no período,0,13,0.5
+2017,65065,05206,Caderneta,68,7 dias,no período,0,2,0.3
 2017,65072,05206,Caderneta,63,7 dias,no período,0,13,0.3
-2017,65073,05206,Caderneta,65,7 dias,no período,0,9,0.3
+2017,65073,05206,Caderneta,65,7 dias,no período,0,9,0.2
 2017,65074,05206,Caderneta,65,7 dias,no período,0,2,0.1
-2017,65076,05206,Caderneta,64,7 dias,no período,0,1,0.1
 2017,65097,05206,Caderneta,64,7 dias,no período,0,1,0.1
+2017,65076,05206,Caderneta,64,7 dias,no período,0,1,0
 2017,65081,05206,Caderneta,63,7 dias,no período,0,2,0
 2017,65082,05206,Caderneta,63,7 dias,no período,0,2,0
-2024,365001,05206,Caderneta,1,7 dias,no período,0,794,26
-2024,365041,05206,Caderneta,1,7 dias,no período,0,368,24.5
-2024,365004,05206,Caderneta,1,7 dias,no período,0,1046,23.5
-2024,365003,05206,Caderneta,2,7 dias,no período,0,277,6.8
-2024,365051,05206,Caderneta,1,7 dias,no período,0,38,5.7
-2024,365097,05206,Caderneta,1,7 dias,no período,0,77,3.3
-2024,365047,05206,Caderneta,5,7 dias,no período,0,27,2.9
-2024,365071,05206,Caderneta,2,7 dias,no período,0,89,2.3
-2024,365081,05206,Caderneta,1,7 dias,no período,0,33,1
-2024,365083,05206,Caderneta,3,7 dias,no período,0,46,1
-2024,365073,05206,Caderneta,4,7 dias,no período,0,15,0.7
-2024,365072,05206,Caderneta,1,7 dias,no período,0,34,0.6
-2024,365074,05206,Caderneta,2,7 dias,no período,0,9,0.6
+2024,365001,05206,Caderneta,1,7 dias,no período,0,794,23.7
+2024,365041,05206,Caderneta,1,7 dias,no período,0,368,22.3
+2024,365004,05206,Caderneta,1,7 dias,no período,0,1046,21.4
+2024,365002,05206,Caderneta,1,7 dias,no período,0,439,9.1
+2024,365003,05206,Caderneta,2,7 dias,no período,0,277,6.2
+2024,365051,05206,Caderneta,1,7 dias,no período,0,38,5.2
+2024,365097,05206,Caderneta,1,7 dias,no período,0,77,3
+2024,365047,05206,Caderneta,5,7 dias,no período,0,27,2.6
+2024,365071,05206,Caderneta,2,7 dias,no período,0,89,2.1
+2024,365081,05206,Caderneta,1,7 dias,no período,0,33,0.9
+2024,365083,05206,Caderneta,3,7 dias,no período,0,46,0.9
+2024,365073,05206,Caderneta,4,7 dias,no período,0,15,0.6
+2024,365072,05206,Caderneta,1,7 dias,no período,0,34,0.5
+2024,365074,05206,Caderneta,2,7 dias,no período,0,9,0.5
 2024,365055,05206,Caderneta,5,7 dias,no período,0,8,0.4
 2024,365076,05206,Caderneta,2,7 dias,no período,0,6,0.4
 2024,365082,05206,Caderneta,3,7 dias,no período,0,12,0.1
@@ -1994,6 +1987,12 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,365062,05303,Caderneta,4,7 dias,no período,0,1,0.1
 2024,365070,05303,Caderneta,5,7 dias,no período,0,12,0.1
 2024,365098,05303,Caderneta,2,7 dias,no período,0,1,0
+1987,6729,05304,Caderneta,75,14 dias,no período,0,110,100
+1995,6729,05304,Caderneta,67,7 dias,no período,0,31,100
+2002,67029,05304,Caderneta,63,7 dias,no período,0,504,100
+2008,69029,05304,Caderneta,63,7 dias,no período,0,754,100
+2017,69029,05304,Caderneta,63,7 dias,no período,0,693,100
+2024,369029,05304,Caderneta,1,7 dias,no período,0,1425,100
 1987,9205,06101,Caderneta,67,14 dias,no período,0,3036,100
 1995,9205,06101,Caderneta,92,7 dias,no período,0,1530,100
 2002,92005,06101,Caderneta,63,7 dias,no período,0,2658,100
@@ -2043,11 +2042,11 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,380112,06103,Caderneta,1,7 dias,no período,0,3,0
 2024,380148,06103,Caderneta,1,7 dias,no período,0,2,0
 1987,9214,06104,Caderneta,63,14 dias,no período,0,343,19.5
-1987,9208,06104,Caderneta,63,14 dias,no período,0,463,15.4
-1987,9219,06104,Caderneta,63,14 dias,no período,0,366,14.8
+1987,9208,06104,Caderneta,63,14 dias,no período,0,463,15.5
+1987,9219,06104,Caderneta,63,14 dias,no período,0,366,14.9
 1987,9211,06104,Caderneta,63,14 dias,no período,0,1231,14.4
-1987,9213,06104,Caderneta,63,14 dias,no período,0,377,12.2
-1987,9207,06104,Caderneta,64,14 dias,no período,0,51,6.4
+1987,9213,06104,Caderneta,63,14 dias,no período,0,377,12.3
+1987,9207,06104,Caderneta,64,14 dias,no período,0,51,6.5
 1987,9204,06104,Caderneta,74,14 dias,no período,0,279,5.6
 1987,9240,06104,Caderneta,68,14 dias,no período,0,19,2.9
 1987,9239,06104,Caderneta,69,14 dias,no período,0,75,2.3
@@ -2061,9 +2060,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,9206,06104,Caderneta,68,14 dias,no período,0,1,0.1
 1987,9215,06104,Caderneta,67,14 dias,no período,0,2,0.1
 1987,9217,06104,Caderneta,64,14 dias,no período,0,1,0.1
-1987,9245,06104,Caderneta,66,14 dias,no período,0,3,0.1
 1987,9244,06104,Caderneta,67,14 dias,no período,0,1,0
-1995,9208,06104,Caderneta,92,7 dias,no período,0,606,33.9
+1995,9208,06104,Caderneta,92,7 dias,no período,0,606,34
 1995,9211,06104,Caderneta,92,7 dias,no período,0,924,17
 1995,9214,06104,Caderneta,92,7 dias,no período,0,221,14.4
 1995,9213,06104,Caderneta,92,7 dias,no período,0,182,12.3
@@ -2076,7 +2074,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,9210,06104,Caderneta,92,7 dias,no período,0,47,1.1
 1995,9217,06104,Caderneta,92,7 dias,no período,0,3,0.7
 1995,9212,06104,Caderneta,92,7 dias,no período,0,3,0.1
-1995,9245,06104,Caderneta,92,7 dias,no período,0,2,0.1
 1995,9243,06104,Caderneta,92,7 dias,no período,0,1,0
 2002,92016,06104,Caderneta,63,7 dias,no período,0,1344,24.4
 2002,92008,06104,Caderneta,63,7 dias,no período,0,1586,19.9
@@ -2220,19 +2217,21 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,380109,06104,Caderneta,1,7 dias,no período,0,3,0
 2024,380111,06104,Caderneta,3,7 dias,no período,0,3,0
 2024,380147,06104,Caderneta,1,7 dias,no período,0,3,0
-1987,9225,06201,Caderneta,63,14 dias,no período,0,1566,87.4
+1987,9225,06201,Caderneta,63,14 dias,no período,0,1566,87.3
 1987,9226,06201,Caderneta,63,14 dias,no período,0,204,5.8
 1987,9238,06201,Caderneta,67,14 dias,no período,0,96,2.8
 1987,9237,06201,Caderneta,64,14 dias,no período,0,110,2.7
 1987,9230,06201,Caderneta,74,14 dias,no período,0,74,0.9
 1987,9227,06201,Caderneta,63,14 dias,no período,0,48,0.3
 1987,9228,06201,Caderneta,68,14 dias,no período,0,10,0.1
-1995,9225,06201,Caderneta,92,7 dias,no período,0,788,84.9
+1987,9245,06201,Caderneta,66,14 dias,no período,0,3,0.1
+1995,9225,06201,Caderneta,92,7 dias,no período,0,788,84.8
 1995,9226,06201,Caderneta,92,7 dias,no período,0,90,6.1
 1995,9237,06201,Caderneta,92,7 dias,no período,0,47,4.6
 1995,9230,06201,Caderneta,92,7 dias,no período,0,27,2.1
 1995,9227,06201,Caderneta,92,7 dias,no período,0,32,1.9
 1995,9232,06201,Caderneta,92,7 dias,no período,0,3,0.3
+1995,9245,06201,Caderneta,92,7 dias,no período,0,2,0.2
 1995,9228,06201,Caderneta,92,7 dias,no período,0,1,0
 2002,92025,06201,Caderneta,67,7 dias,no período,0,2210,79.3
 2002,92026,06201,Caderneta,63,7 dias,no período,0,396,6.2
@@ -2502,23 +2501,28 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,6916,07103,Caderneta,67,14 dias,no período,0,2573,99.6
 1987,6979,07103,Caderneta,65,14 dias,no período,0,7,0.4
 1995,6916,07103,Caderneta,69,7 dias,no período,0,1375,100
-2002,69016,07103,Caderneta,67,7 dias,no período,0,5595,56.5
-2002,69091,07103,Caderneta,67,7 dias,no período,0,3235,31
-2002,69089,07103,Caderneta,67,7 dias,no período,0,1132,11.4
+1995,6979,07103,Caderneta,69,7 dias,no período,0,1,0
+2002,69016,07103,Caderneta,67,7 dias,no período,0,5595,55.7
+2002,69091,07103,Caderneta,67,7 dias,no período,0,3235,30.6
+2002,69089,07103,Caderneta,67,7 dias,no período,0,1132,11.3
+2002,69079,07103,Caderneta,68,7 dias,no período,0,64,1.4
 2002,69090,07103,Caderneta,67,7 dias,no período,0,39,0.4
 2002,69099,07103,Caderneta,67,7 dias,no período,0,20,0.3
 2002,69103,07103,Caderneta,67,7 dias,no período,0,20,0.2
 2002,69104,07103,Caderneta,63,7 dias,no período,0,8,0.1
-2008,71078,07103,Caderneta,63,7 dias,no período,0,586,96.2
-2008,71120,07103,Caderneta,64,7 dias,no período,0,20,3.8
-2017,71078,07103,Caderneta,63,7 dias,no período,0,312,95.1
-2017,71127,07103,Caderneta,67,7 dias,no período,0,10,3.7
+2008,71078,07103,Caderneta,63,7 dias,no período,0,586,88.6
+2008,71079,07103,Caderneta,67,7 dias,no período,0,27,7.9
+2008,71120,07103,Caderneta,64,7 dias,no período,0,20,3.5
+2017,71078,07103,Caderneta,63,7 dias,no período,0,312,86.7
+2017,71079,07103,Caderneta,68,7 dias,no período,0,34,8.9
+2017,71127,07103,Caderneta,67,7 dias,no período,0,10,3.4
 2017,71128,07103,Caderneta,63,7 dias,no período,0,2,0.7
 2017,71120,07103,Caderneta,64,7 dias,no período,0,2,0.4
-2024,371078,07103,Caderneta,3,7 dias,no período,0,338,78.9
-2024,371127,07103,Caderneta,2,7 dias,no período,0,24,8.9
-2024,371128,07103,Caderneta,3,7 dias,no período,0,36,8.6
-2024,371120,07103,Caderneta,1,7 dias,no período,0,11,3.6
+2024,371078,07103,Caderneta,3,7 dias,no período,0,338,52
+2024,371079,07103,Caderneta,6,7 dias,no período,0,81,34.1
+2024,371127,07103,Caderneta,2,7 dias,no período,0,24,5.9
+2024,371128,07103,Caderneta,3,7 dias,no período,0,36,5.6
+2024,371120,07103,Caderneta,1,7 dias,no período,0,11,2.4
 1987,6904,07104,Caderneta,63,14 dias,no período,0,2986,100
 1995,6904,07104,Caderneta,69,7 dias,no período,0,1468,100
 2002,69004,07104,Caderneta,67,7 dias,no período,0,1223,100
@@ -2620,8 +2624,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,71011,07207,Caderneta,63,7 dias,no período,0,387,100
 2017,71011,07207,Caderneta,63,7 dias,no período,0,383,100
 2024,371011,07207,Caderneta,3,7 dias,no período,0,496,100
-1987,6917,07208,Caderneta,74,14 dias,no período,0,3796,49.5
-1987,9251,07208,Caderneta,67,14 dias,no período,0,3611,34.3
+1987,6917,07208,Caderneta,74,14 dias,no período,0,3796,49.6
+1987,9251,07208,Caderneta,67,14 dias,no período,0,3611,34.4
 1987,9255,07208,Caderneta,65,14 dias,no período,0,167,5.8
 1987,6912,07208,Caderneta,74,14 dias,no período,0,132,3.6
 1987,9252,07208,Caderneta,74,14 dias,no período,0,286,3.6
@@ -2629,7 +2633,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,9295,07208,Caderneta,65,14 dias,no período,0,13,0.3
 1987,6977,07208,Caderneta,64,14 dias,no período,0,27,0.2
 1987,9023,07208,Caderneta,68,14 dias,no período,0,35,0.2
-1987,9283,07208,Caderneta,63,14 dias,no período,0,14,0.2
 1987,6969,07208,Caderneta,67,14 dias,no período,0,27,0.1
 1987,6971,07208,Caderneta,71,14 dias,no período,0,2,0.1
 1987,9254,07208,Caderneta,63,14 dias,no período,0,15,0.1
@@ -2649,14 +2652,11 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,6969,07208,Caderneta,69,7 dias,no período,0,14,0.1
 1995,9023,07208,Caderneta,90,7 dias,no período,0,9,0.1
 1995,9254,07208,Caderneta,92,7 dias,no período,0,6,0.1
-1995,6979,07208,Caderneta,69,7 dias,no período,0,1,0
-1995,9283,07208,Caderneta,92,7 dias,no período,0,3,0
-2002,69017,07208,Caderneta,67,7 dias,no período,0,6962,59.7
-2002,92051,07208,Caderneta,67,7 dias,no período,0,3171,19.6
-2002,92052,07208,Caderneta,67,7 dias,no período,0,890,7.3
+2002,69017,07208,Caderneta,67,7 dias,no período,0,6962,60.7
+2002,92051,07208,Caderneta,67,7 dias,no período,0,3171,19.9
+2002,92052,07208,Caderneta,67,7 dias,no período,0,890,7.4
 2002,92055,07208,Caderneta,63,7 dias,no período,0,506,4.4
-2002,69012,07208,Caderneta,67,7 dias,no período,0,140,2.7
-2002,69079,07208,Caderneta,68,7 dias,no período,0,64,1.6
+2002,69012,07208,Caderneta,67,7 dias,no período,0,140,2.8
 2002,69100,07208,Caderneta,63,7 dias,no período,0,104,1
 2002,90026,07208,Caderneta,63,7 dias,no período,0,406,0.8
 2002,92054,07208,Caderneta,67,7 dias,no período,0,90,0.7
@@ -2675,11 +2675,11 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,69110,07208,Caderneta,65,7 dias,no período,0,10,0
 2002,69111,07208,Caderneta,64,7 dias,no período,0,2,0
 2002,92108,07208,Caderneta,65,7 dias,no período,0,3,0
-2008,71017,07208,Caderneta,67,7 dias,no período,0,5704,33.2
-2008,71091,07208,Caderneta,67,7 dias,no período,0,3031,24.1
+2008,71017,07208,Caderneta,67,7 dias,no período,0,5704,33.4
+2008,71091,07208,Caderneta,67,7 dias,no período,0,3031,24.2
 2008,71089,07208,Caderneta,63,7 dias,no período,0,1637,10.2
 2008,81001,07208,Caderneta,67,7 dias,no período,0,2476,9.4
-2008,81002,07208,Caderneta,67,7 dias,no período,0,1057,5.8
+2008,81002,07208,Caderneta,67,7 dias,no período,0,1057,5.9
 2008,71112,07208,Caderneta,64,7 dias,no período,0,642,3.7
 2008,81005,07208,Caderneta,63,7 dias,no período,0,881,2.8
 2008,71090,07208,Caderneta,67,7 dias,no período,0,430,2.7
@@ -2688,7 +2688,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,71028,07208,Caderneta,63,7 dias,no período,0,116,0.8
 2008,71073,07208,Caderneta,63,7 dias,no período,0,114,0.7
 2008,71071,07208,Caderneta,63,7 dias,no período,0,32,0.5
-2008,71079,07208,Caderneta,67,7 dias,no período,0,27,0.5
 2008,71111,07208,Caderneta,67,7 dias,no período,0,94,0.3
 2008,81004,07208,Caderneta,67,7 dias,no período,0,56,0.3
 2008,81045,07208,Caderneta,64,7 dias,no período,0,67,0.3
@@ -2696,14 +2695,14 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,71107,07208,Caderneta,63,7 dias,no período,0,86,0.2
 2008,77056,07208,Caderneta,63,7 dias,no período,0,131,0.2
 2008,81047,07208,Caderneta,63,7 dias,no período,0,31,0.2
+2008,81044,07208,Caderneta,63,7 dias,no período,0,20,0.1
 2008,71069,07208,Caderneta,66,7 dias,no período,0,12,0
 2008,71124,07208,Caderneta,69,7 dias,no período,0,1,0
 2008,77023,07208,Caderneta,63,7 dias,no período,0,31,0
 2008,81003,07208,Caderneta,63,7 dias,no período,0,3,0
-2008,81044,07208,Caderneta,63,7 dias,no período,0,20,0
-2017,71091,07208,Caderneta,67,7 dias,no período,0,3213,30.9
+2017,71091,07208,Caderneta,67,7 dias,no período,0,3213,31
 2017,71017,07208,Caderneta,67,7 dias,no período,0,2770,22
-2017,71089,07208,Caderneta,63,7 dias,no período,0,1537,14.1
+2017,71089,07208,Caderneta,63,7 dias,no período,0,1537,14.2
 2017,81001,07208,Caderneta,63,7 dias,no período,0,1726,9.8
 2017,71090,07208,Caderneta,67,7 dias,no período,0,545,5.4
 2017,81002,07208,Caderneta,63,7 dias,no período,0,691,5.3
@@ -2713,7 +2712,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,71101,07208,Caderneta,63,7 dias,no período,0,397,1.7
 2017,71028,07208,Caderneta,63,7 dias,no período,0,84,0.9
 2017,71111,07208,Caderneta,64,7 dias,no período,0,80,0.5
-2017,71079,07208,Caderneta,68,7 dias,no período,0,34,0.4
 2017,81004,07208,Caderneta,65,7 dias,no período,0,33,0.3
 2017,71071,07208,Caderneta,63,7 dias,no período,0,28,0.2
 2017,77056,07208,Caderneta,64,7 dias,no período,0,138,0.2
@@ -2732,27 +2730,26 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,77023,07208,Caderneta,65,7 dias,no período,0,14,0
 2017,81003,07208,Caderneta,64,7 dias,no período,0,3,0
 2017,81044,07208,Caderneta,63,7 dias,no período,0,2,0
-2024,371091,07208,Caderneta,5,7 dias,no período,0,2545,22.5
-2024,371017,07208,Caderneta,1,7 dias,no período,0,2658,21.9
-2024,371089,07208,Caderneta,1,7 dias,no período,0,1770,16.1
-2024,381001,07208,Caderneta,1,7 dias,no período,0,1681,7.6
-2024,371090,07208,Caderneta,1,7 dias,no período,0,544,7.1
-2024,371012,07208,Caderneta,1,7 dias,no período,0,383,4.8
-2024,381005,07208,Caderneta,1,7 dias,no período,0,1276,4.8
-2024,381002,07208,Caderneta,1,7 dias,no período,0,586,4.2
+2024,371091,07208,Caderneta,5,7 dias,no período,0,2545,23
+2024,371017,07208,Caderneta,1,7 dias,no período,0,2658,22.4
+2024,371089,07208,Caderneta,1,7 dias,no período,0,1770,16.5
+2024,381001,07208,Caderneta,1,7 dias,no período,0,1681,7.8
+2024,371090,07208,Caderneta,1,7 dias,no período,0,544,7.3
+2024,371012,07208,Caderneta,1,7 dias,no período,0,383,4.9
+2024,381005,07208,Caderneta,1,7 dias,no período,0,1276,4.9
+2024,381002,07208,Caderneta,1,7 dias,no período,0,586,4.3
 2024,371112,07208,Caderneta,3,7 dias,no período,0,237,2.3
-2024,371079,07208,Caderneta,6,7 dias,no período,0,81,2.2
 2024,371101,07208,Caderneta,5,7 dias,no período,0,415,2
 2024,381045,07208,Caderneta,1,7 dias,no período,0,108,1
 2024,371028,07208,Caderneta,1,7 dias,no período,0,96,0.9
 2024,371111,07208,Caderneta,5,7 dias,no período,0,89,0.8
-2024,371071,07208,Caderneta,1,7 dias,no período,0,32,0.3
+2024,371071,07208,Caderneta,1,7 dias,no período,0,32,0.4
 2024,377056,07208,Caderneta,1,7 dias,no período,0,213,0.3
-2024,381047,07208,Caderneta,4,7 dias,no período,0,36,0.2
+2024,381047,07208,Caderneta,4,7 dias,no período,0,36,0.3
+2024,371135,07208,Caderneta,2,7 dias,no período,0,48,0.2
 2024,371073,07208,Caderneta,7,7 dias,no período,0,21,0.1
 2024,371102,07208,Caderneta,5,7 dias,no período,0,14,0.1
 2024,371107,07208,Caderneta,1,7 dias,no período,0,27,0.1
-2024,371135,07208,Caderneta,2,7 dias,no período,0,48,0.1
 2024,371141,07208,Caderneta,4,7 dias,no período,0,5,0.1
 2024,371150,07208,Caderneta,6,7 dias,no período,0,10,0.1
 2024,377023,07208,Caderneta,1,7 dias,no período,0,46,0.1
@@ -2899,32 +2896,28 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,9280,07502,Caderneta,74,14 dias,no período,0,260,8.5
 1995,9279,07502,Caderneta,92,7 dias,no período,0,1326,99.6
 1995,9273,07502,Caderneta,92,7 dias,no período,0,15,0.4
-2002,92079,07502,Caderneta,63,7 dias,no período,0,3025,98.8
+2002,92079,07502,Caderneta,63,7 dias,no período,0,3025,99.2
 2002,92073,07502,Caderneta,67,7 dias,no período,0,29,0.8
-2002,92082,07502,Caderneta,66,7 dias,no período,0,23,0.4
-2008,81029,07502,Caderneta,63,7 dias,no período,0,3065,71.1
-2008,81036,07502,Caderneta,63,7 dias,no período,0,1330,22.2
-2008,81062,07502,Caderneta,64,7 dias,no período,0,127,4.5
-2008,81032,07502,Caderneta,63,7 dias,no período,0,58,0.9
+2008,81029,07502,Caderneta,63,7 dias,no período,0,3065,71.8
+2008,81036,07502,Caderneta,63,7 dias,no período,0,1330,22.4
+2008,81062,07502,Caderneta,64,7 dias,no período,0,127,4.6
 2008,81061,07502,Caderneta,66,7 dias,no período,0,37,0.6
 2008,81023,07502,Caderneta,68,7 dias,no período,0,10,0.3
 2008,81060,07502,Caderneta,67,7 dias,no período,0,5,0.2
 2008,81058,07502,Caderneta,66,7 dias,no período,0,1,0
-2017,81029,07502,Caderneta,63,7 dias,no período,0,3356,79.3
+2017,81029,07502,Caderneta,63,7 dias,no período,0,3356,79.4
 2017,81036,07502,Caderneta,63,7 dias,no período,0,629,11
 2017,81062,07502,Caderneta,63,7 dias,no período,0,281,8.4
 2017,81023,07502,Caderneta,68,7 dias,no período,0,28,0.9
-2017,81032,07502,Caderneta,64,7 dias,no período,0,20,0.2
 2017,81061,07502,Caderneta,63,7 dias,no período,0,4,0.1
 2017,81071,07502,Caderneta,63,7 dias,no período,0,1,0.1
 2017,81058,07502,Caderneta,67,7 dias,no período,0,1,0
 2017,81070,07502,Caderneta,63,7 dias,no período,0,3,0
-2024,381029,07502,Caderneta,1,7 dias,no período,0,4591,79.3
-2024,381036,07502,Caderneta,1,7 dias,no período,0,860,12.6
+2024,381029,07502,Caderneta,1,7 dias,no período,0,4591,79.7
+2024,381036,07502,Caderneta,1,7 dias,no período,0,860,12.7
 2024,381062,07502,Caderneta,1,7 dias,no período,0,256,4.9
 2024,381023,07502,Caderneta,1,7 dias,no período,0,56,1.2
 2024,381071,07502,Caderneta,3,7 dias,no período,0,10,0.6
-2024,381032,07502,Caderneta,3,7 dias,no período,0,54,0.5
 2024,381061,07502,Caderneta,3,7 dias,no período,0,10,0.4
 2024,381070,07502,Caderneta,1,7 dias,no período,0,36,0.4
 2024,381060,07502,Caderneta,1,7 dias,no período,0,2,0
@@ -2962,13 +2955,13 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,381010,07504,Caderneta,1,7 dias,no período,0,1520,72.1
 2024,371038,07504,Caderneta,1,7 dias,no período,0,456,26.9
 2024,381019,07504,Caderneta,1,7 dias,no período,0,18,1.1
-1987,9293,07506,Caderneta,67,14 dias,no período,0,75,39.5
+1987,9293,07506,Caderneta,67,14 dias,no período,0,75,39.6
 1987,9267,07506,Caderneta,74,14 dias,no período,0,107,19.9
-1987,9027,07506,Caderneta,74,14 dias,no período,0,133,14.6
+1987,9027,07506,Caderneta,74,14 dias,no período,0,133,14.7
 1987,9263,07506,Caderneta,67,14 dias,no período,0,59,6.4
 1987,9264,07506,Caderneta,65,14 dias,no período,0,31,6.2
 1987,9256,07506,Caderneta,73,14 dias,no período,0,12,5
-1987,9282,07506,Caderneta,71,14 dias,no período,0,50,3
+1987,9283,07506,Caderneta,63,14 dias,no período,0,14,2.7
 1987,6975,07506,Caderneta,73,14 dias,no período,0,38,2
 1987,9289,07506,Caderneta,64,14 dias,no período,0,32,2
 1987,9029,07506,Caderneta,71,14 dias,no período,0,1,0.6
@@ -2976,19 +2969,19 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,9257,07506,Caderneta,70,14 dias,no período,0,2,0.2
 1987,9268,07506,Caderneta,74,14 dias,no período,0,1,0.1
 1987,6974,07506,Caderneta,69,14 dias,no período,0,2,0
-1995,9256,07506,Caderneta,92,7 dias,no período,0,6,34.2
-1995,9293,07506,Caderneta,92,7 dias,no período,0,23,17.2
-1995,9027,07506,Caderneta,90,7 dias,no período,0,57,9.2
-1995,9267,07506,Caderneta,92,7 dias,no período,0,51,7.7
-1995,9263,07506,Caderneta,92,7 dias,no período,0,26,7.5
-1995,9268,07506,Caderneta,92,7 dias,no período,0,5,6.7
-1995,9282,07506,Caderneta,92,7 dias,no período,0,33,4.5
-1995,9029,07506,Caderneta,90,7 dias,no período,0,13,3.8
-1995,9024,07506,Caderneta,90,7 dias,no período,0,25,2.8
-1995,9264,07506,Caderneta,92,7 dias,no período,0,10,2.5
-1995,6975,07506,Caderneta,69,7 dias,no período,0,16,2.4
+1995,9256,07506,Caderneta,92,7 dias,no período,0,6,35.8
+1995,9293,07506,Caderneta,92,7 dias,no período,0,23,18
+1995,9027,07506,Caderneta,90,7 dias,no período,0,57,9.7
+1995,9267,07506,Caderneta,92,7 dias,no período,0,51,8
+1995,9263,07506,Caderneta,92,7 dias,no período,0,26,7.8
+1995,9268,07506,Caderneta,92,7 dias,no período,0,5,7.1
+1995,9029,07506,Caderneta,90,7 dias,no período,0,13,3.9
+1995,9024,07506,Caderneta,90,7 dias,no período,0,25,2.9
+1995,9264,07506,Caderneta,92,7 dias,no período,0,10,2.6
+1995,6975,07506,Caderneta,69,7 dias,no período,0,16,2.5
 1995,9289,07506,Caderneta,92,7 dias,no período,0,10,1.1
 1995,6970,07506,Caderneta,69,7 dias,no período,0,2,0.2
+1995,9283,07506,Caderneta,92,7 dias,no período,0,3,0.2
 1995,9257,07506,Caderneta,92,7 dias,no período,0,1,0.1
 1995,9262,07506,Caderneta,92,7 dias,no período,0,2,0.1
 2002,69041,07506,Caderneta,67,7 dias,no período,0,1023,81.8
@@ -3075,7 +3068,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,381033,07506,Caderneta,1,7 dias,no período,0,12,0.1
 2024,381050,07506,Caderneta,2,7 dias,no período,0,10,0.1
 2024,381018,07506,Caderneta,7,7 dias,no período,0,1,0
-1987,9277,07507,Caderneta,67,14 dias,no período,0,483,100
+1987,9277,07507,Caderneta,67,14 dias,no período,0,483,79.9
+1987,9278,07507,Caderneta,63,14 dias,no período,0,110,20.1
 1995,9277,07507,Caderneta,92,7 dias,no período,0,323,100
 2002,92077,07507,Caderneta,63,7 dias,no período,0,1078,100
 2008,81027,07507,Caderneta,63,7 dias,no período,0,885,99.6
@@ -3083,10 +3077,15 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,81027,07507,Caderneta,63,7 dias,no período,0,762,100
 2024,381027,07507,Caderneta,1,7 dias,no período,0,980,99.8
 2024,381054,07507,Caderneta,1,7 dias,no período,0,4,0.2
-1987,9272,07601,Caderneta,67,14 dias,no período,0,2890,90.9
-1987,9275,07601,Caderneta,64,14 dias,no período,0,101,4.5
-1987,9278,07601,Caderneta,63,14 dias,no período,0,110,2.8
-1987,9274,07601,Caderneta,67,14 dias,no período,0,152,1.2
+1987,9282,07508,Caderneta,71,14 dias,no período,0,50,100
+1995,9282,07508,Caderneta,92,7 dias,no período,0,33,100
+2002,92082,07508,Caderneta,66,7 dias,no período,0,23,100
+2008,81032,07508,Caderneta,63,7 dias,no período,0,58,100
+2017,81032,07508,Caderneta,64,7 dias,no período,0,20,100
+2024,381032,07508,Caderneta,3,7 dias,no período,0,54,100
+1987,9272,07601,Caderneta,67,14 dias,no período,0,2890,93.6
+1987,9275,07601,Caderneta,64,14 dias,no período,0,101,4.7
+1987,9274,07601,Caderneta,67,14 dias,no período,0,152,1.3
 1987,9281,07601,Caderneta,66,14 dias,no período,0,49,0.5
 1995,9272,07601,Caderneta,92,7 dias,no período,0,1579,98.3
 1995,9275,07601,Caderneta,92,7 dias,no período,0,31,1.1
@@ -3476,11 +3475,12 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,7282,09104,Caderneta,63,14 dias,no período,0,17,2
 1987,7284,09104,Caderneta,71,14 dias,no período,0,7,0.1
 1987,9045,09104,Caderneta,63,14 dias,no período,0,8,0.1
-1995,7281,09104,Caderneta,72,7 dias,no período,0,331,46.8
+1995,7281,09104,Caderneta,72,7 dias,no período,0,331,46.7
 1995,7283,09104,Caderneta,72,7 dias,no período,0,52,43
 1995,7285,09104,Caderneta,72,7 dias,no período,0,39,8.6
 1995,7282,09104,Caderneta,72,7 dias,no período,0,9,1.4
 1995,7284,09104,Caderneta,72,7 dias,no período,0,4,0.2
+1995,9045,09104,Caderneta,90,7 dias,no período,0,1,0.1
 2002,72081,09104,Caderneta,64,7 dias,no período,0,624,51.8
 2002,72085,09104,Caderneta,63,7 dias,no período,0,53,15.5
 2002,72083,09104,Caderneta,65,7 dias,no período,0,54,13
@@ -3835,7 +3835,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,7584,09109,Caderneta,75,7 dias,no período,0,1,0
 1995,7724,09109,Caderneta,77,7 dias,no período,0,1,0
 1995,9039,09109,Caderneta,90,7 dias,no período,0,1,0
-1995,9045,09109,Caderneta,90,7 dias,no período,0,1,0
 2002,90034,09109,Caderneta,63,7 dias,no período,0,248,11.7
 2002,70003,09109,Caderneta,66,7 dias,no período,0,101,5.9
 2002,73085,09109,Caderneta,66,7 dias,no período,0,94,5.9
@@ -5124,11 +5123,10 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,9103,10102,Caderneta,91,7 dias,no período,0,68,87.1
 1995,9108,10102,Caderneta,91,7 dias,no período,0,14,11.7
 1995,9109,10102,Caderneta,91,7 dias,no período,0,4,1.2
-2002,91003,10102,Caderneta,67,7 dias,no período,0,782,84.2
-2002,91029,10102,Caderneta,66,7 dias,no período,0,38,8
-2002,91010,10102,Caderneta,64,7 dias,no período,0,103,4.5
+2002,91003,10102,Caderneta,67,7 dias,no período,0,782,88.2
+2002,91029,10102,Caderneta,66,7 dias,no período,0,38,8.3
+2002,91026,10102,Caderneta,64,7 dias,no período,0,10,1.4
 2002,91009,10102,Caderneta,67,7 dias,no período,0,26,1.3
-2002,91026,10102,Caderneta,64,7 dias,no período,0,10,1.3
 2002,91008,10102,Caderneta,67,7 dias,no período,0,15,0.7
 2002,91032,10102,Caderneta,64,7 dias,no período,0,1,0
 2002,91036,10102,Caderneta,67,7 dias,no período,0,1,0
@@ -5263,24 +5261,25 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,9140,10107,Caderneta,91,7 dias,no período,0,4,0.2
 1995,9120,10107,Caderneta,91,7 dias,no período,0,1,0.1
 1995,9291,10107,Caderneta,92,7 dias,no período,0,1,0.1
-2002,91016,10107,Caderneta,63,7 dias,no período,0,44,19.6
-2002,91027,10107,Caderneta,63,7 dias,no período,0,35,13.1
-2002,91018,10107,Caderneta,65,7 dias,no período,0,86,10.8
-2002,91006,10107,Caderneta,63,7 dias,no período,0,144,8.3
-2002,91037,10107,Caderneta,66,7 dias,no período,0,78,7.7
-2002,91012,10107,Caderneta,67,7 dias,no período,0,95,7
-2002,91011,10107,Caderneta,64,7 dias,no período,0,111,6.5
-2002,91013,10107,Caderneta,65,7 dias,no período,0,85,4.4
-2002,91039,10107,Caderneta,65,7 dias,no período,0,60,4.4
-2002,90051,10107,Caderneta,63,7 dias,no período,0,69,3.2
-2002,92078,10107,Caderneta,63,7 dias,no período,0,18,2.8
-2002,91015,10107,Caderneta,67,7 dias,no período,0,8,2
-2002,92110,10107,Caderneta,64,7 dias,no período,0,46,1.5
-2002,91021,10107,Caderneta,66,7 dias,no período,0,18,1.4
-2002,91041,10107,Caderneta,65,7 dias,no período,0,10,1.2
+2002,91016,10107,Caderneta,63,7 dias,no período,0,44,19
+2002,91027,10107,Caderneta,63,7 dias,no período,0,35,12.7
+2002,91018,10107,Caderneta,65,7 dias,no período,0,86,10.5
+2002,91006,10107,Caderneta,63,7 dias,no período,0,144,8
+2002,91037,10107,Caderneta,66,7 dias,no período,0,78,7.4
+2002,91012,10107,Caderneta,67,7 dias,no período,0,95,6.8
+2002,91011,10107,Caderneta,64,7 dias,no período,0,111,6.3
+2002,91013,10107,Caderneta,65,7 dias,no período,0,85,4.3
+2002,91039,10107,Caderneta,65,7 dias,no período,0,60,4.3
+2002,90051,10107,Caderneta,63,7 dias,no período,0,69,3.1
+2002,91010,10107,Caderneta,64,7 dias,no período,0,103,3
+2002,92078,10107,Caderneta,63,7 dias,no período,0,18,2.7
+2002,91015,10107,Caderneta,67,7 dias,no período,0,8,1.9
+2002,92110,10107,Caderneta,64,7 dias,no período,0,46,1.4
+2002,91021,10107,Caderneta,66,7 dias,no período,0,18,1.3
 2002,91030,10107,Caderneta,64,7 dias,no período,0,10,1.1
-2002,91019,10107,Caderneta,66,7 dias,no período,0,11,1
+2002,91041,10107,Caderneta,65,7 dias,no período,0,10,1.1
 2002,90047,10107,Caderneta,63,7 dias,no período,0,14,0.9
+2002,91019,10107,Caderneta,66,7 dias,no período,0,11,0.9
 2002,90025,10107,Caderneta,63,7 dias,no período,0,31,0.8
 2002,91022,10107,Caderneta,64,7 dias,no período,0,4,0.7
 2002,91097,10107,Caderneta,64,7 dias,no período,0,3,0.4
@@ -5556,10 +5555,9 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,379117,11105,Caderneta,1,7 dias,no período,0,13,0.2
 2024,379070,11105,Caderneta,3,7 dias,no período,0,4,0.1
 2024,379118,11105,Caderneta,1,7 dias,no período,0,14,0.1
-1987,9190,11106,Caderneta,63,14 dias,no período,0,6990,93.7
+1987,9190,11106,Caderneta,63,14 dias,no período,0,6990,94.3
 1987,9191,11106,Caderneta,63,14 dias,no período,0,111,4.6
 1987,9189,11106,Caderneta,64,14 dias,no período,0,13,0.8
-1987,9193,11106,Caderneta,65,14 dias,no período,0,3,0.7
 1987,9153,11106,Caderneta,63,14 dias,no período,0,10,0.3
 1995,9153,11106,Caderneta,91,7 dias,no período,0,14,60.2
 1995,9189,11106,Caderneta,91,7 dias,no período,0,2,39.8
@@ -5580,7 +5578,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,379119,11106,Caderneta,3,7 dias,no período,0,15,8.9
 2024,379003,11106,Caderneta,5,7 dias,no período,0,14,2.7
 2024,379004,11106,Caderneta,3,7 dias,no período,0,2,1.1
-1987,9188,11107,Caderneta,67,14 dias,no período,0,270,100
+1987,9188,11107,Caderneta,67,14 dias,no período,0,270,94.6
+1987,9193,11107,Caderneta,65,14 dias,no período,0,3,5.4
 1995,9188,11107,Caderneta,91,7 dias,no período,0,296,100
 2002,91088,11107,Caderneta,63,7 dias,no período,0,1070,100
 2008,79031,11107,Caderneta,63,7 dias,no período,0,1473,96.8
@@ -5859,16 +5858,14 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,369003,12102,Caderneta,1,7 dias,no período,0,673,9.6
 2024,369086,12102,Caderneta,7,7 dias,no período,0,5,0.2
 2024,369088,12102,Caderneta,6,7 dias,no período,0,7,0.2
-1987,6718,12103,Caderneta,63,14 dias,no período,0,184,75.8
-1987,6753,12103,Caderneta,69,14 dias,no período,0,13,14.1
-1987,6719,12103,Caderneta,66,14 dias,no período,0,42,5.3
-1987,6720,12103,Caderneta,71,14 dias,no período,0,26,3.6
+1987,6718,12103,Caderneta,63,14 dias,no período,0,184,78.6
+1987,6753,12103,Caderneta,69,14 dias,no período,0,13,14.7
+1987,6719,12103,Caderneta,66,14 dias,no período,0,42,5.5
 1987,6723,12103,Caderneta,71,14 dias,no período,0,9,1.2
-1995,6718,12103,Caderneta,67,7 dias,no período,0,183,86.3
-1995,6720,12103,Caderneta,67,7 dias,no período,0,12,6.1
-1995,6753,12103,Caderneta,67,7 dias,no período,0,5,3.1
-1995,6719,12103,Caderneta,67,7 dias,no período,0,16,2.5
-1995,6723,12103,Caderneta,67,7 dias,no período,0,9,1.9
+1995,6718,12103,Caderneta,67,7 dias,no período,0,183,91.9
+1995,6753,12103,Caderneta,67,7 dias,no período,0,5,3.3
+1995,6719,12103,Caderneta,67,7 dias,no período,0,16,2.7
+1995,6723,12103,Caderneta,67,7 dias,no período,0,9,2.1
 2002,67018,12103,Caderneta,63,7 dias,no período,0,375,46.3
 2002,67069,12103,Caderneta,63,7 dias,no período,0,223,30.7
 2002,67053,12103,Caderneta,63,7 dias,no período,0,47,6.1
@@ -5914,43 +5911,41 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,369067,12103,Caderneta,6,7 dias,no período,0,14,0.4
 2024,369146,12103,Caderneta,5,7 dias,no período,0,1,0.4
 2024,369076,12103,Caderneta,2,7 dias,no período,0,1,0.3
-1987,6743,12201,Caderneta,74,14 dias,no período,0,844,62.6
-1987,6742,12201,Caderneta,73,14 dias,no período,0,140,23
+1987,6743,12201,Caderneta,74,14 dias,no período,0,844,63.1
+1987,6742,12201,Caderneta,73,14 dias,no período,0,140,23.2
 1987,6726,12201,Caderneta,63,14 dias,no período,0,131,9
 1987,6736,12201,Caderneta,72,14 dias,no período,0,19,4.2
-1987,6744,12201,Caderneta,63,14 dias,no período,0,14,0.7
 1987,6740,12201,Caderneta,72,14 dias,no período,0,8,0.3
 1987,6727,12201,Caderneta,67,14 dias,no período,0,2,0.1
-1987,6747,12201,Caderneta,64,14 dias,no período,0,2,0
 1987,6760,12201,Caderneta,67,14 dias,no período,0,2,0
-1995,6743,12201,Caderneta,67,7 dias,no período,0,353,68.1
-1995,6742,12201,Caderneta,67,7 dias,no período,0,41,13.8
-1995,6726,12201,Caderneta,67,7 dias,no período,0,52,9.5
-1995,6736,12201,Caderneta,67,7 dias,no período,0,19,5.3
+1995,6743,12201,Caderneta,67,7 dias,no período,0,353,69
+1995,6742,12201,Caderneta,67,7 dias,no período,0,41,14
+1995,6726,12201,Caderneta,67,7 dias,no período,0,52,9.7
+1995,6736,12201,Caderneta,67,7 dias,no período,0,19,5.4
 1995,6727,12201,Caderneta,67,7 dias,no período,0,4,2
-1995,6744,12201,Caderneta,67,7 dias,no período,0,7,1.3
 1995,6740,12201,Caderneta,67,7 dias,no período,0,1,0
 1995,6747,12201,Caderneta,67,7 dias,no período,0,1,0
-2002,67043,12201,Caderneta,63,7 dias,no período,0,852,61.8
-2002,67026,12201,Caderneta,65,7 dias,no período,0,153,17.1
-2002,67042,12201,Caderneta,64,7 dias,no período,0,73,10.6
-2002,67036,12201,Caderneta,63,7 dias,no período,0,58,7.1
-2002,67044,12201,Caderneta,63,7 dias,no período,0,20,2.5
+2002,67043,12201,Caderneta,63,7 dias,no período,0,852,63.3
+2002,67026,12201,Caderneta,65,7 dias,no período,0,153,17.6
+2002,67042,12201,Caderneta,64,7 dias,no período,0,73,10.9
+2002,67036,12201,Caderneta,63,7 dias,no período,0,58,7.3
 2002,67027,12201,Caderneta,65,7 dias,no período,0,4,0.5
 2002,67060,12201,Caderneta,66,7 dias,no período,0,4,0.2
 2002,67040,12201,Caderneta,63,7 dias,no período,0,2,0.1
+2002,67047,12201,Caderneta,65,7 dias,no período,0,4,0.1
 2002,67078,12201,Caderneta,65,7 dias,no período,0,2,0
-2008,69043,12201,Caderneta,63,7 dias,no período,0,907,49.3
-2008,69010,12201,Caderneta,66,7 dias,no período,0,242,15.5
+2008,69043,12201,Caderneta,63,7 dias,no período,0,907,49.2
+2008,69010,12201,Caderneta,66,7 dias,no período,0,242,15.4
 2008,69026,12201,Caderneta,65,7 dias,no período,0,170,12.7
-2008,69036,12201,Caderneta,64,7 dias,no período,0,128,10.8
-2008,69042,12201,Caderneta,65,7 dias,no período,0,110,6.9
+2008,69036,12201,Caderneta,64,7 dias,no período,0,128,10.7
+2008,69042,12201,Caderneta,65,7 dias,no período,0,110,6.8
 2008,69075,12201,Caderneta,65,7 dias,no período,0,26,1.5
 2008,69113,12201,Caderneta,65,7 dias,no período,0,8,1
 2008,69125,12201,Caderneta,63,7 dias,no período,0,11,0.8
 2008,69108,12201,Caderneta,63,7 dias,no período,0,3,0.3
 2008,69109,12201,Caderneta,64,7 dias,no período,0,6,0.3
 2008,69040,12201,Caderneta,65,7 dias,no período,0,7,0.2
+2008,69047,12201,Caderneta,64,7 dias,no período,0,22,0.2
 2008,69112,12201,Caderneta,67,7 dias,no período,0,3,0.2
 2008,69128,12201,Caderneta,63,7 dias,no período,0,4,0.2
 2008,69138,12201,Caderneta,64,7 dias,no período,0,1,0.2
@@ -5969,6 +5964,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,69161,12201,Caderneta,64,7 dias,no período,0,4,0.2
 2017,69109,12201,Caderneta,67,7 dias,no período,0,1,0.1
 2017,69027,12201,Caderneta,63,7 dias,no período,0,1,0
+2017,69047,12201,Caderneta,65,7 dias,no período,0,1,0
 2017,69113,12201,Caderneta,63,7 dias,no período,0,1,0
 2017,69168,12201,Caderneta,68,7 dias,no período,0,1,0
 2024,369043,12201,Caderneta,1,7 dias,no período,0,942,49.6
@@ -5988,6 +5984,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,369040,12201,Caderneta,3,7 dias,no período,0,1,0.2
 2024,369112,12201,Caderneta,1,7 dias,no período,0,2,0.2
 2024,369138,12201,Caderneta,3,7 dias,no período,0,6,0.2
+2024,369047,12201,Caderneta,1,7 dias,no período,0,3,0.1
 2024,369125,12201,Caderneta,1,7 dias,no período,0,4,0.1
 2024,369111,12201,Caderneta,3,7 dias,no período,0,1,0
 1987,6712,12202,Caderneta,67,14 dias,no período,0,2167,39.3
@@ -6106,31 +6103,35 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,6756,12204,Caderneta,64,14 dias,no período,0,10,0.4
 1987,6725,12204,Caderneta,66,14 dias,no período,0,51,0.3
 1987,6755,12204,Caderneta,74,14 dias,no período,0,8,0.3
-1987,6729,12204,Caderneta,75,14 dias,no período,0,110,0.2
+1987,6720,12204,Caderneta,71,14 dias,no período,0,26,0.2
 1987,6739,12204,Caderneta,67,14 dias,no período,0,10,0.2
 1987,6730,12204,Caderneta,66,14 dias,no período,0,13,0.1
 1987,6738,12204,Caderneta,63,14 dias,no período,0,6,0.1
+1987,6744,12204,Caderneta,63,14 dias,no período,0,14,0.1
 1987,6754,12204,Caderneta,67,14 dias,no período,0,11,0.1
 1987,6759,12204,Caderneta,63,14 dias,no período,0,9,0.1
 1987,6737,12204,Caderneta,64,14 dias,no período,0,8,0
+1987,6747,12204,Caderneta,64,14 dias,no período,0,2,0
 1987,6750,12204,Caderneta,64,14 dias,no período,0,3,0
-1995,6709,12204,Caderneta,67,7 dias,no período,0,529,26.7
-1995,6707,12204,Caderneta,67,7 dias,no período,0,711,20.1
-1995,6758,12204,Caderneta,67,7 dias,no período,0,164,18.7
-1995,6706,12204,Caderneta,67,7 dias,no período,0,802,13.7
-1995,6749,12204,Caderneta,67,7 dias,no período,0,44,6
+1995,6709,12204,Caderneta,67,7 dias,no período,0,529,26.5
+1995,6707,12204,Caderneta,67,7 dias,no período,0,711,20
+1995,6758,12204,Caderneta,67,7 dias,no período,0,164,18.5
+1995,6706,12204,Caderneta,67,7 dias,no período,0,802,13.6
+1995,6749,12204,Caderneta,67,7 dias,no período,0,44,5.9
 1995,6741,12204,Caderneta,67,7 dias,no período,0,58,2.5
 1995,6711,12204,Caderneta,67,7 dias,no período,0,59,2
 1995,6728,12204,Caderneta,67,7 dias,no período,0,80,1.7
 1995,6732,12204,Caderneta,67,7 dias,no período,0,68,1.7
-1995,6704,12204,Caderneta,67,7 dias,no período,0,198,1.3
+1995,6704,12204,Caderneta,67,7 dias,no período,0,198,1.2
 1995,6752,12204,Caderneta,67,7 dias,no período,0,50,1.2
 1995,6725,12204,Caderneta,67,7 dias,no período,0,13,0.9
 1995,6745,12204,Caderneta,67,7 dias,no período,0,133,0.9
 1995,6755,12204,Caderneta,67,7 dias,no período,0,13,0.8
+1995,6720,12204,Caderneta,67,7 dias,no período,0,12,0.6
 1995,6750,12204,Caderneta,67,7 dias,no período,0,5,0.6
 1995,6730,12204,Caderneta,67,7 dias,no período,0,12,0.4
 1995,6731,12204,Caderneta,67,7 dias,no período,0,19,0.4
+1995,6744,12204,Caderneta,67,7 dias,no período,0,7,0.2
 1995,6756,12204,Caderneta,67,7 dias,no período,0,6,0.2
 1995,6739,12204,Caderneta,67,7 dias,no período,0,2,0.1
 1995,6754,12204,Caderneta,67,7 dias,no período,0,4,0.1
@@ -6138,17 +6139,16 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,6765,12204,Caderneta,67,7 dias,no período,0,1,0.1
 1995,6737,12204,Caderneta,67,7 dias,no período,0,1,0
 1995,6738,12204,Caderneta,67,7 dias,no período,0,2,0
-2002,67009,12204,Caderneta,63,7 dias,no período,0,1085,22.5
-2002,67007,12204,Caderneta,63,7 dias,no período,0,1109,21.2
-2002,67006,12204,Caderneta,63,7 dias,no período,0,2181,15.1
-2002,67058,12204,Caderneta,67,7 dias,no período,0,218,14.6
-2002,67004,12204,Caderneta,63,7 dias,no período,0,981,4.6
+2002,67009,12204,Caderneta,63,7 dias,no período,0,1085,22.8
+2002,67007,12204,Caderneta,63,7 dias,no período,0,1109,21.4
+2002,67006,12204,Caderneta,63,7 dias,no período,0,2181,15.3
+2002,67058,12204,Caderneta,67,7 dias,no período,0,218,14.7
+2002,67004,12204,Caderneta,63,7 dias,no período,0,981,4.7
 2002,67032,12204,Caderneta,63,7 dias,no período,0,267,4.2
-2002,67072,12204,Caderneta,64,7 dias,no período,0,90,2.7
+2002,67072,12204,Caderneta,64,7 dias,no período,0,90,2.8
 2002,67028,12204,Caderneta,67,7 dias,no período,0,178,1.8
 2002,67033,12204,Caderneta,63,7 dias,no período,0,145,1.8
 2002,67052,12204,Caderneta,66,7 dias,no período,0,137,1.5
-2002,67029,12204,Caderneta,63,7 dias,no período,0,504,1.4
 2002,67011,12204,Caderneta,64,7 dias,no período,0,97,1.3
 2002,67045,12204,Caderneta,67,7 dias,no período,0,282,1.3
 2002,67031,12204,Caderneta,67,7 dias,no período,0,181,1.1
@@ -6157,6 +6157,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,67076,12204,Caderneta,66,7 dias,no período,0,31,0.8
 2002,67063,12204,Caderneta,66,7 dias,no período,0,2,0.5
 2002,67065,12204,Caderneta,65,7 dias,no período,0,3,0.5
+2002,67044,12204,Caderneta,63,7 dias,no período,0,20,0.4
 2002,67049,12204,Caderneta,63,7 dias,no período,0,31,0.3
 2002,67055,12204,Caderneta,63,7 dias,no período,0,25,0.3
 2002,67020,12204,Caderneta,66,7 dias,no período,0,15,0.2
@@ -6166,12 +6167,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,67056,12204,Caderneta,65,7 dias,no período,0,24,0.1
 2002,92104,12204,Caderneta,67,7 dias,no período,0,1,0.1
 2002,67038,12204,Caderneta,66,7 dias,no período,0,1,0
-2002,67047,12204,Caderneta,65,7 dias,no período,0,4,0
 2002,67050,12204,Caderneta,64,7 dias,no período,0,7,0
 2002,67054,12204,Caderneta,65,7 dias,no período,0,7,0
-2002,67073,12204,Caderneta,66,7 dias,no período,0,2,0
-2002,67074,12204,Caderneta,64,7 dias,no período,0,4,0
-2002,67075,12204,Caderneta,68,7 dias,no período,0,1,0
 2002,67077,12204,Caderneta,64,7 dias,no período,0,1,0
 2002,92099,12204,Caderneta,63,7 dias,no período,0,5,0
 2008,69007,12204,Caderneta,63,7 dias,no período,0,1746,23
@@ -6213,7 +6210,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,69105,12204,Caderneta,65,7 dias,no período,0,4,0.1
 2008,69131,12204,Caderneta,63,7 dias,no período,0,3,0.1
 2008,69143,12204,Caderneta,63,7 dias,no período,0,1,0.1
-2008,69047,12204,Caderneta,64,7 dias,no período,0,22,0
 2008,69063,12204,Caderneta,66,7 dias,no período,0,2,0
 2008,69095,12204,Caderneta,66,7 dias,no período,0,2,0
 2008,69100,12204,Caderneta,64,7 dias,no período,0,3,0
@@ -6262,7 +6258,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,69104,12204,Caderneta,63,7 dias,no período,0,3,0.1
 2017,69170,12204,Caderneta,67,7 dias,no período,0,3,0.1
 2017,69173,12204,Caderneta,66,7 dias,no período,0,1,0.1
-2017,69047,12204,Caderneta,65,7 dias,no período,0,1,0
 2017,69078,12204,Caderneta,63,7 dias,no período,0,1,0
 2017,69098,12204,Caderneta,65,7 dias,no período,0,7,0
 2017,69105,12204,Caderneta,67,7 dias,no período,0,4,0
@@ -6330,7 +6325,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,369170,12204,Caderneta,1,7 dias,no período,0,31,0.1
 2024,369038,12204,Caderneta,3,7 dias,no período,0,5,0
 2024,369039,12204,Caderneta,1,7 dias,no período,0,19,0
-2024,369047,12204,Caderneta,1,7 dias,no período,0,3,0
 2024,369054,12204,Caderneta,2,7 dias,no período,0,7,0
 2024,369063,12204,Caderneta,1,7 dias,no período,0,2,0
 2024,369065,12204,Caderneta,4,7 dias,no período,0,9,0
@@ -6376,10 +6370,13 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,6721,12302,Caderneta,66,14 dias,no período,0,5,1.9
 1995,6764,12302,Caderneta,67,7 dias,no período,0,126,79.8
 1995,6722,12302,Caderneta,67,7 dias,no período,0,46,20.2
-2002,67064,12302,Caderneta,67,7 dias,no período,0,480,70
+2002,67064,12302,Caderneta,67,7 dias,no período,0,480,69.6
 2002,67022,12302,Caderneta,63,7 dias,no período,0,80,16.7
 2002,67025,12302,Caderneta,67,7 dias,no período,0,57,12.5
-2002,67021,12302,Caderneta,65,7 dias,no período,0,15,0.8
+2002,67021,12302,Caderneta,65,7 dias,no período,0,15,0.7
+2002,67074,12302,Caderneta,64,7 dias,no período,0,4,0.4
+2002,67075,12302,Caderneta,68,7 dias,no período,0,1,0.1
+2002,67073,12302,Caderneta,66,7 dias,no período,0,2,0
 2008,69022,12302,Caderneta,63,7 dias,no período,0,216,83.2
 2008,69084,12302,Caderneta,67,7 dias,no período,0,9,10.8
 2008,69025,12302,Caderneta,64,7 dias,no período,0,13,4.9
@@ -6445,8 +6442,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,70110,13102,Caderneta,63,7 dias,no período,0,5,0.3
 2017,70001,13102,Caderneta,63,7 dias,no período,0,3998,99.6
 2017,70110,13102,Caderneta,65,7 dias,no período,0,14,0.4
-2024,370001,13102,Caderneta,1,7 dias,no período,0,4857,99.8
-2024,370057,13102,Caderneta,1,7 dias,no período,0,3,0.1
+2024,370001,13102,Caderneta,1,7 dias,no período,0,4857,99.9
 2024,370110,13102,Caderneta,1,7 dias,no período,0,12,0.1
 1987,6807,13103,Caderneta,69,14 dias,no período,0,30,63.4
 1987,6805,13103,Caderneta,70,14 dias,no período,0,63,30.1
@@ -6471,12 +6467,13 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,70003,13103,Caderneta,63,7 dias,no período,0,28,2.4
 2017,70057,13103,Caderneta,67,7 dias,no período,0,6,0.4
 2017,70141,13103,Caderneta,64,7 dias,no período,0,1,0.1
-2024,370005,13103,Caderneta,1,7 dias,no período,0,325,46.5
-2024,370135,13103,Caderneta,1,7 dias,no período,0,238,22.1
-2024,370136,13103,Caderneta,3,7 dias,no período,0,84,21.6
+2024,370005,13103,Caderneta,1,7 dias,no período,0,325,46.4
+2024,370135,13103,Caderneta,1,7 dias,no período,0,238,22
+2024,370136,13103,Caderneta,3,7 dias,no período,0,84,21.5
 2024,370007,13103,Caderneta,3,7 dias,no período,0,32,7.4
 2024,370003,13103,Caderneta,4,7 dias,no período,0,33,2.1
 2024,370141,13103,Caderneta,3,7 dias,no período,0,1,0.3
+2024,370057,13103,Caderneta,1,7 dias,no período,0,3,0.2
 1987,6845,13201,Caderneta,64,14 dias,no período,0,513,100
 1995,6845,13201,Caderneta,68,7 dias,no período,0,278,100
 2002,68045,13201,Caderneta,63,7 dias,no período,0,639,100
@@ -6723,7 +6720,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,70038,13210,Caderneta,67,7 dias,no período,0,526,12.6
 2008,70084,13210,Caderneta,67,7 dias,no período,0,533,9.8
 2008,70031,13210,Caderneta,67,7 dias,no período,0,682,5.8
-2008,70015,13210,Caderneta,67,7 dias,no período,0,188,5.2
+2008,70015,13210,Caderneta,67,7 dias,no período,0,188,5.1
 2008,70076,13210,Caderneta,65,7 dias,no período,0,250,4.9
 2008,70036,13210,Caderneta,69,7 dias,no período,0,127,4.3
 2008,70092,13210,Caderneta,63,7 dias,no período,0,230,4
@@ -6806,6 +6803,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,70105,13210,Caderneta,68,7 dias,no período,0,1,0
 2008,70123,13210,Caderneta,68,7 dias,no período,0,1,0
 2008,70125,13210,Caderneta,65,7 dias,no período,0,1,0
+2008,77017,13210,Caderneta,64,7 dias,no período,0,6,0
 2017,70038,13210,Caderneta,65,7 dias,no período,0,552,11.8
 2017,70084,13210,Caderneta,63,7 dias,no período,0,419,8.3
 2017,70036,13210,Caderneta,63,7 dias,no período,0,205,6.3
@@ -6816,7 +6814,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,70022,13210,Caderneta,63,7 dias,no período,0,316,4
 2017,70092,13210,Caderneta,65,7 dias,no período,0,228,3.9
 2017,70010,13210,Caderneta,63,7 dias,no período,0,272,3.5
-2017,70080,13210,Caderneta,64,7 dias,no período,0,101,2.9
+2017,70080,13210,Caderneta,64,7 dias,no período,0,101,2.8
 2017,70052,13210,Caderneta,67,7 dias,no período,0,261,2.3
 2017,70097,13210,Caderneta,63,7 dias,no período,0,51,2.2
 2017,70129,13210,Caderneta,65,7 dias,no período,0,7,2.2
@@ -6905,15 +6903,16 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,70149,13210,Caderneta,63,7 dias,no período,0,1,0
 2017,70150,13210,Caderneta,64,7 dias,no período,0,1,0
 2017,70151,13210,Caderneta,64,7 dias,no período,0,1,0
+2017,77017,13210,Caderneta,68,7 dias,no período,0,1,0
 2024,370038,13210,Caderneta,1,7 dias,no período,0,771,10.4
 2024,370015,13210,Caderneta,1,7 dias,no período,0,405,8.3
 2024,370012,13210,Caderneta,1,7 dias,no período,0,1611,7.4
 2024,370036,13210,Caderneta,2,7 dias,no período,0,292,6.1
 2024,370084,13210,Caderneta,1,7 dias,no período,0,419,4.3
 2024,370010,13210,Caderneta,1,7 dias,no período,0,432,3.9
-2024,370092,13210,Caderneta,2,7 dias,no período,0,330,3.9
 2024,370013,13210,Caderneta,1,7 dias,no período,0,367,3.8
 2024,370031,13210,Caderneta,1,7 dias,no período,0,553,3.8
+2024,370092,13210,Caderneta,2,7 dias,no período,0,330,3.8
 2024,370083,13210,Caderneta,1,7 dias,no período,0,324,3.4
 2024,370022,13210,Caderneta,1,7 dias,no período,0,431,3.3
 2024,370011,13210,Caderneta,1,7 dias,no período,0,179,2
@@ -6983,6 +6982,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,370143,13210,Caderneta,4,7 dias,no período,0,1,0.1
 2024,370149,13210,Caderneta,5,7 dias,no período,0,3,0.1
 2024,370150,13210,Caderneta,1,7 dias,no período,0,11,0.1
+2024,377017,13210,Caderneta,5,7 dias,no período,0,3,0.1
 2024,367092,13210,Caderneta,1,7 dias,no período,0,4,0
 2024,370023,13210,Caderneta,6,7 dias,no período,0,8,0
 2024,370025,13210,Caderneta,1,7 dias,no período,0,5,0
@@ -8056,7 +8056,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,6435,16103,Caderneta,64,7 dias,no período,0,4,0.1
 1995,9185,16103,Caderneta,91,7 dias,no período,0,27,0.1
 1995,9011,16103,Caderneta,90,7 dias,no período,0,16,0
-1995,9013,16103,Caderneta,90,7 dias,no período,0,5,0
 1995,9016,16103,Caderneta,90,7 dias,no período,0,8,0
 1995,9038,16103,Caderneta,90,7 dias,no período,0,4,0
 1995,9040,16103,Caderneta,90,7 dias,no período,0,5,0
@@ -8082,7 +8081,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,64035,16103,Caderneta,63,7 dias,no período,0,5,0
 2002,69113,16103,Caderneta,69,7 dias,no período,0,5,0
 2002,69114,16103,Caderneta,67,7 dias,no período,0,14,0
-2002,90013,16103,Caderneta,63,7 dias,no período,0,12,0
 2002,90016,16103,Caderneta,66,7 dias,no período,0,6,0
 2002,90038,16103,Caderneta,66,7 dias,no período,0,11,0
 2002,90044,16103,Caderneta,69,7 dias,no período,0,1,0
@@ -8206,11 +8204,11 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,9469,16104,Caderneta,63,14 dias,no período,0,11,0
 1987,9473,16104,Caderneta,74,14 dias,no período,0,2,0
 1987,9474,16104,Caderneta,75,14 dias,no período,0,4,0
-1995,9451,16104,Caderneta,94,7 dias,no período,0,662,66.9
+1995,9451,16104,Caderneta,94,7 dias,no período,0,662,66.8
 1995,9014,16104,Caderneta,90,7 dias,no período,0,254,7.1
-1995,9453,16104,Caderneta,94,7 dias,no período,0,102,6.1
+1995,9453,16104,Caderneta,94,7 dias,no período,0,102,6
 1995,9461,16104,Caderneta,94,7 dias,no período,0,82,4.7
-1995,9465,16104,Caderneta,94,7 dias,no período,0,191,4.3
+1995,9465,16104,Caderneta,94,7 dias,no período,0,191,4.2
 1995,9012,16104,Caderneta,90,7 dias,no período,0,32,3.6
 1995,9457,16104,Caderneta,94,7 dias,no período,0,25,2.7
 1995,9019,16104,Caderneta,90,7 dias,no período,0,44,0.9
@@ -8219,6 +8217,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,9454,16104,Caderneta,94,7 dias,no período,0,19,0.6
 1995,9468,16104,Caderneta,94,7 dias,no período,0,3,0.3
 1995,9479,16104,Caderneta,94,7 dias,no período,0,13,0.3
+1995,9013,16104,Caderneta,90,7 dias,no período,0,5,0.2
 1995,9054,16104,Caderneta,90,7 dias,no período,0,2,0.2
 1995,9480,16104,Caderneta,94,7 dias,no período,0,3,0.2
 1995,9464,16104,Caderneta,94,7 dias,no período,0,9,0.1
@@ -8270,6 +8269,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,94090,16104,Caderneta,67,7 dias,no período,0,49,0.1
 2002,94098,16104,Caderneta,67,7 dias,no período,0,7,0.1
 2002,94105,16104,Caderneta,63,7 dias,no período,0,2,0.1
+2002,90013,16104,Caderneta,63,7 dias,no período,0,12,0
 2002,90020,16104,Caderneta,63,7 dias,no período,0,2,0
 2002,92111,16104,Caderneta,66,7 dias,no período,0,1,0
 2002,92112,16104,Caderneta,64,7 dias,no período,0,1,0
@@ -9330,7 +9330,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,908,31007,Coletivo,9,6 meses,no período,0,6,0
 1987,909,31007,Coletivo,9,6 meses,no período,0,3,0
 1987,910,31007,Coletivo,9,6 meses,no período,0,3,0
-1995,1012,31007,Coletivo,10,6 meses,no período,0,2926,93.2
+1995,1012,31007,Coletivo,10,6 meses,no período,0,2926,93.3
 1995,1021,31007,Coletivo,10,6 meses,no período,0,194,1.8
 1995,1313,31007,Coletivo,13,6 meses,no período,0,275,1.6
 1995,1204,31007,Coletivo,12,6 meses,no período,0,179,1.5
@@ -9342,7 +9342,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,1208,31007,Coletivo,12,6 meses,no período,0,48,0.1
 1995,1216,31007,Coletivo,12,6 meses,no período,0,11,0.1
 1995,1218,31007,Coletivo,12,6 meses,no período,0,27,0.1
-1995,1023,31007,Coletivo,10,6 meses,no período,0,7,0
 1995,1210,31007,Coletivo,12,6 meses,no período,0,22,0
 1995,1211,31007,Coletivo,12,6 meses,no período,0,1,0
 1995,1212,31007,Coletivo,12,6 meses,no período,0,8,0
@@ -9912,7 +9911,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,11051,32001,Coletivo,11,12 meses,no período,0,17,0
 2008,11052,32001,Coletivo,11,12 meses,no período,0,3,0
 2008,11053,32001,Coletivo,11,12 meses,no período,0,3,0
-2008,11054,32001,Coletivo,11,12 meses,no período,0,6,0
 2008,11055,32001,Coletivo,11,12 meses,no período,0,2,0
 2008,11056,32001,Coletivo,11,12 meses,no período,0,10,0
 2008,11057,32001,Coletivo,11,12 meses,no período,0,27,0
@@ -9988,14 +9986,13 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,8063,32001,Coletivo,8,90 dias,no período,0,6,0
 2008,8065,32001,Coletivo,8,90 dias,no período,0,4,0
 2008,8066,32001,Coletivo,8,90 dias,no período,0,4,0
-2008,8070,32001,Coletivo,8,90 dias,no período,0,3,0
 2008,8071,32001,Coletivo,8,90 dias,no período,0,1,0
 2008,8072,32001,Coletivo,8,90 dias,no período,0,5,0
 2008,8078,32001,Coletivo,8,90 dias,no período,0,2,0
 2008,8079,32001,Coletivo,8,90 dias,no período,0,3,0
 2008,86040,32001,Caderneta,63,7 dias,no período,0,10,0
 2008,86047,32001,Caderneta,67,7 dias,no período,0,202,0
-2008,86082,32001,Caderneta,67,7 dias,no período,0,54,0
+2008,86092,32001,Caderneta,67,7 dias,no período,0,2,0
 2017,19001,32001,Coletivo,19,12 meses,mensal,100,2902,22.3
 2017,19002,32001,Coletivo,19,12 meses,mensal,100,4615,12.7
 2017,11999,32001,Coletivo,11,12 meses,no período,0,2213,11.6
@@ -10128,6 +10125,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,11104,32001,Coletivo,11,12 meses,no período,0,1,0
 2017,19013,32001,Coletivo,19,12 meses,mensal,100,82,0
 2017,19999,32001,Coletivo,19,12 meses,mensal,100,8,0
+2017,39022,32001,Individual,39,90 dias,no período,0,18,0
 2017,7003,32001,Coletivo,7,90 dias,no período,0,86,0
 2017,7004,32001,Coletivo,7,90 dias,no período,0,277,0
 2017,7005,32001,Coletivo,7,90 dias,no período,0,223,0
@@ -10341,6 +10339,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,205103,32001,Coletivo,5,12 meses,no período,0,1,0
 2024,205105,32001,Coletivo,5,12 meses,no período,0,5,0
 2024,386040,32001,Caderneta,2,7 dias,no período,0,13,0
+2024,419245,32001,Individual,19,90 dias,no período,0,25,0
 1987,9522,32002,Caderneta,63,14 dias,no período,0,8333,24.6
 1987,9521,32002,Caderneta,67,14 dias,no período,0,11281,18
 1987,9518,32002,Caderneta,67,14 dias,no período,0,3539,8.3
@@ -10372,11 +10371,12 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,9503,32002,Caderneta,63,14 dias,no período,0,48,0.1
 1987,9510,32002,Caderneta,65,14 dias,no período,0,28,0.1
 1987,9530,32002,Caderneta,66,14 dias,no período,0,137,0.1
-1987,9534,32002,Caderneta,65,14 dias,no período,0,88,0.1
+1987,9551,32002,Caderneta,65,14 dias,no período,0,11,0.1
 1987,9561,32002,Caderneta,67,14 dias,no período,0,28,0.1
 1987,9566,32002,Caderneta,64,14 dias,no período,0,25,0.1
 1987,9506,32002,Caderneta,66,14 dias,no período,0,8,0
 1987,9527,32002,Caderneta,67,14 dias,no período,0,21,0
+1987,9529,32002,Caderneta,70,14 dias,no período,0,2,0
 1987,9560,32002,Caderneta,65,14 dias,no período,0,7,0
 1987,9564,32002,Caderneta,66,14 dias,no período,0,4,0
 1987,9569,32002,Caderneta,70,14 dias,no período,0,6,0
@@ -10522,6 +10522,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,86060,32002,Caderneta,67,7 dias,no período,0,58,0.1
 2008,86073,32002,Caderneta,63,7 dias,no período,0,13,0.1
 2008,86077,32002,Caderneta,63,7 dias,no período,0,25,0.1
+2008,86082,32002,Caderneta,67,7 dias,no período,0,54,0.1
 2008,86083,32002,Caderneta,67,7 dias,no período,0,49,0.1
 2008,86006,32002,Caderneta,66,7 dias,no período,0,12,0
 2008,86010,32002,Caderneta,63,7 dias,no período,0,27,0
@@ -10592,12 +10593,12 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,86102,32002,Caderneta,64,7 dias,no período,0,2,0
 2017,86103,32002,Caderneta,63,7 dias,no período,0,1,0
 2017,86104,32002,Caderneta,64,7 dias,no período,0,1,0
-2024,386024,32002,Caderneta,1,7 dias,no período,0,7610,20.7
-2024,386022,32002,Caderneta,1,7 dias,no período,0,8467,20.3
-2024,386018,32002,Caderneta,1,7 dias,no período,0,10070,12
+2024,386024,32002,Caderneta,1,7 dias,no período,0,7610,20.8
+2024,386022,32002,Caderneta,1,7 dias,no período,0,8467,20.4
+2024,386018,32002,Caderneta,1,7 dias,no período,0,10070,12.1
 2024,386001,32002,Caderneta,1,7 dias,no período,0,6464,6.2
 2024,386014,32002,Caderneta,1,7 dias,no período,0,3974,5.7
-2024,386019,32002,Caderneta,1,7 dias,no período,0,1636,4.9
+2024,386019,32002,Caderneta,1,7 dias,no período,0,1636,5
 2024,386021,32002,Caderneta,1,7 dias,no período,0,4147,4.7
 2024,386002,32002,Caderneta,1,7 dias,no período,0,4939,3.4
 2024,386063,32002,Caderneta,1,7 dias,no período,0,1873,3.4
@@ -10607,7 +10608,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,386017,32002,Caderneta,1,7 dias,no período,0,748,1.2
 2024,419011,32002,Individual,19,90 dias,no período,0,5411,1
 2024,386007,32002,Caderneta,1,7 dias,no período,0,358,0.7
-2024,386013,32002,Caderneta,1,7 dias,no período,0,340,0.6
 2024,386093,32002,Caderneta,1,7 dias,no período,0,223,0.6
 2024,386032,32002,Caderneta,2,7 dias,no período,0,180,0.5
 2024,419012,32002,Individual,19,90 dias,no período,0,2632,0.5
@@ -10632,7 +10632,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,386058,32002,Caderneta,5,7 dias,no período,0,14,0.1
 2024,386061,32002,Caderneta,5,7 dias,no período,0,18,0.1
 2024,386065,32002,Caderneta,4,7 dias,no período,0,65,0.1
-2024,386068,32002,Caderneta,3,7 dias,no período,0,16,0.1
 2024,386070,32002,Caderneta,1,7 dias,no período,0,119,0.1
 2024,204051,32002,Coletivo,4,90 dias,no período,0,36,0
 2024,386042,32002,Caderneta,1,7 dias,no período,0,1,0
@@ -10668,8 +10667,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,1706,32003,Coletivo,17,6 meses,no período,0,123,1.9
 1987,1744,32003,Coletivo,17,6 meses,no período,0,156,1.8
 1987,1710,32003,Coletivo,17,6 meses,no período,0,142,1.7
-1987,1723,32003,Coletivo,17,6 meses,no período,0,390,1.6
 1987,3705,32003,Individual,37,90 dias,no período,0,1093,1.6
+1987,1723,32003,Coletivo,17,6 meses,no período,0,390,1.5
 1987,1801,32003,Coletivo,18,6 meses,no período,0,75,1.3
 1987,1698,32003,Coletivo,16,6 meses,no período,0,44,1.2
 1987,1722,32003,Coletivo,17,6 meses,no período,0,153,1.2
@@ -10776,6 +10775,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,1650,32003,Coletivo,16,6 meses,no período,0,4,0
 1987,1653,32003,Coletivo,16,6 meses,no período,0,6,0
 1987,1654,32003,Coletivo,16,6 meses,no período,0,8,0
+1987,1657,32003,Coletivo,16,6 meses,no período,0,2,0
 1987,1659,32003,Coletivo,16,6 meses,no período,0,52,0
 1987,1660,32003,Coletivo,16,6 meses,no período,0,18,0
 1987,1661,32003,Coletivo,16,6 meses,no período,0,3,0
@@ -10870,6 +10870,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,3940,32003,Individual,39,90 dias,no período,0,1,0
 1987,3941,32003,Individual,39,90 dias,no período,0,2,0
 1987,4010,32003,Individual,40,90 dias,no período,0,61,0
+1987,4026,32003,Individual,40,90 dias,no período,0,137,0
 1987,4027,32003,Individual,40,90 dias,no período,0,48,0
 1987,4032,32003,Individual,40,90 dias,no período,0,5,0
 1987,4037,32003,Individual,40,90 dias,no período,0,33,0
@@ -10881,14 +10882,11 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,9509,32003,Caderneta,70,14 dias,no período,0,12,0
 1987,9512,32003,Caderneta,63,14 dias,no período,0,32,0
 1987,9528,32003,Caderneta,66,14 dias,no período,0,18,0
-1987,9529,32003,Caderneta,70,14 dias,no período,0,2,0
 1987,9535,32003,Caderneta,63,14 dias,no período,0,70,0
-1987,9536,32003,Caderneta,65,14 dias,no período,0,10,0
 1987,9538,32003,Caderneta,63,14 dias,no período,0,43,0
 1987,9542,32003,Caderneta,64,14 dias,no período,0,51,0
 1987,9548,32003,Caderneta,67,14 dias,no período,0,28,0
 1987,9549,32003,Caderneta,70,14 dias,no período,0,17,0
-1987,9551,32003,Caderneta,65,14 dias,no período,0,11,0
 1987,9552,32003,Caderneta,63,14 dias,no período,0,2,0
 1987,9562,32003,Caderneta,66,14 dias,no período,0,15,0
 1987,9567,32003,Caderneta,74,14 dias,no período,0,43,0
@@ -11018,7 +11016,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,1645,32003,Coletivo,16,6 meses,no período,0,10,0
 1995,1646,32003,Coletivo,16,6 meses,no período,0,6,0
 1995,1647,32003,Coletivo,16,6 meses,no período,0,20,0
-1995,1650,32003,Coletivo,16,6 meses,no período,0,3,0
 1995,1654,32003,Coletivo,16,6 meses,no período,0,4,0
 1995,1667,32003,Coletivo,16,6 meses,no período,0,6,0
 1995,1668,32003,Coletivo,16,6 meses,no período,0,1,0
@@ -11236,6 +11233,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,16041,32003,Individual,16,12 meses,no período,0,5,0
 2002,16044,32003,Individual,16,12 meses,no período,0,21,0
 2002,16045,32003,Individual,16,12 meses,no período,0,37,0
+2002,16057,32003,Individual,16,12 meses,no período,0,2,0
 2002,16070,32003,Individual,16,12 meses,no período,0,2,0
 2002,16082,32003,Individual,16,12 meses,no período,0,4,0
 2002,16089,32003,Individual,16,12 meses,no período,0,17,0
@@ -11558,6 +11556,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,86044,32003,Caderneta,65,7 dias,no período,0,90,0.1
 2008,86049,32003,Caderneta,65,7 dias,no período,0,198,0.1
 2008,86084,32003,Caderneta,63,7 dias,no período,0,192,0.1
+2008,11054,32003,Coletivo,11,12 meses,no período,0,6,0
 2008,11087,32003,Coletivo,11,12 meses,no período,0,5,0
 2008,15083,32003,Individual,15,12 meses,no período,0,3,0
 2008,15132,32003,Individual,15,12 meses,no período,0,36,0
@@ -11747,6 +11746,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,40023,32003,Individual,40,90 dias,no período,0,90,0
 2008,40026,32003,Individual,40,90 dias,no período,0,1,0
 2008,8054,32003,Coletivo,8,90 dias,no período,0,2,0
+2008,8070,32003,Coletivo,8,90 dias,no período,0,3,0
 2008,86028,32003,Caderneta,63,7 dias,no período,0,4,0
 2008,86035,32003,Caderneta,66,7 dias,no período,0,113,0
 2008,86048,32003,Caderneta,63,7 dias,no período,0,17,0
@@ -11762,7 +11762,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,86087,32003,Caderneta,67,7 dias,no período,0,21,0
 2008,86088,32003,Caderneta,63,7 dias,no período,0,2,0
 2008,86091,32003,Caderneta,63,7 dias,no período,0,44,0
-2008,86092,32003,Caderneta,67,7 dias,no período,0,2,0
 2017,17017,32003,Coletivo,17,12 meses,no período,0,7208,12
 2017,17016,32003,Coletivo,17,12 meses,no período,0,5311,10.5
 2017,17003,32003,Coletivo,17,12 meses,no período,0,3943,9.6
@@ -11974,7 +11973,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,39010,32003,Individual,39,90 dias,no período,0,190,0
 2017,39016,32003,Individual,39,90 dias,no período,0,88,0
 2017,39020,32003,Individual,39,90 dias,no período,0,2,0
-2017,39022,32003,Individual,39,90 dias,no período,0,18,0
 2017,39023,32003,Individual,39,90 dias,no período,0,9,0
 2017,39026,32003,Individual,39,90 dias,no período,0,52,0
 2017,39027,32003,Individual,39,90 dias,no período,0,6,0
@@ -12171,9 +12169,9 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,88002,32003,Caderneta,63,7 dias,no período,0,3,0
 2024,213003,32003,Coletivo,13,12 meses,no período,0,4340,11.1
 2024,213017,32003,Coletivo,13,12 meses,no período,0,6218,10.7
-2024,213016,32003,Coletivo,13,12 meses,no período,0,5064,10.1
+2024,213016,32003,Coletivo,13,12 meses,no período,0,5064,10
 2024,213047,32003,Coletivo,13,12 meses,no período,0,2532,6.3
-2024,418010,32003,Individual,18,90 dias,no período,0,6003,6.1
+2024,418010,32003,Individual,18,90 dias,no período,0,6003,6
 2024,419005,32003,Individual,19,90 dias,no período,0,3230,3.9
 2024,213009,32003,Coletivo,13,12 meses,no período,0,1379,3.1
 2024,213001,32003,Coletivo,13,12 meses,no período,0,649,2.7
@@ -12190,8 +12188,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,419002,32003,Individual,19,90 dias,no período,0,2276,1.1
 2024,213011,32003,Coletivo,13,12 meses,no período,0,1548,1
 2024,213031,32003,Coletivo,13,12 meses,no período,0,806,1
-2024,419001,32003,Individual,19,90 dias,no período,0,3245,1
 2024,213004,32003,Coletivo,13,12 meses,no período,0,739,0.9
+2024,419001,32003,Individual,19,90 dias,no período,0,3245,0.9
 2024,419019,32003,Individual,19,90 dias,no período,0,901,0.9
 2024,213015,32003,Coletivo,13,12 meses,no período,0,126,0.8
 2024,213030,32003,Coletivo,13,12 meses,no período,0,430,0.8
@@ -12222,6 +12220,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,213039,32003,Coletivo,13,12 meses,no período,0,213,0.3
 2024,214004,32003,Coletivo,14,12 meses,no período,0,1510,0.3
 2024,214010,32003,Coletivo,14,12 meses,no período,0,1016,0.3
+2024,386013,32003,Caderneta,1,7 dias,no período,0,340,0.3
 2024,386043,32003,Caderneta,1,7 dias,no período,0,683,0.3
 2024,386050,32003,Caderneta,1,7 dias,no período,0,529,0.3
 2024,386054,32003,Caderneta,1,7 dias,no período,0,372,0.3
@@ -12367,6 +12366,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,386048,32003,Caderneta,4,7 dias,no período,0,7,0
 2024,386052,32003,Caderneta,4,7 dias,no período,0,5,0
 2024,386062,32003,Caderneta,4,7 dias,no período,0,89,0
+2024,386068,32003,Caderneta,3,7 dias,no período,0,16,0
 2024,386072,32003,Caderneta,4,7 dias,no período,0,18,0
 2024,386080,32003,Caderneta,3,7 dias,no período,0,33,0
 2024,386085,32003,Caderneta,3,7 dias,no período,0,15,0
@@ -12545,7 +12545,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,419240,32003,Individual,19,90 dias,no período,0,4,0
 2024,419241,32003,Individual,19,90 dias,no período,0,8,0
 2024,419242,32003,Individual,19,90 dias,no período,0,1,0
-2024,419245,32003,Individual,19,90 dias,no período,0,25,0
 2024,419246,32003,Individual,19,90 dias,no período,0,3,0
 2024,419249,32003,Individual,19,90 dias,no período,0,22,0
 2024,419250,32003,Individual,19,90 dias,no período,0,3,0
@@ -12639,7 +12638,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,1614,32004,Coletivo,16,6 meses,no período,0,63,0
 1987,1648,32004,Coletivo,16,6 meses,no período,0,2,0
 1987,1652,32004,Coletivo,16,6 meses,no período,0,7,0
-1987,1657,32004,Coletivo,16,6 meses,no período,0,2,0
 1987,1676,32004,Coletivo,16,6 meses,no período,0,1,0
 1987,1677,32004,Coletivo,16,6 meses,no período,0,1,0
 1995,1639,32004,Coletivo,16,6 meses,no período,0,335,17
@@ -12737,11 +12735,11 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,1632,32004,Coletivo,16,6 meses,no período,0,1,0
 1995,1633,32004,Coletivo,16,6 meses,no período,0,5,0
 1995,1648,32004,Coletivo,16,6 meses,no período,0,4,0
+1995,1650,32004,Coletivo,16,6 meses,no período,0,3,0
 1995,1661,32004,Coletivo,16,6 meses,no período,0,2,0
 1995,1663,32004,Coletivo,16,6 meses,no período,0,2,0
 1995,1665,32004,Coletivo,16,6 meses,no período,0,1,0
 1995,1673,32004,Coletivo,16,6 meses,no período,0,9,0
-1995,1675,32004,Coletivo,16,6 meses,no período,0,4,0
 1995,1680,32004,Coletivo,16,6 meses,no período,0,1,0
 1995,1696,32004,Coletivo,16,6 meses,no período,0,2,0
 2002,15024,32004,Individual,15,12 meses,no período,0,5560,16.3
@@ -12824,7 +12822,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,15075,32004,Individual,15,12 meses,no período,0,8,0
 2002,15076,32004,Individual,15,12 meses,no período,0,1,0
 2002,15078,32004,Individual,15,12 meses,no período,0,13,0
-2002,15081,32004,Individual,15,12 meses,no período,0,6,0
 2002,15082,32004,Individual,15,12 meses,no período,0,1,0
 2002,15084,32004,Individual,15,12 meses,no período,0,16,0
 2002,15085,32004,Individual,15,12 meses,no período,0,10,0
@@ -12872,7 +12869,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,16033,32004,Individual,16,12 meses,no período,0,8,0
 2002,16048,32004,Individual,16,12 meses,no período,0,5,0
 2002,16050,32004,Individual,16,12 meses,no período,0,44,0
-2002,16057,32004,Individual,16,12 meses,no período,0,2,0
 2002,16061,32004,Individual,16,12 meses,no período,0,7,0
 2002,16065,32004,Individual,16,12 meses,no período,0,1,0
 2002,16093,32004,Individual,16,12 meses,no período,0,17,0
@@ -14580,7 +14576,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,416041,33003,Individual,16,90 dias,no período,0,2,0
 2024,416042,33003,Individual,16,90 dias,no período,0,10,0
 2024,416048,33003,Individual,16,90 dias,no período,0,9,0
-1987,3816,33004,Individual,38,90 dias,no período,0,5734,18.3
+1987,3816,33004,Individual,38,90 dias,no período,0,5734,18.2
 1987,3813,33004,Individual,38,90 dias,no período,0,3620,17.9
 1987,3814,33004,Individual,38,90 dias,no período,0,4706,16.5
 1987,3815,33004,Individual,38,90 dias,no período,0,2623,7.9
@@ -14626,6 +14622,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,4051,33004,Individual,40,90 dias,no período,0,1,0
 1987,4053,33004,Individual,40,90 dias,no período,0,3,0
 1987,4054,33004,Individual,40,90 dias,no período,0,1,0
+1987,9534,33004,Caderneta,65,14 dias,no período,0,88,0
 1995,3816,33004,Individual,38,90 dias,no período,0,3528,23.7
 1995,3814,33004,Individual,38,90 dias,no período,0,3729,17.3
 1995,3813,33004,Individual,38,90 dias,no período,0,2754,13.8
@@ -14955,7 +14952,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,427013,33005,Individual,27,12 meses,no período,0,6,0
 2024,427014,33005,Individual,27,12 meses,no período,0,3,0
 1987,3702,33006,Individual,37,90 dias,no período,0,5811,72.1
-1987,3701,33006,Individual,37,90 dias,no período,0,5292,15.5
+1987,3701,33006,Individual,37,90 dias,no período,0,5292,15.4
 1987,3798,33006,Individual,37,90 dias,no período,0,135,12.1
 1987,4028,33006,Individual,40,90 dias,no período,0,144,0.2
 1987,3708,33006,Individual,37,90 dias,no período,0,37,0.1
@@ -14967,6 +14964,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,3719,33006,Individual,37,90 dias,no período,0,3,0
 1987,4021,33006,Individual,40,90 dias,no período,0,58,0
 1987,4052,33006,Individual,40,90 dias,no período,0,1,0
+1987,9536,33006,Caderneta,65,14 dias,no período,0,10,0
 1995,3702,33006,Individual,37,90 dias,no período,0,3015,74.6
 1995,3701,33006,Individual,37,90 dias,no período,0,2040,11.7
 1995,3798,33006,Individual,37,90 dias,no período,0,74,9.7
@@ -15178,7 +15176,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,4923,34004,Individual,49,90 dias,no período,0,1,0
 1987,4926,34004,Individual,49,90 dias,no período,0,2,0
 1987,4929,34004,Individual,49,90 dias,no período,0,5,0
-1995,4306,34004,Individual,43,90 dias,no período,0,2483,56.6
+1995,4306,34004,Individual,43,90 dias,no período,0,2483,56.5
 1995,4304,34004,Individual,43,90 dias,no período,0,950,6.4
 1995,4303,34004,Individual,43,90 dias,no período,0,819,6.2
 1995,4317,34004,Individual,43,90 dias,no período,0,181,6.1
@@ -15186,8 +15184,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,4308,34004,Individual,43,90 dias,no período,0,607,4.3
 1995,4305,34004,Individual,43,90 dias,no período,0,754,4.2
 1995,4302,34004,Individual,43,90 dias,no período,0,1535,2.6
-1995,5098,34004,Individual,50,6 meses,no período,0,255,2
-1995,4327,34004,Individual,43,90 dias,no período,0,37,1.8
+1995,5098,34004,Individual,50,6 meses,no período,0,255,1.9
+1995,4327,34004,Individual,43,90 dias,no período,0,37,1.7
 1995,4307,34004,Individual,43,90 dias,no período,0,362,1.6
 1995,4310,34004,Individual,43,90 dias,no período,0,117,1.4
 1995,4309,34004,Individual,43,90 dias,no período,0,49,0.6
@@ -15196,6 +15194,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,4312,34004,Individual,43,90 dias,no período,0,71,0.1
 1995,4329,34004,Individual,43,90 dias,no período,0,13,0.1
 1995,4335,34004,Individual,43,90 dias,no período,0,4,0.1
+1995,1675,34004,Coletivo,16,6 meses,no período,0,4,0
 1995,4314,34004,Individual,43,90 dias,no período,0,1,0
 1995,4318,34004,Individual,43,90 dias,no período,0,2,0
 1995,4319,34004,Individual,43,90 dias,no período,0,3,0
@@ -15930,6 +15929,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,29056,36001,Individual,29,30 dias,no período,0,12,0
 2002,29064,36001,Individual,29,30 dias,no período,0,6,0
 2002,29067,36001,Individual,29,30 dias,no período,0,8,0
+2002,29075,36001,Individual,29,30 dias,no período,0,20,0
 2002,29084,36001,Individual,29,30 dias,no período,0,10,0
 2002,29085,36001,Individual,29,30 dias,no período,0,19,0
 2002,29088,36001,Individual,29,30 dias,no período,0,19,0
@@ -15946,7 +15946,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,29108,36001,Individual,29,30 dias,no período,0,2,0
 2002,29109,36001,Individual,29,30 dias,no período,0,5,0
 2002,29111,36001,Individual,29,30 dias,no período,0,2,0
-2002,29112,36001,Individual,29,30 dias,no período,0,23,0
 2002,29113,36001,Individual,29,30 dias,no período,0,24,0
 2002,29114,36001,Individual,29,30 dias,no período,0,2,0
 2002,29115,36001,Individual,29,30 dias,no período,0,6,0
@@ -16130,7 +16129,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,408082,36001,Individual,8,30 dias,no período,0,114,0.1
 2024,408084,36001,Individual,8,30 dias,no período,0,5,0.1
 2024,408036,36001,Individual,8,30 dias,no período,0,339,0
-2024,408047,36001,Individual,8,30 dias,no período,0,63,0
 2024,408049,36001,Individual,8,30 dias,no período,0,239,0
 2024,408050,36001,Individual,8,30 dias,no período,0,33,0
 2024,408051,36001,Individual,8,30 dias,no período,0,11,0
@@ -16440,8 +16438,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,2905,36009,Individual,29,30 dias,no período,0,22,0.1
 1987,2918,36009,Individual,29,30 dias,no período,0,5,0.1
 1987,2917,36009,Individual,29,30 dias,no período,0,5,0
-1995,4227,36009,Individual,42,90 dias,no período,0,718,38.1
-1995,4211,36009,Individual,42,90 dias,no período,0,517,27.4
+1995,4227,36009,Individual,42,90 dias,no período,0,718,38.2
+1995,4211,36009,Individual,42,90 dias,no período,0,517,27.5
 1995,4228,36009,Individual,42,90 dias,no período,0,124,12.8
 1995,2951,36009,Individual,29,30 dias,no período,0,732,9.7
 1995,2974,36009,Individual,29,30 dias,no período,0,235,3.2
@@ -16452,7 +16450,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,4234,36009,Individual,42,90 dias,no período,0,1,0.8
 1995,2935,36009,Individual,29,30 dias,no período,0,35,0.3
 1995,2962,36009,Individual,29,30 dias,no período,0,19,0.3
-1995,2977,36009,Individual,29,30 dias,no período,0,2,0.3
 1995,2981,36009,Individual,29,30 dias,no período,0,1,0.3
 1995,2955,36009,Individual,29,30 dias,no período,0,12,0.1
 1995,2960,36009,Individual,29,30 dias,no período,0,20,0.1
@@ -16462,7 +16459,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,2970,36009,Individual,29,30 dias,no período,0,1,0
 1995,2971,36009,Individual,29,30 dias,no período,0,2,0
 1995,2972,36009,Individual,29,30 dias,no período,0,3,0
-1995,2976,36009,Individual,29,30 dias,no período,0,1,0
 1995,2978,36009,Individual,29,30 dias,no período,0,2,0
 1995,2982,36009,Individual,29,30 dias,no período,0,1,0
 2002,42027,36009,Individual,42,90 dias,no período,0,4574,35.6
@@ -16487,9 +16483,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,29070,36009,Individual,29,30 dias,no período,0,15,0
 2002,29071,36009,Individual,29,30 dias,no período,0,4,0
 2002,29072,36009,Individual,29,30 dias,no período,0,25,0
-2002,29075,36009,Individual,29,30 dias,no período,0,20,0
-2002,29076,36009,Individual,29,30 dias,no período,0,38,0
-2002,29077,36009,Individual,29,30 dias,no período,0,18,0
 2002,29081,36009,Individual,29,30 dias,no período,0,3,0
 2002,29082,36009,Individual,29,30 dias,no período,0,53,0
 2002,29083,36009,Individual,29,30 dias,no período,0,6,0
@@ -16499,24 +16492,23 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,29097,36009,Individual,29,30 dias,no período,0,9,0
 2002,29130,36009,Individual,29,30 dias,no período,0,4,0
 2002,29132,36009,Individual,29,30 dias,no período,0,16,0
-2008,42040,36009,Individual,42,90 dias,no período,0,1313,32.9
-2008,29029,36009,Individual,29,30 dias,no período,0,1921,19.9
-2008,42039,36009,Individual,42,90 dias,no período,0,449,14.9
+2008,42040,36009,Individual,42,90 dias,no período,0,1313,33.1
+2008,29029,36009,Individual,29,30 dias,no período,0,1921,20
+2008,42039,36009,Individual,42,90 dias,no período,0,449,15
 2008,42041,36009,Individual,42,90 dias,no período,0,150,8.3
 2008,29301,36009,Individual,29,30 dias,no período,0,1440,6.8
-2008,29312,36009,Individual,29,30 dias,no período,0,296,5.8
+2008,29312,36009,Individual,29,30 dias,no período,0,296,5.9
 2008,29309,36009,Individual,29,30 dias,no período,0,149,2.8
-2008,29302,36009,Individual,29,30 dias,no período,0,480,2.1
+2008,29302,36009,Individual,29,30 dias,no período,0,480,2.2
 2008,29305,36009,Individual,29,30 dias,no período,0,136,1.7
 2008,29307,36009,Individual,29,30 dias,no período,0,191,1.6
 2008,89010,36009,Caderneta,63,7 dias,no período,0,597,1
 2008,29043,36009,Individual,29,30 dias,no período,0,305,0.7
-2008,29311,36009,Individual,29,30 dias,no período,0,147,0.6
 2008,29303,36009,Individual,29,30 dias,no período,0,66,0.4
 2008,29306,36009,Individual,29,30 dias,no período,0,41,0.4
 2008,29039,36009,Individual,29,30 dias,no período,0,1,0
-2017,42028,36009,Individual,42,90 dias,no período,0,1915,42.6
-2017,29023,36009,Individual,29,30 dias,no período,0,2353,16.9
+2017,42028,36009,Individual,42,90 dias,no período,0,1915,42.7
+2017,29023,36009,Individual,29,30 dias,no período,0,2353,17
 2017,42030,36009,Individual,42,90 dias,no período,0,447,6.8
 2017,30004,36009,Individual,30,30 dias,no período,0,11933,4.5
 2017,30034,36009,Individual,30,30 dias,no período,0,330,4.4
@@ -16534,7 +16526,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,29028,36009,Individual,29,30 dias,no período,0,474,0.6
 2017,29035,36009,Individual,29,30 dias,no período,0,151,0.5
 2017,29058,36009,Individual,29,30 dias,no período,0,242,0.3
-2017,29039,36009,Individual,29,30 dias,no período,0,89,0.2
 2017,29038,36009,Individual,29,30 dias,no período,0,17,0.1
 2017,42052,36009,Individual,42,90 dias,no período,0,5,0.1
 2017,42055,36009,Individual,42,90 dias,no período,0,19,0.1
@@ -16645,6 +16636,14 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,422080,36010,Individual,22,90 dias,no período,0,2,0.2
 2024,422082,36010,Individual,22,90 dias,no período,0,9,0.2
 2024,422111,36010,Individual,22,90 dias,no período,0,15,0.1
+1995,2977,36011,Individual,29,30 dias,no período,0,2,99.4
+1995,2976,36011,Individual,29,30 dias,no período,0,1,0.6
+2002,29077,36011,Individual,29,30 dias,no período,0,18,43.1
+2002,29076,36011,Individual,29,30 dias,no período,0,38,40.5
+2002,29112,36011,Individual,29,30 dias,no período,0,23,16.3
+2008,29311,36011,Individual,29,30 dias,no período,0,147,100
+2017,29039,36011,Individual,29,30 dias,no período,0,89,100
+2024,408047,36011,Individual,8,30 dias,no período,0,63,100
 1987,4301,37001,Individual,43,6 meses,no período,0,10557,96.2
 1987,4311,37001,Individual,43,6 meses,no período,0,163,3
 1987,4315,37001,Individual,43,6 meses,no período,0,3,0.6
@@ -17156,14 +17155,16 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,49093,37006,Individual,49,12 meses,no período,0,2,0.1
 2008,49013,37006,Individual,49,12 meses,no período,0,14,0
 2008,49027,37006,Individual,49,12 meses,no período,0,3,0
-2017,49029,37006,Individual,49,12 meses,mensal,100,4212,31.9
-2017,49035,37006,Individual,49,12 meses,mensal,100,8114,24.4
-2017,49034,37006,Individual,49,12 meses,mensal,100,12510,19.3
-2017,49999,37006,Individual,49,12 meses,mensal,100,143,10.6
-2017,49036,37006,Individual,49,12 meses,mensal,100,422,5.8
+2017,49029,37006,Individual,49,12 meses,mensal,100,4212,31.2
+2017,49035,37006,Individual,49,12 meses,mensal,100,8114,23.9
+2017,49034,37006,Individual,49,12 meses,mensal,100,12510,18.9
+2017,49999,37006,Individual,49,12 meses,mensal,100,143,10.4
+2017,49036,37006,Individual,49,12 meses,mensal,100,422,5.7
 2017,49087,37006,Individual,49,12 meses,mensal,100,148,2.8
 2017,49039,37006,Individual,49,12 meses,mensal,100,1743,2.6
+2017,48013,37006,Individual,48,12 meses,mensal,100,485,1.7
 2017,49038,37006,Individual,49,12 meses,mensal,100,1048,0.9
+2017,48016,37006,Individual,48,12 meses,mensal,100,16,0.5
 2017,49037,37006,Individual,49,12 meses,mensal,100,1399,0.5
 2017,40011,37006,Individual,40,90 dias,no período,0,5,0.4
 2017,49088,37006,Individual,49,12 meses,mensal,100,118,0.4
@@ -17173,13 +17174,16 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,49083,37006,Individual,49,12 meses,mensal,100,13,0
 2017,49084,37006,Individual,49,12 meses,mensal,100,16,0
 2017,49086,37006,Individual,49,12 meses,mensal,100,1,0
-2024,430040,37006,Individual,30,12 meses,mensal,100,4532,38.3
-2024,430041,37006,Individual,30,12 meses,mensal,100,9036,33.8
-2024,430039,37006,Individual,30,12 meses,mensal,100,13683,16.2
-2024,430042,37006,Individual,30,12 meses,mensal,100,252,5.6
-2024,430999,37006,Individual,30,12 meses,mensal,100,102,2.1
-2024,430071,37006,Individual,30,12 meses,mensal,100,248,1.7
-2024,430045,37006,Individual,30,12 meses,mensal,100,1163,1.2
+2024,430040,37006,Individual,30,12 meses,mensal,100,4532,34.6
+2024,430041,37006,Individual,30,12 meses,mensal,100,9036,30.6
+2024,430039,37006,Individual,30,12 meses,mensal,100,13683,14.7
+2024,430042,37006,Individual,30,12 meses,mensal,100,252,5.1
+2024,430010,37006,Individual,30,12 meses,mensal,100,190,4.8
+2024,430011,37006,Individual,30,12 meses,mensal,100,73,4
+2024,430999,37006,Individual,30,12 meses,mensal,100,102,1.9
+2024,430071,37006,Individual,30,12 meses,mensal,100,248,1.6
+2024,430045,37006,Individual,30,12 meses,mensal,100,1163,1.1
+2024,433015,37006,Individual,33,12 meses,mensal,100,293,0.8
 2024,430044,37006,Individual,30,12 meses,mensal,100,401,0.3
 2024,430072,37006,Individual,30,12 meses,mensal,100,46,0.3
 2024,430043,37006,Individual,30,12 meses,mensal,100,689,0.2
@@ -17450,9 +17454,9 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,2829,38005,Individual,28,30 dias,no período,0,1,0
 1995,2839,38005,Individual,28,30 dias,no período,0,1,0
 1995,4038,38005,Individual,40,90 dias,no período,0,1,0
-2002,28008,38005,Individual,28,30 dias,no período,0,2534,43.6
+2002,28008,38005,Individual,28,30 dias,no período,0,2534,43.5
 2002,28025,38005,Individual,28,30 dias,no período,0,522,17.4
-2002,28007,38005,Individual,28,30 dias,no período,0,1393,16.1
+2002,28007,38005,Individual,28,30 dias,no período,0,1393,16
 2002,16011,38005,Individual,16,12 meses,no período,0,1092,11.2
 2002,28052,38005,Individual,28,30 dias,no período,0,46,4
 2002,32007,38005,Individual,32,90 dias,no período,0,302,2.6
@@ -17464,6 +17468,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,28054,38005,Individual,28,30 dias,no período,0,2,0.2
 2002,33017,38005,Individual,33,90 dias,no período,0,15,0.2
 2002,33098,38005,Individual,33,90 dias,no período,0,45,0.2
+2002,15081,38005,Individual,15,12 meses,no período,0,6,0.1
 2002,16105,38005,Individual,16,12 meses,no período,0,3,0.1
 2002,16008,38005,Individual,16,12 meses,no período,0,6,0
 2002,16106,38005,Individual,16,12 meses,no período,0,1,0
@@ -17992,6 +17997,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,28071,38008,Individual,28,30 dias,no período,0,1,0
 2017,28073,38008,Individual,28,30 dias,no período,0,1,0
 2017,28078,38008,Individual,28,30 dias,no período,0,1,0
+2017,28081,38008,Individual,28,30 dias,no período,0,1,0
 2024,407014,38008,Individual,7,30 dias,no período,0,1564,40.9
 2024,407008,38008,Individual,7,30 dias,no período,0,3249,18.7
 2024,407015,38008,Individual,7,30 dias,no período,0,677,9.6
@@ -18012,6 +18018,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,407051,38008,Individual,7,30 dias,no período,0,1,0
 2024,407064,38008,Individual,7,30 dias,no período,0,6,0
 2024,407065,38008,Individual,7,30 dias,no período,0,1,0
+2024,407072,38008,Individual,7,30 dias,no período,0,1,0
 2024,407078,38008,Individual,7,30 dias,no período,0,1,0
 2024,407087,38008,Individual,7,30 dias,no período,0,1,0
 2024,407089,38008,Individual,7,30 dias,no período,0,4,0
@@ -18098,7 +18105,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,28058,38009,Individual,28,30 dias,no período,0,1,0
 2008,33014,38009,Individual,33,90 dias,no período,0,1,0
 2008,33018,38009,Individual,33,90 dias,no período,0,2,0
-2017,28018,38009,Individual,28,30 dias,no período,0,741,61.4
+2017,28018,38009,Individual,28,30 dias,no período,0,741,61.5
 2017,43012,38009,Individual,43,12 meses,no período,0,1814,15
 2017,28014,38009,Individual,28,30 dias,no período,0,753,5.4
 2017,43007,38009,Individual,43,12 meses,no período,0,204,5
@@ -18124,7 +18131,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,28064,38009,Individual,28,30 dias,no período,0,1,0
 2017,28066,38009,Individual,28,30 dias,no período,0,1,0
 2017,28075,38009,Individual,28,30 dias,no período,0,1,0
-2017,28081,38009,Individual,28,30 dias,no período,0,1,0
 2017,28082,38009,Individual,28,30 dias,no período,0,5,0
 2017,43043,38009,Individual,43,12 meses,no período,0,3,0
 2017,43057,38009,Individual,43,12 meses,no período,0,2,0
@@ -18150,7 +18156,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,407053,38009,Individual,7,30 dias,no período,0,3,0
 2024,407055,38009,Individual,7,30 dias,no período,0,1,0
 2024,407063,38009,Individual,7,30 dias,no período,0,1,0
-2024,407072,38009,Individual,7,30 dias,no período,0,1,0
 2024,419234,38009,Individual,19,90 dias,no período,0,2,0
 1987,3206,38010,Individual,32,30 dias,no período,0,3646,69.9
 1987,3209,38010,Individual,32,30 dias,no período,0,759,29.1
@@ -18933,24 +18938,22 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,420022,40004,Individual,20,90 dias,no período,0,1,0
 2024,420023,40004,Individual,20,90 dias,no período,0,3,0
 2024,420024,40004,Individual,20,90 dias,no período,0,2,0
-1987,4702,40005,Individual,47,6 meses,no período,0,192,34.1
-1987,4704,40005,Individual,47,6 meses,no período,0,209,22.6
-1987,4707,40005,Individual,47,6 meses,no período,0,746,17.5
-1987,4796,40005,Individual,47,6 meses,no período,0,24,12.6
-1987,4710,40005,Individual,47,6 meses,no período,0,116,6.1
-1987,4706,40005,Individual,47,6 meses,no período,0,31,2.8
-1987,4708,40005,Individual,47,6 meses,no período,0,88,2.7
-1987,4703,40005,Individual,47,6 meses,no período,0,14,1.4
+1987,4702,40005,Individual,47,6 meses,no período,0,192,36.3
+1987,4704,40005,Individual,47,6 meses,no período,0,209,24
+1987,4707,40005,Individual,47,6 meses,no período,0,746,18.6
+1987,4796,40005,Individual,47,6 meses,no período,0,24,13.4
+1987,4706,40005,Individual,47,6 meses,no período,0,31,2.9
+1987,4708,40005,Individual,47,6 meses,no período,0,88,2.9
+1987,4703,40005,Individual,47,6 meses,no período,0,14,1.5
 1987,4713,40005,Individual,47,6 meses,no período,0,1,0.3
-1995,4702,40005,Individual,47,6 meses,no período,0,166,39
-1995,4704,40005,Individual,47,6 meses,no período,0,206,25.3
-1995,4707,40005,Individual,47,6 meses,no período,0,569,21.2
-1995,4710,40005,Individual,47,6 meses,no período,0,32,3.8
-1995,4796,40005,Individual,47,6 meses,no período,0,16,3.8
-1995,4706,40005,Individual,47,6 meses,no período,0,37,2.8
-1995,4713,40005,Individual,47,6 meses,no período,0,46,1.6
+1995,4702,40005,Individual,47,6 meses,no período,0,166,40.5
+1995,4704,40005,Individual,47,6 meses,no período,0,206,26.3
+1995,4707,40005,Individual,47,6 meses,no período,0,569,22
+1995,4796,40005,Individual,47,6 meses,no período,0,16,4
+1995,4706,40005,Individual,47,6 meses,no período,0,37,2.9
+1995,4713,40005,Individual,47,6 meses,no período,0,46,1.7
+1995,4708,40005,Individual,47,6 meses,no período,0,39,1.3
 1995,4703,40005,Individual,47,6 meses,no período,0,17,1.2
-1995,4708,40005,Individual,47,6 meses,no período,0,39,1.2
 1995,4714,40005,Individual,47,6 meses,no período,0,1,0
 2002,48008,40005,Individual,48,12 meses,no período,0,3070,34.8
 2002,47002,40005,Individual,47,12 meses,no período,0,947,26
@@ -18979,19 +18982,18 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,47015,40005,Individual,47,12 meses,no período,0,9,0
 2008,47016,40005,Individual,47,12 meses,no período,0,1,0
 2008,47017,40005,Individual,47,12 meses,no período,0,9,0
-2017,47003,40005,Individual,47,12 meses,mensal,100,1117,34.7
-2017,47005,40005,Individual,47,12 meses,mensal,100,583,28
-2017,47008,40005,Individual,47,12 meses,mensal,100,2789,13.4
-2017,47999,40005,Individual,47,12 meses,mensal,100,86,9.7
+2017,47003,40005,Individual,47,12 meses,mensal,100,1117,35
+2017,47005,40005,Individual,47,12 meses,mensal,100,583,28.2
+2017,47008,40005,Individual,47,12 meses,mensal,100,2789,13.5
+2017,47999,40005,Individual,47,12 meses,mensal,100,86,9.8
 2017,47009,40005,Individual,47,12 meses,mensal,100,1641,4.6
 2017,47013,40005,Individual,47,12 meses,mensal,100,131,1.6
 2017,47014,40005,Individual,47,12 meses,mensal,100,661,1.3
-2017,47019,40005,Individual,47,12 meses,mensal,100,25,1.2
+2017,47019,40005,Individual,47,12 meses,mensal,100,25,1.3
 2017,47011,40005,Individual,47,12 meses,mensal,100,290,1.1
 2017,47010,40005,Individual,47,12 meses,mensal,100,95,0.8
 2017,47018,40005,Individual,47,12 meses,mensal,100,47,0.7
 2017,47017,40005,Individual,47,12 meses,mensal,100,159,0.6
-2017,47020,40005,Individual,47,12 meses,mensal,100,51,0.6
 2017,47004,40005,Individual,47,12 meses,mensal,100,29,0.4
 2017,47012,40005,Individual,47,12 meses,mensal,100,48,0.4
 2017,47028,40005,Individual,47,12 meses,mensal,100,4,0.4
@@ -18999,9 +19001,9 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,47015,40005,Individual,47,12 meses,mensal,100,32,0.1
 2017,47029,40005,Individual,47,12 meses,mensal,100,3,0.1
 2017,47025,40005,Individual,47,12 meses,mensal,100,12,0
-2024,428003,40005,Individual,28,12 meses,mensal,100,1011,49.1
-2024,428005,40005,Individual,28,12 meses,mensal,100,446,18.4
-2024,428009,40005,Individual,28,12 meses,mensal,100,1682,10.4
+2024,428003,40005,Individual,28,12 meses,mensal,100,1011,49.4
+2024,428005,40005,Individual,28,12 meses,mensal,100,446,18.5
+2024,428009,40005,Individual,28,12 meses,mensal,100,1682,10.5
 2024,428999,40005,Individual,28,12 meses,mensal,100,46,4.9
 2024,428011,40005,Individual,28,12 meses,mensal,100,967,3.1
 2024,428006,40005,Individual,28,12 meses,mensal,100,99,2.5
@@ -19014,21 +19016,18 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,428015,40005,Individual,28,12 meses,mensal,100,72,0.6
 2024,428010,40005,Individual,28,12 meses,mensal,100,370,0.5
 2024,428018,40005,Individual,28,12 meses,mensal,100,76,0.5
-2024,428022,40005,Individual,28,12 meses,mensal,100,24,0.5
 2024,428014,40005,Individual,28,12 meses,mensal,100,31,0.2
 2024,428012,40005,Individual,28,12 meses,mensal,100,18,0.1
 2024,428017,40005,Individual,28,12 meses,mensal,100,30,0.1
 2024,428027,40005,Individual,28,12 meses,mensal,100,2,0
 2024,428028,40005,Individual,28,12 meses,mensal,100,7,0
-2024,428029,40005,Individual,28,12 meses,mensal,100,15,0
 2024,428031,40005,Individual,28,12 meses,mensal,100,4,0
-1987,4498,40006,Individual,44,90 dias,no período,0,48,54.6
-1987,3210,40006,Individual,32,30 dias,no período,0,207,24.6
+1987,4498,40006,Individual,44,90 dias,no período,0,48,54.8
+1987,3210,40006,Individual,32,30 dias,no período,0,207,24.7
 1987,904,40006,Coletivo,9,6 meses,no período,0,289,14
 1987,4098,40006,Individual,40,90 dias,no período,0,30,3.5
 1987,4020,40006,Individual,40,90 dias,no período,0,117,1.2
 1987,4019,40006,Individual,40,90 dias,no período,0,73,1
-1987,4026,40006,Individual,40,90 dias,no período,0,137,0.4
 1987,4035,40006,Individual,40,90 dias,no período,0,25,0.3
 1987,4031,40006,Individual,40,90 dias,no período,0,59,0.2
 1987,4043,40006,Individual,40,90 dias,no período,0,2,0.2
@@ -19095,6 +19094,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,1020,41001,Coletivo,10,6 meses,no período,0,5,0.3
 1995,4846,41001,Individual,48,6 meses,no período,0,11,0.1
 1995,1022,41001,Coletivo,10,6 meses,no período,0,6,0
+1995,1023,41001,Coletivo,10,6 meses,no período,0,7,0
 1995,1213,41001,Coletivo,12,6 meses,no período,0,2,0
 2002,10014,41001,Coletivo,10,12 meses,mensal,100,9175,66.7
 2002,50004,41001,Individual,50,12 meses,no período,0,10160,23.3
@@ -19151,6 +19151,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,207009,41001,Coletivo,7,12 meses,mensal,100,1214,0
 2024,207012,41001,Coletivo,7,12 meses,mensal,100,1,0
 2024,207013,41001,Coletivo,7,12 meses,mensal,100,1,0
+2024,428029,41001,Individual,28,12 meses,mensal,100,15,0
 1987,5404,41002,Rendimento,54,6 meses,no período,0,14206,88.1
 1987,4818,41002,Individual,48,6 meses,no período,0,1720,7.8
 1987,4801,41002,Individual,48,6 meses,no período,0,3934,3.4
@@ -19203,6 +19204,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,44058,41003,Individual,44,90 dias,no período,0,1192,1
 2002,44059,41003,Individual,44,90 dias,no período,0,27,0.2
 2002,44062,41003,Individual,44,90 dias,no período,0,5,0
+2002,48050,41003,Individual,48,12 meses,no período,0,1,0
 2008,44028,41003,Individual,44,90 dias,no período,0,9757,33.9
 2008,44022,41003,Individual,44,90 dias,no período,0,8745,26.5
 2008,44036,41003,Individual,44,90 dias,no período,0,1037,15.8
@@ -19220,6 +19222,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,44038,41003,Individual,44,90 dias,no período,0,3,0
 2008,44042,41003,Individual,44,90 dias,no período,0,1,0
 2008,44047,41003,Individual,44,90 dias,no período,0,1,0
+2008,48010,41003,Individual,48,12 meses,no período,0,4,0
 2017,26005,41003,Individual,26,30 dias,no período,0,17849,22.7
 2017,26001,41003,Individual,26,30 dias,no período,0,1754,20.3
 2017,26003,41003,Individual,26,30 dias,no período,0,10469,18.8
@@ -19236,12 +19239,13 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,26013,41003,Individual,26,30 dias,no período,0,8,0
 2017,26014,41003,Individual,26,30 dias,no período,0,3,0
 2017,26015,41003,Individual,26,30 dias,no período,0,1,0
-2024,405002,41003,Individual,5,30 dias,no período,0,4891,44.7
-2024,405001,41003,Individual,5,30 dias,no período,0,2694,33.3
+2024,405002,41003,Individual,5,30 dias,no período,0,4891,44.5
+2024,405001,41003,Individual,5,30 dias,no período,0,2694,33.2
 2024,405003,41003,Individual,5,30 dias,no período,0,6278,11.9
 2024,405005,41003,Individual,5,30 dias,no período,0,7647,7.9
 2024,405004,41003,Individual,5,30 dias,no período,0,734,0.7
 2024,405009,41003,Individual,5,30 dias,no período,0,108,0.4
+2024,433036,41003,Individual,33,12 meses,mensal,100,23,0.4
 2024,405006,41003,Individual,5,30 dias,no período,0,365,0.3
 2024,405008,41003,Individual,5,30 dias,no período,0,93,0.2
 2024,405999,41003,Individual,5,30 dias,no período,0,39,0.2
@@ -19259,10 +19263,9 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,4821,41004,Individual,48,6 meses,no período,0,1094,0.2
 1987,4822,41004,Individual,48,6 meses,no período,0,378,0.1
 1987,4823,41004,Individual,48,6 meses,no período,0,15,0.1
-1995,4804,41004,Individual,48,6 meses,no período,0,1766,48.3
-1995,4805,41004,Individual,48,6 meses,no período,0,408,29.6
-1995,4802,41004,Individual,48,6 meses,no período,0,3021,20.5
-1995,4844,41004,Individual,48,6 meses,no período,0,546,1
+1995,4804,41004,Individual,48,6 meses,no período,0,1766,48.8
+1995,4805,41004,Individual,48,6 meses,no período,0,408,29.9
+1995,4802,41004,Individual,48,6 meses,no período,0,3021,20.7
 1995,4824,41004,Individual,48,6 meses,no período,0,49,0.4
 1995,4822,41004,Individual,48,6 meses,no período,0,192,0.1
 1995,4821,41004,Individual,48,6 meses,no período,0,13,0
@@ -19290,24 +19293,23 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,48021,41004,Individual,48,12 meses,no período,0,18,0
 2008,48023,41004,Individual,48,12 meses,no período,0,7,0
 2008,50011,41004,Individual,50,12 meses,no período,0,2,0
-2017,48014,41004,Individual,48,12 meses,mensal,100,13473,33.7
-2017,48009,41004,Individual,48,12 meses,mensal,100,1595,31.9
-2017,48012,41004,Individual,48,12 meses,mensal,100,2916,31.3
+2017,48014,41004,Individual,48,12 meses,mensal,100,13473,33.9
+2017,48009,41004,Individual,48,12 meses,mensal,100,1595,32.1
+2017,48012,41004,Individual,48,12 meses,mensal,100,2916,31.4
 2017,48036,41004,Individual,48,12 meses,mensal,100,1824,2.2
-2017,48013,41004,Individual,48,12 meses,mensal,100,485,0.5
 2017,48017,41004,Individual,48,12 meses,mensal,100,31,0.1
 2017,49123,41004,Individual,49,12 meses,mensal,100,45,0.1
 2017,50011,41004,Individual,50,12 meses,mensal,100,34,0.1
 2017,48030,41004,Individual,48,12 meses,mensal,100,1,0
 2017,48034,41004,Individual,48,12 meses,mensal,100,1,0
-2024,433011,41004,Individual,33,12 meses,mensal,100,1351,33.7
-2024,433014,41004,Individual,33,12 meses,mensal,100,8663,29.5
-2024,433016,41004,Individual,33,12 meses,mensal,100,2011,20.8
-2024,433009,41004,Individual,33,12 meses,mensal,100,8260,14.3
+2024,433011,41004,Individual,33,12 meses,mensal,100,1351,33.9
+2024,433014,41004,Individual,33,12 meses,mensal,100,8663,29.7
+2024,433016,41004,Individual,33,12 meses,mensal,100,2011,20.9
+2024,433009,41004,Individual,33,12 meses,mensal,100,8260,14.4
 2024,431010,41004,Individual,31,12 meses,mensal,100,112,1.1
-2024,433015,41004,Individual,33,12 meses,mensal,100,293,0.5
 2024,430074,41004,Individual,30,12 meses,mensal,100,7,0.1
 2024,433018,41004,Individual,33,12 meses,mensal,100,3,0
+2024,433031,41004,Individual,33,12 meses,mensal,100,1,0
 2024,433033,41004,Individual,33,12 meses,mensal,100,2,0
 1987,4806,41005,Individual,48,6 meses,no período,0,2390,100
 1995,4806,41005,Individual,48,6 meses,no período,0,501,100
@@ -19326,11 +19328,12 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,4817,41006,Individual,48,6 meses,no período,0,5,0.1
 1987,4828,41006,Individual,48,6 meses,no período,0,1,0
 1987,4829,41006,Individual,48,6 meses,no período,0,3,0
-1995,4808,41006,Individual,48,6 meses,no período,0,1350,86.7
-1995,4807,41006,Individual,48,6 meses,no período,0,104,8.1
-1995,4898,41006,Individual,48,6 meses,no período,0,37,2.6
+1995,4808,41006,Individual,48,6 meses,no período,0,1350,80.5
+1995,4807,41006,Individual,48,6 meses,no período,0,104,7.5
+1995,4844,41006,Individual,48,6 meses,no período,0,546,7.1
+1995,4898,41006,Individual,48,6 meses,no período,0,37,2.4
 1995,4829,41006,Individual,48,6 meses,no período,0,2,0.9
-1995,4819,41006,Individual,48,6 meses,no período,0,6,0.8
+1995,4819,41006,Individual,48,6 meses,no período,0,6,0.7
 1995,4817,41006,Individual,48,6 meses,no período,0,1,0.3
 1995,4841,41006,Individual,48,6 meses,no período,0,30,0.3
 1995,4825,41006,Individual,48,6 meses,no período,0,4,0.2
@@ -19349,7 +19352,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,48017,41006,Individual,48,12 meses,no período,0,2,0
 2002,48028,41006,Individual,48,12 meses,no período,0,5,0
 2002,48049,41006,Individual,48,12 meses,no período,0,1,0
-2002,48050,41006,Individual,48,12 meses,no período,0,1,0
 2008,48008,41006,Individual,48,12 meses,no período,0,2403,82.8
 2008,47999,41006,Individual,47,12 meses,no período,0,18,8.6
 2008,48007,41006,Individual,48,12 meses,no período,0,190,5.9
@@ -19364,17 +19366,14 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,48999,41006,Individual,48,12 meses,no período,0,2,0.1
 2008,44021,41006,Individual,44,90 dias,no período,0,1,0
 2008,47024,41006,Individual,47,12 meses,no período,0,1,0
-2008,48010,41006,Individual,48,12 meses,no período,0,4,0
 2008,48017,41006,Individual,48,12 meses,no período,0,1,0
 2008,48028,41006,Individual,48,12 meses,no período,0,1,0
 2008,48032,41006,Individual,48,12 meses,no período,0,3,0
-2017,48007,41006,Individual,48,12 meses,mensal,100,2188,60.1
-2017,10999,41006,Coletivo,10,12 meses,mensal,100,100,24.8
-2017,48999,41006,Individual,48,12 meses,mensal,100,29,4.9
-2017,48024,41006,Individual,48,12 meses,mensal,100,20,3
-2017,48008,41006,Individual,48,12 meses,mensal,100,159,2.9
-2017,48035,41006,Individual,48,12 meses,mensal,100,48,2.4
-2017,48016,41006,Individual,48,12 meses,mensal,100,16,0.7
+2017,48007,41006,Individual,48,12 meses,mensal,100,2188,62.4
+2017,10999,41006,Coletivo,10,12 meses,mensal,100,100,25.8
+2017,48999,41006,Individual,48,12 meses,mensal,100,29,5.1
+2017,48008,41006,Individual,48,12 meses,mensal,100,159,3
+2017,48035,41006,Individual,48,12 meses,mensal,100,48,2.5
 2017,48037,41006,Individual,48,12 meses,mensal,100,63,0.5
 2017,48018,41006,Individual,48,12 meses,mensal,100,20,0.2
 2017,48023,41006,Individual,48,12 meses,mensal,100,5,0.2
@@ -19382,21 +19381,18 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,48021,41006,Individual,48,12 meses,mensal,100,9,0.1
 2017,48029,41006,Individual,48,12 meses,mensal,100,47,0.1
 2017,40017,41006,Individual,40,90 dias,no período,0,2,0
-2024,433007,41006,Individual,33,12 meses,mensal,100,9586,86.7
-2024,430010,41006,Individual,30,12 meses,mensal,100,190,4
-2024,430011,41006,Individual,30,12 meses,mensal,100,73,3.4
-2024,433008,41006,Individual,33,12 meses,mensal,100,457,3
-2024,433034,41006,Individual,33,12 meses,mensal,100,16,1.7
+2024,433007,41006,Individual,33,12 meses,mensal,100,9586,93.6
+2024,433008,41006,Individual,33,12 meses,mensal,100,457,3.2
+2024,433034,41006,Individual,33,12 meses,mensal,100,16,1.9
 2024,207999,41006,Coletivo,7,12 meses,mensal,100,15,0.4
 2024,433035,41006,Individual,33,12 meses,mensal,100,142,0.4
-2024,433999,41006,Individual,33,12 meses,mensal,100,5,0.2
-2024,433022,41006,Individual,33,12 meses,mensal,100,27,0.1
+2024,433999,41006,Individual,33,12 meses,mensal,100,5,0.3
+2024,433022,41006,Individual,33,12 meses,mensal,100,27,0.2
 2024,433024,41006,Individual,33,12 meses,mensal,100,5,0.1
 2024,420021,41006,Individual,20,90 dias,no período,0,1,0
 2024,433019,41006,Individual,33,12 meses,mensal,100,5,0
 2024,433020,41006,Individual,33,12 meses,mensal,100,2,0
 2024,433029,41006,Individual,33,12 meses,mensal,100,7,0
-2024,433031,41006,Individual,33,12 meses,mensal,100,1,0
 1987,4701,42001,Individual,47,6 meses,no período,0,729,67.1
 1987,901,42001,Coletivo,9,6 meses,no período,0,34,25.1
 1987,902,42001,Coletivo,9,6 meses,no período,0,60,7.9
@@ -19444,19 +19440,23 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,11079,42002,Coletivo,11,12 meses,no período,0,1,1.1
 2024,205024,42002,Coletivo,5,12 meses,no período,0,78,76.9
 2024,205079,42002,Coletivo,5,12 meses,no período,0,4,23.1
-1987,4820,42003,Individual,48,6 meses,no período,0,297,100
-1995,4820,42003,Individual,48,6 meses,no período,0,55,76.5
-1995,4842,42003,Individual,48,6 meses,no período,0,19,23.5
+1987,4820,42003,Individual,48,6 meses,no período,0,297,51.2
+1987,4710,42003,Individual,47,6 meses,no período,0,116,48.8
+1995,4710,42003,Individual,47,6 meses,no período,0,32,75.8
+1995,4820,42003,Individual,48,6 meses,no período,0,55,18.5
+1995,4842,42003,Individual,48,6 meses,no período,0,19,5.7
 2002,48042,42003,Individual,48,12 meses,no período,0,101,67.9
 2002,47010,42003,Individual,47,12 meses,no período,0,28,28.6
 2002,48020,42003,Individual,48,12 meses,no período,0,14,3.5
 2008,48042,42003,Individual,48,12 meses,no período,0,91,56.2
 2008,47021,42003,Individual,47,12 meses,no período,0,21,40.9
 2008,48020,42003,Individual,48,12 meses,no período,0,7,2.9
-2017,48033,42003,Individual,48,12 meses,mensal,100,56,99.5
-2017,48026,42003,Individual,48,12 meses,mensal,100,6,0.5
-2024,433032,42003,Individual,33,12 meses,mensal,100,22,85
-2024,433026,42003,Individual,33,12 meses,mensal,100,2,15
+2017,47020,42003,Individual,47,12 meses,mensal,100,51,75.1
+2017,48033,42003,Individual,48,12 meses,mensal,100,56,24.8
+2017,48026,42003,Individual,48,12 meses,mensal,100,6,0.1
+2024,428022,42003,Individual,28,12 meses,mensal,100,24,72.2
+2024,433032,42003,Individual,33,12 meses,mensal,100,22,23.7
+2024,433026,42003,Individual,33,12 meses,mensal,100,2,4.2
 1987,4812,43001,Individual,48,6 meses,no período,0,1246,76
 1987,4811,43001,Individual,48,6 meses,no período,0,715,23.5
 1987,4815,43001,Individual,48,6 meses,no período,0,176,0.5
@@ -19472,14 +19472,14 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,48011,43001,Individual,48,12 meses,no período,0,808,4.3
 2008,48027,43001,Individual,48,12 meses,no período,0,6,0.1
 2008,48045,43001,Individual,48,12 meses,no período,0,3,0
-2017,48001,43001,Individual,48,12 meses,mensal,100,14322,96.9
+2017,48001,43001,Individual,48,12 meses,mensal,100,14322,96.6
 2017,48002,43001,Individual,48,12 meses,mensal,100,1017,3.1
+2017,48024,43001,Individual,48,12 meses,mensal,100,20,0.2
 2017,48003,43001,Individual,48,12 meses,mensal,100,108,0.1
 2017,48022,43001,Individual,48,12 meses,mensal,100,1,0
 2024,433001,43001,Individual,33,12 meses,mensal,100,15331,52.3
 2024,433002,43001,Individual,33,12 meses,mensal,100,12403,44.5
 2024,433003,43001,Individual,33,12 meses,mensal,100,1509,3.2
-2024,433036,43001,Individual,33,12 meses,mensal,100,23,0.1
 1987,807,43002,Coletivo,8,6 meses,no período,0,7130,100
 1995,1007,43002,Coletivo,10,6 meses,no período,0,1802,100
 1995,1017,43002,Coletivo,10,6 meses,no período,0,15,0
@@ -19490,7 +19490,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,10003,43002,Coletivo,10,12 meses,mensal,100,1974,100
 2017,10008,43002,Coletivo,10,12 meses,mensal,100,2,0
 2024,207001,43002,Coletivo,7,12 meses,mensal,100,3495,100
-1987,5311,44001,Rendimento,53,6 meses,no período,0,97014,100
+1987,5311,44001,Rendimento,53,6 meses,no período,0,97014,99
+1987,5510,44001,Rendimento,55,6 meses,no período,0,190,1
 1995,5301,44001,Rendimento,53,6 meses,no período,0,14960,64.8
 1995,5302,44001,Rendimento,53,6 meses,no período,0,3482,24.2
 1995,5445,44001,Rendimento,54,6 meses,no período,0,10255,9.4
@@ -19501,7 +19502,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,54047,44001,Rendimento,54,12 meses,no período,0,119,3.4
 2002,53060,44001,Rendimento,53,12 meses,mensal,100,616,1.7
 2002,54010,44001,Rendimento,54,12 meses,no período,0,332,1.2
-2002,53042,44001,Rendimento,53,12 meses,mensal,100,160,0.1
 2008,53001,44001,Rendimento,53,12 meses,mensal,99.5,40141,55.5
 2008,53002,44001,Rendimento,53,12 meses,mensal,99.8,11993,32
 2008,55037,44001,Rendimento,55,12 meses,no período,0,30997,5.4
@@ -19542,10 +19542,11 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,504016,44001,Rendimento,4,12 meses,no período,0,8,0
 2024,504017,44001,Rendimento,4,12 meses,no período,0,26,0
 2024,504018,44001,Rendimento,4,12 meses,no período,0,147,0
-2024,504021,44001,Rendimento,4,12 meses,no período,0,15,0
 1987,5312,44002,Rendimento,53,6 meses,no período,0,5155,69.7
 1987,5503,44002,Rendimento,55,6 meses,no período,0,302,30.3
-1995,5304,44002,Rendimento,53,6 meses,no período,0,835,100
+1995,5304,44002,Rendimento,53,6 meses,no período,0,835,97.7
+1995,5403,44002,Rendimento,54,6 meses,no período,0,188,2.3
+2002,54003,44002,Rendimento,54,12 meses,no período,0,1031,100
 2008,53005,44002,Rendimento,53,12 meses,mensal,98.2,2584,92.1
 2008,55003,44002,Rendimento,55,12 meses,no período,0,187,7.9
 2017,53005,44002,Rendimento,53,12 meses,mensal,98.1,2884,93.2
@@ -19669,55 +19670,52 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,5325,45004,Rendimento,53,6 meses,no período,0,9448,100
 1995,5314,45004,Rendimento,53,6 meses,no período,0,1841,100
 2002,53014,45004,Rendimento,53,12 meses,mensal,100,5374,100
-2008,54007,45004,Rendimento,54,12 meses,mensal,100,2477,36.7
-2008,54032,45004,Rendimento,54,12 meses,mensal,100,2016,36
-2008,54026,45004,Rendimento,54,12 meses,mensal,100,1531,25.1
-2008,54027,45004,Rendimento,54,12 meses,mensal,100,306,2.3
+2008,54007,45004,Rendimento,54,12 meses,mensal,100,2477,37.5
+2008,54032,45004,Rendimento,54,12 meses,mensal,100,2016,36.8
+2008,54026,45004,Rendimento,54,12 meses,mensal,100,1531,25.7
 2008,55030,45004,Rendimento,55,12 meses,no período,0,5,0
-2017,54011,45004,Rendimento,54,12 meses,mensal,100,2781,47.9
+2017,54011,45004,Rendimento,54,12 meses,mensal,100,2781,47.8
 2017,54013,45004,Rendimento,54,12 meses,mensal,100,2343,30.7
 2017,54012,45004,Rendimento,54,12 meses,mensal,100,1023,21.4
+2017,55057,45004,Rendimento,55,12 meses,no período,0,2,0.1
 2017,55063,45004,Rendimento,55,12 meses,no período,0,5,0
 2024,507001,45004,Rendimento,7,12 meses,mensal,100,4330,53.3
 2024,507002,45004,Rendimento,7,12 meses,mensal,100,1379,25.7
 2024,507003,45004,Rendimento,7,12 meses,mensal,100,2316,20.1
 2024,508006,45004,Rendimento,8,12 meses,no período,0,356,0.8
-1987,5523,45005,Rendimento,55,6 meses,no período,0,58,57.9
-1987,5512,45005,Rendimento,55,6 meses,no período,0,191,33.9
-1987,5525,45005,Rendimento,55,6 meses,no período,0,11,4.6
-1987,5538,45005,Rendimento,55,6 meses,no período,0,2,3.5
+2024,509018,45004,Rendimento,9,12 meses,no período,0,8,0.1
+1987,5511,45005,Rendimento,55,6 meses,no período,0,6262,90.1
+1987,5523,45005,Rendimento,55,6 meses,no período,0,58,6
+1987,5512,45005,Rendimento,55,6 meses,no período,0,191,3.5
+1987,5538,45005,Rendimento,55,6 meses,no período,0,2,0.4
 1987,5536,45005,Rendimento,55,6 meses,no período,0,1,0
-1995,5423,45005,Rendimento,54,6 meses,no período,0,300,77.1
-1995,5407,45005,Rendimento,54,6 meses,no período,0,159,21.5
-1995,5424,45005,Rendimento,54,6 meses,no período,0,11,0.9
-1995,5436,45005,Rendimento,54,6 meses,no período,0,3,0.4
-1995,5412,45005,Rendimento,54,6 meses,no período,0,5,0.1
-2002,53036,45005,Rendimento,53,12 meses,mensal,100,4838,28.4
-2002,54006,45005,Rendimento,54,12 meses,no período,0,91,21
-2002,54023,45005,Rendimento,54,12 meses,no período,0,776,20.3
-2002,53035,45005,Rendimento,53,12 meses,mensal,100,1472,12.2
-2002,54007,45005,Rendimento,54,12 meses,no período,0,606,9.6
-2002,53039,45005,Rendimento,53,12 meses,mensal,100,2581,4.1
-2002,54024,45005,Rendimento,54,12 meses,no período,0,123,1.9
-2002,53037,45005,Rendimento,53,12 meses,mensal,100,6,1.7
-2002,54012,45005,Rendimento,54,12 meses,no período,0,27,0.4
-2002,54032,45005,Rendimento,54,12 meses,no período,0,25,0.4
-2002,53038,45005,Rendimento,53,12 meses,mensal,100,42,0.2
+1995,5423,45005,Rendimento,54,6 meses,no período,0,300,98.2
+1995,5424,45005,Rendimento,54,6 meses,no período,0,11,1.1
+1995,5436,45005,Rendimento,54,6 meses,no período,0,3,0.5
+1995,5412,45005,Rendimento,54,6 meses,no período,0,5,0.2
+2002,53036,45005,Rendimento,53,12 meses,mensal,100,4838,40.5
+2002,54023,45005,Rendimento,54,12 meses,no período,0,776,29
+2002,53035,45005,Rendimento,53,12 meses,mensal,100,1472,17.4
+2002,53039,45005,Rendimento,53,12 meses,mensal,100,2581,5.8
+2002,54024,45005,Rendimento,54,12 meses,no período,0,123,2.7
+2002,53037,45005,Rendimento,53,12 meses,mensal,100,6,2.4
+2002,53042,45005,Rendimento,53,12 meses,mensal,100,160,0.8
+2002,54032,45005,Rendimento,54,12 meses,no período,0,25,0.6
+2002,54012,45005,Rendimento,54,12 meses,no período,0,27,0.5
+2002,53038,45005,Rendimento,53,12 meses,mensal,100,42,0.3
 2002,53041,45005,Rendimento,53,12 meses,mensal,100,3,0
 2002,54036,45005,Rendimento,54,12 meses,no período,0,2,0
 2002,54038,45005,Rendimento,54,12 meses,no período,0,2,0
-2008,54010,45005,Rendimento,54,12 meses,mensal,100,9645,41.2
-2008,54011,45005,Rendimento,54,12 meses,mensal,100,1509,30.9
+2008,54010,45005,Rendimento,54,12 meses,mensal,100,9645,41.1
+2008,54011,45005,Rendimento,54,12 meses,mensal,100,1509,30.8
 2008,55017,45005,Rendimento,55,12 meses,no período,0,1945,21.2
-2008,55055,45005,Rendimento,55,12 meses,no período,0,41,2.6
+2008,54027,45005,Rendimento,54,12 meses,mensal,100,306,3.5
 2008,55018,45005,Rendimento,55,12 meses,no período,0,125,1.1
 2008,54013,45005,Rendimento,54,12 meses,mensal,100,199,0.6
 2008,54014,45005,Rendimento,54,12 meses,mensal,100,84,0.5
-2008,55058,45005,Rendimento,55,12 meses,no período,0,10,0.5
 2008,54035,45005,Rendimento,54,12 meses,mensal,100,74,0.3
 2008,54019,45005,Rendimento,54,12 meses,mensal,100,2,0.2
 2008,54030,45005,Rendimento,54,12 meses,mensal,100,69,0.2
-2008,55056,45005,Rendimento,55,12 meses,no período,0,9,0.2
 2008,54012,45005,Rendimento,54,12 meses,mensal,100,96,0.1
 2008,54021,45005,Rendimento,54,12 meses,mensal,100,144,0.1
 2008,54028,45005,Rendimento,54,12 meses,mensal,100,19,0.1
@@ -19725,22 +19723,34 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,54022,45005,Rendimento,54,12 meses,mensal,100,27,0
 2008,54029,45005,Rendimento,54,12 meses,mensal,100,8,0
 2008,55029,45005,Rendimento,55,12 meses,no período,0,1,0
-2017,54002,45005,Rendimento,54,12 meses,mensal,100,2471,47.4
-2017,54001,45005,Rendimento,54,12 meses,mensal,100,10536,35.2
-2017,55017,45005,Rendimento,55,12 meses,no período,0,1787,14.4
-2017,54003,45005,Rendimento,54,12 meses,mensal,100,546,3
-2017,55057,45005,Rendimento,55,12 meses,no período,0,2,0
-2024,505001,45005,Rendimento,5,12 meses,mensal,100,17231,56.6
-2024,505002,45005,Rendimento,5,12 meses,mensal,100,5644,34.9
-2024,506006,45005,Rendimento,6,12 meses,mensal,100,1035,4.4
-2024,503005,45005,Rendimento,3,12 meses,mensal,100,2189,1.8
+2017,54002,45005,Rendimento,54,12 meses,mensal,100,2471,44.9
+2017,54001,45005,Rendimento,54,12 meses,mensal,100,10536,33.3
+2017,55017,45005,Rendimento,55,12 meses,no período,0,1787,13.6
+2017,54003,45005,Rendimento,54,12 meses,mensal,100,546,2.8
+2017,54023,45005,Rendimento,54,12 meses,mensal,100,541,2.4
+2017,55018,45005,Rendimento,55,12 meses,no período,0,502,2
+2017,55036,45005,Rendimento,55,12 meses,no período,0,105,0.9
+2017,54027,45005,Rendimento,54,12 meses,mensal,100,1,0
+2017,55065,45005,Rendimento,55,12 meses,no período,0,1,0
+2017,55066,45005,Rendimento,55,12 meses,no período,0,453,0
+2024,505001,45005,Rendimento,5,12 meses,mensal,100,17231,54
+2024,505002,45005,Rendimento,5,12 meses,mensal,100,5644,33.4
+2024,506006,45005,Rendimento,6,12 meses,mensal,100,1035,4.2
+2024,503005,45005,Rendimento,3,12 meses,mensal,100,2189,1.7
+2024,506008,45005,Rendimento,6,12 meses,mensal,100,770,1.4
+2024,506010,45005,Rendimento,6,12 meses,mensal,100,284,1.4
+2024,503009,45005,Rendimento,3,12 meses,mensal,100,194,1
 2024,505003,45005,Rendimento,5,12 meses,mensal,100,2938,1
 2024,505008,45005,Rendimento,5,12 meses,mensal,100,864,0.6
-2024,505004,45005,Rendimento,5,12 meses,mensal,100,265,0.4
+2024,505004,45005,Rendimento,5,12 meses,mensal,100,265,0.3
 2024,506013,45005,Rendimento,6,12 meses,mensal,100,172,0.2
+2024,506018,45005,Rendimento,6,12 meses,mensal,100,99,0.2
+2024,508008,45005,Rendimento,8,12 meses,no período,0,1534,0.2
+2024,505006,45005,Rendimento,5,12 meses,mensal,100,28,0.1
+2024,506007,45005,Rendimento,6,12 meses,mensal,100,106,0.1
+2024,503012,45005,Rendimento,3,12 meses,mensal,100,21,0
 2024,505007,45005,Rendimento,5,12 meses,mensal,100,2,0
 2024,506014,45005,Rendimento,6,12 meses,mensal,100,34,0
-2024,509018,45005,Rendimento,9,12 meses,no período,0,8,0
 2024,509045,45005,Rendimento,9,12 meses,no período,0,2,0
 1987,5513,45006,Rendimento,55,6 meses,no período,0,214,85.4
 1987,5526,45006,Rendimento,55,6 meses,no período,0,6,9.6
@@ -19812,22 +19822,25 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,55046,47001,Rendimento,55,12 meses,no período,0,5,0
 2008,55048,47001,Rendimento,55,12 meses,no período,0,102,0
 2017,55021,47001,Rendimento,55,12 meses,no período,0,182,38.5
-2017,55023,47001,Rendimento,55,12 meses,no período,0,1227,33.2
+2017,55023,47001,Rendimento,55,12 meses,no período,0,1227,33.1
 2017,55022,47001,Rendimento,55,12 meses,no período,0,247,11.4
 2017,55025,47001,Rendimento,55,12 meses,no período,0,1366,6.1
 2017,55026,47001,Rendimento,55,12 meses,no período,0,853,4.8
 2017,55014,47001,Rendimento,55,12 meses,no período,0,412,3
 2017,55024,47001,Rendimento,55,12 meses,no período,0,690,3
-2024,509006,47001,Rendimento,9,12 meses,no período,0,297,43
+2017,55061,47001,Rendimento,55,12 meses,no período,0,13,0.1
+2024,509006,47001,Rendimento,9,12 meses,no período,0,297,42.8
 2024,509007,47001,Rendimento,9,12 meses,no período,0,305,27.2
 2024,509008,47001,Rendimento,9,12 meses,no período,0,878,18.8
 2024,509010,47001,Rendimento,9,12 meses,no período,0,1351,5.8
 2024,509009,47001,Rendimento,9,12 meses,no período,0,605,2.8
 2024,504022,47001,Rendimento,4,12 meses,no período,0,801,1.9
 2024,509021,47001,Rendimento,9,12 meses,no período,0,145,0.4
+2024,509047,47001,Rendimento,9,12 meses,no período,0,8,0.3
 2024,503016,47001,Rendimento,3,12 meses,mensal,100,1,0
-1987,5514,47002,Rendimento,55,6 meses,no período,0,1319,96.4
+1987,5514,47002,Rendimento,55,6 meses,no período,0,1319,96.2
 1987,5531,47002,Rendimento,55,6 meses,no período,0,30,3.6
+1987,5525,47002,Rendimento,55,6 meses,no período,0,11,0.1
 1995,5414,47002,Rendimento,54,6 meses,no período,0,307,93.4
 1995,5431,47002,Rendimento,54,6 meses,no período,0,48,6.6
 2002,54014,47002,Rendimento,54,12 meses,no período,0,2952,93.2
@@ -19848,16 +19861,15 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,5521,47003,Rendimento,55,12 meses,no período,0,154,1.4
 1987,5518,47003,Rendimento,55,6 meses,no período,0,52,1.2
 1987,5522,47003,Rendimento,55,12 meses,no período,0,50,0.9
-1995,5511,47003,Rendimento,55,6 meses,no período,0,2151,34.4
-1995,5501,47003,Rendimento,55,6 meses,no período,0,2375,33.5
+1995,5511,47003,Rendimento,55,6 meses,no período,0,2151,34.5
+1995,5501,47003,Rendimento,55,6 meses,no período,0,2375,33.6
 1995,5502,47003,Rendimento,55,6 meses,no período,0,307,15.5
 1995,5512,47003,Rendimento,55,6 meses,no período,0,170,9.1
-1995,5503,47003,Rendimento,55,6 meses,no período,0,33,2.4
+1995,5503,47003,Rendimento,55,6 meses,no período,0,33,2.5
 1995,5504,47003,Rendimento,55,6 meses,no período,0,48,1.9
 1995,5415,47003,Rendimento,54,6 meses,no período,0,35,1.3
 1995,5513,47003,Rendimento,55,6 meses,no período,0,25,1.3
 1995,5514,47003,Rendimento,55,6 meses,no período,0,14,0.4
-1995,5435,47003,Rendimento,54,6 meses,no período,0,13,0.1
 1995,5446,47003,Rendimento,54,6 meses,no período,0,2,0
 2002,55001,47003,Rendimento,55,12 meses,no período,0,6905,36.5
 2002,55011,47003,Rendimento,55,12 meses,no período,0,4451,21.4
@@ -19869,7 +19881,6 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,55013,47003,Rendimento,55,12 meses,no período,0,30,0.2
 2002,54015,47003,Rendimento,54,12 meses,no período,0,43,0.1
 2002,54046,47003,Rendimento,54,12 meses,no período,0,36,0.1
-2002,54035,47003,Rendimento,54,12 meses,no período,0,4,0
 2008,56001,47003,Rendimento,56,12 meses,no período,0,9697,39.1
 2008,57001,47003,Rendimento,57,12 meses,no período,0,7480,25
 2008,56002,47003,Rendimento,56,12 meses,no período,0,677,19.5
@@ -19907,17 +19918,15 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,511006,47003,Rendimento,11,12 meses,no período,0,93,0.1
 2024,511008,47003,Rendimento,11,12 meses,no período,0,10,0.1
 2024,509039,47003,Rendimento,9,12 meses,no período,0,4,0
-1987,5401,47004,Rendimento,54,6 meses,no período,0,4691,68.3
-1987,5511,47004,Rendimento,55,6 meses,no período,0,6262,5.6
-1987,5402,47004,Rendimento,54,6 meses,no período,0,201,5.3
-1987,5403,47004,Rendimento,54,6 meses,no período,0,600,4.3
-1987,5507,47004,Rendimento,55,6 meses,no período,0,807,4.2
-1987,5505,47004,Rendimento,55,6 meses,no período,0,48,3.4
-1987,5504,47004,Rendimento,55,6 meses,no período,0,788,2.4
-1987,5510,47004,Rendimento,55,6 meses,no período,0,190,1.8
-1987,5506,47004,Rendimento,55,6 meses,no período,0,33,1.5
-1987,5533,47004,Rendimento,55,6 meses,no período,0,847,1.2
-1987,5601,47004,Rendimento,56,6 meses,no período,0,31,1.1
+1987,5401,47004,Rendimento,54,6 meses,no período,0,4691,73.8
+1987,5402,47004,Rendimento,54,6 meses,no período,0,201,5.7
+1987,5403,47004,Rendimento,54,6 meses,no período,0,600,4.6
+1987,5507,47004,Rendimento,55,6 meses,no período,0,807,4.5
+1987,5505,47004,Rendimento,55,6 meses,no período,0,48,3.7
+1987,5504,47004,Rendimento,55,6 meses,no período,0,788,2.6
+1987,5506,47004,Rendimento,55,6 meses,no período,0,33,1.6
+1987,5533,47004,Rendimento,55,6 meses,no período,0,847,1.3
+1987,5601,47004,Rendimento,56,6 meses,no período,0,31,1.2
 1987,5534,47004,Rendimento,55,6 meses,no período,0,4,0.3
 1987,5598,47004,Rendimento,55,6 meses,no período,0,6,0.3
 1987,5602,47004,Rendimento,56,6 meses,no período,0,18,0.2
@@ -19925,99 +19934,89 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,5535,47004,Rendimento,55,6 meses,no período,0,28,0.1
 1987,5537,47004,Rendimento,55,6 meses,no período,0,10,0
 1987,5539,47004,Rendimento,55,6 meses,no período,0,3,0
-1995,5405,47004,Rendimento,54,6 meses,no período,0,37,40.9
-1995,5403,47004,Rendimento,54,6 meses,no período,0,188,18.3
-1995,5406,47004,Rendimento,54,6 meses,no período,0,35,15.6
-1995,5404,47004,Rendimento,54,6 meses,no período,0,293,11.8
-1995,5490,47004,Rendimento,54,6 meses,no período,0,236,8.3
-1995,5434,47004,Rendimento,54,6 meses,no período,0,1,2.4
-1995,5456,47004,Rendimento,54,6 meses,no período,0,7,1.5
-1995,5432,47004,Rendimento,54,6 meses,no período,0,42,0.6
-1995,5497,47004,Rendimento,54,6 meses,no período,0,7,0.5
+1995,5405,47004,Rendimento,54,6 meses,no período,0,37,46.2
+1995,5406,47004,Rendimento,54,6 meses,no período,0,35,17.6
+1995,5404,47004,Rendimento,54,6 meses,no período,0,293,13.3
+1995,5490,47004,Rendimento,54,6 meses,no período,0,236,9.3
+1995,5407,47004,Rendimento,54,6 meses,no período,0,159,6
+1995,5434,47004,Rendimento,54,6 meses,no período,0,1,2.7
+1995,5435,47004,Rendimento,54,6 meses,no período,0,13,1.7
+1995,5456,47004,Rendimento,54,6 meses,no período,0,7,1.7
+1995,5432,47004,Rendimento,54,6 meses,no período,0,42,0.7
+1995,5497,47004,Rendimento,54,6 meses,no período,0,7,0.6
 1995,5453,47004,Rendimento,54,6 meses,no período,0,2,0.1
 1995,5426,47004,Rendimento,54,6 meses,no período,0,1,0
 1995,5441,47004,Rendimento,54,6 meses,no período,0,1,0
 1995,5454,47004,Rendimento,54,6 meses,no período,0,1,0
 1995,5459,47004,Rendimento,54,6 meses,no período,0,1,0
 1995,5492,47004,Rendimento,54,6 meses,no período,0,1,0
-2002,54005,47004,Rendimento,54,12 meses,no período,0,237,47.9
-2002,54004,47004,Rendimento,54,12 meses,no período,0,1423,24.6
-2002,54003,47004,Rendimento,54,12 meses,no período,0,1031,23
-2002,54034,47004,Rendimento,54,12 meses,no período,0,164,3.1
-2002,54041,47004,Rendimento,54,12 meses,no período,0,2,0.6
-2002,54056,47004,Rendimento,54,12 meses,no período,0,52,0.4
+2002,54005,47004,Rendimento,54,12 meses,no período,0,237,53.2
+2002,54004,47004,Rendimento,54,12 meses,no período,0,1423,27.4
+2002,54006,47004,Rendimento,54,12 meses,no período,0,91,9.8
+2002,54007,47004,Rendimento,54,12 meses,no período,0,606,4.5
+2002,54034,47004,Rendimento,54,12 meses,no período,0,164,3.4
+2002,54041,47004,Rendimento,54,12 meses,no período,0,2,0.7
+2002,54056,47004,Rendimento,54,12 meses,no período,0,52,0.5
 2002,54097,47004,Rendimento,54,12 meses,no período,0,21,0.3
 2002,54026,47004,Rendimento,54,12 meses,no período,0,28,0.1
+2002,54035,47004,Rendimento,54,12 meses,no período,0,4,0.1
 2002,54039,47004,Rendimento,54,12 meses,no período,0,9,0
 2002,54043,47004,Rendimento,54,12 meses,no período,0,1,0
 2002,54053,47004,Rendimento,54,12 meses,no período,0,2,0
-2008,55005,47004,Rendimento,55,12 meses,no período,0,219,59.7
-2008,55004,47004,Rendimento,55,12 meses,no período,0,1270,25.8
-2008,55027,47004,Rendimento,55,12 meses,no período,0,10,8.9
-2008,55021,47004,Rendimento,55,12 meses,no período,0,23,2.8
+2008,55005,47004,Rendimento,55,12 meses,no período,0,219,56.8
+2008,55004,47004,Rendimento,55,12 meses,no período,0,1270,24.5
+2008,55027,47004,Rendimento,55,12 meses,no período,0,10,8.4
+2008,55055,47004,Rendimento,55,12 meses,no período,0,41,3.9
+2008,55021,47004,Rendimento,55,12 meses,no período,0,23,2.7
 2008,55026,47004,Rendimento,55,12 meses,no período,0,27,0.8
 2008,55054,47004,Rendimento,55,12 meses,no período,0,92,0.7
-2008,55010,47004,Rendimento,55,12 meses,no período,0,45,0.5
-2008,54033,47004,Rendimento,54,12 meses,mensal,100,9,0.4
+2008,55058,47004,Rendimento,55,12 meses,no período,0,10,0.7
+2008,55010,47004,Rendimento,55,12 meses,no período,0,45,0.4
+2008,54033,47004,Rendimento,54,12 meses,mensal,100,9,0.3
+2008,55056,47004,Rendimento,55,12 meses,no período,0,9,0.3
 2008,55028,47004,Rendimento,55,12 meses,no período,0,8,0.2
 2008,54034,47004,Rendimento,54,12 meses,mensal,100,4,0.1
 2008,55051,47004,Rendimento,55,12 meses,no período,0,9,0.1
 2008,55012,47004,Rendimento,55,12 meses,no período,0,2,0
 2008,55032,47004,Rendimento,55,12 meses,no período,0,8,0
-2017,54018,47004,Rendimento,54,12 meses,mensal,100,1134,48.2
-2017,55020,47004,Rendimento,55,12 meses,no período,0,167,23.7
-2017,55019,47004,Rendimento,55,12 meses,no período,0,1392,6.4
-2017,55067,47004,Rendimento,55,12 meses,no período,0,611,3.4
-2017,55027,47004,Rendimento,55,12 meses,no período,0,75,3.3
-2017,54023,47004,Rendimento,54,12 meses,mensal,100,541,2.6
-2017,55041,47004,Rendimento,55,12 meses,no período,0,104,2.5
-2017,55018,47004,Rendimento,55,12 meses,no período,0,502,2.1
-2017,55062,47004,Rendimento,55,12 meses,no período,0,819,1.8
-2017,54020,47004,Rendimento,54,12 meses,mensal,100,177,1.5
-2017,55036,47004,Rendimento,55,12 meses,no período,0,105,1
-2017,54035,47004,Rendimento,54,12 meses,mensal,100,35,0.8
+2017,54018,47004,Rendimento,54,12 meses,mensal,100,1134,51.3
+2017,55020,47004,Rendimento,55,12 meses,no período,0,167,25.2
+2017,55019,47004,Rendimento,55,12 meses,no período,0,1392,6.8
+2017,55067,47004,Rendimento,55,12 meses,no período,0,611,3.6
+2017,55027,47004,Rendimento,55,12 meses,no período,0,75,3.5
+2017,55041,47004,Rendimento,55,12 meses,no período,0,104,2.7
+2017,55062,47004,Rendimento,55,12 meses,no período,0,819,1.9
+2017,54020,47004,Rendimento,54,12 meses,mensal,100,177,1.6
+2017,54035,47004,Rendimento,54,12 meses,mensal,100,35,0.9
 2017,54031,47004,Rendimento,54,12 meses,mensal,100,7,0.7
 2017,54019,47004,Rendimento,54,12 meses,mensal,100,86,0.6
 2017,55028,47004,Rendimento,55,12 meses,no período,0,22,0.4
 2017,55035,47004,Rendimento,55,12 meses,no período,0,38,0.3
 2017,55030,47004,Rendimento,55,12 meses,no período,0,25,0.2
-2017,55061,47004,Rendimento,55,12 meses,no período,0,13,0.2
 2017,55034,47004,Rendimento,55,12 meses,no período,0,1,0.1
 2017,55051,47004,Rendimento,55,12 meses,no período,0,5,0.1
-2017,54027,47004,Rendimento,54,12 meses,mensal,100,1,0
+2017,55053,47004,Rendimento,55,12 meses,no período,0,10,0.1
 2017,55032,47004,Rendimento,55,12 meses,no período,0,1,0
 2017,55049,47004,Rendimento,55,12 meses,no período,0,6,0
 2017,55052,47004,Rendimento,55,12 meses,no período,0,1,0
-2017,55053,47004,Rendimento,55,12 meses,no período,0,10,0
 2017,55054,47004,Rendimento,55,12 meses,no período,0,9,0
 2017,55064,47004,Rendimento,55,12 meses,no período,0,2,0
-2017,55065,47004,Rendimento,55,12 meses,no período,0,1,0
-2017,55066,47004,Rendimento,55,12 meses,no período,0,453,0
-2024,507006,47004,Rendimento,7,12 meses,mensal,100,1233,41.1
-2024,509004,47004,Rendimento,9,12 meses,no período,0,351,26.1
-2024,509005,47004,Rendimento,9,12 meses,no período,0,403,10.1
-2024,509003,47004,Rendimento,9,12 meses,no período,0,2995,7.3
-2024,506010,47004,Rendimento,6,12 meses,mensal,100,284,2.5
-2024,506008,47004,Rendimento,6,12 meses,mensal,100,770,2.4
-2024,503009,47004,Rendimento,3,12 meses,mensal,100,194,1.7
-2024,503008,47004,Rendimento,3,12 meses,mensal,100,231,1.5
-2024,508010,47004,Rendimento,8,12 meses,no período,0,854,1.3
-2024,507007,47004,Rendimento,7,12 meses,mensal,100,141,1.1
-2024,507010,47004,Rendimento,7,12 meses,mensal,100,29,0.8
+2024,507006,47004,Rendimento,7,12 meses,mensal,100,1233,44.8
+2024,509004,47004,Rendimento,9,12 meses,no período,0,351,28.4
+2024,509005,47004,Rendimento,9,12 meses,no período,0,403,11
+2024,509003,47004,Rendimento,9,12 meses,no período,0,2995,8
+2024,503008,47004,Rendimento,3,12 meses,mensal,100,231,1.6
+2024,508010,47004,Rendimento,8,12 meses,no período,0,854,1.4
+2024,507007,47004,Rendimento,7,12 meses,mensal,100,141,1.2
+2024,507010,47004,Rendimento,7,12 meses,mensal,100,29,0.9
 2024,509011,47004,Rendimento,9,12 meses,no período,0,373,0.8
-2024,509013,47004,Rendimento,9,12 meses,no período,0,30,0.5
-2024,508008,47004,Rendimento,8,12 meses,no período,0,1534,0.4
-2024,509047,47004,Rendimento,9,12 meses,no período,0,8,0.4
-2024,506018,47004,Rendimento,6,12 meses,mensal,100,99,0.3
-2024,509019,47004,Rendimento,9,12 meses,no período,0,73,0.3
-2024,505006,47004,Rendimento,5,12 meses,mensal,100,28,0.2
-2024,506007,47004,Rendimento,6,12 meses,mensal,100,106,0.2
+2024,509013,47004,Rendimento,9,12 meses,no período,0,30,0.6
+2024,509019,47004,Rendimento,9,12 meses,no período,0,73,0.4
+2024,509012,47004,Rendimento,9,12 meses,no período,0,136,0.3
 2024,506017,47004,Rendimento,6,12 meses,mensal,100,5,0.2
-2024,509012,47004,Rendimento,9,12 meses,no período,0,136,0.2
-2024,509014,47004,Rendimento,9,12 meses,no período,0,8,0.1
+2024,509014,47004,Rendimento,9,12 meses,no período,0,8,0.2
 2024,509044,47004,Rendimento,9,12 meses,no período,0,12,0.1
 2024,509049,47004,Rendimento,9,12 meses,no período,0,30,0.1
-2024,503012,47004,Rendimento,3,12 meses,mensal,100,21,0
 2024,505005,47004,Rendimento,5,12 meses,mensal,100,12,0
 2024,508007,47004,Rendimento,8,12 meses,no período,0,4,0
 2024,509016,47004,Rendimento,9,12 meses,no período,0,4,0
@@ -20054,6 +20053,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,504003,47005,Rendimento,4,12 meses,no período,0,796,4.7
 2024,504019,47005,Rendimento,4,12 meses,no período,0,114,2.5
 2024,504014,47005,Rendimento,4,12 meses,no período,0,111,1.2
+2024,504021,47005,Rendimento,4,12 meses,no período,0,15,0
 1987,9592,48001,Caderneta,63,14 dias,no período,0,2760,56.7
 1987,9591,48001,Caderneta,63,14 dias,no período,0,366,41.5
 1987,9594,48001,Caderneta,71,14 dias,no período,0,24,1.2

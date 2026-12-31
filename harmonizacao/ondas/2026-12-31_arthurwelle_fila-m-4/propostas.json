@@ -1,0 +1,2102 @@
+{
+ "onda": "2026-12-31_arthurwelle_fila-m-4",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Quarta leva de veredictos da Fila M: palpites da IA conferidos e casos difíceis; grupos novos Cuscuz, Patê de presunto e Gel e produtos para massagem.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "~salaminho: Linguiça → Salame",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9278"
+     ],
+     "para": "07507"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 07601 Linguiça; nativo 07507 Salame. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Salaminho vai para Salame, como de 2002 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 07507."
+  },
+  {
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "~03118:limao vinagre;~balao limao;~bergamota limao;~boi lima: Outras frutas tropicais → Limão comum",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6621"
+     ],
+     "para": "03111"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 03118 Outras frutas tropicais; nativo 03111 Limão comum. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Todos os itens da célula são limões; vão para Limão comum",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 03111."
+  },
+  {
+   "id": "p03",
+   "tipo": "MOVER",
+   "titulo": "~embalagem plastico saco: Artigos de limpeza → Mobiliarios e artigos do lar",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:386013"
+     ],
+     "para": "32003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32002 Artigos de limpeza; nativo 32003 Mobiliarios e artigos do lar. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Saco plástico para embalagem: artigos do lar em 2002-2017",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 32003."
+  },
+  {
+   "id": "p04",
+   "tipo": "MOVER",
+   "titulo": "~especificado frango galinha miudo nao: Frango não especificado → Outras aves e cortes de frango",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:91010"
+     ],
+     "para": "10107"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 10102 Frango não especificado; nativo 10107 Outras aves e cortes de frango. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Miúdos de frango vão para Outras aves e cortes, como nas outras edições",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 10107."
+  },
+  {
+   "id": "p05",
+   "tipo": "MOVER",
+   "titulo": "~bateria relogio: Outras despesas diversas → Mobiliarios e artigos do lar",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:4026"
+     ],
+     "para": "32003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 40006 Outras despesas diversas; nativo 32003 Mobiliarios e artigos do lar. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Bateria de relógio fica com artigos do lar, como em 2008 e 2017",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 32003."
+  },
+  {
+   "id": "p06",
+   "tipo": "MOVER",
+   "titulo": "~acucar creme: Outros açúcares e adoçantes → Outros doces",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:6720"
+     ],
+     "para": "12204"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12103 Outros açúcares e adoçantes; nativo 12204 Outros doces. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Creme de açúcar é doce pronto, como de 2002 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 12204."
+  },
+  {
+   "id": "p07",
+   "tipo": "MOVER",
+   "titulo": "~acucar creme;~glace;~glacucar;~merengue: Outros açúcares e adoçantes → Outros doces",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6720"
+     ],
+     "para": "12204"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12103 Outros açúcares e adoçantes; nativo 12204 Outros doces. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Creme de açúcar, glacê e merengue são doces, como de 2002 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 12204."
+  },
+  {
+   "id": "p08",
+   "tipo": "MOVER",
+   "titulo": "~calcado pomada;~cera sapato;~graxa sapato: Artigos de limpeza → Calcados e apetrechos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9534"
+     ],
+     "para": "33004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32002 Artigos de limpeza; nativo 33004 Calcados e apetrechos. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Graxa e cera de sapato são apetrechos de calçado, como nas outras edições",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 33004."
+  },
+  {
+   "id": "p09",
+   "tipo": "MOVER",
+   "titulo": "~carne embutida pasta;~carne embutido pate: Outras carnes bovinas de segunda → Outras carnes suínas salgadas e embutidos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9283"
+     ],
+     "para": "07506"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 07208 Outras carnes bovinas de segunda; nativo 07506 Outras carnes suínas salgadas e embutidos. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Patê de carne embutido é embutido, como de 2002 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 07506."
+  },
+  {
+   "id": "p10",
+   "tipo": "MOVER",
+   "titulo": "~carne embutido pate: Outras carnes bovinas de segunda → Outras carnes suínas salgadas e embutidos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:9283"
+     ],
+     "para": "07506"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 07208 Outras carnes bovinas de segunda; nativo 07506 Outras carnes suínas salgadas e embutidos. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Patê de carne embutido é embutido, como de 2002 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 07506."
+  },
+  {
+   "id": "p11",
+   "tipo": "MOVER",
+   "titulo": "~canudinho recheado;~canudinho rechear: Doce a base de leite → Outros doces",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:67044"
+     ],
+     "para": "12204"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Canudinho recheado: recheio variado, vai para Outros doces (como queijadinha e bomba)",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 12204."
+  },
+  {
+   "id": "p12",
+   "tipo": "MOVER",
+   "titulo": "~canudinho recheado: Doce a base de leite → Outros doces",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6744",
+      "1995:6744"
+     ],
+     "para": "12204"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Canudinho recheado: recheio variado, vai para Outros doces (como queijadinha e bomba)",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 12204."
+  },
+  {
+   "id": "p13",
+   "tipo": "MOVER",
+   "titulo": "~eletrico inseto repelente: Artigos de limpeza → Mobiliarios e artigos do lar",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:386068"
+     ],
+     "para": "32003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32002 Artigos de limpeza; nativo 32003 Mobiliarios e artigos do lar. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Repelente elétrico é artigo do lar nas outras edições",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 32003."
+  },
+  {
+   "id": "p14",
+   "tipo": "MOVER",
+   "titulo": "~superlac: Outros leites → Leite com sabor e achocolatado",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9193"
+     ],
+     "para": "11107"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 11106 Outros leites; nativo 11107 Leite com sabor e achocolatado. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Superlac é leite com sabor, como de 2002 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 11107."
+  },
+  {
+   "id": "p15",
+   "tipo": "MOVER",
+   "titulo": "~broa coco;~broinha coco: Outros pães (exceto doces) → Bolos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9245"
+     ],
+     "para": "06201"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 06104 Outros pães (exceto doces); nativo 06201 Bolos. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Broa de coco fica com bolos, como de 2002 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 06201."
+  },
+  {
+   "id": "p16",
+   "tipo": "MOVER",
+   "titulo": "~broa coco: Outros pães (exceto doces) → Bolos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:9245"
+     ],
+     "para": "06201"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 06104 Outros pães (exceto doces); nativo 06201 Bolos. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Broa de coco fica com bolos, como de 2002 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 06201."
+  },
+  {
+   "id": "p17",
+   "tipo": "MOVER",
+   "titulo": "diaria_viagem: Outros renda → Empregado",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5510"
+     ],
+     "para": "44001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 44001 Empregado. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Ganho com viagem a trabalho é renda do trabalho, como de 1995 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 44001."
+  },
+  {
+   "id": "p18",
+   "tipo": "MOVER",
+   "titulo": "salario_familia: Outros renda → Transferencias transitorias",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5511"
+     ],
+     "para": "45005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 45005 Transferencias transitorias. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Salário-família é transferência (você moveu os auxílios para 45)",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 45005."
+  },
+  {
+   "id": "p19",
+   "tipo": "MOVER",
+   "titulo": "salario_familia: Empregado → Transferencias transitorias",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:53042"
+     ],
+     "para": "45005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 44001 Empregado; nativo 45005 Transferencias transitorias. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Salário-família é transferência (você moveu os auxílios para 45)",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 45005."
+  },
+  {
+   "id": "p20",
+   "tipo": "MOVER",
+   "titulo": "emprestimo_recebido: Transferencias transitorias → Emprestimos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5525"
+     ],
+     "para": "47002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 45005 Transferencias transitorias; nativo 47002 Emprestimos. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Crédito educativo recebido é empréstimo, como de 1995 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 47002."
+  },
+  {
+   "id": "p21",
+   "tipo": "MOVER",
+   "titulo": "~gluten: Outras farinhas → Outras farinhas",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:65013",
+      "2017:65013"
+     ],
+     "para": "05105"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 05105 Outras farinhas; nativo 05103 Farinha de trigo. Palpite da IA não contestado pelo Arthur na conferência: Inverter. Nota: Palpite da IA (fácil): Glúten não é farinha de trigo; tudo em Outras farinhas",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 05105."
+  },
+  {
+   "id": "p22",
+   "tipo": "MOVER",
+   "titulo": "~arroz floco: Flocos de cereais (arroz, aveia, mix) → Flocos de cereais (arroz, aveia, mix)",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:65002",
+      "2017:65002",
+      "2024:365002"
+     ],
+     "para": "05206"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 05206 Flocos de cereais (arroz, aveia, mix); nativo 05105 Outras farinhas. Palpite da IA não contestado pelo Arthur na conferência: Inverter. Nota: Palpite da IA (fácil): Floco de arroz é floco de cereal; tudo em Flocos",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "3 células para 05206."
+  },
+  {
+   "id": "p23",
+   "tipo": "MOVER",
+   "titulo": "~32002:ratoeira: Mobiliarios e artigos do lar → Artigos de limpeza",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9529",
+      "1995:9529"
+     ],
+     "para": "32002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32003 Mobiliarios e artigos do lar; nativo 32002 Artigos de limpeza. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Ratoeira fica com limpeza e controle de pragas, como de 2002 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 32002."
+  },
+  {
+   "id": "p24",
+   "tipo": "MOVER",
+   "titulo": "~maquina oleo: Mobiliarios e artigos do lar → Tecidos e armarinhos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9536"
+     ],
+     "para": "33006"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32003 Mobiliarios e artigos do lar; nativo 33006 Tecidos e armarinhos. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Óleo de máquina de costura é armarinho, como de 2002 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 33006."
+  },
+  {
+   "id": "p25",
+   "tipo": "MOVER",
+   "titulo": "~absorvente copa cozinha papel: Mobiliarios e artigos do lar → Artigos de limpeza",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9551"
+     ],
+     "para": "32002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32003 Mobiliarios e artigos do lar; nativo 32002 Artigos de limpeza. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Papel absorvente de cozinha é limpeza, como de 1995 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 32002."
+  },
+  {
+   "id": "p26",
+   "tipo": "MOVER",
+   "titulo": "~31001:patrimonio servico spu uniao: Outros servicos etc → Impostos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:1023"
+     ],
+     "para": "41001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 31007 Outros servicos etc; nativo 41001 Impostos. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): SPU é taxa da União sobre imóvel; vai para Impostos como em 2002",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 41001."
+  },
+  {
+   "id": "p27",
+   "tipo": "MOVER",
+   "titulo": "amonia: Material de tratamento → Remedios",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:2975",
+      "2002:29075"
+     ],
+     "para": "36001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 36009 Material de tratamento; nativo 36001 Remedios. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Amônia fica com remédios, como de 2008 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 36001."
+  },
+  {
+   "id": "p28",
+   "tipo": "MOVER",
+   "titulo": "~41006:gorjeta: Pensoes mesadas e doacoes → Pensoes mesadas e doacoes",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:48032",
+      "2024:433031"
+     ],
+     "para": "41004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 41004 Pensoes mesadas e doacoes; nativo 41006 Outras despesas. Palpite da IA não contestado pelo Arthur na conferência: Inverter. Nota: Palpite da IA (fácil): Você levou caixinha e gorjeta de 1987 para Pensões, mesadas e doações; 2017 e 2024 vão junto",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 41004."
+  },
+  {
+   "id": "p29",
+   "tipo": "MOVER",
+   "titulo": "~alimentacao subsidiada: Pensoes mesadas e doacoes → Outras despesas",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:4844"
+     ],
+     "para": "41006"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 41004 Pensoes mesadas e doacoes; nativo 41006 Outras despesas. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Alimentação subsidiada fica em Outras despesas, como de 2008 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 41006."
+  },
+  {
+   "id": "p30",
+   "tipo": "MOVER",
+   "titulo": "empregador: Outros renda → Empregador",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:5403",
+      "2002:54003"
+     ],
+     "para": "44002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 44002 Empregador. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Lucro de negócio é renda de empregador",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 44002."
+  },
+  {
+   "id": "p31",
+   "tipo": "MOVER",
+   "titulo": "jogos_premio: Transferencias transitorias → Outros renda",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:5407",
+      "2002:54007"
+     ],
+     "para": "47004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 45005 Transferencias transitorias; nativo 47004 Outros renda. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Prêmio de jogo é outra renda, como em 1987 e de 2008 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 47004."
+  },
+  {
+   "id": "p32",
+   "tipo": "MOVER",
+   "titulo": "caixinha: Aplicacoes de capital → Outros renda",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:5435",
+      "2002:54035"
+     ],
+     "para": "47004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47003 Aplicacoes de capital; nativo 47004 Outros renda. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Caixinha recebida fica em Outros renda, como nas outras edições",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 47004."
+  },
+  {
+   "id": "p33",
+   "tipo": "MOVER",
+   "titulo": "~conserva legume sopa: Outros produtos alimentícios → Refeição pronta",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:9013",
+      "2002:90013"
+     ],
+     "para": "16104"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 16103 Outros produtos alimentícios; nativo 16104 Refeição pronta. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Sopa de legumes em conserva é refeição pronta, como de 2008 em diante",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 16104."
+  },
+  {
+   "id": "p34",
+   "tipo": "MOVER",
+   "titulo": "~conserva peixe pescada: Outros pescados de água salgada → Pescada em filé fresco",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:9045"
+     ],
+     "para": "09104"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 09109 Outros pescados de água salgada; nativo 09104 Pescada em filé fresco. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Pescada em conserva fica com pescada, como nas outras edições (igual corvina)",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 09104."
+  },
+  {
+   "id": "p35",
+   "tipo": "MOVER",
+   "titulo": "suprimento_informatica: Eletrodomesticos → Outras recreações",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:15081"
+     ],
+     "para": "38005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32004 Eletrodomesticos; nativo 38005 Outras recreações. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Acessório de impressora fica com informática, em Outras recreações, como nas outras edições",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 38005."
+  },
+  {
+   "id": "p36",
+   "tipo": "MOVER",
+   "titulo": "seguro_indenizacao: Transferencias transitorias → Outros renda",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:54006",
+      "2008:55055",
+      "2008:55056",
+      "2008:55058"
+     ],
+     "para": "47004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 45005 Transferencias transitorias; nativo 47004 Outros renda. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Indenização de seguro é outra renda, como em 1987, 1995, 2017 e 2024",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "4 células para 47004."
+  },
+  {
+   "id": "p37",
+   "tipo": "MOVER",
+   "titulo": "~amendoim confeito: Outros doces → Outros produtos de confeitaria",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:67073"
+     ],
+     "para": "12302"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12204 Outros doces; nativo 12302 Outros produtos de confeitaria. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Confeito de amendoim é confeitaria, como em 2008 e 2017",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 12302."
+  },
+  {
+   "id": "p38",
+   "tipo": "MOVER",
+   "titulo": "~confeito especificado nao: Outros doces → Outros produtos de confeitaria",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:67074"
+     ],
+     "para": "12302"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12204 Outros doces; nativo 12302 Outros produtos de confeitaria. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Confeito não especificado é confeitaria, como em 2008 e 2017",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 12302."
+  },
+  {
+   "id": "p39",
+   "tipo": "MOVER",
+   "titulo": "~confeito menta: Outros doces → Outros produtos de confeitaria",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:67075"
+     ],
+     "para": "12302"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12204 Outros doces; nativo 12302 Outros produtos de confeitaria. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Confeito de menta é confeitaria, como em 2008 e 2017",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 12302."
+  },
+  {
+   "id": "p40",
+   "tipo": "MOVER",
+   "titulo": "~papel parede: Manutencao do lar, reparos e reforma → Mobiliarios e artigos do lar",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:11054",
+      "2008:8070"
+     ],
+     "para": "32003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32001 Manutencao do lar, reparos e reforma; nativo 32003 Mobiliarios e artigos do lar. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Papel de parede fica com artigos do lar, como em 1987-2002",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 32003."
+  },
+  {
+   "id": "p41",
+   "tipo": "MOVER",
+   "titulo": "~batisterio: Cerimonias e festas → Cerimonias e festas",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:4414",
+      "2002:44014"
+     ],
+     "para": "40003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 40003 Cerimonias e festas; nativo 40004 Servicos profissionais. Palpite da IA não contestado pelo Arthur na conferência: Inverter. Nota: Palpite da IA (fácil): Batistério é cerimônia; 1995 e 2002 vão para Cerimônias e festas",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 40003."
+  },
+  {
+   "id": "p42",
+   "tipo": "MOVER",
+   "titulo": "programa_social: Pensao aliment mesada doacao → Transferencias transitorias",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:54027"
+     ],
+     "para": "45005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 45004 Pensao aliment mesada doacao; nativo 45005 Transferencias transitorias. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Cesta básica de programa é transferência",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 45005."
+  },
+  {
+   "id": "p43",
+   "tipo": "MOVER",
+   "titulo": "~fungicida: Mobiliarios e artigos do lar → Manutencao do lar, reparos e reforma",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:86092"
+     ],
+     "para": "32001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32003 Mobiliarios e artigos do lar; nativo 32001 Manutencao do lar, reparos e reforma. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Fungicida fica com manutenção do lar, como em 2017 e 2024",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 32001."
+  },
+  {
+   "id": "p44",
+   "tipo": "MOVER",
+   "titulo": "~bactericida: Artigos de limpeza → Manutencao do lar, reparos e reforma",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:86094"
+     ],
+     "para": "32001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32002 Artigos de limpeza; nativo 32001 Manutencao do lar, reparos e reforma. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Bactericida fica com manutenção do lar, como em 2017 e 2024",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 32001."
+  },
+  {
+   "id": "p45",
+   "tipo": "MOVER",
+   "titulo": "~cadeado: Mobiliarios e artigos do lar → Manutencao do lar, reparos e reforma",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:39022",
+      "2024:419245"
+     ],
+     "para": "32001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32003 Mobiliarios e artigos do lar; nativo 32001 Manutencao do lar, reparos e reforma. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Cadeado fica com manutenção do lar, como em 1987-2008",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 32001."
+  },
+  {
+   "id": "p46",
+   "tipo": "MOVER",
+   "titulo": "programa_social: Outros renda → Transferencias transitorias",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:54023",
+      "2017:54027",
+      "2017:55065",
+      "2017:55066",
+      "2024:503009",
+      "2024:503012",
+      "2024:505006",
+      "2024:506007",
+      "2024:506015",
+      "2024:506018",
+      "2024:508008",
+      "2024:509051"
+     ],
+     "para": "45005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 45005 Transferencias transitorias. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Programas sociais (cesta, estiagem, Bolsa Família, Pé-de-Meia) são transferência",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "12 células para 45005."
+  },
+  {
+   "id": "p47",
+   "tipo": "MOVER",
+   "titulo": "seguro_desemprego: Outros renda → Transferencias transitorias",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:55018",
+      "2024:506008"
+     ],
+     "para": "45005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 45005 Transferencias transitorias. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Seguro-defeso é seguro-desemprego do pescador; transferência",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 45005."
+  },
+  {
+   "id": "p48",
+   "tipo": "MOVER",
+   "titulo": "auxilio_eventual;salario_maternidade: Outros renda → Transferencias transitorias",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:55036"
+     ],
+     "para": "45005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 45005 Transferencias transitorias. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Auxílio-natalidade e salário-maternidade são transferência, como até 2008",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 45005."
+  },
+  {
+   "id": "p49",
+   "tipo": "MOVER",
+   "titulo": "~diet sal: Sal refinado → Outros sais",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:370057"
+     ],
+     "para": "13103"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 13102 Sal refinado; nativo 13103 Outros sais. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Sal diet fica em Outros sais, como em 2008 e 2017",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 13103."
+  },
+  {
+   "id": "p50",
+   "tipo": "MOVER",
+   "titulo": "salario_maternidade: Outros renda → Transferencias transitorias",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:506010"
+     ],
+     "para": "45005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 45005 Transferencias transitorias. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Salário-maternidade é transferência, como até 2008",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 45005."
+  },
+  {
+   "id": "p51",
+   "tipo": "MOVER",
+   "titulo": "bpc: Outros renda → Transferencias transitorias",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:508009"
+     ],
+     "para": "45005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 45005 Transferencias transitorias. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Abono natalino do BPC vai com o BPC",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 45005."
+  },
+  {
+   "id": "p52",
+   "tipo": "MOVER",
+   "titulo": "auxilio_eventual: Outros renda → Transferencias transitorias",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:509036",
+      "2024:509037"
+     ],
+     "para": "45005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 45005 Transferencias transitorias. Palpite da IA não contestado pelo Arthur na conferência: Mover p/ nativo. Nota: Palpite da IA (fácil): Auxílio-natalidade é transferência",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 45005."
+  },
+  {
+   "id": "p53",
+   "tipo": "MOVER",
+   "titulo": "~32002:balde: Artigos de limpeza → Artigos de limpeza",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:86082"
+     ],
+     "para": "32002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32002 Artigos de limpeza; nativo 32001 Manutencao do lar, reparos e reforma. Veredicto do Arthur: Inverter. Nota: Imagino que tenhamos balde nas outras edições... ",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 32002."
+  },
+  {
+   "id": "p54",
+   "tipo": "MOVER",
+   "titulo": "~africano beijo;~beijo moca: Doce a base de leite → Outros doces",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6747"
+     ],
+     "para": "12204"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 12204."
+  },
+  {
+   "id": "p55",
+   "tipo": "MOVER",
+   "titulo": "~agua d garrafao gelagua: Eletrodomesticos → Eletrodomesticos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:1650"
+     ],
+     "para": "32004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32004 Eletrodomesticos; nativo 32003 Mobiliarios e artigos do lar. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 32004."
+  },
+  {
+   "id": "p56",
+   "tipo": "MOVER",
+   "titulo": "~almofada enchimento espuma travesseiro: Tecidos e armarinhos → Mobiliarios e artigos do lar",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:37015",
+      "2024:418015"
+     ],
+     "para": "32003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 33006 Tecidos e armarinhos; nativo 32003 Mobiliarios e artigos do lar. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 32003."
+  },
+  {
+   "id": "p57",
+   "tipo": "CRIAR",
+   "titulo": "Cuscuz",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6729",
+      "1995:6729",
+      "2002:67029",
+      "2008:69029",
+      "2017:69029",
+      "2024:369029"
+     ],
+     "para": "NOVO:cuscuz"
+    }
+   ],
+   "novos_grupos": {
+    "cuscuz": {
+     "nome": "Cuscuz",
+     "nivel1": "5. Farinhas, féculas e massas",
+     "nivel2": "5.3 Massas",
+     "codigo_sugerido": "05304"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12204 Outros doces; nativo 01102 Milho. Veredicto do Arthur: Dúvida. Nota: Nenhuma das duas parece a opção certa, vemos depois, me cobre",
+   "motivo_ia": "Cuscuz tem código próprio nas seis edições e não é doce nem milho (há de arroz, mandioca e tapioca). Fica em massas, ao lado de massa de pastel, como pediu a nota.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "6 células para NOVO:cuscuz."
+  },
+  {
+   "id": "p58",
+   "tipo": "MOVER",
+   "titulo": "~balanca banheiro;~balanca pessoa: Eletrodomesticos → Mobiliarios e artigos do lar",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:1657",
+      "2002:16057"
+     ],
+     "para": "32003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32004 Eletrodomesticos; nativo 32003 Mobiliarios e artigos do lar. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 32003."
+  },
+  {
+   "id": "p59",
+   "tipo": "MOVER",
+   "titulo": "~balanca pessoa: Eletrodomesticos → Mobiliarios e artigos do lar",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:1657"
+     ],
+     "para": "32003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32004 Eletrodomesticos; nativo 32003 Mobiliarios e artigos do lar. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 32003."
+  },
+  {
+   "id": "p60",
+   "tipo": "MOVER",
+   "titulo": "~beijo moca: Doce a base de leite → Doce a base de leite",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:67047",
+      "2008:69047",
+      "2017:69047",
+      "2024:369047"
+     ],
+     "para": "12201"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "4 células para 12201."
+  },
+  {
+   "id": "p61",
+   "tipo": "MOVER",
+   "titulo": "~bode conserva pimenta;~cheiro conserva pimenta: Outros condimentos → Outros condimentos",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:90017",
+      "2008:77017",
+      "2017:77017",
+      "2024:377017"
+     ],
+     "para": "13210"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 13210 Outros condimentos; nativo 02212 Outras; Maxixe; Azeitona em conserva; Outros feijões. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "4 células para 13210."
+  },
+  {
+   "id": "p62",
+   "tipo": "MOVER",
+   "titulo": "~carne churrasco kit: Carne não especificada → Carne não especificada",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:6979",
+      "2002:69079",
+      "2008:71079",
+      "2017:71079",
+      "2024:371079"
+     ],
+     "para": "07103"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 07103 Carne não especificada; nativo 07208 Outras carnes bovinas de segunda. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "5 células para 07103."
+  },
+  {
+   "id": "p63",
+   "tipo": "CRIAR",
+   "titulo": "Patê de presunto",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9282",
+      "1995:9282",
+      "2002:92082",
+      "2008:81032",
+      "2017:81032",
+      "2024:381032"
+     ],
+     "para": "NOVO:pate_presunto"
+    }
+   ],
+   "novos_grupos": {
+    "pate_presunto": {
+     "nome": "Patê de presunto",
+     "nivel1": "7. Carnes",
+     "nivel2": "7.5 Carnes suínas outras",
+     "codigo_sugerido": "07508"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 07506 Outras carnes suínas salgadas e embutidos; nativo 07502 Presunto. Veredicto do Arthur: Rótulo errado. Nota: Creio que vamos criar embutido de pate de presunto aqui outro ponto. Coloque tudo junto",
+   "motivo_ia": "Patê de presunto tem código próprio nas seis edições; série própria, como pedido na nota.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "6 células para NOVO:pate_presunto."
+  },
+  {
+   "id": "p64",
+   "tipo": "MOVER",
+   "titulo": "~jato lava: Eletrodomesticos → Manutencao de veiculo proprio",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:1675"
+     ],
+     "para": "34004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 32004 Eletrodomesticos; nativo 34004 Manutencao de veiculo proprio. Veredicto do Arthur: Mover p/ nativo. Nota: Verificar anos faltantes",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 34004."
+  },
+  {
+   "id": "p65",
+   "tipo": "MOVER",
+   "titulo": "associacao_escolar: Pensoes mesadas e doacoes → Outras educacao",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:48013",
+      "2024:433015"
+     ],
+     "para": "37006"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 41004 Pensoes mesadas e doacoes; nativo 37006 Outras educacao. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 37006."
+  },
+  {
+   "id": "p66",
+   "tipo": "MOVER",
+   "titulo": "consorcio: Outros renda → Vendas esporadicas",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:55061",
+      "2024:509047"
+     ],
+     "para": "47001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 47001 Vendas esporadicas. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 47001."
+  },
+  {
+   "id": "p67",
+   "tipo": "MOVER",
+   "titulo": "emprestimo_pagamento: Outras despesas → Emprestimo e carne",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:48024"
+     ],
+     "para": "43001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 41006 Outras despesas; nativo 43001 Emprestimo e carne. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 43001."
+  },
+  {
+   "id": "p68",
+   "tipo": "MOVER",
+   "titulo": "festa_baile: Esporte e lazer ativo → Espetáculos, eventos e passeios",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:28081",
+      "2024:407072"
+     ],
+     "para": "38008"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 38009 Esporte e lazer ativo; nativo 38008 Espetáculos, eventos e passeios. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 38008."
+  },
+  {
+   "id": "p69",
+   "tipo": "MOVER",
+   "titulo": "financiamento_educacao: Outras despesas → Outras educacao",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:48016",
+      "2024:430010",
+      "2024:430011"
+     ],
+     "para": "37006"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 41006 Outras despesas; nativo 37006 Outras educacao. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "3 células para 37006."
+  },
+  {
+   "id": "p70",
+   "tipo": "MOVER",
+   "titulo": "itr: Imoveis de uso ocasional → Impostos",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:428029"
+     ],
+     "para": "41001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 40005 Imoveis de uso ocasional; nativo 41001 Impostos. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 41001."
+  },
+  {
+   "id": "p71",
+   "tipo": "CRIAR",
+   "titulo": "Gel e produtos para massagem",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:2976",
+      "1995:2977",
+      "2002:29076",
+      "2002:29077",
+      "2002:29112",
+      "2008:29311",
+      "2017:29039",
+      "2024:408047"
+     ],
+     "para": "NOVO:massagem"
+    }
+   ],
+   "novos_grupos": {
+    "massagem": {
+     "nome": "Gel e produtos para massagem",
+     "nivel1": "36. Assistencia_a_saude",
+     "nivel2": "Assistencia_a_saude",
+     "codigo_sugerido": "36011"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 36001 Remedios; nativo 36009 Material de tratamento. Veredicto do Arthur: Mover p/ nativo. Nota: Gel e equipamentos para massagem, seria um bom nome para essa categoria",
+   "motivo_ia": "Produtos de massagem ganham grupo próprio, como sugerido na nota. Equipamento de massagem de 2008 e 2017 divide célula com bolsa térmica e bomba de inalação e fica em Material de tratamento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "8 células para NOVO:massagem."
+  },
+  {
+   "id": "p72",
+   "tipo": "MOVER",
+   "titulo": "rendimento_outro: Empregado → PIS/PASEP, abono, FGTS, rescisão e indenização",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:504021"
+     ],
+     "para": "47005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 44001 Empregado; nativo 47004 Outros renda. Veredicto do Arthur: Mover p/ nativo. Nota: Rever em contexto, abono por exemplo creio que  tenha lugar próprio pra ele",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 47005."
+  },
+  {
+   "id": "p73",
+   "tipo": "MOVER",
+   "titulo": "restituicao_outra: Transferencias transitorias → Outros renda",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:55059",
+      "2024:509046"
+     ],
+     "para": "47004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 45005 Transferencias transitorias; nativo 47004 Outros renda. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 47004."
+  },
+  {
+   "id": "p74",
+   "tipo": "MOVER",
+   "titulo": "restituicao_pensao_alimenticia: Pensao aliment mesada doacao → Pensao aliment mesada doacao",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:55057",
+      "2024:509018"
+     ],
+     "para": "45004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 45004 Pensao aliment mesada doacao; nativo 45005 Transferencias transitorias. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 45004."
+  },
+  {
+   "id": "p75",
+   "tipo": "MOVER",
+   "titulo": "tarifa_bancaria: Outras despesas → Servicos bancarios",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:48050",
+      "2008:48010",
+      "2017:48015"
+     ],
+     "para": "41003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 41006 Outras despesas; nativo 41003 Servicos bancarios. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "3 células para 41003."
+  },
+  {
+   "id": "p76",
+   "tipo": "MOVER",
+   "titulo": "tarifa_bancaria: Emprestimo e carne → Servicos bancarios",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:433036"
+     ],
+     "para": "41003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 43001 Emprestimo e carne; nativo 41003 Servicos bancarios. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 41003."
+  },
+  {
+   "id": "p77",
+   "tipo": "MOVER",
+   "titulo": "titulo_clube: Outros investimentos → Outros investimentos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:4710",
+      "1995:4710",
+      "2002:48010",
+      "2017:47020",
+      "2024:428022"
+     ],
+     "para": "42003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 42003 Outros investimentos; nativo 40005 Imoveis de uso ocasional. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "5 células para 42003."
+  }
+ ]
+}

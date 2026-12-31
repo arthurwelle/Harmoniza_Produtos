@@ -1,6 +1,7 @@
 cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 15402,1987,1995,100.3,0,Caderneta (100%),Caderneta (100%)
 02212,1987,1995,100.2,0,Caderneta (100%),Caderneta (100%)
+03118,1987,1995,100.2,0,Caderneta (100%),Caderneta (100%)
 09201,1987,1995,100.2,0,Caderneta (100%),Caderneta (100%)
 12204,1987,1995,100.2,0,Caderneta (100%),Caderneta (100%)
 13210,1987,1995,100.2,0,Caderneta (100%),Caderneta (100%)
@@ -8,16 +9,18 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 01101,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
 02201,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
 02309,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
+06104,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
+07601,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
 08101,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
 08102,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
 10107,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
-11106,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
 11204,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
+12201,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
 13103,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
 15104,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
 15208,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
 16103,1987,1995,100.1,0,Caderneta (100%),Caderneta (100%)
-89001,1987,1995,100.1,0,Individual 47 Despesas com Outros Imóveis (94%); Coletivo 9 Despesas do Domicilio Principal com Outros Serviços de Utilidade Pública e Habitação (6%),Individual 47 Despesas com Outros Imóveis (51%); Coletivo 12 Despesas do Domicílio Principal com Outros Serviços de Utilidade Pública e Habitação (50%)
+89001,1987,1995,100.1,49.5,Individual 47 Despesas com Outros Imóveis (94%); Coletivo 9 Despesas do Domicilio Principal com Outros Serviços de Utilidade Pública e Habitação (6%),Individual 47 Despesas com Outros Imóveis (51%); Coletivo 12 Despesas do Domicílio Principal com Outros Serviços de Utilidade Pública e Habitação (50%) [outro conteúdo]
 01102,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 01103,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 01104,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
@@ -99,6 +102,7 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 05206,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 05301,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 05302,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
+05304,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 06101,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 06102,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 06103,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
@@ -135,7 +139,7 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 07504,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 07506,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 07507,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
-07601,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
+07508,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 07602,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 08104,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 09101,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
@@ -158,6 +162,7 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 11103,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 11104,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 11105,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
+11106,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 11107,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 11201,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 11202,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
@@ -170,7 +175,6 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 12101,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 12102,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 12103,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
-12201,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 12202,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 12203,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 12205,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
@@ -216,7 +220,6 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 15401,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 16101,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 16102,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
-16104,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 16105,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 16106,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 16107,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
@@ -227,35 +230,32 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 35003,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 35005,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
 48001,1987,1995,100,0,Caderneta (100%),Caderneta (100%)
-03118,1987,1995,99.9,0,Caderneta (100%),Caderneta (100%)
 05303,1987,1995,99.9,0,Caderneta (100%),Caderneta (100%)
-06104,1987,1995,99.9,0,Caderneta (100%),Caderneta (100%)
 08103,1987,1995,99.9,0,Caderneta (100%),Caderneta (100%)
 09102,1987,1995,99.9,0,Caderneta (100%),Caderneta (100%)
 09109,1987,1995,99.9,0,Caderneta (100%),Caderneta (99%)
 15202,1987,1995,99.9,0,Caderneta (100%),Caderneta (100%)
+16104,1987,1995,99.9,0,Caderneta (100%),Caderneta (100%)
 32002,1987,1995,99.9,0,Caderneta (100%),Caderneta (100%)
 02107,1987,1995,99.8,0,Caderneta (100%),Caderneta (100%)
-47003,1987,1995,48.9,98.5,"Rendimento 55 Outros Rendimentos, Receitas e Empréstimos (100%)","Rendimento 55 Movimentação do Ativo Financeiro (99%) [outro conteúdo]; Rendimento 54 Outros Recebimentos, Receitas, Empréstimos e Dedução (1%)"
+47003,1987,1995,48.9,98.8,"Rendimento 55 Outros Rendimentos, Receitas e Empréstimos (100%)","Rendimento 55 Movimentação do Ativo Financeiro (99%) [outro conteúdo]; Rendimento 54 Outros Recebimentos, Receitas, Empréstimos e Dedução (1%)"
 32005,1987,1995,96.3,0,"Coletivo 12 Despesas com Consertos e Manutenção de Móveis, Aparelhos, Mãqui nas e Utensílios de Uso Doméstico (96%); Coletivo 13 Despesas com Aluguel de Aparelhos e Utilidades de Uso Doméstico (4%)","Coletivo 9 Despesas com Consertos e Manutenção de Móveis, Aparelhos, Máquinas e Utensílios de Uso Doméstico (82%); Coletivo 13 Despesas com Aluguel de Aparelhos e Utilidades de Uso Doméstico (18%)"
-40006,1987,1995,24.6,96.2,Individual 44 Despesas com Serviços de Cartório e Profissionais (55%); Individual 32 Despesas com Diversões e Esportes (25%); Coletivo 9 Despesas do Domicilio Principal com Outros Serviços de Utilidade Pública e Habitação (14%); Individual 40 Outras Despesas (7%),Individual 40 Outras Despesas (96%) [outro conteúdo]; Coletivo 13 Despesas com Aluguel de Aparelhos e Utilidades de Uso Doméstico (4%)
+40006,1987,1995,24.7,96.2,Individual 44 Despesas com Serviços de Cartório e Profissionais (55%); Individual 32 Despesas com Diversões e Esportes (25%); Coletivo 9 Despesas do Domicilio Principal com Outros Serviços de Utilidade Pública e Habitação (14%); Individual 40 Outras Despesas (6%),Individual 40 Outras Despesas (96%) [outro conteúdo]; Coletivo 13 Despesas com Aluguel de Aparelhos e Utilidades de Uso Doméstico (4%)
 41002,1987,1995,88.1,0,"Rendimento 54 Deduções de Rendimentos Recebidos (88%); Individual 48 Despesas com Contribuições, Transferências e Encargos Financeiros (12%)","Individual 48 Despesas com Contribuições, Transferências e Encargos Financeiros (100%)"
 31001,1987,1995,85.2,0.4,Coletivo 9 Despesas do Domicilio Principal com Outros Serviços de Utilidade Pública e Habitação (86%); Coletivo 8 Despesas do Domicilio Principal com Habitação (14%),Coletivo 10 Despesas do Domicilio Principal com Habitação (100%)
 42002,1987,1995,61.3,0,"Coletivo 11 Despesas com Construção, Reforma e Manutenção de Jazigo (61%); Individual 47 Despesas com Outros Imóveis (39%)","Individual 47 Despesas com Outros Imóveis (76%); Coletivo 11 Despesas com Construção, Reforma e Manutenção de Jazigo (24%)"
+42001,1987,1995,0,46.2,Individual 47 Despesas com Outros Imóveis (67%); Coletivo 9 Despesas do Domicilio Principal com Outros Serviços de Utilidade Pública e Habitação (33%),Individual 47 Despesas com Outros Imóveis (54%); Coletivo 12 Despesas do Domicílio Principal com Outros Serviços de Utilidade Pública e Habitação (46%) [outro conteúdo]
 41001,1987,1995,43.7,1.1,"Rendimento 54 Deduções de Rendimentos Recebidos (44%); Individual 50 Despesas com Documentação, Seguro e Outros Gastos com Veículos (28%); Individual 47 Despesas com Outros Imóveis (18%); Coletivo 8 Despesas do Domicilio Principal com Habitação (11%)","Coletivo 10 Despesas do Domicilio Principal com Habitação (55%); Individual 50 Despesas com Documentação, Seguro e Outros Gastos com Veículos (37%); Individual 47 Despesas com Outros Imóveis (7%); Individual 48 Despesas com Contribuições, Transferências e Encargos Financeiros (1%) [outro conteúdo]"
 35004,1987,1995,36.7,0,Individual 30 Despesas com Artigos de Toucador (64%); Caderneta (37%),Individual 30 Despesas com Artigos de Toucador (64%); Caderneta (36%)
 33005,1987,1995,0,33.7,Individual 41 Despesas com Jóias (75%); Individual 40 Outras Despesas (25%),Individual 46 Despesas com Jóias (66%); Individual 40 Outras Despesas (34%) [outro conteúdo]
-44001,1987,1995,0,9.5,Rendimento 53 Rendimentos Recebidos (100%),"Rendimento 53 Rendimentos Recebidos e Deduções (90%); Rendimento 54 Outros Recebimentos, Receitas, Empréstimos e Dedução (10%) [outro conteúdo]"
 32003,1987,1995,6,0,"Coletivo 17 Despesas com Aquisição de Móveis (54%); Individual 37 Despesas com Artigos de Armarinho, Tecidos, Roupas de Banho, Cama e Mesa (17%); Coletivo 18 Despesas com Aquisição de Artigos de Decoração e Forração (9%); Individual 39 Despesas com Utensílios Avulsos e Artigos de Banheiro, Copa e Cozinha (8%); Caderneta (5%); Coletivo 16 Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fotogrãficos, Artigos para Acampamento, Máquinas de Escritório e Utilidades de Uso Doméstico (5%)","Coletivo 17 Despesas com Aquisição de Móveis (61%); Individual 37 Despesas com Artigos de Armarinho, Tecidos e Roupas dê Banho, Cama e Mesa (12%); Coletivo 18 Despesas com Aquisição de Artigos de Decoração e Forração (10%); Individual 39 Despesas com Utensílios Avulsos e Artigos de Banheiro, Copa e Cozinha (8%); Caderneta (6%); Coletivo 16 Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fotográficos, Artigos para Acampamento, Máquinas de Escritório e Utilidades de Uso Doméstico (4%)"
 31007,1987,1995,0,4.6,Coletivo 8 Despesas do Domicilio Principal com Habitação (68%); Coletivo 9 Despesas do Domicilio Principal com Outros Serviços de Utilidade Pública e Habitação (31%); Coletivo 7 Despesas do Domicilio Principal com Serviços Públicos (0%),Coletivo 10 Despesas do Domicilio Principal com Habitação (95%); Coletivo 12 Despesas do Domicílio Principal com Outros Serviços de Utilidade Pública e Habitação (3%) [outro conteúdo]; Coletivo 13 Despesas com Aluguel de Aparelhos e Utilidades de Uso Doméstico (2%) [outro conteúdo]
-33004,1987,1995,0.1,3.5,"Individual 38 Despesas com Bolsas, Calçados e Cintos (94%); Individual 40 Outras Despesas (6%)","Individual 38 Despesas com Bolsas, Calçados e Cintos (96%); Individual 40 Outras Despesas (3%) [outro conteúdo]"
-36009,1987,1995,1.4,0,Individual 42 Despesas com Serviços de Assistência ã Saúde (85%); Individual 29 Despesas com Produtos Farmacêuticos (13%); Caderneta (1%),Individual 42 Despesas com Serviços de Assistência à Saúde (82%); Individual 29 Despesas com Produtos Farmacêuticos (18%)
-45005,1995,2002,100.2,46.6,"Rendimento 54 Outros Recebimentos, Receitas, Empréstimos e Dedução (100%)",Rendimento 54 Outros Rendimentos e Receitas (54%); Rendimento 53 Rendimentos Recebidos e Deduções (47%) [outro conteúdo]
+33004,1987,1995,0.1,3.4,"Individual 38 Despesas com Bolsas, Calçados e Cintos (94%); Individual 40 Outras Despesas (6%)","Individual 38 Despesas com Bolsas, Calçados e Cintos (96%); Individual 40 Outras Despesas (3%) [outro conteúdo]"
+36009,1987,1995,1.4,0,Individual 42 Despesas com Serviços de Assistência ã Saúde (85%); Individual 29 Despesas com Produtos Farmacêuticos (13%); Caderneta (1%),Individual 42 Despesas com Serviços de Assistência à Saúde (82%); Individual 29 Despesas com Produtos Farmacêuticos (17%)
 37004,1995,2002,100.1,0,Individual 49 Despesas com Educação (100%),Individual 49 Despesas com Educação (100%)
 37006,1995,2002,100.1,0,"Individual 49 Despesas com Educação (95%); Individual 48 Despesas com Contribuições, Transferências e Encargos Financeiros (5%)",Individual 49 Despesas com Educação (96%); Individual 48 Despesas com Contribuições e Transferência Financeiras (4%)
 38007,1995,2002,100.1,0,"Coletivo 16 Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fotográficos, Artigos para Acampamento, Máquinas de Escritório e Utilidades de Uso Doméstico (100%)",Individual 16 Despesas com Aquisição de Instrumentos e Utilidades (100%)
 40004,1995,2002,0,100.1,Individual 44 Despesas com Serviços de Cartório e Profissionais (100%),Individual 44 Despesas com Serviços Bancários e Profissionais (100%) [outro conteúdo]
-44001,1995,2002,100.1,0,"Rendimento 53 Rendimentos Recebidos e Deduções (90%); Rendimento 54 Outros Recebimentos, Receitas, Empréstimos e Dedução (10%)",Rendimento 54 Outros Rendimentos e Receitas (98%); Rendimento 53 Rendimentos Recebidos e Deduções (2%)
 45002,1995,2002,100.1,0,Rendimento 53 Rendimentos Recebidos e Deduções (100%),Rendimento 53 Rendimentos Recebidos e Deduções (100%)
 47001,1995,2002,100.1,0,"Rendimento 54 Outros Recebimentos, Receitas, Empréstimos e Dedução (100%)",Rendimento 54 Outros Rendimentos e Receitas (100%)
 47003,1995,2002,100.1,0,"Rendimento 55 Movimentação do Ativo Financeiro (99%); Rendimento 54 Outros Recebimentos, Receitas, Empréstimos e Dedução (1%)",Rendimento 55 Movimentação do Ativo Financeiro (100%)
@@ -278,13 +278,16 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 41005,1995,2002,100,0,"Individual 48 Despesas com Contribuições, Transferências e Encargos Financeiros (100%)",Individual 48 Despesas com Contribuições e Transferência Financeiras (100%)
 41006,1995,2002,100,0,"Individual 48 Despesas com Contribuições, Transferências e Encargos Financeiros (100%)",Individual 48 Despesas com Contribuições e Transferência Financeiras (100%)
 42001,1995,2002,100,0,Individual 47 Despesas com Outros Imóveis (54%); Coletivo 12 Despesas do Domicílio Principal com Outros Serviços de Utilidade Pública e Habitação (46%),Individual 47 Despesas com Outros Imóveis (58%); Coletivo 12 Despesas com Outros Serviços e Taxas de Habitação (42%)
-42003,1995,2002,100,28.6,"Individual 48 Despesas com Contribuições, Transferências e Encargos Financeiros (100%)",Individual 48 Despesas com Contribuições e Transferência Financeiras (71%); Individual 47 Despesas com Outros Imóveis (29%) [outro conteúdo]
+42003,1995,2002,100,0,"Individual 47 Despesas com Outros Imóveis (76%); Individual 48 Despesas com Contribuições, Transferências e Encargos Financeiros (24%)",Individual 48 Despesas com Contribuições e Transferência Financeiras (71%); Individual 47 Despesas com Outros Imóveis (29%)
 43001,1995,2002,100,0,"Individual 48 Despesas com Contribuições, Transferências e Encargos Financeiros (100%)",Individual 48 Despesas com Contribuições e Transferência Financeiras (100%)
 43002,1995,2002,100,0,Coletivo 10 Despesas do Domicilio Principal com Habitação (100%),Coletivo 10 Despesas com Habitação (100%)
+44001,1995,2002,100,0,"Rendimento 53 Rendimentos Recebidos e Deduções (90%); Rendimento 54 Outros Recebimentos, Receitas, Empréstimos e Dedução (10%)",Rendimento 54 Outros Rendimentos e Receitas (98%); Rendimento 53 Rendimentos Recebidos e Deduções (2%)
+44002,1995,2002,100,0,"Rendimento 53 Rendimentos Recebidos e Deduções (98%); Rendimento 54 Outros Recebimentos, Receitas, Empréstimos e Dedução (2%)",Rendimento 54 Outros Rendimentos e Receitas (100%)
 44005,1995,2002,100,0,Rendimento 53 Rendimentos Recebidos e Deduções (100%),Rendimento 53 Rendimentos Recebidos e Deduções (100%)
 45001,1995,2002,100,100,"Rendimento 54 Outros Recebimentos, Receitas, Empréstimos e Dedução (100%)",Rendimento 53 Rendimentos Recebidos e Deduções (100%) [outro conteúdo]
 45003,1995,2002,100,0,Rendimento 53 Rendimentos Recebidos e Deduções (100%),Rendimento 53 Rendimentos Recebidos e Deduções (100%)
 45004,1995,2002,100,0,Rendimento 53 Rendimentos Recebidos e Deduções (100%),Rendimento 53 Rendimentos Recebidos e Deduções (100%)
+45005,1995,2002,100,67.2,"Rendimento 54 Outros Recebimentos, Receitas, Empréstimos e Dedução (100%)",Rendimento 53 Rendimentos Recebidos e Deduções (67%) [outro conteúdo]; Rendimento 54 Outros Rendimentos e Receitas (33%)
 45006,1995,2002,100,4.4,"Rendimento 54 Outros Recebimentos, Receitas, Empréstimos e Dedução (100%)",Rendimento 54 Outros Rendimentos e Receitas (96%); Rendimento 53 Rendimentos Recebidos e Deduções (4%) [outro conteúdo]
 46001,1995,2002,100,0,Rendimento 53 Rendimentos Recebidos e Deduções (100%),Rendimento 53 Rendimentos Recebidos e Deduções (100%)
 46002,1995,2002,100,0,Rendimento 53 Rendimentos Recebidos e Deduções (100%),Rendimento 53 Rendimentos Recebidos e Deduções (100%)
@@ -304,7 +307,7 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 32005,1995,2002,18.2,0,"Coletivo 9 Despesas com Consertos e Manutenção de Móveis, Aparelhos, Máquinas e Utensílios de Uso Doméstico (82%); Coletivo 13 Despesas com Aluguel de Aparelhos e Utilidades de Uso Doméstico (18%)",Coletivo 9 Despesas com Conserto e Manutenção de Utensílios Doméstico (99%); Coletivo 13 Despesas com Aluguel de Aparelhos de Uso Doméstico (0%)
 35002,1995,2002,18.1,18.1,Caderneta (100%),Caderneta (82%); Individual 30 Despesas com Artigos de Higiene e Beleza (18%) [outro conteúdo]
 34009,1995,2002,17,0,"Individual 23 Despesas com Transportes (91%); Individual 50 Despesas com Documentação, Seguro e Outros Gastos com Veículos (9%)","Individual 23 Despesas com Transportes (83%); Individual 50 Despesas com Documentação, Seguro com Veículos (17%)"
-38005,1995,2002,11.3,0,"Individual 28 Despesas com Diversões e Esportes (46%); Individual 32 Despesas com Artigos de Papelaria, Livros não-didáticos e Assinatura de Periódicos (42%); Coletivo 16 Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fotográficos, Artigos para Acampamento, Máquinas de Escritório e Utilidades de Uso Doméstico (6%); Individual 33 Despesas com Brinquedos e Material de Recreação (4%); Individual 27 Despesas com Leitura (2%)","Individual 28 Despesas com Diversões, Esportes e Apostas (84%); Individual 16 Despesas com Aquisição de Instrumentos e Utilidades (11%); Individual 32 Despesas com Artigos de Papelaria (3%); Individual 27 Despesas com Leitura (1%)"
+38005,1995,2002,11.4,0.1,"Individual 28 Despesas com Diversões e Esportes (46%); Individual 32 Despesas com Artigos de Papelaria, Livros não-didáticos e Assinatura de Periódicos (42%); Coletivo 16 Despesas com Aquisição de Instrumentos e Acessórios Musicais e Fotográficos, Artigos para Acampamento, Máquinas de Escritório e Utilidades de Uso Doméstico (6%); Individual 33 Despesas com Brinquedos e Material de Recreação (4%); Individual 27 Despesas com Leitura (2%)","Individual 28 Despesas com Diversões, Esportes e Apostas (84%); Individual 16 Despesas com Aquisição de Instrumentos e Utilidades (11%); Individual 32 Despesas com Artigos de Papelaria (3%); Individual 27 Despesas com Leitura (1%)"
 33004,1995,2002,0,5,"Individual 38 Despesas com Bolsas, Calçados e Cintos (96%); Individual 40 Outras Despesas (3%)","Individual 38 Despesas com Bolsas, Calçados e Cintos (95%); Individual 40 Despesas com Outras despesas (5%) [outro conteúdo]"
 39005,1995,2002,0,4.6,Individual 31 Despesas com Serviços Pessoais (100%),Individual 31 Despesas com Serviços Pessoais (95%); Individual 40 Despesas com Outras despesas (5%) [outro conteúdo]
 34004,1995,2002,2.9,2.9,"Individual 43 Despesas com Acessórios e Manutenção de Veículos (98%); Individual 50 Despesas com Documentação, Seguro e Outros Gastos com Veículos (2%)",Individual 43 Despesas com Acessórios e Manutenção de Veículos (97%); Individual 23 Despesas com Transportes (3%) [outro conteúdo]
@@ -313,10 +316,10 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 35006,2002,2008,100,100,Individual 36 Despesas com Roupas de Criança (100%),Individual 29 Aquisição de produtos famacêuticos (100%) [outro conteúdo]
 33003,2002,2008,0,99.8,Individual 36 Despesas com Roupas de Criança (100%),Individual 36 Aquisição e aluguel de roupas de criança até 14 anos (100%) [outro conteúdo]
 31005,2002,2008,0,93.7,Coletivo 7 Despesas com Serviços e Taxas do Domicílio (100%),Coletivo 7 Aquisição de combustíveis domésticos e outros do domicílio principal (94%) [outro conteúdo]; Coletivo 6 Serviços e taxas do domicílio principal (6%)
+44002,2002,2008,92.1,92.1,Rendimento 54 Outros Rendimentos e Receitas (100%),"Rendimento 53 Trabalhos, rendimentos e deduções (92%) [outro conteúdo]; Rendimento 55 Outros rendimentos, receitas, empréstimos e deduções esporádicas (8%)"
 44001,2002,2008,0,91.2,Rendimento 54 Outros Rendimentos e Receitas (98%); Rendimento 53 Rendimentos Recebidos e Deduções (2%),"Rendimento 53 Trabalhos, rendimentos e deduções (91%) [outro conteúdo]; Rendimento 55 Outros rendimentos, receitas, empréstimos e deduções esporádicas (9%)"
 31001,2002,2008,85.8,85.8,Coletivo 10 Despesas com Habitação (100%),"Domicílio 10 Aluguel estimado (86%) [outro conteúdo]; Coletivo 10 Aluguel, impostos e outras taxas do domicílio principal (14%)"
 40006,2002,2008,0,48.8,"Coletivo 12 Despesas com Outros Serviços e Taxas de Habitação (73%); Individual 44 Despesas com Serviços Bancários e Profissionais (25%); Individual 40 Despesas com Outras despesas (1%); Individual 46 Despesas com Jóias, Relógios e Aparelhos Celulares (1%)","Coletivo 12 Outros itens do domicílio principal com serviços públicos, privados e habitação (40%); Individual 32 Aquisição de artigos de papelaria, livros não didáticos e assinatura de periódicos (40%) [outro conteúdo]; Individual 47 Outros Imóveis (9%) [outro conteúdo]; Individual 40 Outras aquisições (8%); Individual 44 Serviços bancários, de cartório, de advogado, de despachante e similares (3%)"
-38005,2002,2008,0,40.5,"Individual 28 Despesas com Diversões, Esportes e Apostas (84%); Individual 16 Despesas com Aquisição de Instrumentos e Utilidades (11%); Individual 32 Despesas com Artigos de Papelaria (3%); Individual 27 Despesas com Leitura (1%)","Individual 28 Diversões, ingressos para eventos esportivos e culturais e uso de celulares (54%); Individual 15 Aquisição de aparelhos, máquinas e outras utilidades de uso doméstico (40%) [outro conteúdo]; Individual 27 Aquisição de jornais, revistas e passatempos impressos (4%); Individual 33 Aquisição de brinquedos e material de recreação (1%)"
 41006,2002,2008,0,8.6,Individual 48 Despesas com Contribuições e Transferência Financeiras (100%),"Individual 48 Contribuições, transferências e encargos financeiros (91%); Individual 47 Outros Imóveis (9%) [outro conteúdo]"
 34007,2002,2008,8.5,0,"Individual 50 Despesas com Documentação, Seguro com Veículos (83%); Individual 43 Despesas com Acessórios e Manutenção de Veículos (8%); Individual 23 Despesas com Transportes (8%)","Individual 50 Veículos: documentação, seguro e outros (84%); Individual 23 Transportes coletivos e próprios (16%)"
 31006,2002,2008,5.8,0,Coletivo 7 Despesas com Serviços e Taxas do Domicílio (100%),Coletivo 6 Serviços e taxas do domicílio principal (100%)
@@ -327,7 +330,7 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 37007,2008,2017,100.1,0,"Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes a educação (100%)","Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes à educação (100%)"
 38007,2008,2017,0,100.1,"Individual 16 Aquisição de ferramentas, animais domésticos, equipamentos musicais e de acampamento (100%)","Individual 43 Aquisição de brinquedos e jogos, material de caça e pesca, material esportivo e de recreação e instrumentos musicais (100%) [outro conteúdo]"
 40002,2008,2017,100.1,0.5,Individual 22 Comunicações (100%),Individual 25 Comunicações (99%); Individual 44 Telefones celulares e acessórios (0%) [outro conteúdo]
-43001,2008,2017,100.1,0,"Individual 48 Contribuições, transferências e encargos financeiros (100%)","Individual 48 Pagamento de empréstimos, encargos financeiros, previdências, contribuições e transferências (100%)"
+40005,2008,2017,100.1,0,Individual 47 Outros Imóveis (100%),Individual 47 Outros imóveis (100%)
 35001,2008,2017,0,100,Individual 30 Aquisição de artigos de higiene pessoal e maquiagem (100%),"Individual 30 Aquisição de artigos de maquiagem, higiene e cuidados pessoais (100%) [outro conteúdo]"
 35002,2008,2017,84.4,100,Caderneta (84%); Individual 30 Aquisição de artigos de higiene pessoal e maquiagem (16%),"Individual 30 Aquisição de artigos de maquiagem, higiene e cuidados pessoais (100%) [outro conteúdo]"
 35003,2008,2017,100,100,Caderneta (100%),"Individual 30 Aquisição de artigos de maquiagem, higiene e cuidados pessoais (100%) [outro conteúdo]"
@@ -335,7 +338,7 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 35006,2008,2017,0,100,Individual 29 Aquisição de produtos famacêuticos (100%),"Individual 30 Aquisição de artigos de maquiagem, higiene e cuidados pessoais (100%) [outro conteúdo]"
 37001,2008,2017,100,0,"Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes a educação (100%)","Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes à educação (100%)"
 37004,2008,2017,100,0,"Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes a educação (100%)","Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes à educação (100%)"
-37006,2008,2017,100,0.4,"Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes a educação (97%); Individual 48 Contribuições, transferências e encargos financeiros (3%)","Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes à educação (99%)"
+37006,2008,2017,100,0.4,"Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes a educação (97%); Individual 48 Contribuições, transferências e encargos financeiros (3%)","Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes à educação (97%); Individual 48 Pagamento de empréstimos, encargos financeiros, previdências, contribuições e transferências (2%)"
 38002,2008,2017,100,0,"Individual 46 Aquisição de jóias, relógios, aparelhos e acessórios de telefonia celular (100%)",Individual 44 Telefones celulares e acessórios (100%)
 38011,2008,2017,100,100,"Individual 28 Diversões, ingressos para eventos esportivos e culturais e uso de celulares (100%)","Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes à educação (100%) [outro conteúdo]"
 38012,2008,2017,100,0,Individual 33 Aquisição de brinquedos e material de recreação (100%),"Individual 43 Aquisição de brinquedos e jogos, material de caça e pesca, material esportivo e de recreação e instrumentos musicais (100%)"
@@ -344,11 +347,11 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 41003,2008,2017,100,100,"Individual 44 Serviços bancários, de cartório, de advogado, de despachante e similares (100%)","Individual 26 Juros e taxas de cartão de crédito, cheque especial e outros serviços bancários (100%) [outro conteúdo]"
 41004,2008,2017,100,0.1,"Individual 48 Contribuições, transferências e encargos financeiros (100%)","Individual 48 Pagamento de empréstimos, encargos financeiros, previdências, contribuições e transferências (100%)"
 41005,2008,2017,100,0,"Individual 48 Contribuições, transferências e encargos financeiros (100%)","Individual 48 Pagamento de empréstimos, encargos financeiros, previdências, contribuições e transferências (100%)"
-41006,2008,2017,100,24.8,"Individual 48 Contribuições, transferências e encargos financeiros (91%); Individual 47 Outros Imóveis (9%)","Individual 48 Pagamento de empréstimos, encargos financeiros, previdências, contribuições e transferências (75%); Coletivo 10 Aluguel, impostos e outras taxas do domicílio principal (25%) [outro conteúdo]"
-42003,2008,2017,100,0,"Individual 48 Contribuições, transferências e encargos financeiros (59%); Individual 47 Outros Imóveis (41%)","Individual 48 Pagamento de empréstimos, encargos financeiros, previdências, contribuições e transferências (100%)"
+41006,2008,2017,100,25.8,"Individual 48 Contribuições, transferências e encargos financeiros (91%); Individual 47 Outros Imóveis (9%)","Individual 48 Pagamento de empréstimos, encargos financeiros, previdências, contribuições e transferências (74%); Coletivo 10 Aluguel, impostos e outras taxas do domicílio principal (26%) [outro conteúdo]"
+42003,2008,2017,100,0,"Individual 48 Contribuições, transferências e encargos financeiros (59%); Individual 47 Outros Imóveis (41%)","Individual 47 Outros imóveis (75%); Individual 48 Pagamento de empréstimos, encargos financeiros, previdências, contribuições e transferências (25%)"
+43001,2008,2017,100,0,"Individual 48 Contribuições, transferências e encargos financeiros (100%)","Individual 48 Pagamento de empréstimos, encargos financeiros, previdências, contribuições e transferências (100%)"
 48002,2008,2017,100,99.9,"Individual 16 Aquisição de ferramentas, animais domésticos, equipamentos musicais e de acampamento (100%)",Coletivo 13 Aquisição e tratamento de animais domésticos (100%) [outro conteúdo]
 38001,2008,2017,99.9,0,Individual 33 Aquisição de brinquedos e material de recreação (100%),"Individual 43 Aquisição de brinquedos e jogos, material de caça e pesca, material esportivo e de recreação e instrumentos musicais (100%)"
-40005,2008,2017,99.9,0,Individual 47 Outros Imóveis (100%),Individual 47 Outros imóveis (100%)
 32004,2008,2017,99.7,0.3,"Individual 15 Aquisição de aparelhos, máquinas e outras utilidades de uso doméstico (99%)","Coletivo 15 Aquisição de aparelhos, máquinas e outras utilidades elétricas de uso doméstico (93%); Coletivo 16 Aquisição de aparelhos, máquinas e outras utilidades não elétricas de uso doméstico (7%)"
 32005,2008,2017,99.1,0,"Coletivo 9 Consertos e manutenção de móveis, aparelhos, máquinas e utensílios de uso doméstico (99%)","Coletivo 9 Consertos, manutenção e aluguel de móveis, aparelhos, máquinas e utensílios de uso doméstico (99%)"
 34007,2008,2017,94.8,0,"Individual 50 Veículos: documentação, seguro e outros (84%); Individual 23 Transportes coletivos e próprios (16%)","Individual 50 Documentação, seguro e outras taxas ou serviços de veículos (95%); Individual 23 Transportes coletivos e próprios (5%)"
@@ -382,11 +385,11 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 46002,2017,2024,0,100,"Rendimento 54 Programas de transferência de renda, Aposentadoria, pensões, auxílios, outros rendimentos habituais e deduções (100%)","Rendimento 7 Aluguel, pensão alimentícia e outros rendimentos habituais (100%) [outro conteúdo]"
 45002,2017,2024,0,99.9,"Rendimento 54 Programas de transferência de renda, Aposentadoria, pensões, auxílios, outros rendimentos habituais e deduções (93%); Rendimento 55 Outros rendimentos, receitas, empréstimos e deduções esporádicas (7%)","Rendimento 6 Aposentadoria, pensão e outros benefícios sociais (93%) [outro conteúdo]; Rendimento 8 13º, 14º de aposentadorias, pensões e outros benefícios da previdência (7%) [outro conteúdo]"
 45004,2017,2024,0,99.9,"Rendimento 54 Programas de transferência de renda, Aposentadoria, pensões, auxílios, outros rendimentos habituais e deduções (100%)","Rendimento 7 Aluguel, pensão alimentícia e outros rendimentos habituais (99%) [outro conteúdo]; Rendimento 8 13º, 14º de aposentadorias, pensões e outros benefícios da previdência (1%) [outro conteúdo]"
-45005,2017,2024,0,99.9,"Rendimento 54 Programas de transferência de renda, Aposentadoria, pensões, auxílios, outros rendimentos habituais e deduções (86%); Rendimento 55 Outros rendimentos, receitas, empréstimos e deduções esporádicas (14%)","Rendimento 5 Bolsa Família, BPC-LOAS e outros programas de transferência de renda (94%) [outro conteúdo]; Rendimento 6 Aposentadoria, pensão e outros benefícios sociais (5%) [outro conteúdo]; Rendimento 3 Outros rendimentos habituais de trabalho (2%) [outro conteúdo]"
 47005,2017,2024,0,99.9,"Rendimento 55 Outros rendimentos, receitas, empréstimos e deduções esporádicas (100%)","Rendimento 4 13º, férias e outros rendimentos esporádicos ou irregulares de trabalho (100%) [outro conteúdo]"
 37007,2017,2024,0,99.8,"Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes à educação (100%)",Individual 29 Academia e atividades físicas (100%) [outro conteúdo]
+45005,2017,2024,0,99.8,"Rendimento 54 Programas de transferência de renda, Aposentadoria, pensões, auxílios, outros rendimentos habituais e deduções (83%); Rendimento 55 Outros rendimentos, receitas, empréstimos e deduções esporádicas (16%)","Rendimento 5 Bolsa Família, BPC-LOAS e outros programas de transferência de renda (89%) [outro conteúdo]; Rendimento 6 Aposentadoria, pensão e outros benefícios sociais (8%) [outro conteúdo]; Rendimento 3 Outros rendimentos habituais de trabalho (3%) [outro conteúdo]"
 39005,2017,2024,75.8,61.1,Individual 31 Serviços de cuidados pessoais e outros (100%),"Individual 10 Serviços de cuidados pessoais (39%); Individual 29 Academia e atividades físicas (30%) [outro conteúdo]; Individual 11 Serviços de costureira, sapateiro, chaveiro, tatuagem e outros (23%) [outro conteúdo]; Individual 25 Telefones celulares e acessórios (7%) [outro conteúdo]; Individual 12 Aquisição de livros não didáticos, artigos de papelaria, material para fotografia e gravação (1%) [outro conteúdo]"
-47004,2017,2024,0,53.7,"Rendimento 54 Programas de transferência de renda, Aposentadoria, pensões, auxílios, outros rendimentos habituais e deduções (54%); Rendimento 55 Outros rendimentos, receitas, empréstimos e deduções esporádicas (46%)","Rendimento 9 Outros rendimentos esporádicos ou irregulares de outras fontes (46%); Rendimento 7 Aluguel, pensão alimentícia e outros rendimentos habituais (43%) [outro conteúdo]; Rendimento 6 Aposentadoria, pensão e outros benefícios sociais (6%) [outro conteúdo]; Rendimento 3 Outros rendimentos habituais de trabalho (3%) [outro conteúdo]; Rendimento 8 13º, 14º de aposentadorias, pensões e outros benefícios da previdência (2%) [outro conteúdo]"
+47004,2017,2024,0,50.1,"Rendimento 54 Programas de transferência de renda, Aposentadoria, pensões, auxílios, outros rendimentos habituais e deduções (55%); Rendimento 55 Outros rendimentos, receitas, empréstimos e deduções esporádicas (45%)","Rendimento 9 Outros rendimentos esporádicos ou irregulares de outras fontes (50%); Rendimento 7 Aluguel, pensão alimentícia e outros rendimentos habituais (47%) [outro conteúdo]; Rendimento 3 Outros rendimentos habituais de trabalho (2%) [outro conteúdo]; Rendimento 8 13º, 14º de aposentadorias, pensões e outros benefícios da previdência (1%) [outro conteúdo]"
 38001,2017,2024,32.3,32.3,"Individual 43 Aquisição de brinquedos e jogos, material de caça e pesca, material esportivo e de recreação e instrumentos musicais (100%)","Individual 24 Aquisição de brinquedos e jogos, material esportivo e de recreação, material de caça e pesca e instrumentos musicais (68%); Coletivo 11 Aquisição de aparelhos, máquinas e outras utilidades elétricas de uso doméstico (26%) [outro conteúdo]; Individual 30 Cursos, livros didáticos, revistas técnicas e outros itens referentes à educação (7%) [outro conteúdo]"
 38003,2017,2024,0,22.9,"Individual 27 Aquisição de jornais, revistas não técnicas e passatempos impressos (70%); Individual 32 Aquisição de artigos de papelaria e livros não didáticos (30%)","Individual 12 Aquisição de livros não didáticos, artigos de papelaria, material para fotografia e gravação (77%); Individual 6 Correios, aquisição e assinatura de jornais, revistas não técnicas e passatempos impressos (23%) [outro conteúdo]"
 48001,2017,2024,16.7,0,Caderneta (95%); Coletivo 13 Aquisição e tratamento de animais domésticos (6%),Caderneta (83%); Coletivo 3 Aquisição e tratamento de animais domésticos (17%)
@@ -395,7 +398,6 @@ cod_harmo,de,para,pct_coleta,pct_quadro,quadros_antes,quadros_depois
 16202,2017,2024,10.7,0,"Individual 49 Cursos, livros didáticos, revistas técnicas e outros itens referentes à educação (89%); Individual 24 Alimentação fora de casa (11%)","Individual 30 Cursos, livros didáticos, revistas técnicas e outros itens referentes à educação (100%)"
 35004,2017,2024,10.1,0,"Individual 30 Aquisição de artigos de maquiagem, higiene e cuidados pessoais (90%); Caderneta (10%)","Individual 9 Aquisição de artigos de maquiagem, higiene e cuidados pessoais (100%)"
 40006,2017,2024,7.5,0,"Individual 45 Cerimônias familiares, religiosas, festas e recepções (50%); Coletivo 12 Outros itens do domicílio principal com serviços públicos, privados e habitação (31%); Individual 40 Serviços de cartório, advogado, despachante e similares (11%); Coletivo 13 Aquisição e tratamento de animais domésticos (8%)","Coletivo 8 Aquisição, locação e seguro do imóvel e outros serviços e taxas do domicílio principal (50%); Individual 26 Cerimônias familiares, religiosas, eventos e recepções (39%); Coletivo 3 Aquisição e tratamento de animais domésticos (8%); Individual 20 Serviços de cartório, advogado, despachante e similares (2%); Individual 12 Aquisição de livros não didáticos, artigos de papelaria, material para fotografia e gravação (1%)"
-41006,2017,2024,0,7.4,"Individual 48 Pagamento de empréstimos, encargos financeiros, previdências, contribuições e transferências (75%); Coletivo 10 Aluguel, impostos e outras taxas do domicílio principal (25%)","Individual 33 Pagamento de empréstimos, encargos financeiros, previdências, seguros, contribuições e transferências (92%); Individual 30 Cursos, livros didáticos, revistas técnicas e outros itens referentes à educação (7%) [outro conteúdo]"
 44002,2017,2024,0,5.3,"Rendimento 53 Rendimento do Trabalhos/Pessoas Ocupadas. (93%); Rendimento 55 Outros rendimentos, receitas, empréstimos e deduções esporádicas (7%)","Rendimento 2 Rendimentos do trabalho (último rendimento bruto mensal) (95%); Rendimento 4 13º, férias e outros rendimentos esporádicos ou irregulares de trabalho (5%) [outro conteúdo]"
 40002,2017,2024,0.5,4.8,Individual 25 Comunicações (99%); Individual 44 Telefones celulares e acessórios (0%),"Individual 6 Correios, aquisição e assinatura de jornais, revistas não técnicas e passatempos impressos (95%); Individual 7 Serviços de streaming, ingressos para atividades culturais, esportivas, recreativas e outros serviços (5%) [outro conteúdo]"
 36010,2017,2024,2.9,2.9,Individual 42 Serviços de assistência à saúde (55%); Individual 29 Aquisição de produtos farmacêuticos (45%),"Individual 22 Consultas, exames, hospitalização, materiais e outros serviços de assistência à saúde (83%); Individual 8 Aquisição de medicamentos e outros produtos para prevenção e tratamento da saúde (14%); Individual 23 Plano de assistência médica ou odontológica (3%) [outro conteúdo]"
