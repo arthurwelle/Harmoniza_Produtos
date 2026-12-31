@@ -122,6 +122,7 @@ Cod_harmo,nome,nivel1,nivel2,status,criado_em,extinto_em,substituido_por,nome_or
 07503,Salsicha,7. Carnes,7.5 Carnes suínas outras,ativo,base,,,x.x.x Salsichax.x.x Salsicha comum
 07504,Toucinho,7. Carnes,7.5 Carnes suínas outras,ativo,base,,,x.x.x Toucinho frescox.x.x Toucinho defumadox.x.x Toucinho
 07506,Outras carnes suínas salgadas e embutidos,7. Carnes,7.5 Carnes suínas outras,ativo,base,,,x.x.xx Outrasx.x.x Cane salgada não especificadax.x.x Costela de porco salgadax.x.x Paiox.x.x Pé de porco salgadox.x.x Salame
+07507,Salame,7. Carnes,7.5 Carnes suínas outras,ativo,2026-12-30_arthurwelle_fila-m-consumo,,,
 07601,Linguiça,7. Carnes,7.6 Carnes de outros animais,ativo,base,,,x.x.x Linguiça
 07602,Carnes de outros animais,7. Carnes,7.6 Carnes de outros animais,ativo,base,,,x.x.x Outrasx.x.x Carne de cabritox.x.x Carne de carneiro
 08101,Bovina Fígado,7. Carnes,7.7 Vísceras,ativo,base,,,x.x.x Bovina Fígado
@@ -322,17 +323,20 @@ Cod_harmo,nome,nivel1,nivel2,status,criado_em,extinto_em,substituido_por,nome_or
 44002,Empregador,44. Rendimento_do_trabalho,Rendimento_do_trabalho,ativo,base,,,Empregador
 44003,Conta propria,44. Rendimento_do_trabalho,Rendimento_do_trabalho,ativo,base,,,Conta_propria
 44004,Trabalho Nao remunerado,44. Rendimento_do_trabalho,Rendimento_do_trabalho,ativo,base,,,Trabalho_Nao_remunerado
+44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",44. Rendimento_do_trabalho,Rendimento_do_trabalho,ativo,2026-12-30_arthurwelle_fila-m-rendas,,,
 45001,Aposentadoria prev publica,45. Transferencia,Transferencia,ativo,base,,,Aposentadoria_prev_publica
 45002,Aposentadoria prev privada,45. Transferencia,Transferencia,ativo,base,,,Aposentadoria_prev_privada
 45003,Bolsa de estudo,45. Transferencia,Transferencia,ativo,base,,,Bolsa_de_estudo
 45004,Pensao aliment mesada doacao,45. Transferencia,Transferencia,ativo,base,,,Pensao_aliment_mesada_doacao
 45005,Transferencias transitorias,45. Transferencia,Transferencia,ativo,base,,,Transferencias_transitorias
+45006,"Benefícios por doença, acidente e outros riscos",45. Transferencia,Transferencia,ativo,2026-12-30_arthurwelle_fila-m-rendas,,,
 46001,Aluguel de bens imoveis,46. Rendimento_de_aluguel,Rendimento_de_aluguel,ativo,base,,,Aluguel_de_bens_imoveis
 46002,Aluguel de bens moveis,46. Rendimento_de_aluguel,Rendimento_de_aluguel,ativo,base,,,Aluguel_de_bens_moveis
 47001,Vendas esporadicas,47. Outros_rendimentos,Outros_rendimentos,ativo,base,,,Vendas_esporadicas
 47002,Emprestimos,47. Outros_rendimentos,Outros_rendimentos,ativo,base,,,Emprestimos
 47003,Aplicacoes de capital,47. Outros_rendimentos,Outros_rendimentos,ativo,base,,,Aplicacoes_de_capital
 47004,Outros renda,47. Outros_rendimentos,Outros_rendimentos,ativo,base,,,Outros_renda
+47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",47. Outros_rendimentos,Outros_rendimentos,ativo,2026-12-30_arthurwelle_fila-m-rendas,,,
 48001,Bens para animais,40. Despesas_diversas,Despesas_diversas,ativo,2026-11-19_claude-v4_animais-drive-cynthia,,,
 48002,Serviços para animais,40. Despesas_diversas,Despesas_diversas,ativo,2026-11-19_claude-v4_animais-drive-cynthia,,,
 88888,Inventário,88. Inventário,Inventário,ativo,base,,,Inventário

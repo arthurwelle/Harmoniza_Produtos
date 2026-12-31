@@ -5,6 +5,7 @@ gengiva,gengiva_bebe,1987:29;1995:29;2002:29;2008:29;2017:29;2024:408,,"medicame
 mamadeira|chupeta|\bbicos?\b|chuca|mordedor|borracha (de|para) (morder|denticao)|cuidado com bebe|produtos para bebe,bebe_artigo,1987:29;1995:29;2002:29;2008:29;2017:29;2024:408,,"mamadeira, chupeta, mordedor"
 curativo|algodao|atadura|esparadrapo|gaze|ban daid|luva cirurgica|fita adesiva,material_curativo,1987:29;1995:29;2002:29;2008:29;2017:29;2024:408,,
 amon[ie]a,amonia,1987:29;1995:29;2002:29;2008:29;2017:29;2024:408,,
+alcoolismo|tabagismo,tratamento_dependencia,1987:29;1995:29;2002:29;2008:29;2017:29;2024:408,,"tratamento de alcoolismo e tabagismo; antes do antisséptico, cuja regra pega alcool (Arthur, Fila M, 2026-12-30)"
 anti ?septico|antiseptico|desinfetante|mercurio|merthiol|^iodo$|agua (boricada|oxigenada|destilada)|alcool|^eter$|tintura de roma|violeta,antisseptico,1987:29;1995:29;2002:29;2008:29;2017:29;2024:408,,"antisséptico e desinfetante tópico"
 aplicacao de injecao,aplicacao_injecao,,,
 seringa|agulha|garrote|material de injecao,material_injecao,1987:29;1995:29;2002:29;2008:29;2017:29;2024:408,,

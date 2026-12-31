@@ -1,10 +1,10 @@
 {
   "gerado_em": "2026-12-30",
-  "commit": "8aac555 2026-12-30 Merge onda 2026-12-29_arthurwelle_cursos-e-esporte",
-  "folhas": 338,
+  "commit": "9fc471a 2026-12-30 onda 2026-12-30 fila-m-consumo: veredictos da Fila M (ADR 0017, 0020)",
+  "folhas": 342,
   "produtos": 53758,
   "celulas": 25683,
-  "decisoes_aplicadas": 7987,
+  "decisoes_aplicadas": 8545,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -289,6 +289,16 @@
     {
       "onda": "2026-12-30_arthurwelle_armas",
       "tipo": "familia",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-30_arthurwelle_fila-m-consumo",
+      "tipo": "global",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-30_arthurwelle_fila-m-rendas",
+      "tipo": "global",
       "autor": "arthurwelle"
     },
     {
