@@ -1,21 +1,18 @@
 cel,grupo,tipo,valor,outros,conceitos,itens
-1987:1018,32001,E,0.0451092,32003,~artigo jardinagem planta semente suporte terra vaso xaxim;~natural planta;~podao;~semente;~planta suporte;~terra vegetal;~podadeira tesoura;~planta vaso;~xaxim,"ARTIGOS DE JARDINAGEM (PLANTAS, TERRA, SEMENTES, XAXIM, VASO, SUPORTE PARA PLANTA, ETC.) / PLANTAS NATURAIS / PODÃO / SEMENTES / SUPORTE PARA PLANTA / TERRA VEG"
+1987:1018,32001,E,0.045112320000000004,32003,~artigo jardinagem planta semente suporte terra vaso xaxim;~natural planta;~podao;~semente;~planta suporte;~terra vegetal;~podadeira tesoura;~planta vaso;~xaxim,"ARTIGOS DE JARDINAGEM (PLANTAS, TERRA, SEMENTES, XAXIM, VASO, SUPORTE PARA PLANTA, ETC.) / PLANTAS NATURAIS / PODÃO / SEMENTES / SUPORTE PARA PLANTA / TERRA VEG"
 1987:1104,32001,E,0.0,40003,~exumacao;~osso transferencia,EXUMAÇÃO / TRANSFERENCIA DE OSSOS
 1987:1579,32004,M,0.0,32003,~agua d garrafao gelagua,GELAGUA (PARA GARRAFÃO D'AGUA)
-1987:1649,32003,E,0.00697394,32004,~agricola ancinho;~cavadeira;~agricola ancinho cavadeira enxada;~foice;~capim maquina picar;~macaxeira maquina ralar;~cana moenda;~cabra pe;~capim picadora;~picareta;~agrotoxico pulverizador;~macaxeira raladora;~tercado,"ANCINHO AGRICOLA / CAVADEIRA / ENXADA, CAVADEIRA, ANCINHO AGRICOLA / FOICE / MAQUINA DE PICAR CAPIM / MAQUINA DE RALAR MACAXEIRA / MOENDA DE CANA / PE-DE-CABRA "
+1987:1649,32003,E,0.00697442,32004,~agricola ancinho;~cavadeira;~agricola ancinho cavadeira enxada;~foice;~capim maquina picar;~macaxeira maquina ralar;~cana moenda;~cabra pe;~capim picadora;~picareta;~agrotoxico pulverizador;~macaxeira raladora;~tercado,"ANCINHO AGRICOLA / CAVADEIRA / ENXADA, CAVADEIRA, ANCINHO AGRICOLA / FOICE / MAQUINA DE PICAR CAPIM / MAQUINA DE RALAR MACAXEIRA / MOENDA DE CANA / PE-DE-CABRA "
 1987:1657,32004,M,0.0,32003,~balanca banheiro;~balanca pessoa,BALANÇA DE BANHEIRO / BALANÇA PARA PESSOAS
-1987:2803,37005,E,0.12049920000000001,38005,papelaria;carnaval_artigo,AGENDA / ARRANJO PARA BOLO / BANDEIRINHAS PARA FESTA / BLOCO DE PAPEL / CARTOLINA / CARTÃO DE ANIVERSARIO / CARTÃO DE NATAL / CARTÃO DE VISITA / CLIPS / COLA / 
-1987:2807,38005,M,0.00155128,37005,album_foto,ALBUM DE FOTOGRAFIAS
-1987:2901,36001,E,2.12905,36009,antisseptico;remedio,"ALCOOL (MEDICAMENTO) (POF4) / ANALGESICO (COMPRIMIDO E LIQUIDO) / COMPRIMIDO (ANTIGRIPAL, ANTIACIDO, ANTITERMICO, ETC.) / INJEÇÃO / POMADA / REMEDIOS / XAROPE"
-1987:2908,36010,E,0.00321648,36001,anticoncepcional;preservativo,ANTICONCEPCIONAL DE QUALQUER TIPO / DIU (ANTICONCEPCIONAL) / PRESERVATIVO
+1987:2803,37005,E,0.12047232000000001,38005,papelaria;carnaval_artigo,AGENDA / ARRANJO PARA BOLO / BANDEIRINHAS PARA FESTA / BLOCO DE PAPEL / CARTOLINA / CARTÃO DE ANIVERSARIO / CARTÃO DE NATAL / CARTÃO DE VISITA / CLIPS / COLA / 
+1987:2901,36001,E,2.1292,36009,antisseptico;remedio,"ALCOOL (MEDICAMENTO) (POF4) / ANALGESICO (COMPRIMIDO E LIQUIDO) / COMPRIMIDO (ANTIGRIPAL, ANTIACIDO, ANTITERMICO, ETC.) / INJEÇÃO / POMADA / REMEDIOS / XAROPE"
+1987:2908,36010,E,0.00321672,36001,anticoncepcional;preservativo,ANTICONCEPCIONAL DE QUALQUER TIPO / DIU (ANTICONCEPCIONAL) / PRESERVATIVO
 1987:3012,35004,E,0.0,35002,uso_pessoal;cabelo_produto,LOÇÃO TONICA OU TONIFICANTE / OLEO PARA CABELO / USO DIORF (PRODUTOS PARA CABELO - USO PESSOAL)
-1987:3205,38009,E,0.40968256999999997,38010,clube_mensalidade;aluguel_midia,"ASSOCIAÇÃO RECREATIVA / CLUBE (MENSALIDADE, TAXA) / VIDEO CLUBE (TAXA)"
-1987:3305,38001,E,0.0423507,38009,equip_esportivo;patins_skate,"BODY BOARDING (PRANCHA DE SURF) / MOREY BOGGIES (PRANCHA DE SURF) / PATINS, SKATES, VELOCIPEDES, ETC. / PRANCHA DE SURF / SKATE / VELOCIPEDE"
-1987:4015,40006,M,0.00159492,39004,~pulseira relogio,PULSEIRA PARA RELOGIO
-1987:4024,40006,M,0.00691132,41004,~caixinha gorjeta,CAIXINHA OU GORJETA / GORJETA OU CAIXINHA
-1987:4026,40006,M,0.00079746,32003,~bateria relogio,BATERIA PARA RELOGIO
-1987:4301,37001,E,1.49079216,37002,pre_escola;ensino_fundamental;ensino_medio;superior_graduacao,CURSO PRE-ESCOLAR / CURSO REGULAR DE 1º GRAU / CURSO REGULAR DE 2º GRAU / CURSO REGULAR DE 3º GRAU
-1987:4302,37003,E,0.4730884,37001;37007,autoescola;aula_esporte;curso_informatica;curso_artes;supletivo,AUTO-ESCOLA / CURSO DE BALE / CURSO DE DATILOGRAFIA / CURSO DE DIREÇÃO DE VEICULOS / CURSO DE GINASTICA / CURSO DE IOGA / CURSO DE MOTORISTA / CURSO DE MUSICA /
+1987:3205,38009,E,0.40970666,38010,clube_mensalidade;aluguel_midia,"ASSOCIAÇÃO RECREATIVA / CLUBE (MENSALIDADE, TAXA) / VIDEO CLUBE (TAXA)"
+1987:3305,38001,E,0.042353640000000005,38009,equip_esportivo;patins_skate,"BODY BOARDING (PRANCHA DE SURF) / MOREY BOGGIES (PRANCHA DE SURF) / PATINS, SKATES, VELOCIPEDES, ETC. / PRANCHA DE SURF / SKATE / VELOCIPEDE"
+1987:4026,40006,M,0.00102952,32003,~bateria relogio,BATERIA PARA RELOGIO
+1987:4301,37001,E,1.4908979800000002,37002,pre_escola;ensino_fundamental;ensino_medio;superior_graduacao,CURSO PRE-ESCOLAR / CURSO REGULAR DE 1º GRAU / CURSO REGULAR DE 2º GRAU / CURSO REGULAR DE 3º GRAU
+1987:4302,37003,E,0.4731151,37001;37007,autoescola;aula_esporte;curso_informatica;curso_artes;supletivo,AUTO-ESCOLA / CURSO DE BALE / CURSO DE DATILOGRAFIA / CURSO DE DIREÇÃO DE VEICULOS / CURSO DE GINASTICA / CURSO DE IOGA / CURSO DE MOTORISTA / CURSO DE MUSICA /
 1987:4812,43001,E,0.0,37006,financiamento_educacao;emprestimo_pagamento,CREDITO EDUCATIVO (PAGAMENTO) / EMPRESTIMO (PAGAMENTO) / PAGAMENTO DE CREDITO EDUCATIVO / PAGAMENTO DE EMPRESTIMO
 1987:4828,41006,M,0.0,41002,previdencia_publica_contribuicao,ALISTAMENTO MILITAR (MULTA) / MULTA DE ALISTAMENTO MILITAR
 1987:5404,41002,M,0.0,41001,deducao_outra,"CONTRIBUIÇÃO PARA PREVIDENCIA PUBLICA (FEDERAL, IAPAS, ESTADUAL, MUNICIPAL E MILITAR)"
@@ -24,62 +21,45 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 1987:5525,45005,M,0.0,47002,emprestimo_recebido,CREDITO-EDUCATIVO
 1987:5533,47004,E,0.0,45005,rendimento_outro;programa_social,CARNET PNL (LEITE) / PNL (CARNET) (LEITE)
 1987:6335,01199,E,4.432e-05,13210,~gergelim grao;~gergelim semente,GERGELIM (GRÃO) / GERGELIM (SEMENTE) / SEMENTE DE GERGELIM
-1987:6402,05206,E,4.121e-05,05105,~croquinho;~arroz floco,CROQUINHOS / FLOCOS DE ARROZ
+1987:6402,05206,E,4.122e-05,05105,~croquinho;~arroz floco,CROQUINHOS / FLOCOS DE ARROZ
 1987:6406,05202,E,0.04255,05104,~creme milho;~farinha milho;~flor milho;~fuba;~fuba milho;~massa milho;~canjica massa;~milharina;~fuba puba;~milho puba;~milho semola,CREME DE MILHO / FARINHA DE MILHO / FLOR DE MILHO / FUBA / FUBA DE MILHO / MASSA DE MILHO / MASSA PARA CANJICA / MILHARINA / PUBA DE FUBA / PUBA DE MILHO / SEMO
 1987:6420,05104,E,0.028860629999999995,05206;16113,~alimentar complemento qualquer sabor;~alimentar composto qualquer sabor;~farinha lactea;~farinha vitaminada;~gevral;~complemento lecitina soja vitaminico;~meritene;~proteina soja;~proteina vegetal;~proteinac;~sustagem,COMPLEMENTO ALIMENTAR DE QUALQUER SABOR / COMPOSTO ALIMENTAR DE QUALQUER SABOR / FARINHA LACTEA / FARINHA VITAMINADA / GEVRAL / LECITINA (COMPLEMENTO VITAMINICO
-1987:6421,05206,E,0.02270671,05104,~alimento cereal infanti quatro;~cereal extrato;~cereal floco;~cereal matinal musli;~neston;~vitafloco,ALIMENTOS INFANTIS QUATRO CEREAIS / EXTRATO DE CEREAIS / FLOCOS DE CEREAIS / MUSLI (CEREAL MATINAL) / NESTON / VITAFLOCOS
-1987:6435,16103,M,0.0,05105,~batata caixa pure,PURE DE BATATA EM CAIXA
+1987:6421,05206,E,0.02271222,05104,~alimento cereal infanti quatro;~cereal extrato;~cereal floco;~cereal matinal musli;~neston;~vitafloco,ALIMENTOS INFANTIS QUATRO CEREAIS / EXTRATO DE CEREAIS / FLOCOS DE CEREAIS / MUSLI (CEREAL MATINAL) / NESTON / VITAFLOCOS
 1987:6441,05105,M,0.0,05103,~gluten,GLUTEN
 1987:6443,05105,M,4.37e-05,05103,~fibra trigo,FIBRA DE TRIGO
 1987:6536,02201,E,0.0005126000000000001,02202,~abobora agua d;~abobora praia;~abobora verde,ABOBORA D'AGUA / ABOBORA DA PRAIA / ABOBORA VERDE
-1987:6555,02212,M,0.0013816800000000001,02211,~ervilha vagem,ERVILHA (EM VAGEM) / ERVILHA DE VAGEM
 1987:6621,03118,M,0.004464000000000001,03111,~galego laranja limao sanguinea;~balao limao;~bergamota limao;~boi limao;~galego limao;~limao verdadeiro;~limao vermelho;~03118:limao vinagre,LARANJA SANGUINEA (LIMÃO GALEGO) / LIMÃO BALÃO / LIMÃO BERGAMOTA / LIMÃO BOI / LIMÃO GALEGO / LIMÃO VERDADEIRO / LIMÃO VERMELHO / LIMÃO VINAGRE
 1987:6718,12103,E,0.00839864,12302,~adocante artificial;~dextrosol;~nidex;~sacarina;~sucaril;~suita,ADOÇANTES ARTIFICIAIS / DEXTROSOL / NIDEX / SACARINA / SUCARIL / SUITA
 1987:6720,12103,M,0.00039888000000000006,12204,~acucar creme;~glace;~glacucar;~merengue,CREME DE AÇUCAR / GLACE / GLAÇUCAR / MERENGUE
-1987:6725,12204,E,0.0006300300000000001,12302,~doce infanti marca pote qualquer sabor;~infanti marca qualquer sabor sobremesa,DOCES INFANTIS EM POTE DE QUALQUER MARCA E SABOR / SOBREMESAS INFANTIS DE QUALQUER MARCA E SABOR
-1987:6729,12204,M,0.00042002,01102,~cuscuz;~arroz cuscuz;~carima cuscuz;~cuscuz fuba;~cuscuz goma;~cuscuz mandioca;~cuscuz milho;~cuscuz tapioca,CUSCUZ / CUSCUZ DE ARROZ / CUSCUZ DE CARIMÃ / CUSCUZ DE FUBA / CUSCUZ DE GOMA / CUSCUZ DE MANDIOCA / CUSCUZ DE MILHO / CUSCUZ DE TAPIOCA
-1987:6733,12204,E,0.00294014,01199,~amanteigado amendoim;~amendoim caramelizado;~amendoim salgado;~amendoim torrado,AMENDOIM AMANTEIGADO / AMENDOIM CARAMELIZADO / AMENDOIM SALGADO / AMENDOIM TORRADO
-1987:6736,12201,M,0.0013653,12204,~brigadeiro,BRIGADEIRO
-1987:6737,12201,M,6.66e-05,12204,~bomba qualquer,BOMBA DE QUALQUER TIPO
-1987:6739,12201,M,0.000333,12204,~queijada;~queijadinha,QUEIJADA / QUEIJADINHA
-1987:6741,12204,E,0.0050402400000000005,12302,~cacarola italiana;~base doce ovo;~doce ovo;~amendoa doce ovo;~fio ovo;~anjo papo;~clara pastel santa;~quindim;~ovo schimier;~suspiro,CAÇAROLA ITALIANA / DOCE A BASE DE OVOS / DOCE DE OVOS / DOCE DE OVOS COM AMENDOA / FIOS DE OVOS / PAPO DE ANJO / PASTEIS DE SANTA CLARA / QUINDIM / SCHIMIER DE
-1987:6744,12201,M,0.0002331,12204,~canudinho recheado,CANUDINHO RECHEADO
+1987:6725,12204,E,0.0006312900000000001,12302,~doce infanti marca pote qualquer sabor;~infanti marca qualquer sabor sobremesa,DOCES INFANTIS EM POTE DE QUALQUER MARCA E SABOR / SOBREMESAS INFANTIS DE QUALQUER MARCA E SABOR
+1987:6729,12204,M,0.00042086,01102,~cuscuz;~arroz cuscuz;~carima cuscuz;~cuscuz fuba;~cuscuz goma;~cuscuz mandioca;~cuscuz milho;~cuscuz tapioca,CUSCUZ / CUSCUZ DE ARROZ / CUSCUZ DE CARIMÃ / CUSCUZ DE FUBA / CUSCUZ DE GOMA / CUSCUZ DE MANDIOCA / CUSCUZ DE MILHO / CUSCUZ DE TAPIOCA
+1987:6733,12204,E,0.0029460199999999997,01199,~amanteigado amendoim;~amendoim caramelizado;~amendoim salgado;~amendoim torrado,AMENDOIM AMANTEIGADO / AMENDOIM CARAMELIZADO / AMENDOIM SALGADO / AMENDOIM TORRADO
+1987:6741,12204,E,0.0050503200000000005,12302,~cacarola italiana;~base doce ovo;~doce ovo;~amendoa doce ovo;~fio ovo;~anjo papo;~clara pastel santa;~quindim;~ovo schimier;~suspiro,CAÇAROLA ITALIANA / DOCE A BASE DE OVOS / DOCE DE OVOS / DOCE DE OVOS COM AMENDOA / FIOS DE OVOS / PAPO DE ANJO / PASTEIS DE SANTA CLARA / QUINDIM / SCHIMIER DE
+1987:6744,12201,M,0.00023029999999999996,12204,~canudinho recheado,CANUDINHO RECHEADO
 1987:6747,12201,M,0.0,12204,~africano beijo;~beijo moca,BEIJO AFRICANO / BEIJO DE MOÇA
 1987:6856,13210,E,5.6200000000000004e-05,16104,~cebola pate;~cebola pure,PATE DE CEBOLA / PURE DE CEBOLA
-1987:6912,07208,E,0.013256640000000002,07205,~aba file;~capa file;~capa file fraldinha,ABA DE FILE / CAPA DE FILE / FRALDINHA (CAPA DE FILE)
-1987:6926,07203,E,0.007527029999999999,07103,~cupim;~boi cupim,CUPIM / CUPIM DE BOI
-1987:6968,07208,M,0.00036824000000000004,07205,~boi carne marica;~boi marica,CARNE MARICA DE BOI / MARICA DE BOI
 1987:6978,07208,M,0.0,08102,~boi cabeca casco frontal,CASCO DE BOI (FRONTAL DA CABEÇA) / FRONTAL DA CABEÇA (CASCO DE BOI)
-1987:6979,07103,M,0.00071432,07208,~carne churrasco kit,CARNE PARA CHURRASCO (KIT) / KIT DE CARNE PARA CHURRASCO
-1987:7034,09109,M,0.00039987,09103,~corvina peixe salgado,PEIXE SALGADO CORVINA
-1987:7035,09109,M,0.0009330299999999998,09103,~congelado corvina file peixe,PEIXE EM FILE CONGELADO CORVINA
-1987:7111,09108,E,0.029864720000000004,09109,~arenga branca inteiro peixe;~caicara inteiro peixe;~cardosa inteiro peixe;~charuto inteiro peixe;~inteiro macambe peixe;~inteiro macaca peixe;~09109:inteiro macaco peixe;~inteiro mane peixe;~inteiro maromba peixe;~inteiro massambe peixe;~inteiro mirim peixe;~inteiro mussolina peixe;~inteiro peixe sardinha;~branca inteiro peixe sardinha;~cascuda inteiro peixe sardinha;~dourada inteiro peixe sardinha;~imperial inteiro peixe sardinha;~inteiro lage peixe sardinha;~inteiro maromba peixe sardinha;~inteiro navalha peixe sardinha;~inteiro peixe prata sardinha;~inteiro peixe sardinha verdadeira,PEIXE INTEIRO ARENGA BRANCA / PEIXE INTEIRO CAIÇARA / PEIXE INTEIRO CARDOSA / PEIXE INTEIRO CHARUTO / PEIXE INTEIRO MACAMBE / PEIXE INTEIRO MACAÇA / PEIXE INTEI
-1987:7114,09107,M,0.000949,09108,~peixe salgado sardinha,PEIXE SALGADO SARDINHA
-1987:7115,09107,M,7.3e-05,09108,~congelado file peixe sardinha,PEIXE EM FILE CONGELADO SARDINHA
-1987:7116,09107,M,7.3e-05,09108,~defumado peixe sardinha,PEIXE DEFUMADO SARDINHA
-1987:8431,09201,M,0.00181109,09102,~agua braco camarao doce forte;~agua camarao castanho doce;~agua camarao doce;~agua camarao doce lagosta;~agua camarao doce zabumba;~agua camarao doce pitu;~zabumba,CAMARÃO BRAÇO FORTE (AGUA DOCE) / CAMARÃO CASTANHO (AGUA DOCE) / CAMARÃO DE AGUA DOCE / CAMARÃO LAGOSTA (AGUA DOCE) / CAMARÃO ZABUMBA (AGUA DOCE) / PITU (CAMARÃ
-1987:8432,09201,M,0.0,09102,~agua camarao casca doce,CAMARÃO DE AGUA DOCE SEM CASCA
-1987:8434,09201,M,0.0,09102,~agua camarao doce salgado,CAMARÃO DE AGUA DOCE SALGADO
+1987:6979,07103,M,0.00071436,07208,~carne churrasco kit,CARNE PARA CHURRASCO (KIT) / KIT DE CARNE PARA CHURRASCO
+1987:7111,09108,E,0.029853670000000002,09109,~arenga branca inteiro peixe;~caicara inteiro peixe;~cardosa inteiro peixe;~charuto inteiro peixe;~inteiro macambe peixe;~inteiro macaca peixe;~09109:inteiro macaco peixe;~inteiro mane peixe;~inteiro maromba peixe;~inteiro massambe peixe;~inteiro mirim peixe;~inteiro mussolina peixe;~inteiro peixe sardinha;~branca inteiro peixe sardinha;~cascuda inteiro peixe sardinha;~dourada inteiro peixe sardinha;~imperial inteiro peixe sardinha;~inteiro lage peixe sardinha;~inteiro maromba peixe sardinha;~inteiro navalha peixe sardinha;~inteiro peixe prata sardinha;~inteiro peixe sardinha verdadeira,PEIXE INTEIRO ARENGA BRANCA / PEIXE INTEIRO CAIÇARA / PEIXE INTEIRO CARDOSA / PEIXE INTEIRO CHARUTO / PEIXE INTEIRO MACAMBE / PEIXE INTEIRO MACAÇA / PEIXE INTEI
 1987:9017,13210,M,0.0,02212,~bode conserva pimenta;~cheiro conserva pimenta,PIMENTA BODE EM CONSERVA / PIMENTA DE CHEIRO EM CONSERVA
 1987:9186,11204,E,0.0008875999999999999,16103,~otofu queijo soja;~feijao queijo soja;~queijo soja;~queijo soja tofu,OTOFU (QUEIJO DE SOJA) / QUEIJO DE FEIJÃO SOJA / QUEIJO DE SOJA / TOFU (QUEIJO DE SOJA)
 1987:9193,11106,M,0.0005451599999999999,11107,~superlac,SUPERLAC
-1987:9201,06103,E,0.97099,06104,~06301:bengala;~bisnaga;~arabe pao;~baguete pao;~baiano pao;~banquete pao;~baquete pao;~bengala pao;~bisnaga pao;~cacetinho pao;~careca pao;~carioquinha pao;~carteira pao salgado;~agua pao;~banha pao;~cha pao;~hamburguer pao;~pao sal;~pao semolina;~pao trigo;~filao pao;~france pao;~bisnaga france pao;~fina massa pao;~palito pao;~pao presunto;~pao provencal;~pao provenco;~pao sacadura;~pao seda;~pao sirio;~pao sovado;~cabrito pao sovado;~pao suico;~pao tabica;~pao salgado vita,BENGALA / BISNAGA / PÃO ARABE / PÃO BAGUETE / PÃO BAIANO / PÃO BANQUETE / PÃO BAQUETE / PÃO BENGALA / PÃO BISNAGA / PÃO CACETINHO / PÃO CARECA / PÃO CARIOQUINHA
+1987:9201,06103,E,0.97106,06104,~06301:bengala;~bisnaga;~arabe pao;~baguete pao;~baiano pao;~banquete pao;~baquete pao;~bengala pao;~bisnaga pao;~cacetinho pao;~careca pao;~carioquinha pao;~carteira pao salgado;~agua pao;~banha pao;~cha pao;~hamburguer pao;~pao sal;~pao semolina;~pao trigo;~filao pao;~france pao;~bisnaga france pao;~fina massa pao;~palito pao;~pao presunto;~pao provencal;~pao provenco;~pao sacadura;~pao seda;~pao sirio;~pao sovado;~cabrito pao sovado;~pao suico;~pao tabica;~pao salgado vita,BENGALA / BISNAGA / PÃO ARABE / PÃO BAGUETE / PÃO BAIANO / PÃO BANQUETE / PÃO BAQUETE / PÃO BENGALA / PÃO BISNAGA / PÃO CACETINHO / PÃO CARECA / PÃO CARIOQUINHA
 1987:9215,06104,M,5.0610000000000005e-05,06103,~cara pao,PÃO DE CARA
 1987:9216,06104,M,0.0,06103,~inhame pao,PÃO DE INHAME
 1987:9220,06303,E,0.0074617,06301,~coco rosca;~doce gluten rosca;~milho rosca;~nata rosca;~doce rosca trigo;~doce rosca;~recheada rosca;~coco rosquinha;~nata rosquinha;~doce rosquinha;~qualquer recheada rosquinha sabor,ROSCA DE COCO / ROSCA DE GLUTEN DOCE / ROSCA DE MILHO / ROSCA DE NATA / ROSCA DE TRIGO DOCE / ROSCA DOCE / ROSCA DOCE DE TRIGO / ROSCA RECHEADA / ROSQUINHA DE C
 1987:9245,06104,M,5.0610000000000005e-05,06201,~broa coco;~broinha coco,BROA DE COCO / BROINHA DE COCO
-1987:9273,07601,M,0.00590395,07503,~pacote salsichao;~salsichao varejo,SALSICHÃO (PACOTE) / SALSICHÃO (VAREJO)
-1987:9278,07601,M,0.0053326,07507,~salaminho,SALAMINHO
+1987:9278,07601,M,0.005165159999999999,07507,~salaminho,SALAMINHO
 1987:9282,07506,M,0.0006747,07502,~embutida pasta presunto;~embutido pate presunto,PASTA DE PRESUNTO EMBUTIDA / PATE DE PRESUNTO EMBUTIDO
-1987:9283,07208,M,0.0007364800000000001,07506,~carne embutida pasta;~carne embutido pate,PASTA DE CARNE EMBUTIDA / PATE DE CARNE EMBUTIDO
+1987:9283,07208,M,0.0007359,07506,~carne embutida pasta;~carne embutido pate,PASTA DE CARNE EMBUTIDA / PATE DE CARNE EMBUTIDO
 1987:9289,07506,E,0.0004498,16104,~pele porco preparada;~pururuca,PELE DE PORCO PREPARADA / PURURUCA
-1987:9348,15209,M,0.00067914,15201;15208,~cubo geliko gelo;~gelitro gelo;~cubo gelo pedra,"GELIKO (GELO EM CUBO) / GELITRO (GELO) / GELO EM CUBO,PEDRA,ETC"
+1987:9348,15209,E,0.00067914,15208,~cubo geliko gelo;~gelitro gelo;~cubo gelo pedra,"GELIKO (GELO EM CUBO) / GELITRO (GELO) / GELO EM CUBO,PEDRA,ETC"
 1987:9374,15103,E,0.07502,15206,~cajuina;~jurubeba vinho;~branco vinho;~outro uva vinho;~licoroso vinho;~moscatel vinho;~quinado vinho;~rose vinho;~seco vinho;~tinto vinho;~verde vinho,CAJUINA / JURUBEBA (VINHO) / VINHO BRANCO / VINHO DE UVA E OUTROS / VINHO LICOROSO / VINHO MOSCATEL / VINHO QUINADO / VINHO ROSE / VINHO SECO / VINHO TINTO / VI
-1987:9451,16104,E,0.11130704,32003,~marmita;~marmitex quentinha;~quentinha;~pronta refeicao,MARMITA / MARMITEX (QUENTINHA) / QUENTINHA / REFEIÇÕES PRONTAS
-1987:9467,16104,M,0.0,16105,~angu milho,ANGU DE MILHO
+1987:9451,16104,E,0.11131471000000001,32003,~marmita;~marmitex quentinha;~quentinha;~pronta refeicao,MARMITA / MARMITEX (QUENTINHA) / QUENTINHA / REFEIÇÕES PRONTAS
+1987:9467,05202,M,0.0,16105,~angu milho,ANGU DE MILHO
 1987:9509,32003,E,0.0,32002,~balde lixo;~cesto lixo;~lata lixo;~lixeira;~lixo recipiente;~lata lixo suporte,BALDE PARA LIXO / CESTO PARA LIXO / LATA DE LIXO / LIXEIRA / RECIPIENTE PARA LIXO / SUPORTE PARA LATA DE LIXO
 1987:9529,32003,M,0.0,32002,~32002:ratoeira,RATOEIRA
-1987:9534,32002,M,0.0008213399999999999,33004,~cera sapato;~graxa sapato;~calcado pomada,CERA PARA SAPATO / GRAXA PARA SAPATO / POMADA PARA CALÇADO
+1987:9534,32002,M,0.0008214,33004,~cera sapato;~graxa sapato;~calcado pomada,CERA PARA SAPATO / GRAXA PARA SAPATO / POMADA PARA CALÇADO
 1987:9536,32003,M,0.0,33006,~maquina oleo,OLEO PARA MAQUINA
 1987:9538,32003,E,0.0,33006,~corda roupa;~corda varal,CORDA PARA ROUPA / CORDA PARA VARAL
 1987:9551,32003,M,0.0,32002,~absorvente copa cozinha papel,PAPEL ABSORVENTE PARA COPA E COZINHA
@@ -88,8 +68,6 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 1995:1657,32004,M,0.0,32003,~balanca pessoa,BALANÇA PARA PESSOA
 1995:1675,32004,M,0.0,34004,~jato lava,LAVA A JATO
 1995:2975,36009,M,0.0,36001,amonia,AMONEA
-1995:2980,36009,M,0.0,36001,remedio,ÓLEO PARA ASSADURA
-1995:4319,34007,M,0.0006223499999999999,34004,~capacete motoqueiro,CAPACETE DE MOTOQUEIRO
 1995:4828,41006,M,0.0,41002,previdencia_publica_contribuicao,ALISTAMENTO MILITAR (MULTA)
 1995:4840,41004,M,0.0,41006,~41006:gorjeta,GORJETA
 1995:4844,41004,M,0.0,41006,~alimentacao subsidiada,ALIMENTAÇÃO SUBSIDIADA
@@ -108,25 +86,10 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 1995:5806,41002,M,0.0,41001,deducao_outra,CONTA PROPRIA EVENTUAL (OUTRAS)
 1995:5821,46001,M,0.0,41001,deducao_outra,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMÓVEIS"
 1995:6402,05206,M,2.359e-05,05105,~arroz floco,FLOCOS DE ARROZ
-1995:6435,16103,M,0.0011502600000000002,05105,~batata caixa pure,PURÊ DE BATATA EM CAIXA
-1995:6555,02212,M,0.0007979800000000001,02211,~ervilha vagem,ERVILHA (EM VAGEM)
 1995:6720,12103,M,0.00089365,12204,~acucar creme,CREME DE AÇÚCAR
-1995:6736,12201,M,0.00100541,12204,~brigadeiro,BRIGADEIRO
-1995:6737,12201,M,1.897e-05,12204,~bomba qualquer,BOMBA DE QUALQUER TIPO
-1995:6739,12201,M,0.00017073000000000001,12204,~queijadinha,QUEIJADINHA
-1995:6744,12201,M,0.00024661,12204,~canudinho recheado,CANUDINHO RECHEADO
+1995:6744,12201,M,0.00024414000000000003,12204,~canudinho recheado,CANUDINHO RECHEADO
 1995:6747,12201,M,0.0,12204,~beijo moca,BEIJO DE MOÇA
 1995:6764,12302,M,0.00509922,12204,~congelada fruta polpa,POLPA DE FRUTA (CONGELADA)
-1995:6912,07208,M,0.0027016000000000006,07205,~capa file,CAPA DE FILÉ
-1995:6926,07203,M,0.00179496,07103,~cupim,CUPIM
-1995:7034,09109,M,0.00107415,09103,~corvina peixe salgado,PEIXE SALGADO CORVINA
-1995:7035,09109,M,0.00107415,09103,~congelado corvina file peixe,PEIXE EM FILÉ CONGELADO CORVINA
-1995:7114,09107,M,0.00042288,09108,~peixe salgado sardinha,PEIXE SALGADO SARDINHA
-1995:7115,09107,M,0.00015858000000000002,09108,~congelado file peixe sardinha,PEIXE EM FILÉ CONGELADO SARDINHA
-1995:7116,09107,M,0.0,09108,~defumado peixe sardinha,PEIXE DEFUMADO SARDINHA
-1995:8431,09201,M,6.288e-05,09102,~agua camarao doce,CAMARÃO DE AGUA DOCE
-1995:8432,09201,M,0.0,09102,~agua camarao casca doce,CAMARÃO DE AGUA DOCE SEM CASCA
-1995:8434,09201,M,0.00044016000000000004,09102,~agua camarao doce salgado,CAMARÃO DE AGUA DOCE SALGADO
 1995:9013,16103,M,0.0,16104,~conserva legume sopa,SOPA DE LEGUMES EM CONSERVA
 1995:9017,13210,M,0.0,02212,~cheiro conserva pimenta,PIMENTA DE CHEIRO EM CONSERVA
 1995:9045,09109,M,0.0,09104,~conserva peixe pescada,PEIXES PESCADA EM CONSERVA
@@ -135,9 +98,6 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 1995:9245,06104,M,6.923e-05,06201,~broa coco,BRÔA DE COCO
 1995:9282,07506,M,0.0008257500000000001,07502,~embutido pate presunto,PATÊ DE PRESUNTO EMBUTIDO
 1995:9283,07208,M,0.0,07506,~carne embutido pate,PATÊ DE CARNE EMBUTIDO
-1995:9348,15209,M,0.0016131,15201,~cubo gelo pedra,"GÊLO EM CUBO, PEDRA, ETC."
-1995:9467,16104,M,0.0002033,05202,~angu milho semipronto,ANGÚ DE MILHO (SEMIPRONTO)
-1995:9478,16104,M,0.0028461999999999997,10107,~empanado frango,FRANGO EMPANADO
 1995:9529,32003,M,0.0,32002,~32002:ratoeira,RATOEIRA
 2002:12004,40006,E,0.03492372,31007,mudanca;~mudanca,MUDANCA / MUDANCA (DOMICILIO PRINCIPAL)
 2002:12015,31007,M,0.0,31005,gas,INSTALACAO DE CENTRAL DE GAS (TAXA) / TAXA DE INSTALACAO DE CENTRAL DE GAS / TAXA DE INSTALACAO DE MEDIDOR DE GAS
@@ -156,8 +116,7 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2002:30002,35001,E,0.75828,35004,perfume;leite_colonia;barba,AGUA DE COLONIA / COLONIA / LAVANDA / LEITE DE COLONIA / LEITE DE ROSAS / LOCAO APOS BARBA / PERFUME
 2002:30005,35004,E,0.24763158,36009,uso_pessoal;barba;labial,BLOQUEADOR SOLAR / BRONZEADOR / CREME ANTI-RUGAS / CREME DE BARBEAR / CREME DE PELE / CREME DE PELE E BRONZEADOR / CREME DESODORANTE / CREME HIDRATANTE / CREME 
 2002:30029,35002,E,0.04578033,35004,cabelo_produto;chapinha;acessorio_cabelo,AGUA OXIGENADA (PARA CABELO) / ALISANTE DE CABELO / ARTIGOS DE TRATAMENTO DE CABELO / CHAPINHA DE ALISAR CABELOS / CONDICIONADOR PARA CABELO / CREME AMACIANTE /
-2002:31039,39005,M,0.0003798,37005,copia_encadernacao,ENCADERNACAO
-2002:32003,37005,E,0.0665568,38005,papelaria;carnaval_artigo,AGENDA / ARRANJO DE BOLO / BANDEIRINHAS DE FESTA / BLOCO DE PAPEL / CARTAO DE ANIVERSARIO / CARTAO DE NATAL / CARTAO DE VISITA / CARTELA DE RIFAR PREMIO / CARTO
+2002:32003,37005,E,0.06709694999999999,38005,papelaria;carnaval_artigo,AGENDA / ARRANJO DE BOLO / BANDEIRINHAS DE FESTA / BLOCO DE PAPEL / CARTAO DE ANIVERSARIO / CARTAO DE NATAL / CARTAO DE VISITA / CARTELA DE RIFAR PREMIO / CARTO
 2002:33002,38009,E,0.031885,38001,brinquedo;equip_esportivo,BALDINHO DE PRAIA / BOIA DE BRACO / BOLA (EXCETO DE CRIANCA) / BOLA DE PINGUE-PONGUE / BOLA DE SINUCA / BOLA DE TENIS / CANELEIRA / CHUTEIRA / EQUIPAMENTOS DE E
 2002:33005,38001,E,0.01973455,38009,patins_skate;equip_esportivo,"ACESSORIOS PARA SKATE / BODY BOARDING (PRANCHA DE SURFE) / MOREY BOGGIES (PRANCHA DE SURFE) / PATINETE / PATINS, SKATES, VELOCIPEDES / PATINS,SKATES,VELOCIPEDES"
 2002:37001,33006,E,0.014210559999999999,33004,~agulha;~agulha costura croche maquina trico;~alfinete;~armarinho artigo;~barbante;~botao;~cadarco;~carretel;~armarinho carretel carretilha linha;~colchete;~algodao corda;~cordao;~chinelo correia;~dedal;~elastico;~costura estojo;~fecho;~adesiva fita fralda;~fita tecido;~fita metrica;~cinto fivela;~guiso;~ilho;~elastico lastex;~linha;~novelo;~fralda presilha;~renda;~tesoura,"AGULHA / AGULHA DE TRICO,CROCHE,DE MAQUINA DE COSTURA / ALFINETE / ARTIGOS DE ARMARINHO / BARBANTE / BOTAO / CADARCO / CARRETEL / CARRETILHA DE LINHA (CARRETEL "
@@ -167,7 +126,6 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2002:42015,36005,E,0.027326049999999998,36006,acupuntura;hidroterapia;implante_cabelo;outros_tratamentos;enfermagem;nutricionista;massagem,ACUPUNTURA (TRATAMENTO) / HIDROTERAPIA (TRATAMENTO) / IMPLANTE DE CABELO (TRATAMENTO) / OUTROS TRATAMENTOS / TRATAMENTO ACUPUNTURAL / TRATAMENTO DE ENFERMAGEM /
 2002:42016,36005,E,0.0116407,36006,enfermagem;instrumentador,ENFERMEIRA / INSTRUMENTADOR CIRURGICO
 2002:42046,36004,E,0.09777988,36005,consulta_medica;nutricionista,CONSULTA MEDICA (ALERGISTA) / CONSULTA MEDICA GASTROENTEROLOGICA / CONSULTA MEDICA GERAL / CONSULTA MEDICA GERIATRICA / CONSULTA MEDICA HOMEOPATICA / CONSULTA M
-2002:43019,34007,M,0.00098751,34004,~capacete motoqueiro,CAPACETE DE MOTOQUEIRO
 2002:44024,31007,M,0.0,40006,~40004:consorcio dinheiro,CONSORCIO DE DINHEIRO
 2002:44028,41006,M,0.0,41002,previdencia_publica_contribuicao,MULTA DE ALISTAMENTO MILITAR
 2002:47010,42003,M,0.0,40005,titulo_clube,AQUISICAO DE TITULO DE CLUBE / AQUISICAO DE TITULO DE CLUBE (OUTROS IMOVEIS) / CADEIRA CATIVA (VALOR UNICO OU PARCELAS) (OUTROS IMOVEIS) / TITULO DE CLUBE (AQUI
@@ -178,7 +136,7 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2002:48012,43001,E,0.0,37006,financiamento_educacao;emprestimo_pagamento,CREDITO EDUCATIVO (PAGAMENTO) / EMPRESTIMO (PAGAMENTO) / PAGAMENTO DE CREDITO EDUCATIVO / PAGAMENTO DE EMPRESTIMO
 2002:48013,37006,E,0.0,40006,mudanca;financiamento_educacao,MUDANCA / SEGURO-EDUCACAO
 2002:48028,41006,M,0.0,41002,previdencia_publica_contribuicao,ALISTAMENTO MILITAR (MULTA) / MULTA DE ALISTAMENTO MILITAR
-2002:48044,16103,E,0.00296045,41006,~alimentacao subsidiada;~alimentacao desconto;~alimentacao desconto subsidiada;~basica cesta desconto,ALIMENTACAO SUBSIDIADA / DESCONTO ALIMENTACAO / DESCONTO DE ALIMENTACAO (ALIMENTACAO SUBSIDIADA) / DESCONTO DE CESTA BASICA
+2002:48044,16103,E,0.0029612,41006,~alimentacao subsidiada;~alimentacao desconto;~alimentacao desconto subsidiada;~basica cesta desconto,ALIMENTACAO SUBSIDIADA / DESCONTO ALIMENTACAO / DESCONTO DE ALIMENTACAO (ALIMENTACAO SUBSIDIADA) / DESCONTO DE CESTA BASICA
 2002:48048,41006,E,0.0,41003,tarifa_bancaria;documento_identidade;~documento pessoal taxa,TAXA CARTAO DE PRODUTOR RURAL / TAXA DE CADASTRAMENTO DO CPF / TAXA PARA DOCUMENTOS PESSOAIS
 2002:48050,41006,M,0.0,41003,tarifa_bancaria,TAXA DE TRANSFERENCIA DE TELEFONE CELULAR
 2002:49040,37003,E,0.16998462,37007,autoescola;aula_esporte;curso_profissional;curso_artes;curso_preparatorio,AUTO-ESCOLA (CURSO) / BASQUETEBOL (ESCOLINHA OU CURSO) / CURSO DE CABELEIREIRO / CURSO DE CAPACITACAO / CURSO DE CORTE E COSTURA / CURSO DE CULINARIA / CURSO DE
@@ -195,7 +153,7 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2002:55013,47003,E,0.0,47001,acoes;venda_bens,ACOES (RESGATE) / ACOES (RETIRADA/RESGATE) / ACOES (VENDA) / RESGATE DE ACOES / VENDA DE ACOES
 2002:63007,01102,E,0.03091072,01199,~canjica grao milho;~canjiquinha grao milho;~grao milho;~alho milho;~amarelo grao milho;~branco grao milho;~canjiquinha milho;~canjica milho;~milho munguza;~milho pipoca;~microonda milho pipoca;~milho seco;~arroz industrializada pipoca;~industrializada milho pipoca;~milho quirera;~milho xerem,CANJICA (MILHO EM GRAO) / CANJIQUINHA (MILHO EM GRAO) / MILHO (EM GRAO) / MILHO ALHO / MILHO AMARELO (EM GRAO) / MILHO BRANCO (EM GRAO) / MILHO CANJIQUINHA / MI
 2002:64002,05206,E,7.938e-05,05105,~croquinho;~arroz floco,CROQUINHOS / FLOCOS DE ARROZ
-2002:64013,05105,E,0.0003864,05103;16113,~cereal fibra;~fibra soja;~fibra trigo;~fibra germe glutem trigo;~gluten,"FIBRA DE CEREAIS / FIBRA DE SOJA / FIBRA DE TRIGO / GERME,GLUTEM E FIBRA DE TRIGO / GLUTEN"
+2002:64013,05105,E,0.00038252,05103;16113,~cereal fibra;~fibra soja;~fibra trigo;~fibra germe glutem trigo;~gluten,"FIBRA DE CEREAIS / FIBRA DE SOJA / FIBRA DE TRIGO / GERME,GLUTEM E FIBRA DE TRIGO / GLUTEN"
 2002:64020,05104,E,0.02228562,05206;16103;16113,~alimentar complemento qualquer sabor;~alimentar composto qualquer sabor;~farinha lactea;~farinha vitaminada;~gevral;~complemento lecitina soja vitaminico;~meritene;~proteina soja;~proteina vegetal;~proteinac;~supligem;~sustagem,COMPLEMENTO ALIMENTAR DE QUALQUER SABOR / COMPOSTO ALIMENTAR DE QUALQUER SABOR / FARINHA LACTEA / FARINHA VITAMINADA / GEVRAL / LECITINA (COMPLEMENTO VITAMINICO
 2002:64021,05104,E,0.01458024,05206,~alimento cereal infanti quatro;~cereal extrato;~cereal floco;~cereal mix;~cereal floco musli;~neston;~vitafloco,ALIMENTOS INFANTIS QUATRO CEREAIS / EXTRATO DE CEREAIS / FLOCOS DE CEREAIS / MIX DE CEREAIS / MUSLI (FLOCOS DE CEREAL) / NESTON / VITAFLOCOS
 2002:65011,02103,E,0.0038214399999999993,13210,~ano cebola cebolinha todo verde;~cebolinha;~ano cebolinha todo;~cebolinha desidratada;~cebolinha verde,CEBOLA DE TODO O ANO (CEBOLINHA VERDE) / CEBOLINHA / CEBOLINHA DE TODO O ANO / CEBOLINHA DESIDRATADA / CEBOLINHA VERDE
@@ -203,30 +161,27 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2002:66033,03114,E,0.01194,12204,~maracuja;~maracuja polpa;~acu maracuja;~amarelo maracuja;~azedo maracuja;~azul maracuja;~branco maracuja;~comprido maracuja;~comum maracuja;~boi maracuja;~cobra maracuja;~doce maracuja;~encarnado maracuja;~escuro maracuja;~grande maracuja;~laranja maracuja;~mamao maracuja;~maracuja melao;~maracuja mirim;~maracuja peroba;~maracuja pintado;~maracuja preto;~maracuja redondo;~maracuja roxo;~maracuja suspiro;~maracuja vermelho;~maracujazinho;~fruto maracujina;~maracuja sururu,MARACUJA / MARACUJA (POLPA) / MARACUJA ACU / MARACUJA AMARELO / MARACUJA AZEDO / MARACUJA AZUL / MARACUJA BRANCO / MARACUJA COMPRIDO / MARACUJA COMUM / MARACUJA
 2002:66043,03205,E,0.0066993600000000006,12202,~ameixa;~ameixa fresca;~ameixa importada;~ameixa preta;~ameixa seca;~ameixa vermelha,AMEIXA / AMEIXA FRESCA / AMEIXA IMPORTADA / AMEIXA PRETA / AMEIXA SECA / AMEIXA VERMELHA
 2002:67001,12102,E,0.17211567,12204,~acucar refinado;~acucar trifiltrado;~confete,ACUCAR REFINADO / ACUCAR TRIFILTRADO / CONFETE
-2002:67007,12204,E,0.03296975,12302,~barra chocolate;~bis chocolate tablete;~chocolate tablete;~chocolate confeito,BARRA DE CHOCOLATE / CHOCOLATE BISS (TABLETE) / CHOCOLATE EM BARRA / CHOCOLATE EM TABLETE / CONFEITO DE CHOCOLATE / TABLETE DE CHOCOLATE
+2002:67007,12204,E,0.03309956,12302,~barra chocolate;~bis chocolate tablete;~chocolate tablete;~chocolate confeito,BARRA DE CHOCOLATE / CHOCOLATE BISS (TABLETE) / CHOCOLATE EM BARRA / CHOCOLATE EM TABLETE / CONFEITO DE CHOCOLATE / TABLETE DE CHOCOLATE
 2002:67010,12202,E,0.00632814,12201,~fruta geleia marca qualquer sabor;~geleia marca mousse qualquer;~geleia mousse qualquer sabor,GELEIA DE FRUTAS DE QUALQUER MARCA OU SABOR / MOUSSE (GELEIA) DE QUALQUER MARCA / MOUSSE (GELEIA) DE QUALQUER SABOR
 2002:67018,12103,E,0.009630399999999999,12302,~adocante artificial;~dextrosol;~nidex;~sacarina;~sucaril;~suita;~cal zero,ADOCANTES ARTIFICIAIS / DEXTROSOL / NIDEX / SACARINA / SUCARIL / SUITA / ZERO CAL
 2002:67019,12103,E,0.0010192,12202,~diet geleia;~glicose milho;~glucose milho;~karo,GELEIA DIET / GLICOSE DE MILHO / GLUCOSE DE MILHO / KARO
 2002:67025,12302,E,0.0019725,12204,~doce infanti marca pote qualquer sabor;~infanti marca qualquer sabor sobremesa,DOCES INFANTIS EM POTE DE QUALQUER MARCA E SABOR / SOBREMESAS INFANTIS DE QUALQUER MARCA E SABOR
-2002:67029,12204,M,0.0022085,01102,~cuscuz;~arroz cuscuz;~carima cuscuz;~cuscuz fuba;~cuscuz goma;~cuscuz mandioca;~cuscuz milho;~cuscuz tapioca;~cuscuz massa,CUSCUZ / CUSCUZ DE ARROZ / CUSCUZ DE CARIMA / CUSCUZ DE FUBA / CUSCUZ DE GOMA / CUSCUZ DE MANDIOCA / CUSCUZ DE MILHO / CUSCUZ DE TAPIOCA / MASSA DE CUSCUZ
-2002:67033,12204,E,0.00268175,01199,~achocolatado amendoim;~amanteigado amendoim;~amendoim apimentado;~amendoim caramelizado;~amendoim cozido;~amendoim salgado;~amendoim torrado,AMENDOIM ACHOCOLATADO / AMENDOIM AMANTEIGADO / AMENDOIM APIMENTADO / AMENDOIM CARAMELIZADO / AMENDOIM COZIDO / AMENDOIM SALGADO / AMENDOIM TORRADO
-2002:67041,12204,E,0.001262,12302,~cacarola italiana;~base doce ovo;~doce ovo;~amendoa doce ovo;~fio ovo;~anjo papo;~clara pastel santa;~quindim;~ovo schimier;~suspiro,CACAROLA ITALIANA / DOCE A BASE DE OVOS / DOCE DE OVOS / DOCE DE OVOS COM AMENDOA / FIOS DE OVOS / PAPO DE ANJO / PASTEIS DE SANTA CLARA / QUINDIM / SCHIMIER DE
-2002:67044,12201,M,0.00061695,12204,~canudinho rechear;~canudinho recheado,CANUDINHO PARA RECHEAR / CANUDINHO RECHEADO
-2002:67045,12204,E,0.00205075,05101,~beiju;~beiju massa;~sarolho;~beiju tapioca,BEIJU / MASSA DE BEIJU / SAROLHO / TAPIOCA (BEIJU)
-2002:67058,12204,E,0.022716000000000004,06102,~chocolate coelhinho pascoa;~colomba pascoa;~chocolate kinder ovo;~ovo pascoa,CHOCOLATE (COELHINHO DA PASCOA) / COELHINHO DA PASCOA (CHOCOLATE) / COLOMBA DE PASCOA / KINDER OVO (CHOCOLATE) / OVO DE PASCOA
+2002:67029,12204,M,0.0021858199999999998,01102,~cuscuz;~arroz cuscuz;~carima cuscuz;~cuscuz fuba;~cuscuz goma;~cuscuz mandioca;~cuscuz milho;~cuscuz tapioca;~cuscuz massa,CUSCUZ / CUSCUZ DE ARROZ / CUSCUZ DE CARIMA / CUSCUZ DE FUBA / CUSCUZ DE GOMA / CUSCUZ DE MANDIOCA / CUSCUZ DE MILHO / CUSCUZ DE TAPIOCA / MASSA DE CUSCUZ
+2002:67033,12204,E,0.00281034,01199,~achocolatado amendoim;~amanteigado amendoim;~amendoim apimentado;~amendoim caramelizado;~amendoim cozido;~amendoim salgado;~amendoim torrado,AMENDOIM ACHOCOLATADO / AMENDOIM AMANTEIGADO / AMENDOIM APIMENTADO / AMENDOIM CARAMELIZADO / AMENDOIM COZIDO / AMENDOIM SALGADO / AMENDOIM TORRADO
+2002:67041,12204,E,0.0012490399999999999,12302,~cacarola italiana;~base doce ovo;~doce ovo;~amendoa doce ovo;~fio ovo;~anjo papo;~clara pastel santa;~quindim;~ovo schimier;~suspiro,CACAROLA ITALIANA / DOCE A BASE DE OVOS / DOCE DE OVOS / DOCE DE OVOS COM AMENDOA / FIOS DE OVOS / PAPO DE ANJO / PASTEIS DE SANTA CLARA / QUINDIM / SCHIMIER DE
+2002:67044,12201,M,0.00061175,12204,~canudinho rechear;~canudinho recheado,CANUDINHO PARA RECHEAR / CANUDINHO RECHEADO
+2002:67045,12204,E,0.0020296900000000002,05101,~beiju;~beiju massa;~sarolho;~beiju tapioca,BEIJU / MASSA DE BEIJU / SAROLHO / TAPIOCA (BEIJU)
+2002:67058,12204,E,0.022794979999999996,06102,~chocolate coelhinho pascoa;~colomba pascoa;~chocolate kinder ovo;~ovo pascoa,CHOCOLATE (COELHINHO DA PASCOA) / COELHINHO DA PASCOA (CHOCOLATE) / COLOMBA DE PASCOA / KINDER OVO (CHOCOLATE) / OVO DE PASCOA
 2002:67064,12302,M,0.011045999999999999,12204,~congelada fruta polpa,POLPA DE FRUTA (CONGELADA)
 2002:67073,12204,M,0.0,12302,~amendoim confeito,CONFEITO DE AMENDOIM
 2002:67074,12204,M,0.0,12302,~confeito especificado nao,CONFEITO NAO ESPECIFICADO
 2002:67075,12204,M,0.0,12302,~confeito menta,CONFEITO DE MENTA
 2002:68080,13210,E,0.00229313,13206,~especificado molho nao;~agridoce molho;~molho sugo;~barbecue molho;~alho molho;~frango molho;~funghi molho;~molho pimenta;~madeira molho;~carne molho;~molho salada;~molho sirio;~molho parmesao temperado;~erva molho tomate;~molho vegetal;~molho xadrez,MOLHO (NAO ESPECIFICADO) / MOLHO AGRIDOCE / MOLHO AO SUGO / MOLHO BARBECUE / MOLHO DE ALHO / MOLHO DE FRANGO / MOLHO DE FUNGHI / MOLHO DE PIMENTA / MOLHO MADEIR
-2002:69012,07208,E,0.006754590000000001,07205,~aba file;~capa contrafile;~capa costela;~capa coxao mole;~capa file;~capa file fraldinha,ABA DE FILE / CAPA DE CONTRAFILE / CAPA DE COSTELA / CAPA DE COXAO MOLE / CAPA DE FILE / FRALDINHA (CAPA DE FILE)
-2002:69026,07103,E,0.00155154,07203,~cupim;~boi cupim,CUPIM / CUPIM DE BOI
 2002:69037,07403,E,0.03171286,08103,~carne especificada nao porco primeira;~carne especificada nao osso porco;~lombinho porco;~lombo porco;~lombo porco recheado temperado,CARNE DE PORCO DE PRIMEIRA (NAO ESPECIFICADA) / CARNE DE PORCO SEM OSSO (NAO ESPECIFICADA) / LOMBINHO DE PORCO / LOMBO DE PORCO / LOMBO DE PORCO RECHEADO E TEMP
 2002:69055,07602,E,0.0,08104,~bode vivo;~cabrito vivo;~bode especificado miudo nao,BODE VIVO / CABRITO VIVO / MIUDOS DE BODE (NAO ESPECIFICADOS)
-2002:69088,07103,M,0.0,08102,~carne nao nascido terneiro,CARNE DE TERNEIRO NAO NASCIDO
-2002:69089,07103,E,0.02947926,07208,~carne especificada nao osso primeira;~carne especificada nao primeira;~carne especificada nao segunda;~carne especificada nao,CARNE DE PRIMEIRA COM OSSO NAO ESPECIFICADA / CARNE DE PRIMEIRA NAO ESPECIFICADA / CARNE DE SEGUNDA NAO ESPECIFICADA / CARNE NAO ESPECIFICADA
+2002:69089,07103,E,0.02915778,07208,~carne especificada nao osso primeira;~carne especificada nao primeira;~carne especificada nao segunda;~carne especificada nao,CARNE DE PRIMEIRA COM OSSO NAO ESPECIFICADA / CARNE DE PRIMEIRA NAO ESPECIFICADA / CARNE DE SEGUNDA NAO ESPECIFICADA / CARNE NAO ESPECIFICADA
 2002:7018,31007,M,0.0,32001;34002,~combustivel domestico gasolina;~gasolina,GASOLINA (COMBUSTIVEL DOMESTICO) (DOMICILIO PRINCIPAL) / GASOLINA (LITRO)
-2002:76064,09102,E,0.00211389,13210,~camarao congelado;~camarao defumado;~camarao po;~camarao salgado;~camarao seco,CAMARAO CONGELADO / CAMARAO DEFUMADO / CAMARAO EM PO / CAMARAO SALGADO / CAMARAO SECO
+2002:76064,09102,E,0.0023556000000000002,13210,~camarao congelado;~camarao defumado;~camarao po;~camarao salgado;~camarao seco,CAMARAO CONGELADO / CAMARAO DEFUMADO / CAMARAO EM PO / CAMARAO SALGADO / CAMARAO SECO
 2002:90013,16103,M,0.0,16104,~conserva legume sopa,SOPA DE LEGUMES EM CONSERVA
 2002:90026,07208,E,0.00200136,16104,~almondega conserva molho;~almondega conserva;~boi carne conserva;~beef corned;~boi kitute;~boi quitute;~vitelada,ALMONDEGA AO MOLHO EM CONSERVA / ALMONDEGA EM CONSERVA / CARNE DE BOI EM CONSERVA / CORNED BEEF / KITUTE DE BOI / QUITUTE DE BOI / VITELADA
 2002:9009,32005,E,0.013164599999999999,32001,~agua caixa limpeza manutencao;~carpete limpeza;~32005:fossa limpeza;~agua caixa manutencao;~domestico manutencao utensilio;~domestico eletrico manutencao nao utensilio,LIMPEZA DE CAIXA DE AGUA (MANUTENCAO) / LIMPEZA DE CARPETE / LIMPEZA DE FOSSA / MANUTENCAO DE CAIXA DE AGUA / MANUTENCAO DE UTENSILIOS DOMESTICO / MANUTENCAO DE
@@ -234,7 +189,7 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2002:91023,10103,E,0.00324423,10102,~coxa especificada nao;~frango passarinho,COXA NAO ESPECIFICADA / FRANGO A PASSARINHO
 2002:91051,11104,E,0.78766,11106,~especificado leite nao;~leite pasteurizado vaca;~desnatado leite;~especial leite;~esterilizado leite;~glut leite longa vida;~integral leite;~leite longa vida;~leite pasteurizado;~desnatado leite semi;~leite;~b leite;~c leite,LEITE (NAO ESPECIFICADO) / LEITE DE VACA PASTEURIZADO / LEITE DESNATADO / LEITE ESPECIAL / LEITE ESTERILIZADO / LEITE GLUT (LONGA VIDA) / LEITE INTEGRAL / LEITE
 2002:91059,11102,E,0.05359,12201,~beijinho;~condensado leite;~leite moca;~festa moca,BEIJINHO / LEITE CONDENSADO / LEITE MOCA / MOCA FESTA
-2002:91086,16103,E,0.00059209,11204,~otofu queijo soja;~feijao queijo soja;~queijo soja;~queijo soja tofu,OTOFU (QUEIJO DE SOJA) / QUEIJO DE FEIJAO SOJA / QUEIJO DE SOJA / TOFU (QUEIJO DE SOJA)
+2002:91086,16103,E,0.00059224,11204,~otofu queijo soja;~feijao queijo soja;~queijo soja;~queijo soja tofu,OTOFU (QUEIJO DE SOJA) / QUEIJO DE FEIJAO SOJA / QUEIJO DE SOJA / TOFU (QUEIJO DE SOJA)
 2002:91088,11107,E,0.03098,11105,~achocolatado leite;~achocolatada bebida;~aromatizado leite;~leite sabor;~leite po sabor;~leite longa sabor vida;~leite vitaminado;~leite toddynho vitaminado;~superlac;~achocolatado leite toddynho,ACHOCOLATADO (LEITE) / BEBIDA ACHOCOLATADA / LEITE ACHOCOLATADO / LEITE AROMATIZADO / LEITE COM SABOR / LEITE EM PO COM SABOR / LEITE LONGA VIDA COM SABOR / LEI
 2002:92001,06103,E,1.02195,06104,~06301:bengala;~bisnaga;~baguete mini;~bengala mini;~mini pao;~france mini pao;~arabe pao;~baguete pao;~baiano pao;~banquete pao;~baquete pao;~bengala pao;~bisnaga pao;~cacetinho pao;~careca pao;~carioquinha pao;~carteira pao salgado;~cervejinha pao;~ciabata pao;~agua pao;~banha pao;~cara pao;~cha pao;~hamburguer pao;~pao sal;~pao semolina;~pao trigo;~filao pao;~france pao;~bisnaga france pao;~manual pao;~fina massa pao;~grossa massa pao;~palito pao;~pao pizza;~pao portugue;~pao presunto;~pao provencal;~pao provenco;~pao recheado salgado;~pao sacadura;~pao seda;~pao serido;~pao sirio;~pao sovado;~cabrito pao sovado;~pao suico;~pao tabica;~pao salgado vita,BENGALA / BISNAGA / MINI BAGUETE / MINI BENGALA / MINI PAO / MINI PAO FRANCES / PAO ARABE / PAO BAGUETE / PAO BAIANO / PAO BANQUETE / PAO BAQUETE / PAO BENGALA 
 2002:92002,06102,E,0.08688736999999999,06103,~bisnaguinha;~chineque;~chineque farofa;~chisbag;~doce forrozinho pao;~doce massinha pao;~baguete mini;~bengala mini;~mini pao;~france mini pao;~panetone;~alemao pao;~almofadinha pao;~amanteigado doce pao;~bolachao pao;~careca doce pao;~carteira doce pao;~coco pao;~lanche pao;~doce leite pao;~mel pao;~doce pao;~coco doce pao;~creme doce pao;~doce mel pao;~doce ovo pao;~doce pao recheio;~comum doce pao;~doce pao trigo;~doce especial pao;~mandi pao;~mandim pao;~manteiga pao;~doce pao recheado;~fofo pao super;~farofa pao tranca;~doce pao vita;~xisbag,BISNAGUINHA / CHINEQUE / CHINEQUE COM FAROFA / CHISBAG / FORROZINHO (PAO DOCE) / MASSINHA DOCE (PAO DOCE) / MINI BAGUETE / MINI BENGALA / MINI PAO / MINI PAO FR
@@ -243,7 +198,7 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2002:92076,07501,E,0.056387,07506,~mortadela;~bolonhesa mortadela;~boi mortadela;~chester mortadela;~frango mortadela;~galinha mortadela;~mortadela peru;~mortadela porco;~defumada mortadela;~especificada fatiada mortadela nao;~light mortadela;~mista mortadela;~mortadela retalho,MORTADELA / MORTADELA BOLONHESA / MORTADELA DE BOI / MORTADELA DE CHESTER / MORTADELA DE FRANGO / MORTADELA DE GALINHA / MORTADELA DE PERU / MORTADELA DE PORCO 
 2002:92089,16104,E,0.00022047,07506,~pele porco preparada;~pururuca,PELE DE PORCO PREPARADA / PURURUCA
 2002:93024,15207,E,0.05261,15208,~concentrado po refresco;~po refresco;~q refresko;~q suco;~adocyl po refresco;~encartonado fruta refresco;~artificial fruta po refresco;~artificial fruta po suco vegetal,CONCENTRADO DE REFRESCO (EM PO) / PO DE REFRESCO / Q-REFRESKO / Q-SUCO / REFRESCO ADOCYL (EM PO) / REFRESCO DE FRUTAS (ENCARTONADO) / REFRESCO DE FRUTAS ARTIFIC
-2002:93048,15208,E,0.0025224,15201,~cubo geliko gelo;~gelitro gelo;~cubo gelo pedra,"GELIKO (GELO EM CUBO) / GELITRO (GELO) / GELO EM CUBO,PEDRA,ETC."
+2002:93048,15208,E,0.0025224,15209,~cubo geliko gelo;~gelitro gelo;~cubo gelo pedra,"GELIKO (GELO EM CUBO) / GELITRO (GELO) / GELO EM CUBO,PEDRA,ETC."
 2002:94001,14101,E,0.05886,14103;14104,~azeite;~azeite babacu coco;~azeite girassol;~azeite macauba;~azeite mamona;~azeite oliva;~azeite soja;~azeite doce;~azeite importado oliva;~azeite misto oliva soja,AZEITE / AZEITE DE COCO BABACU / AZEITE DE GIRASSOL / AZEITE DE MACAUBA / AZEITE DE MAMONA / AZEITE DE OLIVA / AZEITE DE SOJA / AZEITE DOCE / AZEITE IMPORTADO (
 2002:94074,16104,E,0.00022047,15103,~catuaba;~tacaca viagem,CATUABA / TACACA PARA VIAGEM
 2002:94078,16104,E,0.01565337,10107,~empanado file frango;~empanado frango;~chicken mini;~empanado frango nugget,FILE DE FRANGO EMPANADO / FRANGO EMPANADO / MINI CHICKEN / NUGGETS DE FRANGO (EMPANADO)
@@ -270,7 +225,7 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2008:37001,33006,E,0.01280718,33004,~agulha;~agulha croche;~agulha costura maquina;~agulha trico;~alfinete;~armarinho artigo;~barbante;~botao;~cadarco;~carretel;~armarinho carretel carretilha linha;~colchete;~algodao corda;~cordao;~chinelo correia;~dedal;~elastico;~costura estojo;~fecho;~adesiva fita fralda;~fita tecido;~fita metrica;~cinto fivela;~guiso;~ilho;~elastico lastex;~linha;~la novelo;~fralda presilha;~renda;~tesoura,AGULHA / AGULHA DE CROCHE / AGULHA DE MAQUINA DE COSTURA / AGULHA DE TRICO / ALFINETE / ARTIGOS DE ARMARINHO / BARBANTE / BOTAO / CADARCO / CARRETEL / CARRETILH
 2008:38030,33004,E,0.011294009999999998,38009,~sapatilha;~bale sapatilha;equip_esportivo,SAPATILHA / SAPATILHA DE BALE / SAPATILHA DE GINASTICA
 2008:40002,48002,M,0.0001538,39005,~animal transporte,TRANSPORTE DE ANIMAIS
-2008:43008,34004,E,0.10022060999999999,34007,~34004:alarme;~alarme tranca;~aro farol;~cadeirinha carro infantil;~camioneta carroceria;~cd player;~cera;~compact disc player;~carro dvd;~estofamento;~estopa;~farol;~fluido freio;~gps veicular;~insulfilm;~brisa limpa;~34004:ferro lixa;~lanternagem massa;~lancha motor;~motocicleta motor;~freio oleo;~acessorio material motorizado outra peca veiculo;~choque;~plastic;~polidor;~radio;~34004:fita radio toca;~retrovisor;~shampoo;~34004:solvente;~tapete;~34004:tinta;~pintura tinta;~34004:fita toca;~tranca,ALARME / ALARME E TRANCA / ARO DE FAROL / CADEIRINHA INFANTIL PARA CARRO / CARROCERIA DE CAMIONETA / CD PLAYER / CERA / COMPACT DISC PLAYER / DVD PARA CARRO / E
+2008:43008,34004,E,0.10021448999999999,34007,~34004:alarme;~alarme tranca;~aro farol;~cadeirinha carro infantil;~camioneta carroceria;~cd player;~cera;~compact disc player;~carro dvd;~estofamento;~estopa;~farol;~fluido freio;~gps veicular;~insulfilm;~brisa limpa;~34004:ferro lixa;~lanternagem massa;~lancha motor;~motocicleta motor;~freio oleo;~acessorio material motorizado outra peca veiculo;~choque;~plastic;~polidor;~radio;~34004:fita radio toca;~retrovisor;~shampoo;~34004:solvente;~tapete;~34004:tinta;~pintura tinta;~34004:fita toca;~tranca,ALARME / ALARME E TRANCA / ARO DE FAROL / CADEIRINHA INFANTIL PARA CARRO / CARROCERIA DE CAMIONETA / CD PLAYER / CERA / COMPACT DISC PLAYER / DVD PARA CARRO / E
 2008:44021,41006,M,0.0,41002,previdencia_publica_contribuicao,MULTA DE ALISTAMENTO MILITAR
 2008:45012,40003,M,0.0,40004,~batisterio,BATISTERIO
 2008:45014,38008,E,0.0006135800000000001,38005,festa_baile;carnaval_artigo,ABADA / BAILE DE CARNAVAL / CARNAVAL (INGRESSO) / DESFILE DE ESCOLA DE SAMBA / PRODUTOS DE CARNAVAL
@@ -280,34 +235,28 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2008:48033,41006,E,0.0,16103,~alimentacao subsidiada;~alimentacao desconto;~alimentacao desconto subsidiada;~basica cesta desconto,ALIMENTACAO SUBSIDIADA / DESCONTO ALIMENTACAO / DESCONTO DE ALIMENTACAO (ALIMENTACAO SUBSIDIADA) / DESCONTO DE CESTA BASICA
 2008:48037,41006,E,0.0,41003,tarifa_bancaria;documento_identidade;~documento pessoal taxa,TAXA CARTAO DE PRODUTOR RURAL / TAXA DE CADASTRAMENTO DO CPF / TAXA DE RENOVACAO DO CPF / TAXA PARA DOCUMENTOS PESSOAIS
 2008:49091,37002,E,0.0048276,37003,extensao;curso_profissional,"OUTROS CURSOS DE ATUALIZACAO, APERFEICOAMENTO OU EXTENSAO / OUTROS CURSOS DE CAPACITACAO PROFISSIONAL"
-2008:50017,34007,E,0.004339920000000001,41004,~satelite seguranca veicular via;~satelite seguranca servico via,SEGURANCA VEICULAR VIA SATELITE / SERVICO DE SEGURANCA VIA SATELITE
+2008:50017,34007,E,0.0043404,41004,~satelite seguranca veicular via;~satelite seguranca servico via,SEGURANCA VEICULAR VIA SATELITE / SERVICO DE SEGURANCA VIA SATELITE
 2008:54017,44001,E,0.0,44005,adicional_salarial;beneficio_empregador,ADICIONAL DE INSALUBRIDADE / ADICIONAL DE PERICULOSIDADE / ADICIONAL NOTURNO / AUXILIO-ATIVIDADE
 2008:54027,45004,M,0.0,45005,programa_social,CESTA BASICA
 2008:54036,44001,M,0.0,47004,auxilio_creche_educacao,AUXILIO-CRECHE
 2008:55011,44001,E,0.0,44005,beneficio_empregador;diaria_viagem,AJUDA DE CUSTO EM TRABALHO / GANHO COM VIAGEM A TRABALHO
-2008:55013,47004,M,0.0,47002,juros_emprestimo_recebido,JUROS DE EMPRESTIMO
-2008:55026,44001,M,0.0,45005;47004,auxilio_creche_educacao;programa_social,AUXILIO-CRECHE / AUXILIO-EDUCACAO / AUXILIO-ESCOLA / AUXILIO-MAE GUARDIA / SALARIO-EDUCACAO
+2008:55026,47004,E,0.0,45005,auxilio_creche_educacao;programa_social,AUXILIO-CRECHE / AUXILIO-EDUCACAO / AUXILIO-ESCOLA / AUXILIO-MAE GUARDIA / SALARIO-EDUCACAO
 2008:55030,45004,M,0.0,45005,restituicao_pensao_alimenticia,DEVOLUCAO DE PENSAO ALIMENTICIA / RESTITUICAO DE PENSAO ALIMENTICIA
 2008:55055,45005,M,0.0,47004,seguro_indenizacao,INDENIZACAO E RESTITUICAO DE SEGURO PESSOAL / PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO PESSOAL
 2008:55056,45005,M,0.0,47004,seguro_indenizacao,INDENIZACAO E RESTITUICAO DE SEGURO OBRIGATORIO DE AUTO/UTILITARIOS PESSOAL / PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE AUTO/UTILITARIOS
-2008:55057,45005,M,0.0,44004,trabalho_nao_remunerado,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE AUTO/UTILITARIOS PESSOAL / PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE AUTO/UTILITARIOS
 2008:55058,45005,M,0.0,47004,seguro_indenizacao,INDENIZACAO E RESTITUICAO DE SEGURO OBRIGATORIO DE MOTO / PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE MOTO
-2008:55059,45005,M,0.0,44004,trabalho_nao_remunerado,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO / PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE MOTO
 2008:57003,47003,E,0.0,47001,acoes;venda_bens,ACOES (RESGATE) / ACOES (RETIRADA/RESGATE) / ACOES (VENDA) / RESGATE DE ACOES / VENDA DE ACOES
 2008:65056,16113,E,0.00106704,05104,~complemento soja vitaminico;~proteina soja;~proteina vegetal,COMPLEMENTO VITAMINICO DE SOJA / PROTEINA DE SOJA / PROTEINA VEGETAL
-2008:69010,12201,E,0.0030897800000000003,12202,~damasco geleia;~fruta geleia marca qualquer sabor;~geleia marca mousse qualquer;~geleia mousse qualquer sabor,GELEIA DE DAMASCO / GELEIA DE FRUTAS DE QUALQUER MARCA OU SABOR / MOUSSE DE QUALQUER MARCA (GELEIA) / MOUSSE DE QUALQUER SABOR (GELEIA)
+2008:69010,12201,E,0.0030628,12202,~damasco geleia;~fruta geleia marca qualquer sabor;~geleia marca mousse qualquer;~geleia mousse qualquer sabor,GELEIA DE DAMASCO / GELEIA DE FRUTAS DE QUALQUER MARCA OU SABOR / MOUSSE DE QUALQUER MARCA (GELEIA) / MOUSSE DE QUALQUER SABOR (GELEIA)
 2008:69033,01199,E,0.0033450599999999995,12204,~amendoim apimentado;~amendoim cozido;~amendoim doce;~amendoim japone;~amendoim salgado;~amendoim torrado,AMENDOIM APIMENTADO / AMENDOIM COZIDO / AMENDOIM DOCE / AMENDOIM JAPONES / AMENDOIM SALGADO / AMENDOIM TORRADO
 2008:69045,05101,E,0.00109368,12204,~beiju;~beiju coco;~beiju presunto queijo;~beiju tapioca;~casado mal;~beiju massa;~sarolho;~coco tapioca;~queijo tapioca,BEIJU / BEIJU DE COCO / BEIJU DE QUEIJO E PRESUNTO / BEIJU DE TAPIOCA / MAL- CASADO / MASSA DE BEIJU / SAROLHO / TAPIOCA (BEIJU) / TAPIOCA COM COCO / TAPIOCA DE
-2008:69060,12201,M,0.0,12204,~arroz doce,ARROZ-DOCE
 2008:70012,13207,E,0.0032400799999999993,13210,~colorau;~colorau pimenta;~colorifico;~urucu;~urucum,COLORAU / COLORAU COM PIMENTA / COLORIFICO / URUCU / URUCUM
-2008:71012,07205,E,0.012519920000000002,07208,~aba file;~bisteca bovina capa;~capa contrafile;~capa file;~capa mignon;~capa file fraldinha,ABA DE FILE / CAPA DE BISTECA BOVINA / CAPA DE CONTRAFILE / CAPA DE FILE / CAPA DE MIGNON / FRALDINHA (CAPA DE FILE)
 2008:77026,16104,E,0.0035892800000000002,07208,~almondega conserva molho;~almondega conserva;~bovina carne conserva;~beef corned;~bovino kitute;~bovino quitute;~vitelada,ALMONDEGA AO MOLHO EM CONSERVA / ALMONDEGA EM CONSERVA / CARNE BOVINA EM CONSERVA / CORNED BEEF / KITUTE BOVINO / QUITUTE BOVINO / VITELADA
 2008:78009,10102,E,0.0002529,10105,~frango pe;~frango galinha pe,PE DE FRANGO / PE DE GALINHA OU FRANGO
 2008:79021,11204,E,0.00313191,11201,~nugget queijo;~outro queijo;~cavalo queijo;~queijo tranca;~estepe queijo;~epi fol queijo;~maasdamer queijo;~quarck queijo;~queijo suico;~golda queijo,NUGGET DE QUEIJO / OUTROS QUEIJOS / QUEIJO CAVALO / QUEIJO DE TRANCA / QUEIJO ESTEPE / QUEIJO FOL EPI / QUEIJO MAASDAMER / QUEIJO QUARCK / QUEIJO SUICO / QUEIJO
 2008:79029,11205,E,0.04279903,11201,~cremoso queijo;~danoninho queijo;~pasta queijo;~manteiga queijo;~11204:creme queijo;~requeijao;~catupiri requeijao;~cremoso requeijao,QUEIJO CREMOSO / QUEIJO DANONINHO / QUEIJO EM PASTA / QUEIJO MANTEIGA / QUEIJO TIPO CREME / QUEIJO TIPO DANONINHO / REQUEIJAO / REQUEIJAO CATUPIRI / REQUEIJAO C
 2008:80002,06102,E,0.0720786,06301,~bisnaguinha;~chineque;~chineque farofa;~chisbag;~chocotone;~colomba pascoa;~croissant;~doce forrozinho pao;~doce massinha pao;~panetone;~alemao pao;~almofadinha pao;~amanteigado doce pao;~australiano doce pao;~bisnaguinha pao;~bolachao pao;~cabritinho pao;~careca doce pao;~carteira doce pao;~chocolate pao;~coco pao;~lanche pao;~doce leite pao;~mel pao;~doce pao;~coco doce pao;~creme doce pao;~doce mel pao;~doce ovo pao;~doce pao recheio;~comum doce pao;~doce pao trigo;~doce especial pao;~folhado pao;~madrilenho pao;~mandi pao;~mandim pao;~mandinho pao;~manteiga pao;~doce pao recheado;~fofo pao super;~farofa pao tranca;~doce pao vita;~xisbag,BISNAGUINHA / CHINEQUE / CHINEQUE COM FAROFA / CHISBAG / CHOCOTONE / COLOMBA DE PASCOA / CROISSANT / FORROZINHO (PAO DOCE) / MASSINHA DOCE (PAO DOCE) / PANETONE
-2008:80064,06104,E,0.0013911700000000002,06103,~arabe pao;~pao sirio,PAO ARABE / PAO SIRIO
-2008:80108,06101,M,0.0002775,06104,~especificado forma light nao pao,PAO DE FORMA NAO ESPECIFICADO LIGHT
+2008:80064,06104,E,0.0013866600000000003,06103,~arabe pao;~pao sirio,PAO ARABE / PAO SIRIO
 2008:8013,32001,E,0.8323551399999999,39005,?32001;~eletricista;~agua caixa manutencao;~fossa manutencao septica;~marceneiro;~pedreiro;~pintor;~vidraceiro,"CONSERTO DE PORTAO ELETRONICO / CONSERTO DE TOLDO / ELETRICISTA / MANUTENCAO DE CAIXA DE AGUA / MANUTENCAO DE FOSSA SEPTICA / MAO-DE-OBRA (PEDREIRO, MARCENEIRO,"
 2008:8070,32001,M,0.0,32003,~papel parede,PAPEL DE PAREDE
 2008:81042,16104,E,0.00134598,05303,~croquete massa;~massa quibe;~croquete massa peixe quibe salgadinho;~massa peixe salgadinho;~quibe semipronto,"MASSA DE CROQUETE / MASSA DE QUIBE / MASSA DE QUIBE, CROQUETE, SALGADINHO DE PEIXE, ETC. / MASSA DE SALGADINHO DE PEIXE / QUIBE SEMIPRONTO"
@@ -340,14 +289,11 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2017:48024,41006,M,0.0,43001,emprestimo_pagamento,EMPRESTIMO A TERCEIROS
 2017:48029,41006,E,0.0,41003,documento_identidade;tarifa_bancaria;~documento pessoal taxa,EMISSAO DE IDENTIDADE (RG) / PASSAPORTE / TAXA DE CADASTRAMENTO DO CPF / TAXA DE CARTAO DE PRODUTOR RURAL / TAXA PARA DOCUMENTOS PESSOAIS
 2017:48032,41006,E,0.0,41004,~caixinha gorjeta;~41006:gorjeta,CAIXINHA (GORJETA) / GORJETA
-2017:50010,34007,M,0.00173984,34004,~assistencia automobilistica mensalidade taxa,ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE OU TAXA)
 2017:54020,47004,E,0.0,45005,programa_social;auxilio_creche_educacao,AUXILIO A QUALIFICACAO / AUXILIO MATERIAL ESCOLAR / AUXILIO PRE-ESCOLA / AUXILIO-CRECHE / AUXILIO-EDUCACAO / AUXILIO-ESCOLA / AUXILIO-MAE GUARDIA / SALARIO-EDUC
 2017:54023,47004,M,0.0,45005,programa_social,CESTA BASICA (EM DINHEIRO)
 2017:54026,44001,E,0.0,44005,adicional_salarial;beneficio_empregador,ADICIONAL DE INSALUBRIDADE / ADICIONAL DE PERICULOSIDADE / ADICIONAL NOTURNO / AUXILIO-FARDAMENTO
 2017:54027,47004,M,0.0,45005,programa_social,AUXILIO-ESTIAGEM
 2017:55018,47004,M,0.0,45005,seguro_desemprego,SEGURO DEFESO
-2017:55029,47004,M,0.0,44004,trabalho_nao_remunerado,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS"
-2017:55031,47004,M,0.0,44004,trabalho_nao_remunerado,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE MOTO"
 2017:55036,47004,M,0.0,45005,auxilio_eventual;salario_maternidade,AUXILIO-NATALIDADE / AUXILIO-NATALIDADE (BENEFICIO EVENTUAL - LOAS) / SALARIO-MATERNIDADE (AUXILIO-MATERNIDADE)
 2017:55058,44001,E,0.0,44005,beneficio_empregador;diaria_viagem,AJUDA DE CUSTO EM TRABALHO / GANHO COM VIAGEM A TRABALHO
 2017:55059,45005,M,0.0,47004,restituicao_outra,RESTITUICAO DE DINHEIRO NA COMPRA POR CARNE
@@ -355,42 +301,33 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2017:55065,47004,M,0.0,45005,programa_social,AJUDA DE CUSTO AOS USUARIOS DO SUS
 2017:55066,47004,M,0.0,45005,programa_social,ABONO NATALINO DO BOLSA FAMILIA
 2017:65056,16113,E,0.00031496,05104,~complemento soja vitaminico;~proteina soja;~proteina vegetal,COMPLEMENTO VITAMINICO DE SOJA / PROTEINA DE SOJA / PROTEINA VEGETAL
-2017:69010,12201,E,0.007589670000000001,12202,~damasco geleia;~fruta geleia marca qualquer sabor;~geleia marca mousse qualquer;~geleia mousse qualquer sabor,GELEIA DE DAMASCO / GELEIA DE FRUTAS DE QUALQUER MARCA OU SABOR / MOUSSE DE QUALQUER MARCA (GELEIA) / MOUSSE DE QUALQUER SABOR (GELEIA)
+2017:69010,12201,E,0.0075718999999999995,12202,~damasco geleia;~fruta geleia marca qualquer sabor;~geleia marca mousse qualquer;~geleia mousse qualquer sabor,GELEIA DE DAMASCO / GELEIA DE FRUTAS DE QUALQUER MARCA OU SABOR / MOUSSE DE QUALQUER MARCA (GELEIA) / MOUSSE DE QUALQUER SABOR (GELEIA)
 2017:69033,01199,E,0.0099715,12204,~amendoim apimentado;~amendoim cozido;~amendoim doce;~amendoim japone;~amendoim salgado;~amendoim torrado,AMENDOIM APIMENTADO / AMENDOIM COZIDO / AMENDOIM DOCE / AMENDOIM JAPONES / AMENDOIM SALGADO / AMENDOIM TORRADO
 2017:69045,05101,E,0.0010949400000000002,12204,~beiju;~beiju coco;~beiju presunto queijo;~beiju tapioca;~casado mal;~beiju massa;~sarolho;~coco tapioca;~queijo tapioca,BEIJU / BEIJU DE COCO / BEIJU DE QUEIJO E PRESUNTO / BEIJU DE TAPIOCA / MAL- CASADO / MASSA DE BEIJU / SAROLHO / TAPIOCA (BEIJU) / TAPIOCA COM COCO / TAPIOCA DE
-2017:69060,12201,M,0.00011605000000000002,12204,~arroz doce,ARROZ-DOCE
 2017:70012,13207,E,0.00367232,13210,~colorau;~colorau pimenta;~colorifico;~urucu;~urucum,COLORAU / COLORAU COM PIMENTA / COLORIFICO / URUCU / URUCUM
 2017:70028,13210,E,6.1030000000000004e-05,02204,~cebola desidratada;~cebola floco;~cebola po,CEBOLA DESIDRATADA / CEBOLA EM FLOCOS / CEBOLA EM PO
-2017:71012,07205,E,0.0172988,07208,~aba file;~bisteca bovina capa;~capa contrafile;~capa file;~capa mignon;~capa file fraldinha,ABA DE FILE / CAPA DE BISTECA BOVINA / CAPA DE CONTRAFILE / CAPA DE FILE / CAPA DE MIGNON / FRALDINHA (CAPA DE FILE)
 2017:71083,07506,E,0.00051068,08103,~joelho suino;~fresco pe porco;~fresco pe suino,JOELHO SUINO / PE DE PORCO FRESCO / PE SUINO FRESCO
 2017:77026,16104,E,0.0023528,07208,~almondega conserva molho;~almondega conserva;~bovina carne conserva;~beef corned;~bovino kitute;~bovino quitute;~vitelada,ALMONDEGA AO MOLHO EM CONSERVA / ALMONDEGA EM CONSERVA / CARNE BOVINA EM CONSERVA / CORNED BEEF / KITUTE BOVINO / QUITUTE BOVINO / VITELADA
 2017:78009,10102,E,0.0002688,10105,~frango pe;~frango galinha pe,PE DE FRANGO / PE DE GALINHA OU FRANGO
 2017:79021,11204,E,0.00294432,11201,~nugget queijo;~outro queijo;~cavalo queijo;~queijo tranca;~estepe queijo;~epi fol queijo;~maasdamer queijo;~quarck queijo;~queijo suico;~golda queijo,NUGGET DE QUEIJO / OUTROS QUEIJOS / QUEIJO CAVALO / QUEIJO DE TRANCA / QUEIJO ESTEPE / QUEIJO FOL EPI / QUEIJO MAASDAMER / QUEIJO QUARCK / QUEIJO SUICO / QUEIJO
 2017:79029,11205,E,0.05105916,11201,~cremoso queijo;~danoninho queijo;~pasta queijo;~manteiga queijo;~11204:creme queijo;~requeijao;~catupiri requeijao;~cremoso requeijao,QUEIJO CREMOSO / QUEIJO DANONINHO / QUEIJO EM PASTA / QUEIJO MANTEIGA / QUEIJO TIPO CREME / QUEIJO TIPO DANONINHO / REQUEIJAO / REQUEIJAO CATUPIRI / REQUEIJAO C
 2017:80002,06102,E,0.06926196,06301,~bisnaguinha;~bisnaguinha integral;~chineque;~chineque farofa;~chisbag;~chocotone;~colomba pascoa;~croissant;~doce forrozinho pao;~doce massinha pao;~panetone;~alemao pao;~almofadinha pao;~amanteigado doce pao;~australiano doce pao;~bisnaguinha pao;~bolachao pao;~cabritinho pao;~careca doce pao;~carteira doce pao;~chocolate pao;~coco pao;~lanche pao;~doce leite pao;~mel pao;~doce pao;~coco doce pao;~creme doce pao;~doce mel pao;~doce ovo pao;~doce pao recheio;~comum doce pao;~doce pao trigo;~doce especial pao;~folhado pao;~madrilenho pao;~mandi pao;~mandim pao;~mandinho pao;~manteiga pao;~doce pao recheado;~fofo pao super;~farofa pao tranca;~doce pao vita;~xisbag,BISNAGUINHA / BISNAGUINHA INTEGRAL / CHINEQUE / CHINEQUE COM FAROFA / CHISBAG / CHOCOTONE / COLOMBA DE PASCOA / CROISSANT / FORROZINHO (PAO DOCE) / MASSINHA DOC
-2017:80064,06104,E,0.0016202,06103,~arabe pao;~pao sirio,PAO ARABE / PAO SIRIO
-2017:80108,06101,M,0.00015192,06104,~especificado forma light nao pao,PAO DE FORMA NAO ESPECIFICADO LIGHT
+2017:80064,06104,E,0.0016189000000000002,06103,~arabe pao;~pao sirio,PAO ARABE / PAO SIRIO
 2017:80134,06104,M,0.0,06102,~manteiga pao,PAO COM MANTEIGA
 2017:81042,16104,E,0.0035291999999999997,05303,~croquete massa;~massa quibe;~croquete massa peixe quibe salgadinho;~massa peixe salgadinho;~quibe semipronto,"MASSA DE CROQUETE / MASSA DE QUIBE / MASSA DE QUIBE, CROQUETE, SALGADINHO DE PEIXE, ETC. / MASSA DE SALGADINHO DE PEIXE / QUIBE SEMIPRONTO"
 2017:86061,32002,E,0.0,34004,~espuma magica;~estofado limpa;~carpete limpa;~limpa tapete;~carpete shampu;~shampu tapete,ESPUMA MAGICA / LIMPA ESTOFADO / LIMPA-CARPETE / LIMPA-TAPETE / SHAMPU DE CARPETE / SHAMPU DE TAPETE
 2024:208014,31007,M,0.0,31005,gas,TAXA DE INSTALACAO DE GAS
-2024:369060,12201,M,0.0,12204,~arroz doce,ARROZ-DOCE
-2024:369145,12201,M,7.527e-05,12204,~arroz doce,ARROZ DOCE
 2024:370057,13102,M,1.3520000000000001e-05,13103,~diet sal,SAL DIET
-2024:380134,06104,M,0.00016264,06102,~manteiga pao,PAO COM MANTEIGA
-2024:381042,16104,M,0.00269736,05303,~croquete massa peixe quibe salgadinho,"MASSA DE QUIBE, CROQUETE, SALGADINHO DE PEIXE, ETC."
+2024:380134,06104,M,0.00016236999999999998,06102,~manteiga pao,PAO COM MANTEIGA
 2024:386013,32002,M,0.00381294,32003,~embalagem plastico saco,SACO PLASTICO PARA EMBALAGEM
 2024:386068,32002,M,0.0006354900000000001,32003,~eletrico inseto repelente,REPELENTE ELETRICO DE INSETO
-2024:389031,15104,M,0.00155199,16201,~16201:alcoolica bebida outra,OUTRA BEBIDA ALCOOLICA
-2024:402144,16201,M,0.0,15104,~16201:alcoolica bebida nao outra,OUTRA BEBIDA NAO ALCOOLICA
+2024:389031,15104,M,0.00153747,16201,~16201:alcoolica bebida outra,OUTRA BEBIDA ALCOOLICA
+2024:402144,16201,M,0.0,15209,~16201:alcoolica bebida nao outra,OUTRA BEBIDA NAO ALCOOLICA
 2024:407072,38009,M,0.0,38008,festa_baile,CLUBE (INGRESSO)
-2024:407092,38008,M,0.0,38005,lazer_outro,BRINQUEDO (INGRESSO)
 2024:407095,38006,M,0.0,38008,evento_esportivo,TRIATLO (INGRESSO)
 2024:407096,38006,M,0.0,38008,evento_esportivo,HOQUEI (INGRESSO)
 2024:407098,38006,M,0.0,38008,evento_esportivo,GOLFE (INGRESSO)
 2024:407099,38006,M,0.0,38008,evento_esportivo,HIPODROMO (INGRESSO)
-2024:407100,38008,M,0.00042301000000000003,38005,lazer_outro,OUTRA ATIVIDADE CULTURAL
-2024:408036,36009,M,0.00107616,36001,remedio,MASCARA DESCARTAVEL
 2024:408047,36001,M,0.0,36009,massagem_estetica,PRODUTOS PARA MASSAGEM E ESTETICA
 2024:409035,35004,M,0.0,33003,troca_fraldas,TROCA-FRALDAS INFANTIL
 2024:412026,39005,M,0.00042379,37005,digitacao_impressao,DIGITACAO
@@ -409,18 +346,15 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2024:421044,34001,M,0.0,38006,viagem_transporte,INTEGRACAO BARCA-TREM
 2024:421045,34001,M,0.0,38006,viagem_transporte,INTEGRACAO BARCA-ONIBUS
 2024:421046,34001,M,0.0,38006,viagem_transporte,INTEGRACAO BARCA-METRO
-2024:422043,36009,M,0.005649840000000001,36010,servico_saude_outro,AQUISICAO DE PROTESE DE MEMBROS SUPERIORES E INFERIORES
+2024:422043,36009,M,0.0056120399999999996,36010,servico_saude_outro,AQUISICAO DE PROTESE DE MEMBROS SUPERIORES E INFERIORES
 2024:428015,40005,M,0.0033332400000000003,31003,servico_telefonia,PACOTE DE SERVICOS DE OUTROS IMOVEIS (FIXO E/OU CELULAR E/OU INTERNET E/OU TV POR ASSINATURA E/OU STREAMING)
 2024:428029,40005,M,0.0,41001,itr,INCRA (CCIR) DE OUTROS IMOVEIS
 2024:430010,41006,M,0.0,37006,financiamento_educacao,FIES (FUNDO DE FINANCIAMENTO ESTUDANTIL)
 2024:430011,41006,M,0.0,37006,financiamento_educacao,CREDITO EDUCATIVO PRIVADO (PAGAMENTO)
-2024:431009,34007,M,0.0014247399999999999,34004,~assistencia automobilistica mensalidade taxa,ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE OU TAXA)
 2024:433015,41004,M,0.0,37006,associacao_escolar,DOACAO EM DINHEIRO PARA CAIXA ESCOLAR
 2024:433036,43001,M,0.0,41003,tarifa_bancaria,"OUTROS ENCARGOS FINANCEIROS, SEGUROS, CONTRIBUICOES E TRANSFERENCIAS"
 2024:503009,47004,M,0.0,45005,programa_social,AUXILIO PARA QUALIFICACAO
 2024:503012,47004,M,0.0,45005,programa_social,CESTA BASICA (EM DINHEIRO)
-2024:503016,47004,M,0.0,47001,trabalho_eventual,RENDIMENTO DE TRABALHOS EVENTUAIS
-2024:503017,47004,M,0.0,44001,trabalho_outro,OUTROS RENDIMENTOS HABITUAIS DE TRABALHO
 2024:504021,44001,M,0.0,47004,rendimento_outro,ABONO SALARIAL
 2024:505006,47004,M,0.0,45005,programa_social,AUXILIO RECONSTRUCAO
 2024:506007,47004,M,0.0,45005,programa_social,AUXILIO-ESTIAGEM
@@ -430,10 +364,6 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2024:506018,47004,M,0.0,45005,programa_social,OUTROS BENEFICIOS SOCIAIS MENSAIS
 2024:508008,47004,M,0.0,45005,programa_social,ABONO NATALINO DO BOLSA FAMILIA
 2024:508009,47004,M,0.0,45005,bpc,ABONO NATALINO DO BPC-LOAS
-2024:509015,47004,M,0.0,44004,trabalho_nao_remunerado,INDENIZACAO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS
-2024:509017,47004,M,0.0,44004,trabalho_nao_remunerado,INDENIZACAO DE SEGURO VOLUNTARIO DE MOTO
-2024:509024,47004,M,0.0,44004,trabalho_nao_remunerado,RESTITUICAO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS
-2024:509026,47004,M,0.0,44004,trabalho_nao_remunerado,RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO
 2024:509036,47004,M,0.0,45005,auxilio_eventual,AUXILIO-NATALIDADE
 2024:509037,47004,M,0.0,45005,auxilio_eventual,AUXILIO-NATALIDADE (BENEFICIO EVENTUAL - LOAS)
 2024:509046,45005,M,0.0,47004,restituicao_outra,RESTITUICAO DE DINHEIRO NA COMPRA POR CARNE

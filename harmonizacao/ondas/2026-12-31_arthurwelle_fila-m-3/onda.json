@@ -1,0 +1,6236 @@
+{
+  "onda": "2026-12-31_arthurwelle_fila-m-3",
+  "autor_ia": "claude-opus-5-5",
+  "resumo": "Terceira leva de veredictos da Fila M: casos difíceis; grupos novos Cupim, Sardinha salgada e Camarão de água doce.",
+  "propostas": [
+    {
+      "id": "p01",
+      "tipo": "MOVER",
+      "titulo": "Outra bebida não alcoólica 2024 (domicílio) → 15209",
+      "movimentos": [
+        {
+          "celulas": [
+            "2024:389030"
+          ],
+          "para": "15209"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 16201 Alimentação fora do domicílio; nativo 15104 Outras bebidas alcoólicas. Veredicto do Arthur: Rótulo errado. Nota: É bebida não alcoólica, encontre o lugar certo A célula 2024:389030 OUTRA BEBIDA NAO ALCOOLICA estava em 15104 Outras bebidas alcoólicas; a 2024:402144 é fora do domicílio e fica em 16201.",
+      "motivo_ia": "Bebida não alcoólica vai para o grupo de bebidas não alcoólicas.",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 15209.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2024:389030",
+          "ano": "2024",
+          "codigo": "389030",
+          "quadro": "389",
+          "grupo": "15104",
+          "n_itens": 1,
+          "itens": [
+            "OUTRA BEBIDA NAO ALCOOLICA"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "15104": [
+          18,
+          22,
+          23,
+          26,
+          28,
+          30
+        ],
+        "15209": [
+          3,
+          2,
+          3,
+          5,
+          13,
+          13
+        ]
+      },
+      "cobertura_depois": {
+        "15104": [
+          18,
+          22,
+          23,
+          26,
+          28,
+          29
+        ],
+        "15209": [
+          3,
+          2,
+          3,
+          5,
+          13,
+          14
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "tipo": "CRIAR",
+      "titulo": "Camarão de água doce",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:8431",
+            "1987:8432",
+            "1987:8434",
+            "1995:8431",
+            "1995:8432",
+            "1995:8434",
+            "2002:84031",
+            "2002:84032",
+            "2002:84034",
+            "2008:74431",
+            "2008:74432",
+            "2008:74434",
+            "2017:74431",
+            "2017:74432",
+            "2017:74434",
+            "2024:374431",
+            "2024:374432",
+            "2024:374434"
+          ],
+          "para": "NOVO:camarao_agua_doce"
+        }
+      ],
+      "novos_grupos": {
+        "camarao_agua_doce": {
+          "nome": "Camarão de água doce",
+          "nivel1": "9. Pescados",
+          "nivel2": "9.2 Pescados de água doce e congelados",
+          "codigo_sugerido": "09202"
+        }
+      },
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 09201 Pescados de água doce; nativo 09102 Camarão fresco. Veredicto do Arthur: Mover p/ nativo. Nota: Chama a categoria de camarão de água doce",
+      "motivo_ia": "Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "18 células para NOVO:camarao_agua_doce.",
+      "estrutural": true,
+      "contexto_celulas": [
+        {
+          "cel": "1987:8431",
+          "ano": "1987",
+          "codigo": "8431",
+          "quadro": "84",
+          "grupo": "09201",
+          "n_itens": 7,
+          "itens": [
+            "CAMARÃO BRAÇO FORTE (AGUA DOCE)",
+            "CAMARÃO CASTANHO (AGUA DOCE)",
+            "CAMARÃO DE AGUA DOCE",
+            "CAMARÃO LAGOSTA (AGUA DOCE)",
+            "CAMARÃO ZABUMBA (AGUA DOCE)",
+            "PITU (CAMARÃO DE AGUA DOCE)",
+            "ZABUMBA"
+          ]
+        },
+        {
+          "cel": "1987:8432",
+          "ano": "1987",
+          "codigo": "8432",
+          "quadro": "84",
+          "grupo": "09201",
+          "n_itens": 1,
+          "itens": [
+            "CAMARÃO DE AGUA DOCE SEM CASCA"
+          ]
+        },
+        {
+          "cel": "1987:8434",
+          "ano": "1987",
+          "codigo": "8434",
+          "quadro": "84",
+          "grupo": "09201",
+          "n_itens": 1,
+          "itens": [
+            "CAMARÃO DE AGUA DOCE SALGADO"
+          ]
+        },
+        {
+          "cel": "1995:8431",
+          "ano": "1995",
+          "codigo": "8431",
+          "quadro": "84",
+          "grupo": "09201",
+          "n_itens": 1,
+          "itens": [
+            "CAMARÃO DE AGUA DOCE"
+          ]
+        },
+        {
+          "cel": "1995:8432",
+          "ano": "1995",
+          "codigo": "8432",
+          "quadro": "84",
+          "grupo": "09201",
+          "n_itens": 1,
+          "itens": [
+            "CAMARÃO DE AGUA DOCE SEM CASCA"
+          ]
+        },
+        {
+          "cel": "1995:8434",
+          "ano": "1995",
+          "codigo": "8434",
+          "quadro": "84",
+          "grupo": "09201",
+          "n_itens": 1,
+          "itens": [
+            "CAMARÃO DE AGUA DOCE SALGADO"
+          ]
+        },
+        {
+          "cel": "2002:84031",
+          "ano": "2002",
+          "codigo": "84031",
+          "quadro": "84",
+          "grupo": "09102",
+          "n_itens": 7,
+          "itens": [
+            "CAMARAO BRACO FORTE (AGUA DOCE)",
+            "CAMARAO CASTANHO (AGUA DOCE)",
+            "CAMARAO DE AGUA DOCE",
+            "CAMARAO LAGOSTA (AGUA DOCE)",
+            "CAMARAO ZABUMBA (AGUA DOCE)",
+            "PITU (CAMARAO DE AGUA DOCE)",
+            "ZABUMBA"
+          ]
+        },
+        {
+          "cel": "2002:84032",
+          "ano": "2002",
+          "codigo": "84032",
+          "quadro": "84",
+          "grupo": "09102",
+          "n_itens": 1,
+          "itens": [
+            "CAMARAO DE AGUA DOCE SEM CASCA"
+          ]
+        },
+        {
+          "cel": "2002:84034",
+          "ano": "2002",
+          "codigo": "84034",
+          "quadro": "84",
+          "grupo": "09102",
+          "n_itens": 1,
+          "itens": [
+            "CAMARAO DE AGUA DOCE SALGADO"
+          ]
+        },
+        {
+          "cel": "2008:74431",
+          "ano": "2008",
+          "codigo": "74431",
+          "quadro": "74",
+          "grupo": "09102",
+          "n_itens": 7,
+          "itens": [
+            "CAMARAO BRACO FORTE (AGUA DOCE)",
+            "CAMARAO CASTANHO (AGUA DOCE)",
+            "CAMARAO DE AGUA DOCE",
+            "CAMARAO LAGOSTA (AGUA DOCE)",
+            "CAMARAO ZABUMBA (AGUA DOCE)",
+            "PITU (CAMARAO DE AGUA DOCE)",
+            "ZABUMBA"
+          ]
+        },
+        {
+          "cel": "2008:74432",
+          "ano": "2008",
+          "codigo": "74432",
+          "quadro": "74",
+          "grupo": "09102",
+          "n_itens": 1,
+          "itens": [
+            "CAMARAO DE AGUA DOCE SEM CASCA"
+          ]
+        },
+        {
+          "cel": "2008:74434",
+          "ano": "2008",
+          "codigo": "74434",
+          "quadro": "74",
+          "grupo": "09102",
+          "n_itens": 1,
+          "itens": [
+            "CAMARAO DE AGUA DOCE SALGADO"
+          ]
+        },
+        {
+          "cel": "2017:74431",
+          "ano": "2017",
+          "codigo": "74431",
+          "quadro": "74",
+          "grupo": "09102",
+          "n_itens": 7,
+          "itens": [
+            "CAMARAO BRACO FORTE (AGUA DOCE)",
+            "CAMARAO CASTANHO (AGUA DOCE)",
+            "CAMARAO DE AGUA DOCE",
+            "CAMARAO LAGOSTA (AGUA DOCE)",
+            "CAMARAO ZABUMBA (AGUA DOCE)",
+            "PITU (CAMARAO DE AGUA DOCE)",
+            "ZABUMBA"
+          ]
+        },
+        {
+          "cel": "2017:74432",
+          "ano": "2017",
+          "codigo": "74432",
+          "quadro": "74",
+          "grupo": "09102",
+          "n_itens": 1,
+          "itens": [
+            "CAMARAO DE AGUA DOCE SEM CASCA"
+          ]
+        },
+        {
+          "cel": "2017:74434",
+          "ano": "2017",
+          "codigo": "74434",
+          "quadro": "74",
+          "grupo": "09102",
+          "n_itens": 1,
+          "itens": [
+            "CAMARAO DE AGUA DOCE SALGADO"
+          ]
+        },
+        {
+          "cel": "2024:374431",
+          "ano": "2024",
+          "codigo": "374431",
+          "quadro": "374",
+          "grupo": "09102",
+          "n_itens": 1,
+          "itens": [
+            "CAMARAO DE AGUA DOCE"
+          ]
+        },
+        {
+          "cel": "2024:374432",
+          "ano": "2024",
+          "codigo": "374432",
+          "quadro": "374",
+          "grupo": "09102",
+          "n_itens": 1,
+          "itens": [
+            "CAMARAO DE AGUA DOCE SEM CASCA"
+          ]
+        },
+        {
+          "cel": "2024:374434",
+          "ano": "2024",
+          "codigo": "374434",
+          "quadro": "374",
+          "grupo": "09102",
+          "n_itens": 1,
+          "itens": [
+            "CAMARAO DE AGUA DOCE SALGADO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "09102": [
+          5,
+          3,
+          6,
+          7,
+          8,
+          8
+        ],
+        "09201": [
+          261,
+          256,
+          275,
+          279,
+          280,
+          280
+        ]
+      },
+      "cobertura_depois": {
+        "09102": [
+          5,
+          3,
+          3,
+          4,
+          5,
+          5
+        ],
+        "09201": [
+          258,
+          253,
+          275,
+          279,
+          280,
+          280
+        ],
+        "NOVO:camarao_agua_doce": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "tipo": "MOVER",
+      "titulo": "~angu milho semipronto: Refeição pronta → Fubá e creme de milho",
+      "movimentos": [
+        {
+          "celulas": [
+            "1995:9467",
+            "1987:9467"
+          ],
+          "para": "05202"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 16104 Refeição pronta; nativo 05202 Fubá e creme de milho. Veredicto do Arthur: Mover p/ nativo. Nota: Verificar 1987",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "2 células para 05202.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1995:9467",
+          "ano": "1995",
+          "codigo": "9467",
+          "quadro": "94",
+          "grupo": "16104",
+          "n_itens": 1,
+          "itens": [
+            "ANGÚ DE MILHO (SEMIPRONTO)"
+          ]
+        },
+        {
+          "cel": "1987:9467",
+          "ano": "1987",
+          "codigo": "9467",
+          "quadro": "94",
+          "grupo": "16104",
+          "n_itens": 1,
+          "itens": [
+            "ANGU DE MILHO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "05202": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "16104": [
+          22,
+          32,
+          60,
+          108,
+          137,
+          128
+        ]
+      },
+      "cobertura_depois": {
+        "05202": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "16104": [
+          21,
+          31,
+          60,
+          108,
+          137,
+          128
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "tipo": "MOVER",
+      "titulo": "~arroz doce: Doce a base de leite → Doce a base de leite",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:6760",
+            "1995:6760",
+            "2002:67060",
+            "2008:69145",
+            "2017:69145"
+          ],
+          "para": "12201"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Veredicto do Arthur: Inverter.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "5 células para 12201.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:6760",
+          "ano": "1987",
+          "codigo": "6760",
+          "quadro": "67",
+          "grupo": "12204",
+          "n_itens": 1,
+          "itens": [
+            "ARROZ-DOCE"
+          ]
+        },
+        {
+          "cel": "1995:6760",
+          "ano": "1995",
+          "codigo": "6760",
+          "quadro": "67",
+          "grupo": "12204",
+          "n_itens": 1,
+          "itens": [
+            "ARROZ-DOCE"
+          ]
+        },
+        {
+          "cel": "2002:67060",
+          "ano": "2002",
+          "codigo": "67060",
+          "quadro": "67",
+          "grupo": "12204",
+          "n_itens": 1,
+          "itens": [
+            "ARROZ-DOCE"
+          ]
+        },
+        {
+          "cel": "2008:69145",
+          "ano": "2008",
+          "codigo": "69145",
+          "quadro": "69",
+          "grupo": "12204",
+          "n_itens": 1,
+          "itens": [
+            "ARROZ DOCE"
+          ]
+        },
+        {
+          "cel": "2017:69145",
+          "ano": "2017",
+          "codigo": "69145",
+          "quadro": "69",
+          "grupo": "12204",
+          "n_itens": 1,
+          "itens": [
+            "ARROZ DOCE"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "12201": [
+          10,
+          10,
+          7,
+          18,
+          21,
+          21
+        ],
+        "12204": [
+          24,
+          24,
+          38,
+          61,
+          76,
+          76
+        ]
+      },
+      "cobertura_depois": {
+        "12201": [
+          11,
+          11,
+          8,
+          19,
+          22,
+          21
+        ],
+        "12204": [
+          23,
+          23,
+          37,
+          60,
+          75,
+          76
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "tipo": "MOVER",
+      "titulo": "~assistencia automobilistica mensalidade taxa: Outros transporte → Outros transporte",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:5005",
+            "1995:5005",
+            "2002:50005",
+            "2008:50005"
+          ],
+          "para": "34007"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 34007 Outros transporte; nativo 34004 Manutencao de veiculo proprio. Veredicto do Arthur: Inverter. Nota: Verificar se não temos nada em 1987",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "4 células para 34007.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:5005",
+          "ano": "1987",
+          "codigo": "5005",
+          "quadro": "50",
+          "grupo": "34004",
+          "n_itens": 1,
+          "itens": [
+            "ASSOCIAÇÃO DE ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA)"
+          ]
+        },
+        {
+          "cel": "1995:5005",
+          "ano": "1995",
+          "codigo": "5005",
+          "quadro": "50",
+          "grupo": "34004",
+          "n_itens": 1,
+          "itens": [
+            "ASSISTÊNCIA AUTOMOBILÍSTICA (MENSALIDADE E TAXA)"
+          ]
+        },
+        {
+          "cel": "2002:50005",
+          "ano": "2002",
+          "codigo": "50005",
+          "quadro": "50",
+          "grupo": "34004",
+          "n_itens": 3,
+          "itens": [
+            "ASSISTENCIA AUTOMOBILISTICA",
+            "ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA)",
+            "ASSOCIACAO DE ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA)"
+          ]
+        },
+        {
+          "cel": "2008:50005",
+          "ano": "2008",
+          "codigo": "50005",
+          "quadro": "50",
+          "grupo": "34004",
+          "n_itens": 4,
+          "itens": [
+            "ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA)",
+            "ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE)",
+            "ASSISTENCIA AUTOMOBILISTICA (TAXAS)",
+            "ASSOCIACAO DE ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA)"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "34004": [
+          33,
+          37,
+          38,
+          22,
+          69,
+          70
+        ],
+        "34007": [
+          6,
+          11,
+          16,
+          17,
+          16,
+          20
+        ]
+      },
+      "cobertura_depois": {
+        "34004": [
+          32,
+          36,
+          37,
+          21,
+          69,
+          70
+        ],
+        "34007": [
+          7,
+          12,
+          17,
+          18,
+          16,
+          20
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "tipo": "MOVER",
+      "titulo": "~batata caixa pure: Outros produtos alimentícios → Outros produtos alimentícios",
+      "movimentos": [
+        {
+          "celulas": [
+            "2002:64035",
+            "2008:65035",
+            "2017:65035",
+            "2024:365035"
+          ],
+          "para": "16103"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 16103 Outros produtos alimentícios; nativo 05105 Outras farinhas. Veredicto do Arthur: Inverter.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "4 células para 16103.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2002:64035",
+          "ano": "2002",
+          "codigo": "64035",
+          "quadro": "64",
+          "grupo": "05105",
+          "n_itens": 1,
+          "itens": [
+            "PURE DE BATATA EM CAIXA"
+          ]
+        },
+        {
+          "cel": "2008:65035",
+          "ano": "2008",
+          "codigo": "65035",
+          "quadro": "65",
+          "grupo": "05105",
+          "n_itens": 1,
+          "itens": [
+            "PURE DE BATATA EM CAIXA"
+          ]
+        },
+        {
+          "cel": "2017:65035",
+          "ano": "2017",
+          "codigo": "65035",
+          "quadro": "65",
+          "grupo": "05105",
+          "n_itens": 1,
+          "itens": [
+            "PURE DE BATATA EM CAIXA"
+          ]
+        },
+        {
+          "cel": "2024:365035",
+          "ano": "2024",
+          "codigo": "365035",
+          "quadro": "365",
+          "grupo": "05105",
+          "n_itens": 1,
+          "itens": [
+            "PURE DE BATATA EM CAIXA"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "05105": [
+          13,
+          8,
+          9,
+          14,
+          22,
+          22
+        ],
+        "16103": [
+          27,
+          22,
+          28,
+          33,
+          41,
+          41
+        ]
+      },
+      "cobertura_depois": {
+        "05105": [
+          13,
+          8,
+          8,
+          13,
+          21,
+          21
+        ],
+        "16103": [
+          27,
+          22,
+          29,
+          34,
+          42,
+          42
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "tipo": "MOVER",
+      "titulo": "~boi carne marica;~boi marica: Outras carnes bovinas de segunda → Músculo",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:6968"
+          ],
+          "para": "07205"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 07208 Outras carnes bovinas de segunda; nativo 07205 Músculo. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 07205.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:6968",
+          "ano": "1987",
+          "codigo": "6968",
+          "quadro": "69",
+          "grupo": "07208",
+          "n_itens": 2,
+          "itens": [
+            "CARNE MARICA DE BOI",
+            "MARICA DE BOI"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "07205": [
+          2,
+          1,
+          2,
+          3,
+          3,
+          3
+        ],
+        "07208": [
+          19,
+          16,
+          24,
+          25,
+          30,
+          30
+        ]
+      },
+      "cobertura_depois": {
+        "07205": [
+          3,
+          1,
+          2,
+          3,
+          3,
+          3
+        ],
+        "07208": [
+          18,
+          16,
+          24,
+          25,
+          30,
+          30
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "tipo": "MOVER",
+      "titulo": "~bomba qualquer: Doce a base de leite → Outros doces",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:6737",
+            "1995:6737"
+          ],
+          "para": "12204"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "2 células para 12204.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:6737",
+          "ano": "1987",
+          "codigo": "6737",
+          "quadro": "67",
+          "grupo": "12201",
+          "n_itens": 1,
+          "itens": [
+            "BOMBA DE QUALQUER TIPO"
+          ]
+        },
+        {
+          "cel": "1995:6737",
+          "ano": "1995",
+          "codigo": "6737",
+          "quadro": "67",
+          "grupo": "12201",
+          "n_itens": 1,
+          "itens": [
+            "BOMBA DE QUALQUER TIPO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "12201": [
+          10,
+          10,
+          7,
+          18,
+          21,
+          21
+        ],
+        "12204": [
+          24,
+          24,
+          38,
+          61,
+          76,
+          76
+        ]
+      },
+      "cobertura_depois": {
+        "12201": [
+          9,
+          9,
+          7,
+          18,
+          21,
+          21
+        ],
+        "12204": [
+          25,
+          25,
+          38,
+          61,
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "tipo": "MOVER",
+      "titulo": "~brigadeiro: Doce a base de leite → Doce a base de leite",
+      "movimentos": [
+        {
+          "celulas": [
+            "2002:67036",
+            "2008:69036",
+            "2017:69036",
+            "2024:369036"
+          ],
+          "para": "12201"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Veredicto do Arthur: Inverter.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "4 células para 12201.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2002:67036",
+          "ano": "2002",
+          "codigo": "67036",
+          "quadro": "67",
+          "grupo": "12204",
+          "n_itens": 1,
+          "itens": [
+            "BRIGADEIRO"
+          ]
+        },
+        {
+          "cel": "2008:69036",
+          "ano": "2008",
+          "codigo": "69036",
+          "quadro": "69",
+          "grupo": "12204",
+          "n_itens": 3,
+          "itens": [
+            "BOLINHO DE BRIGADEIRO",
+            "BRIGADEIRO",
+            "DOCE DE CHOCOLATE"
+          ]
+        },
+        {
+          "cel": "2017:69036",
+          "ano": "2017",
+          "codigo": "69036",
+          "quadro": "69",
+          "grupo": "12204",
+          "n_itens": 3,
+          "itens": [
+            "BOLINHO DE BRIGADEIRO",
+            "BRIGADEIRO",
+            "DOCE DE CHOCOLATE"
+          ]
+        },
+        {
+          "cel": "2024:369036",
+          "ano": "2024",
+          "codigo": "369036",
+          "quadro": "369",
+          "grupo": "12204",
+          "n_itens": 1,
+          "itens": [
+            "BRIGADEIRO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "12201": [
+          10,
+          10,
+          7,
+          18,
+          21,
+          21
+        ],
+        "12204": [
+          24,
+          24,
+          38,
+          61,
+          76,
+          76
+        ]
+      },
+      "cobertura_depois": {
+        "12201": [
+          10,
+          10,
+          8,
+          19,
+          22,
+          22
+        ],
+        "12204": [
+          24,
+          24,
+          37,
+          60,
+          75,
+          75
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "tipo": "MOVER",
+      "titulo": "~caixinha gorjeta: Outras despesas diversas → Pensoes mesadas e doacoes",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:4024"
+          ],
+          "para": "41004"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 40006 Outras despesas diversas; nativo 41004 Pensoes mesadas e doacoes. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 41004.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:4024",
+          "ano": "1987",
+          "codigo": "4024",
+          "quadro": "40",
+          "grupo": "40006",
+          "n_itens": 2,
+          "itens": [
+            "CAIXINHA OU GORJETA",
+            "GORJETA OU CAIXINHA"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "40006": [
+          23,
+          14,
+          14,
+          11,
+          9,
+          9
+        ],
+        "41004": [
+          7,
+          11,
+          10,
+          11,
+          12,
+          12
+        ]
+      },
+      "cobertura_depois": {
+        "40006": [
+          22,
+          14,
+          14,
+          11,
+          9,
+          9
+        ],
+        "41004": [
+          8,
+          11,
+          10,
+          11,
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "tipo": "MOVER",
+      "titulo": "~capa file: Outras carnes bovinas de segunda → Outras carnes bovinas de segunda",
+      "movimentos": [
+        {
+          "celulas": [
+            "2008:71012",
+            "2017:71012",
+            "2024:371012"
+          ],
+          "para": "07208"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 07208 Outras carnes bovinas de segunda; nativo 07205 Músculo. Veredicto do Arthur: Inverter.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "3 células para 07208.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2008:71012",
+          "ano": "2008",
+          "codigo": "71012",
+          "quadro": "71",
+          "grupo": "07205",
+          "n_itens": 6,
+          "itens": [
+            "ABA DE FILE",
+            "CAPA DE BISTECA BOVINA",
+            "CAPA DE CONTRAFILE",
+            "CAPA DE FILE",
+            "CAPA DE MIGNON",
+            "FRALDINHA (CAPA DE FILE)"
+          ]
+        },
+        {
+          "cel": "2017:71012",
+          "ano": "2017",
+          "codigo": "71012",
+          "quadro": "71",
+          "grupo": "07205",
+          "n_itens": 6,
+          "itens": [
+            "ABA DE FILE",
+            "CAPA DE BISTECA BOVINA",
+            "CAPA DE CONTRAFILE",
+            "CAPA DE FILE",
+            "CAPA DE MIGNON",
+            "FRALDINHA (CAPA DE FILE)"
+          ]
+        },
+        {
+          "cel": "2024:371012",
+          "ano": "2024",
+          "codigo": "371012",
+          "quadro": "371",
+          "grupo": "07205",
+          "n_itens": 1,
+          "itens": [
+            "CAPA DE FILE"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "07205": [
+          2,
+          1,
+          2,
+          3,
+          3,
+          3
+        ],
+        "07208": [
+          19,
+          16,
+          24,
+          25,
+          30,
+          30
+        ]
+      },
+      "cobertura_depois": {
+        "07205": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "07208": [
+          19,
+          16,
+          24,
+          26,
+          31,
+          31
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "tipo": "MOVER",
+      "titulo": "~capacete motoqueiro: Outros transporte → Manutencao de veiculo proprio",
+      "movimentos": [
+        {
+          "celulas": [
+            "1995:4319",
+            "2002:43019"
+          ],
+          "para": "34004"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 34007 Outros transporte; nativo 34004 Manutencao de veiculo proprio. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "2 células para 34004.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1995:4319",
+          "ano": "1995",
+          "codigo": "4319",
+          "quadro": "43",
+          "grupo": "34007",
+          "n_itens": 1,
+          "itens": [
+            "CAPACETE DE MOTOQUEIRO"
+          ]
+        },
+        {
+          "cel": "2002:43019",
+          "ano": "2002",
+          "codigo": "43019",
+          "quadro": "43",
+          "grupo": "34007",
+          "n_itens": 1,
+          "itens": [
+            "CAPACETE DE MOTOQUEIRO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "34004": [
+          33,
+          37,
+          38,
+          22,
+          69,
+          70
+        ],
+        "34007": [
+          6,
+          11,
+          16,
+          17,
+          16,
+          20
+        ]
+      },
+      "cobertura_depois": {
+        "34004": [
+          33,
+          38,
+          39,
+          22,
+          69,
+          70
+        ],
+        "34007": [
+          6,
+          10,
+          15,
+          17,
+          16,
+          20
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "tipo": "MOVER",
+      "titulo": "~carne nao nascido terneiro: Carne não especificada → Outras vísceras bovinas",
+      "movimentos": [
+        {
+          "celulas": [
+            "2002:69088"
+          ],
+          "para": "08102"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 07103 Carne não especificada; nativo 08102 Outras vísceras bovinas. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 08102.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2002:69088",
+          "ano": "2002",
+          "codigo": "69088",
+          "quadro": "69",
+          "grupo": "07103",
+          "n_itens": 1,
+          "itens": [
+            "CARNE DE TERNEIRO NAO NASCIDO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "07103": [
+          3,
+          1,
+          9,
+          3,
+          5,
+          5
+        ],
+        "08102": [
+          14,
+          16,
+          16,
+          16,
+          17,
+          17
+        ]
+      },
+      "cobertura_depois": {
+        "07103": [
+          3,
+          1,
+          8,
+          3,
+          5,
+          5
+        ],
+        "08102": [
+          14,
+          16,
+          17,
+          16,
+          17,
+          17
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "tipo": "MOVER",
+      "titulo": "~congelado corvina file peixe: Outros pescados de água salgada → Corvina fresca",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:7035",
+            "1995:7035"
+          ],
+          "para": "09103"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 09109 Outros pescados de água salgada; nativo 09103 Corvina fresca. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "2 células para 09103.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:7035",
+          "ano": "1987",
+          "codigo": "7035",
+          "quadro": "70",
+          "grupo": "09109",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE EM FILE CONGELADO CORVINA"
+          ]
+        },
+        {
+          "cel": "1995:7035",
+          "ano": "1995",
+          "codigo": "7035",
+          "quadro": "70",
+          "grupo": "09109",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE EM FILÉ CONGELADO CORVINA"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "09103": [
+          3,
+          4,
+          7,
+          7,
+          7,
+          7
+        ],
+        "09109": [
+          406,
+          394,
+          357,
+          358,
+          363,
+          363
+        ]
+      },
+      "cobertura_depois": {
+        "09103": [
+          4,
+          5,
+          7,
+          7,
+          7,
+          7
+        ],
+        "09109": [
+          405,
+          393,
+          357,
+          358,
+          363,
+          363
+        ]
+      }
+    },
+    {
+      "id": "p15",
+      "tipo": "MOVER",
+      "titulo": "~congelado file peixe sardinha: Sardinha em conserva → Sardinha fresca",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:7115",
+            "1995:7115"
+          ],
+          "para": "09108"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 09107 Sardinha em conserva; nativo 09108 Sardinha fresca. Veredicto do Arthur: Mover p/ nativo. Nota: Podemos criar um item novo que é filé sardinha congelada",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "2 células para 09108.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:7115",
+          "ano": "1987",
+          "codigo": "7115",
+          "quadro": "71",
+          "grupo": "09107",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE EM FILE CONGELADO SARDINHA"
+          ]
+        },
+        {
+          "cel": "1995:7115",
+          "ano": "1995",
+          "codigo": "7115",
+          "quadro": "71",
+          "grupo": "09107",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE EM FILÉ CONGELADO SARDINHA"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "09107": [
+          4,
+          4,
+          1,
+          2,
+          3,
+          3
+        ],
+        "09108": [
+          3,
+          3,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "cobertura_depois": {
+        "09107": [
+          3,
+          3,
+          1,
+          2,
+          3,
+          3
+        ],
+        "09108": [
+          4,
+          4,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "p16",
+      "tipo": "MOVER",
+      "titulo": "~corvina peixe salgado: Outros pescados de água salgada → Corvina fresca",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:7034",
+            "1995:7034"
+          ],
+          "para": "09103"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 09109 Outros pescados de água salgada; nativo 09103 Corvina fresca. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "2 células para 09103.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:7034",
+          "ano": "1987",
+          "codigo": "7034",
+          "quadro": "70",
+          "grupo": "09109",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE SALGADO CORVINA"
+          ]
+        },
+        {
+          "cel": "1995:7034",
+          "ano": "1995",
+          "codigo": "7034",
+          "quadro": "70",
+          "grupo": "09109",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE SALGADO CORVINA"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "09103": [
+          3,
+          4,
+          7,
+          7,
+          7,
+          7
+        ],
+        "09109": [
+          406,
+          394,
+          357,
+          358,
+          363,
+          363
+        ]
+      },
+      "cobertura_depois": {
+        "09103": [
+          4,
+          5,
+          7,
+          7,
+          7,
+          7
+        ],
+        "09109": [
+          405,
+          393,
+          357,
+          358,
+          363,
+          363
+        ]
+      }
+    },
+    {
+      "id": "p17",
+      "tipo": "MOVER",
+      "titulo": "~croquete massa peixe quibe salgadinho: Refeição pronta → Outras massas",
+      "movimentos": [
+        {
+          "celulas": [
+            "2024:381042"
+          ],
+          "para": "05303"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 16104 Refeição pronta; nativo 05303 Outras massas. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 05303.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2024:381042",
+          "ano": "2024",
+          "codigo": "381042",
+          "quadro": "381",
+          "grupo": "16104",
+          "n_itens": 1,
+          "itens": [
+            "MASSA DE QUIBE, CROQUETE, SALGADINHO DE PEIXE, ETC."
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "05303": [
+          10,
+          11,
+          11,
+          16,
+          20,
+          20
+        ],
+        "16104": [
+          22,
+          32,
+          60,
+          108,
+          137,
+          128
+        ]
+      },
+      "cobertura_depois": {
+        "05303": [
+          10,
+          11,
+          11,
+          16,
+          20,
+          21
+        ],
+        "16104": [
+          22,
+          32,
+          60,
+          108,
+          137,
+          127
+        ]
+      }
+    },
+    {
+      "id": "p18",
+      "tipo": "MOVER",
+      "titulo": "~cubo gelo pedra: Outras bebidas não alcoólicas → Outras bebidas não alcoólicas",
+      "movimentos": [
+        {
+          "celulas": [
+            "2008:82048",
+            "2017:82048",
+            "2024:382048"
+          ],
+          "para": "15209"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 15209 Outras bebidas não alcoólicas; nativo 15201 Água mineral. Veredicto do Arthur: Inverter.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "3 células para 15209.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2008:82048",
+          "ano": "2008",
+          "codigo": "82048",
+          "quadro": "82",
+          "grupo": "15201",
+          "n_itens": 3,
+          "itens": [
+            "GELIKO EM CUBO",
+            "GELITO",
+            "GELO EM CUBO, PEDRA, ETC."
+          ]
+        },
+        {
+          "cel": "2017:82048",
+          "ano": "2017",
+          "codigo": "82048",
+          "quadro": "82",
+          "grupo": "15201",
+          "n_itens": 3,
+          "itens": [
+            "GELIKO EM CUBO",
+            "GELITO",
+            "GELO EM CUBO, PEDRA, ETC."
+          ]
+        },
+        {
+          "cel": "2024:382048",
+          "ano": "2024",
+          "codigo": "382048",
+          "quadro": "382",
+          "grupo": "15201",
+          "n_itens": 1,
+          "itens": [
+            "GELO EM CUBO, PEDRA, ETC."
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "15201": [
+          1,
+          1,
+          1,
+          3,
+          3,
+          3
+        ],
+        "15209": [
+          3,
+          2,
+          3,
+          5,
+          13,
+          13
+        ]
+      },
+      "cobertura_depois": {
+        "15201": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "15209": [
+          3,
+          2,
+          3,
+          6,
+          14,
+          14
+        ]
+      }
+    },
+    {
+      "id": "p19",
+      "tipo": "CRIAR",
+      "titulo": "Cupim",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:6926",
+            "1995:6926",
+            "2002:69026",
+            "2008:71026",
+            "2017:71026",
+            "2024:371026"
+          ],
+          "para": "NOVO:cupim"
+        }
+      ],
+      "novos_grupos": {
+        "cupim": {
+          "nome": "Cupim",
+          "nivel1": "7. Carnes",
+          "nivel2": "7.2 Carnes bovinas de segunda",
+          "codigo_sugerido": "07209"
+        }
+      },
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 07203 Carne moída; nativo 07103 Carne não especificada. Veredicto do Arthur: Mover p/ nativo. Nota: Além de juntar, pode criar uma categoria própria chamada cupim",
+      "motivo_ia": "Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "6 células para NOVO:cupim.",
+      "estrutural": true,
+      "contexto_celulas": [
+        {
+          "cel": "1987:6926",
+          "ano": "1987",
+          "codigo": "6926",
+          "quadro": "69",
+          "grupo": "07203",
+          "n_itens": 2,
+          "itens": [
+            "CUPIM",
+            "CUPIM DE BOI"
+          ]
+        },
+        {
+          "cel": "1995:6926",
+          "ano": "1995",
+          "codigo": "6926",
+          "quadro": "69",
+          "grupo": "07203",
+          "n_itens": 1,
+          "itens": [
+            "CUPIM"
+          ]
+        },
+        {
+          "cel": "2002:69026",
+          "ano": "2002",
+          "codigo": "69026",
+          "quadro": "69",
+          "grupo": "07103",
+          "n_itens": 2,
+          "itens": [
+            "CUPIM",
+            "CUPIM DE BOI"
+          ]
+        },
+        {
+          "cel": "2008:71026",
+          "ano": "2008",
+          "codigo": "71026",
+          "quadro": "71",
+          "grupo": "07103",
+          "n_itens": 2,
+          "itens": [
+            "CUPIM",
+            "CUPIM BOVINO"
+          ]
+        },
+        {
+          "cel": "2017:71026",
+          "ano": "2017",
+          "codigo": "71026",
+          "quadro": "71",
+          "grupo": "07103",
+          "n_itens": 2,
+          "itens": [
+            "CUPIM",
+            "CUPIM BOVINO"
+          ]
+        },
+        {
+          "cel": "2024:371026",
+          "ano": "2024",
+          "codigo": "371026",
+          "quadro": "371",
+          "grupo": "07103",
+          "n_itens": 1,
+          "itens": [
+            "CUPIM"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "07103": [
+          3,
+          1,
+          9,
+          3,
+          5,
+          5
+        ],
+        "07203": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "cobertura_depois": {
+        "07103": [
+          3,
+          1,
+          8,
+          2,
+          4,
+          4
+        ],
+        "07203": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "NOVO:cupim": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "p20",
+      "tipo": "MOVER",
+      "titulo": "~defumado peixe sardinha: Sardinha em conserva → Sardinha fresca",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:7116",
+            "1995:7116"
+          ],
+          "para": "09108"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 09107 Sardinha em conserva; nativo 09108 Sardinha fresca. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "2 células para 09108.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:7116",
+          "ano": "1987",
+          "codigo": "7116",
+          "quadro": "71",
+          "grupo": "09107",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE DEFUMADO SARDINHA"
+          ]
+        },
+        {
+          "cel": "1995:7116",
+          "ano": "1995",
+          "codigo": "7116",
+          "quadro": "71",
+          "grupo": "09107",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE DEFUMADO SARDINHA"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "09107": [
+          4,
+          4,
+          1,
+          2,
+          3,
+          3
+        ],
+        "09108": [
+          3,
+          3,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "cobertura_depois": {
+        "09107": [
+          3,
+          3,
+          1,
+          2,
+          3,
+          3
+        ],
+        "09108": [
+          4,
+          4,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "p21",
+      "tipo": "MOVER",
+      "titulo": "~empanado frango: Refeição pronta → Outras aves e cortes de frango",
+      "movimentos": [
+        {
+          "celulas": [
+            "1995:9478"
+          ],
+          "para": "10107"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 16104 Refeição pronta; nativo 10107 Outras aves e cortes de frango. Veredicto do Arthur: Mover p/ nativo. Nota: Marcar como nota, e podemos revisar mais depois, qual quadro é a fonte principal. Pq consigo ver ele em ambos as possibilidades",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 10107.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1995:9478",
+          "ano": "1995",
+          "codigo": "9478",
+          "quadro": "94",
+          "grupo": "16104",
+          "n_itens": 1,
+          "itens": [
+            "FRANGO EMPANADO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "10107": [
+          30,
+          25,
+          37,
+          51,
+          56,
+          57
+        ],
+        "16104": [
+          22,
+          32,
+          60,
+          108,
+          137,
+          128
+        ]
+      },
+      "cobertura_depois": {
+        "10107": [
+          30,
+          26,
+          37,
+          51,
+          56,
+          57
+        ],
+        "16104": [
+          22,
+          31,
+          60,
+          108,
+          137,
+          128
+        ]
+      }
+    },
+    {
+      "id": "p22",
+      "tipo": "MOVER",
+      "titulo": "~ervilha vagem: Outras; Maxixe; Azeitona em conserva; Outros feijões → Outras; Maxixe; Azeitona em conserva; Outros feijões",
+      "movimentos": [
+        {
+          "celulas": [
+            "2002:65055",
+            "2008:67055",
+            "2017:67055",
+            "2024:367055"
+          ],
+          "para": "02212"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 02212 Outras; Maxixe; Azeitona em conserva; Outros feijões; nativo 02211 Vagem. Veredicto do Arthur: Inverter.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "4 células para 02212.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2002:65055",
+          "ano": "2002",
+          "codigo": "65055",
+          "quadro": "65",
+          "grupo": "02211",
+          "n_itens": 2,
+          "itens": [
+            "ERVILHA (EM VAGEM)",
+            "ERVILHA DE VAGEM"
+          ]
+        },
+        {
+          "cel": "2008:67055",
+          "ano": "2008",
+          "codigo": "67055",
+          "quadro": "67",
+          "grupo": "02211",
+          "n_itens": 2,
+          "itens": [
+            "ERVILHA DE VAGEM",
+            "ERVILHA EM VAGEM"
+          ]
+        },
+        {
+          "cel": "2017:67055",
+          "ano": "2017",
+          "codigo": "67055",
+          "quadro": "67",
+          "grupo": "02211",
+          "n_itens": 2,
+          "itens": [
+            "ERVILHA DE VAGEM",
+            "ERVILHA EM VAGEM"
+          ]
+        },
+        {
+          "cel": "2024:367055",
+          "ano": "2024",
+          "codigo": "367055",
+          "quadro": "367",
+          "grupo": "02211",
+          "n_itens": 1,
+          "itens": [
+            "ERVILHA EM VAGEM"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "02211": [
+          1,
+          1,
+          2,
+          3,
+          3,
+          3
+        ],
+        "02212": [
+          19,
+          19,
+          19,
+          30,
+          35,
+          35
+        ]
+      },
+      "cobertura_depois": {
+        "02211": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "02212": [
+          19,
+          19,
+          20,
+          31,
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "p23",
+      "tipo": "MOVER",
+      "titulo": "~especificado forma light nao pao: Pão de forma industrializado → Pão de forma industrializado",
+      "movimentos": [
+        {
+          "celulas": [
+            "2008:80091",
+            "2017:80091",
+            "2024:380091",
+            "2024:380108"
+          ],
+          "para": "06101"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 06101 Pão de forma industrializado; nativo 06104 Outros pães (exceto doces). Veredicto do Arthur: Inverter.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "4 células para 06101.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2008:80091",
+          "ano": "2008",
+          "codigo": "80091",
+          "quadro": "80",
+          "grupo": "06104",
+          "n_itens": 1,
+          "itens": [
+            "PAO DE FORMA NAO-ESPECIFICADO LIGHT"
+          ]
+        },
+        {
+          "cel": "2017:80091",
+          "ano": "2017",
+          "codigo": "80091",
+          "quadro": "80",
+          "grupo": "06104",
+          "n_itens": 1,
+          "itens": [
+            "PAO DE FORMA NAO-ESPECIFICADO LIGHT"
+          ]
+        },
+        {
+          "cel": "2024:380091",
+          "ano": "2024",
+          "codigo": "380091",
+          "quadro": "380",
+          "grupo": "06104",
+          "n_itens": 1,
+          "itens": [
+            "PAO DE FORMA NAO-ESPECIFICADO LIGHT"
+          ]
+        },
+        {
+          "cel": "2024:380108",
+          "ano": "2024",
+          "codigo": "380108",
+          "quadro": "380",
+          "grupo": "06104",
+          "n_itens": 1,
+          "itens": [
+            "PAO DE FORMA NAO ESPECIFICADO LIGHT"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "06101": [
+          1,
+          1,
+          1,
+          4,
+          4,
+          3
+        ],
+        "06104": [
+          22,
+          19,
+          22,
+          39,
+          51,
+          52
+        ]
+      },
+      "cobertura_depois": {
+        "06101": [
+          1,
+          1,
+          1,
+          5,
+          5,
+          5
+        ],
+        "06104": [
+          22,
+          19,
+          22,
+          38,
+          50,
+          50
+        ]
+      }
+    },
+    {
+      "id": "p24",
+      "tipo": "MOVER",
+      "titulo": "~pacote salsichao;~salsichao varejo: Linguiça → Salsicha",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:9273"
+          ],
+          "para": "07503"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 07601 Linguiça; nativo 07503 Salsicha. Veredicto do Arthur: Mover p/ nativo. Nota: Não é possivel ficar sem 95 e 24",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 07503.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:9273",
+          "ano": "1987",
+          "codigo": "9273",
+          "quadro": "92",
+          "grupo": "07601",
+          "n_itens": 2,
+          "itens": [
+            "SALSICHÃO (PACOTE)",
+            "SALSICHÃO (VAREJO)"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "07503": [
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "07601": [
+          6,
+          3,
+          3,
+          4,
+          4,
+          4
+        ]
+      },
+      "cobertura_depois": {
+        "07503": [
+          3,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "07601": [
+          5,
+          3,
+          3,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "p25",
+      "tipo": "CRIAR",
+      "titulo": "Sardinha salgada",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:7114",
+            "1995:7114",
+            "2002:71014",
+            "2008:72114",
+            "2017:72114",
+            "2024:372114"
+          ],
+          "para": "NOVO:sardinha_salgada"
+        }
+      ],
+      "novos_grupos": {
+        "sardinha_salgada": {
+          "nome": "Sardinha salgada",
+          "nivel1": "9. Pescados",
+          "nivel2": "9.1 Pescados de água salgada",
+          "codigo_sugerido": "09110"
+        }
+      },
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 09107 Sardinha em conserva; nativo 09108 Sardinha fresca. Veredicto do Arthur: Rótulo errado. Nota: Junte e crie o rótulo sardinha salgada",
+      "motivo_ia": "Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "6 células para NOVO:sardinha_salgada.",
+      "estrutural": true,
+      "contexto_celulas": [
+        {
+          "cel": "1987:7114",
+          "ano": "1987",
+          "codigo": "7114",
+          "quadro": "71",
+          "grupo": "09107",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE SALGADO SARDINHA"
+          ]
+        },
+        {
+          "cel": "1995:7114",
+          "ano": "1995",
+          "codigo": "7114",
+          "quadro": "71",
+          "grupo": "09107",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE SALGADO SARDINHA"
+          ]
+        },
+        {
+          "cel": "2002:71014",
+          "ano": "2002",
+          "codigo": "71014",
+          "quadro": "71",
+          "grupo": "09108",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE SALGADO SARDINHA"
+          ]
+        },
+        {
+          "cel": "2008:72114",
+          "ano": "2008",
+          "codigo": "72114",
+          "quadro": "72",
+          "grupo": "09108",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE SALGADO SARDINHA"
+          ]
+        },
+        {
+          "cel": "2017:72114",
+          "ano": "2017",
+          "codigo": "72114",
+          "quadro": "72",
+          "grupo": "09108",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE SALGADO SARDINHA"
+          ]
+        },
+        {
+          "cel": "2024:372114",
+          "ano": "2024",
+          "codigo": "372114",
+          "quadro": "372",
+          "grupo": "09108",
+          "n_itens": 1,
+          "itens": [
+            "PEIXE SALGADO SARDINHA"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "09107": [
+          4,
+          4,
+          1,
+          2,
+          3,
+          3
+        ],
+        "09108": [
+          3,
+          3,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "cobertura_depois": {
+        "09107": [
+          3,
+          3,
+          1,
+          2,
+          3,
+          3
+        ],
+        "09108": [
+          3,
+          3,
+          5,
+          5,
+          5,
+          5
+        ],
+        "NOVO:sardinha_salgada": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "p26",
+      "tipo": "MOVER",
+      "titulo": "~pulseira relogio: Outras despesas diversas → Consertos de artigos pessoais",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:4015"
+          ],
+          "para": "39004"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 40006 Outras despesas diversas; nativo 39004 Consertos de artigos pessoais. Veredicto do Arthur: Mover p/ nativo. Nota: Verifique se não temos nos outros anos. Senão talvez juntar com relógio geral",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 39004.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:4015",
+          "ano": "1987",
+          "codigo": "4015",
+          "quadro": "40",
+          "grupo": "40006",
+          "n_itens": 1,
+          "itens": [
+            "PULSEIRA PARA RELOGIO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "39004": [
+          13,
+          19,
+          21,
+          22,
+          13,
+          13
+        ],
+        "40006": [
+          23,
+          14,
+          14,
+          11,
+          9,
+          9
+        ]
+      },
+      "cobertura_depois": {
+        "39004": [
+          14,
+          19,
+          21,
+          22,
+          13,
+          13
+        ],
+        "40006": [
+          22,
+          14,
+          14,
+          11,
+          9,
+          9
+        ]
+      }
+    },
+    {
+      "id": "p27",
+      "tipo": "MOVER",
+      "titulo": "~queijada;~queijadinha: Doce a base de leite → Outros doces",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:6739"
+          ],
+          "para": "12204"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 12204.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:6739",
+          "ano": "1987",
+          "codigo": "6739",
+          "quadro": "67",
+          "grupo": "12201",
+          "n_itens": 2,
+          "itens": [
+            "QUEIJADA",
+            "QUEIJADINHA"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "12201": [
+          10,
+          10,
+          7,
+          18,
+          21,
+          21
+        ],
+        "12204": [
+          24,
+          24,
+          38,
+          61,
+          76,
+          76
+        ]
+      },
+      "cobertura_depois": {
+        "12201": [
+          9,
+          10,
+          7,
+          18,
+          21,
+          21
+        ],
+        "12204": [
+          25,
+          24,
+          38,
+          61,
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "id": "p28",
+      "tipo": "MOVER",
+      "titulo": "~queijadinha: Doce a base de leite → Outros doces",
+      "movimentos": [
+        {
+          "celulas": [
+            "1995:6739"
+          ],
+          "para": "12204"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 12204.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1995:6739",
+          "ano": "1995",
+          "codigo": "6739",
+          "quadro": "67",
+          "grupo": "12201",
+          "n_itens": 1,
+          "itens": [
+            "QUEIJADINHA"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "12201": [
+          10,
+          10,
+          7,
+          18,
+          21,
+          21
+        ],
+        "12204": [
+          24,
+          24,
+          38,
+          61,
+          76,
+          76
+        ]
+      },
+      "cobertura_depois": {
+        "12201": [
+          10,
+          9,
+          7,
+          18,
+          21,
+          21
+        ],
+        "12204": [
+          24,
+          25,
+          38,
+          61,
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "id": "p29",
+      "tipo": "MOVER",
+      "titulo": "album_foto: Outras recreações → Outras recreações",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:4055",
+            "1995:3207",
+            "2002:32007",
+            "2017:32016",
+            "2024:412018"
+          ],
+          "para": "38005"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 38005 Outras recreações; nativo 37005 Artigos escolares. Veredicto do Arthur: Inverter.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "5 células para 38005.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:4055",
+          "ano": "1987",
+          "codigo": "4055",
+          "quadro": "40",
+          "grupo": "37005",
+          "n_itens": 1,
+          "itens": [
+            "ALBUM COM FOTOGRAFIAS (NÃO CERIMONIA FAMILIAR)"
+          ]
+        },
+        {
+          "cel": "1995:3207",
+          "ano": "1995",
+          "codigo": "3207",
+          "quadro": "32",
+          "grupo": "37005",
+          "n_itens": 1,
+          "itens": [
+            "ALBUM DE FOTOGRAFIAS (EXCETO DE CERIMÔNIA FAMILIAR)"
+          ]
+        },
+        {
+          "cel": "2002:32007",
+          "ano": "2002",
+          "codigo": "32007",
+          "quadro": "32",
+          "grupo": "37005",
+          "n_itens": 2,
+          "itens": [
+            "ALBUM DE FOTOGRAFIA",
+            "ALBUM DE FOTOGRAFIAS (EXCETO DE CERIMONIA FAMILIAR)"
+          ]
+        },
+        {
+          "cel": "2017:32016",
+          "ano": "2017",
+          "codigo": "32016",
+          "quadro": "32",
+          "grupo": "37005",
+          "n_itens": 1,
+          "itens": [
+            "ALBUM DE FOTOGRAFIAS (ARTIGO DE PAPELARIA)"
+          ]
+        },
+        {
+          "cel": "2024:412018",
+          "ano": "2024",
+          "codigo": "412018",
+          "quadro": "412",
+          "grupo": "37005",
+          "n_itens": 1,
+          "itens": [
+            "ALBUM DE FOTOGRAFIAS (ARTIGO DE PAPELARIA)"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "37005": [
+          15,
+          17,
+          24,
+          12,
+          75,
+          75
+        ],
+        "38005": [
+          21,
+          27,
+          28,
+          31,
+          31,
+          34
+        ]
+      },
+      "cobertura_depois": {
+        "37005": [
+          14,
+          16,
+          23,
+          12,
+          74,
+          74
+        ],
+        "38005": [
+          22,
+          28,
+          29,
+          31,
+          32,
+          35
+        ]
+      }
+    },
+    {
+      "id": "p30",
+      "tipo": "MOVER",
+      "titulo": "auxilio_creche_educacao;programa_social: Empregado → Outros renda",
+      "movimentos": [
+        {
+          "celulas": [
+            "2008:55026"
+          ],
+          "para": "47004"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 44001 Empregado; nativo 45005;47004 Transferencias transitorias / Outros renda. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 47004.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2008:55026",
+          "ano": "2008",
+          "codigo": "55026",
+          "quadro": "55",
+          "grupo": "44001",
+          "n_itens": 5,
+          "itens": [
+            "AUXILIO-CRECHE",
+            "AUXILIO-EDUCACAO",
+            "AUXILIO-ESCOLA",
+            "AUXILIO-MAE GUARDIA",
+            "SALARIO-EDUCACAO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "44001": [
+          1,
+          6,
+          10,
+          13,
+          11,
+          17
+        ],
+        "47004": [
+          19,
+          18,
+          14,
+          16,
+          31,
+          55
+        ]
+      },
+      "cobertura_depois": {
+        "44001": [
+          1,
+          6,
+          10,
+          12,
+          11,
+          17
+        ],
+        "47004": [
+          19,
+          18,
+          14,
+          17,
+          31,
+          55
+        ]
+      }
+    },
+    {
+      "id": "p31",
+      "tipo": "MOVER",
+      "titulo": "copia_encadernacao: Outras servicos pessoais → Artigos escolares",
+      "movimentos": [
+        {
+          "celulas": [
+            "2002:31039"
+          ],
+          "para": "37005"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 39005 Outras servicos pessoais; nativo 37005 Artigos escolares. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 37005.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2002:31039",
+          "ano": "2002",
+          "codigo": "31039",
+          "quadro": "31",
+          "grupo": "39005",
+          "n_itens": 1,
+          "itens": [
+            "ENCADERNACAO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "37005": [
+          15,
+          17,
+          24,
+          12,
+          75,
+          75
+        ],
+        "39005": [
+          13,
+          19,
+          26,
+          26,
+          29,
+          31
+        ]
+      },
+      "cobertura_depois": {
+        "37005": [
+          15,
+          17,
+          25,
+          12,
+          75,
+          75
+        ],
+        "39005": [
+          13,
+          19,
+          25,
+          26,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "id": "p32",
+      "tipo": "MOVER",
+      "titulo": "juros_emprestimo_recebido: Outros renda → Emprestimos",
+      "movimentos": [
+        {
+          "celulas": [
+            "2008:55013"
+          ],
+          "para": "47002"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 47002 Emprestimos. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 47002.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2008:55013",
+          "ano": "2008",
+          "codigo": "55013",
+          "quadro": "55",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "JUROS DE EMPRESTIMO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "47002": [
+          3,
+          3,
+          3,
+          2,
+          3,
+          3
+        ],
+        "47004": [
+          19,
+          18,
+          14,
+          16,
+          31,
+          55
+        ]
+      },
+      "cobertura_depois": {
+        "47002": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "47004": [
+          19,
+          18,
+          14,
+          15,
+          31,
+          55
+        ]
+      }
+    },
+    {
+      "id": "p33",
+      "tipo": "MOVER",
+      "titulo": "lazer_outro: Espetáculos, eventos e passeios → Outras recreações",
+      "movimentos": [
+        {
+          "celulas": [
+            "2024:407092",
+            "2024:407100"
+          ],
+          "para": "38005"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 38008 Espetáculos, eventos e passeios; nativo 38005 Outras recreações. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "2 células para 38005.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2024:407092",
+          "ano": "2024",
+          "codigo": "407092",
+          "quadro": "407",
+          "grupo": "38008",
+          "n_itens": 1,
+          "itens": [
+            "BRINQUEDO (INGRESSO)"
+          ]
+        },
+        {
+          "cel": "2024:407100",
+          "ano": "2024",
+          "codigo": "407100",
+          "quadro": "407",
+          "grupo": "38008",
+          "n_itens": 1,
+          "itens": [
+            "OUTRA ATIVIDADE CULTURAL"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "38005": [
+          21,
+          27,
+          28,
+          31,
+          31,
+          34
+        ],
+        "38008": [
+          16,
+          17,
+          20,
+          23,
+          26,
+          34
+        ]
+      },
+      "cobertura_depois": {
+        "38005": [
+          21,
+          27,
+          28,
+          31,
+          31,
+          36
+        ],
+        "38008": [
+          16,
+          17,
+          20,
+          23,
+          26,
+          32
+        ]
+      }
+    },
+    {
+      "id": "p34",
+      "tipo": "MOVER",
+      "titulo": "remedio: Material de tratamento → Remedios",
+      "movimentos": [
+        {
+          "celulas": [
+            "1995:2980",
+            "2024:408036"
+          ],
+          "para": "36001"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 36009 Material de tratamento; nativo 36001 Remedios. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "2 células para 36001.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1995:2980",
+          "ano": "1995",
+          "codigo": "2980",
+          "quadro": "29",
+          "grupo": "36009",
+          "n_itens": 1,
+          "itens": [
+            "ÓLEO PARA ASSADURA"
+          ]
+        },
+        {
+          "cel": "2024:408036",
+          "ano": "2024",
+          "codigo": "408036",
+          "quadro": "408",
+          "grupo": "36009",
+          "n_itens": 1,
+          "itens": [
+            "MASCARA DESCARTAVEL"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "36001": [
+          4,
+          41,
+          94,
+          48,
+          71,
+          73
+        ],
+        "36009": [
+          13,
+          28,
+          36,
+          16,
+          25,
+          40
+        ]
+      },
+      "cobertura_depois": {
+        "36001": [
+          4,
+          42,
+          94,
+          48,
+          71,
+          74
+        ],
+        "36009": [
+          13,
+          27,
+          36,
+          16,
+          25,
+          39
+        ]
+      }
+    },
+    {
+      "id": "p35",
+      "tipo": "MOVER",
+      "titulo": "trabalho_eventual: Outros renda → Vendas esporadicas",
+      "movimentos": [
+        {
+          "celulas": [
+            "2024:503016"
+          ],
+          "para": "47001"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 47001 Vendas esporadicas. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 47001.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2024:503016",
+          "ano": "2024",
+          "codigo": "503016",
+          "quadro": "503",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "RENDIMENTO DE TRABALHOS EVENTUAIS"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "47001": [
+          2,
+          10,
+          10,
+          11,
+          7,
+          7
+        ],
+        "47004": [
+          19,
+          18,
+          14,
+          16,
+          31,
+          55
+        ]
+      },
+      "cobertura_depois": {
+        "47001": [
+          2,
+          10,
+          10,
+          11,
+          7,
+          8
+        ],
+        "47004": [
+          19,
+          18,
+          14,
+          16,
+          31,
+          54
+        ]
+      }
+    },
+    {
+      "id": "p36",
+      "tipo": "MOVER",
+      "titulo": "trabalho_nao_remunerado: Transferencias transitorias → Trabalho Nao remunerado",
+      "movimentos": [
+        {
+          "celulas": [
+            "2008:55057",
+            "2008:55059"
+          ],
+          "para": "44004"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 45005 Transferencias transitorias; nativo 44004 Trabalho Nao remunerado. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "2 células para 44004.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2008:55057",
+          "ano": "2008",
+          "codigo": "55057",
+          "quadro": "55",
+          "grupo": "45005",
+          "n_itens": 2,
+          "itens": [
+            "INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE AUTO/UTILITARIOS PESSOAL",
+            "PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE AUTO/UTILITARIOS"
+          ]
+        },
+        {
+          "cel": "2008:55059",
+          "ano": "2008",
+          "codigo": "55059",
+          "quadro": "55",
+          "grupo": "45005",
+          "n_itens": 2,
+          "itens": [
+            "INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO",
+            "PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE MOTO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "44004": [
+          0,
+          0,
+          4,
+          3,
+          1,
+          1
+        ],
+        "45005": [
+          6,
+          6,
+          14,
+          22,
+          8,
+          14
+        ]
+      },
+      "cobertura_depois": {
+        "44004": [
+          0,
+          0,
+          4,
+          5,
+          1,
+          1
+        ],
+        "45005": [
+          6,
+          6,
+          14,
+          20,
+          8,
+          14
+        ]
+      }
+    },
+    {
+      "id": "p37",
+      "tipo": "MOVER",
+      "titulo": "trabalho_nao_remunerado: Outros renda → Trabalho Nao remunerado",
+      "movimentos": [
+        {
+          "celulas": [
+            "2017:55029",
+            "2017:55031",
+            "2024:509015",
+            "2024:509017",
+            "2024:509024",
+            "2024:509026"
+          ],
+          "para": "44004"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 44004 Trabalho Nao remunerado. Veredicto do Arthur: Mover p/ nativo.",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "6 células para 44004.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2017:55029",
+          "ano": "2017",
+          "codigo": "55029",
+          "quadro": "55",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS"
+          ]
+        },
+        {
+          "cel": "2017:55031",
+          "ano": "2017",
+          "codigo": "55031",
+          "quadro": "55",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE MOTO"
+          ]
+        },
+        {
+          "cel": "2024:509015",
+          "ano": "2024",
+          "codigo": "509015",
+          "quadro": "509",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "INDENIZACAO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS"
+          ]
+        },
+        {
+          "cel": "2024:509017",
+          "ano": "2024",
+          "codigo": "509017",
+          "quadro": "509",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "INDENIZACAO DE SEGURO VOLUNTARIO DE MOTO"
+          ]
+        },
+        {
+          "cel": "2024:509024",
+          "ano": "2024",
+          "codigo": "509024",
+          "quadro": "509",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "RESTITUICAO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS"
+          ]
+        },
+        {
+          "cel": "2024:509026",
+          "ano": "2024",
+          "codigo": "509026",
+          "quadro": "509",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "44004": [
+          0,
+          0,
+          4,
+          3,
+          1,
+          1
+        ],
+        "47004": [
+          19,
+          18,
+          14,
+          16,
+          31,
+          55
+        ]
+      },
+      "cobertura_depois": {
+        "44004": [
+          0,
+          0,
+          4,
+          3,
+          3,
+          5
+        ],
+        "47004": [
+          19,
+          18,
+          14,
+          16,
+          29,
+          51
+        ]
+      }
+    },
+    {
+      "id": "p38",
+      "tipo": "MOVER",
+      "titulo": "trabalho_outro: Outros renda → Empregado",
+      "movimentos": [
+        {
+          "celulas": [
+            "2024:503017"
+          ],
+          "para": "44001"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R2",
+        "R6"
+      ],
+      "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 44001 Empregado. Veredicto do Arthur: Mover p/ nativo. Nota: Possivelmente outras categorias estão soltas, não podemos deixar assim esburacadas, juntar é opção",
+      "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+      "conflito": null,
+      "pendencias": [],
+      "impacto": "1 células para 44001.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2024:503017",
+          "ano": "2024",
+          "codigo": "503017",
+          "quadro": "503",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "OUTROS RENDIMENTOS HABITUAIS DE TRABALHO"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "44001": [
+          1,
+          6,
+          10,
+          13,
+          11,
+          17
+        ],
+        "47004": [
+          19,
+          18,
+          14,
+          16,
+          31,
+          55
+        ]
+      },
+      "cobertura_depois": {
+        "44001": [
+          1,
+          6,
+          10,
+          13,
+          11,
+          18
+        ],
+        "47004": [
+          19,
+          18,
+          14,
+          16,
+          31,
+          54
+        ]
+      }
+    }
+  ],
+  "gerado_em": "2026-12-31T11:20:33Z",
+  "anos": [
+    "1987",
+    "1995",
+    "2002",
+    "2008",
+    "2017",
+    "2024"
+  ],
+  "grupos": {
+    "01101": {
+      "nome": "Arroz",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01102": {
+      "nome": "Milho",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01103": {
+      "nome": "Aveia",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01104": {
+      "nome": "Cevada",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01105": {
+      "nome": "Trigo",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01199": {
+      "nome": "Outros cereais e amendoim",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01201": {
+      "nome": "Feijão-fradinho",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01202": {
+      "nome": "Feijão-jalo",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01203": {
+      "nome": "Feijão-manteiga",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01204": {
+      "nome": "Feijão-mulatinho",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01205": {
+      "nome": "Feijão-preto",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01206": {
+      "nome": "Feijão-rajado",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01207": {
+      "nome": "Feijão-roxo",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01208": {
+      "nome": "Outros feijões",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01209": {
+      "nome": "Grão de bico",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01210": {
+      "nome": "Lentilha",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01211": {
+      "nome": "Tremolo",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01212": {
+      "nome": "Soja em grão",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01213": {
+      "nome": "Ervilha em grãos",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01299": {
+      "nome": "Outras leguminosas",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "02101": {
+      "nome": "Agrião",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02102": {
+      "nome": "Alface",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02103": {
+      "nome": "Cheiro-verde",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02104": {
+      "nome": "Couve e brócolis",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02105": {
+      "nome": "Couve-flor",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02106": {
+      "nome": "Repolho",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02107": {
+      "nome": "Outras hortaliças folhosas e florais",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02201": {
+      "nome": "Abóbora",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02202": {
+      "nome": "Abobrinha",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02203": {
+      "nome": "Berinjela",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02204": {
+      "nome": "Cebola",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02205": {
+      "nome": "Chuchu",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02206": {
+      "nome": "Jiló",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02207": {
+      "nome": "Pepino fresco",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02208": {
+      "nome": "Pimentão",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02209": {
+      "nome": "Quiabo",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02210": {
+      "nome": "Tomate",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02211": {
+      "nome": "Vagem",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02212": {
+      "nome": "Outras; Maxixe; Azeitona em conserva; Outros feijões",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02301": {
+      "nome": "Alho",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02302": {
+      "nome": "Batata-doce",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02303": {
+      "nome": "Batata-inglesa",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02304": {
+      "nome": "Batata não especificada; Batata-baroa; Batata-aipo",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02305": {
+      "nome": "Beterraba",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02306": {
+      "nome": "Cenoura",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02307": {
+      "nome": "Inhame",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02308": {
+      "nome": "Mandioca",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02309": {
+      "nome": "Outras hortaliças tuberosas",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "03101": {
+      "nome": "Abacate",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03102": {
+      "nome": "Abacaxi",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03103": {
+      "nome": "Banana-d'água",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03104": {
+      "nome": "Banana-maçã",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03105": {
+      "nome": "Banana-prata",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03106": {
+      "nome": "Outras bananas",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03107": {
+      "nome": "Laranja-baía",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03108": {
+      "nome": "Laranja-lima",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03109": {
+      "nome": "Laranja-pêra",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03110": {
+      "nome": "Laranja-seleta",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03111": {
+      "nome": "Limão comum",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03112": {
+      "nome": "Mamão",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03113": {
+      "nome": "Manga",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03114": {
+      "nome": "Maracujá",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03115": {
+      "nome": "Melancia",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03116": {
+      "nome": "Melão",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03117": {
+      "nome": "Tangerina",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03118": {
+      "nome": "Outras frutas tropicais",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03119": {
+      "nome": "Outras laranjas",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03201": {
+      "nome": "Caqui",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "03202": {
+      "nome": "Maçã",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "03203": {
+      "nome": "Pêra",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "03204": {
+      "nome": "Uva",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "03205": {
+      "nome": "Outras frutas de clima temperado",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "04101": {
+      "nome": "Açaí",
+      "nivel1": "4. Cocos, castanhas e nozes",
+      "nivel2": "4.1 Cocos",
+      "status": "ativo"
+    },
+    "04103": {
+      "nome": "Coco-da-baía",
+      "nivel1": "4. Cocos, castanhas e nozes",
+      "nivel2": "4.1 Cocos",
+      "status": "ativo"
+    },
+    "04104": {
+      "nome": "Outros cocos, castanhas e nozes",
+      "nivel1": "4. Cocos, castanhas e nozes",
+      "nivel2": "4.1 Cocos",
+      "status": "ativo"
+    },
+    "05101": {
+      "nome": "Farinha de mandioca",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05102": {
+      "nome": "Farinha de rosca",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05103": {
+      "nome": "Farinha de trigo",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05104": {
+      "nome": "Farinha vitaminada",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05105": {
+      "nome": "Outras farinhas",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05201": {
+      "nome": "Amido de milho",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05202": {
+      "nome": "Fubá e creme de milho",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05203": {
+      "nome": "Fécula de mandioca",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05204": {
+      "nome": "Flocos de milho",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05206": {
+      "nome": "Flocos de cereais (arroz, aveia, mix)",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05301": {
+      "nome": "Macarrão",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.3 Massas",
+      "status": "ativo"
+    },
+    "05302": {
+      "nome": "Massa de pastel",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.3 Massas",
+      "status": "ativo"
+    },
+    "05303": {
+      "nome": "Outras massas",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.3 Massas",
+      "status": "ativo"
+    },
+    "06101": {
+      "nome": "Pão de forma industrializado",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.1 Pães",
+      "status": "ativo"
+    },
+    "06102": {
+      "nome": "Pão doce",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.1 Pães",
+      "status": "ativo"
+    },
+    "06103": {
+      "nome": "Pão francês",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.1 Pães",
+      "status": "ativo"
+    },
+    "06104": {
+      "nome": "Outros pães (exceto doces)",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.1 Pães",
+      "status": "ativo"
+    },
+    "06201": {
+      "nome": "Bolos",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.2 Bolos",
+      "status": "ativo"
+    },
+    "06202": {
+      "nome": "Tortas doces e salgadas",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.2 Bolos",
+      "status": "ativo"
+    },
+    "06301": {
+      "nome": "Biscoito doce",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.3 Biscoitos, roscas, etc.",
+      "status": "ativo"
+    },
+    "06302": {
+      "nome": "Biscoito salgado",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.3 Biscoitos, roscas, etc.",
+      "status": "ativo"
+    },
+    "06303": {
+      "nome": "Biscoitos e roscas",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.3 Biscoitos, roscas, etc.",
+      "status": "ativo"
+    },
+    "07101": {
+      "nome": "Alcatra",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07102": {
+      "nome": "Carne moída",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07103": {
+      "nome": "Carne não especificada",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07104": {
+      "nome": "Chã-de-dentro",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07105": {
+      "nome": "Contrafilé",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07106": {
+      "nome": "Filé mignon",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07107": {
+      "nome": "Lagarto comum",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07108": {
+      "nome": "Lagarto redondo",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07109": {
+      "nome": "Patinho",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07201": {
+      "nome": "Acém",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07203": {
+      "nome": "Carne moída",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07204": {
+      "nome": "Costela",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07205": {
+      "nome": "Músculo",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07206": {
+      "nome": "Pá",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07207": {
+      "nome": "Peito",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07208": {
+      "nome": "Outras carnes bovinas de segunda",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07401": {
+      "nome": "Carré",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07402": {
+      "nome": "Costela",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07403": {
+      "nome": "Lombo",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07404": {
+      "nome": "Pernil",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07405": {
+      "nome": "Outras carnes suínas",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07501": {
+      "nome": "Mortadela",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07502": {
+      "nome": "Presunto",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07503": {
+      "nome": "Salsicha",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07504": {
+      "nome": "Toucinho",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07506": {
+      "nome": "Outras carnes suínas salgadas e embutidos",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07507": {
+      "nome": "Salame",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07601": {
+      "nome": "Linguiça",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.6 Carnes de outros animais",
+      "status": "ativo"
+    },
+    "07602": {
+      "nome": "Carnes de outros animais",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.6 Carnes de outros animais",
+      "status": "ativo"
+    },
+    "08101": {
+      "nome": "Bovina Fígado",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.7 Vísceras",
+      "status": "ativo"
+    },
+    "08102": {
+      "nome": "Outras vísceras bovinas",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.7 Vísceras",
+      "status": "ativo"
+    },
+    "08103": {
+      "nome": "Vísceras suínas",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.7 Vísceras",
+      "status": "ativo"
+    },
+    "08104": {
+      "nome": "Outras vísceras",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.7 Vísceras",
+      "status": "ativo"
+    },
+    "09101": {
+      "nome": "Bacalhau",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09102": {
+      "nome": "Camarão fresco",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09103": {
+      "nome": "Corvina fresca",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09104": {
+      "nome": "Pescada em filé fresco",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09107": {
+      "nome": "Sardinha em conserva",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09108": {
+      "nome": "Sardinha fresca",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09109": {
+      "nome": "Outros pescados de água salgada",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09201": {
+      "nome": "Pescados de água doce",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.2 Pescados de água doce e congelados",
+      "status": "ativo"
+    },
+    "10101": {
+      "nome": "Asa de frango (inclui coxa e asa juntas)",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10102": {
+      "nome": "Frango não especificado",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10103": {
+      "nome": "Coxa de frango",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10104": {
+      "nome": "Frango inteiro",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10105": {
+      "nome": "Frango vivo",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10106": {
+      "nome": "Peito de frango",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10107": {
+      "nome": "Outras aves e cortes de frango",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10201": {
+      "nome": "Ovo de galinha",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.2 Ovos",
+      "status": "ativo"
+    },
+    "10202": {
+      "nome": "Outros ovos",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.2 Ovos",
+      "status": "ativo"
+    },
+    "11101": {
+      "nome": "Creme de leite",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11102": {
+      "nome": "Leite condensado",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11103": {
+      "nome": "Leite de vaca fresco",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11104": {
+      "nome": "Leite de vaca pasteurizado",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11105": {
+      "nome": "Leite em pó",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11106": {
+      "nome": "Outros leites",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11107": {
+      "nome": "Leite com sabor e achocolatado",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11201": {
+      "nome": "Queijo minas",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11202": {
+      "nome": "Queijo mozarela",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11203": {
+      "nome": "Queijo prato",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11204": {
+      "nome": "Outros queijos",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11205": {
+      "nome": "Requeijão",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11301": {
+      "nome": "Iogurte",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.3 Outros laticínios",
+      "status": "ativo"
+    },
+    "11302": {
+      "nome": "Leite fermentado",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.3 Outros laticínios",
+      "status": "ativo"
+    },
+    "11303": {
+      "nome": "Manteiga",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.3 Outros laticínios",
+      "status": "ativo"
+    },
+    "11304": {
+      "nome": "Outros laticínios",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.3 Outros laticínios",
+      "status": "ativo"
+    },
+    "12101": {
+      "nome": "Açúcar cristal",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.1 Açúcares, doces e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12102": {
+      "nome": "Açúcar",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.1 Açúcares, doces e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12103": {
+      "nome": "Outros açúcares e adoçantes",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.1 Açúcares, doces e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12201": {
+      "nome": "Doce a base de leite",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12202": {
+      "nome": "Doce de fruta",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12203": {
+      "nome": "Sorvete",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12204": {
+      "nome": "Outros doces",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12205": {
+      "nome": "Pamonha",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12301": {
+      "nome": "Chocolate em pó",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12302": {
+      "nome": "Outros produtos de confeitaria",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12303": {
+      "nome": "Mel, própolis e geleia real",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12304": {
+      "nome": "Melado de cana",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12305": {
+      "nome": "Gelatina",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "13101": {
+      "nome": "Sal grosso",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.1 Sais",
+      "status": "ativo"
+    },
+    "13102": {
+      "nome": "Sal refinado",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.1 Sais",
+      "status": "ativo"
+    },
+    "13103": {
+      "nome": "Outros sais",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.1 Sais",
+      "status": "ativo"
+    },
+    "13201": {
+      "nome": "Caldo de carne em tablete",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13202": {
+      "nome": "Caldo de galinha em tablete",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13203": {
+      "nome": "Fermento",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13204": {
+      "nome": "Maionese",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13205": {
+      "nome": "Massa de tomate",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13206": {
+      "nome": "Molho de tomate",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13207": {
+      "nome": "Tempero misto",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13208": {
+      "nome": "Vinagre de álcool",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13209": {
+      "nome": "Vinagre de vinho",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13210": {
+      "nome": "Outros condimentos",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13211": {
+      "nome": "Outros vinagres",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "14101": {
+      "nome": "Azeite de oliva",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.1 Óleos",
+      "status": "ativo"
+    },
+    "14102": {
+      "nome": "Óleo de milho",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.1 Óleos",
+      "status": "ativo"
+    },
+    "14103": {
+      "nome": "Óleo de soja",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.1 Óleos",
+      "status": "ativo"
+    },
+    "14104": {
+      "nome": "Outros óleos",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.1 Óleos",
+      "status": "ativo"
+    },
+    "14201": {
+      "nome": "Margarina vegetal",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.2 Gorduras",
+      "status": "ativo"
+    },
+    "14202": {
+      "nome": "Banhas e gorduras",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.2 Gorduras",
+      "status": "ativo"
+    },
+    "15101": {
+      "nome": "Aguardentes",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.1 Bebidas alcoólicas",
+      "status": "ativo"
+    },
+    "15102": {
+      "nome": "Cerveja",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.1 Bebidas alcoólicas",
+      "status": "ativo"
+    },
+    "15103": {
+      "nome": "Vinho",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.1 Bebidas alcoólicas",
+      "status": "ativo"
+    },
+    "15104": {
+      "nome": "Outras bebidas alcoólicas",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.1 Bebidas alcoólicas",
+      "status": "ativo"
+    },
+    "15201": {
+      "nome": "Água mineral",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15202": {
+      "nome": "Refrigerante de cola",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15203": {
+      "nome": "Refrigerante de guaraná",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15204": {
+      "nome": "Refrigerante de laranja",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15205": {
+      "nome": "Refrigerante de limão",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15206": {
+      "nome": "Outros refrigerantes e bebidas energéticas",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15207": {
+      "nome": "Suco de fruta em pó",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15208": {
+      "nome": "Suco de fruta envasado",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15209": {
+      "nome": "Outras bebidas não alcoólicas",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15210": {
+      "nome": "Agua de coco",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15211": {
+      "nome": "Caldo de cana",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15212": {
+      "nome": "Chocolate engarrafado ou encartonado",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15301": {
+      "nome": "Café moído",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.3 Cafés",
+      "status": "ativo"
+    },
+    "15302": {
+      "nome": "Café solúvel",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.3 Cafés",
+      "status": "ativo"
+    },
+    "15303": {
+      "nome": "Café de cevada",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.3 Cafés",
+      "status": "ativo"
+    },
+    "15304": {
+      "nome": "Café em grão",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.3 Cafés",
+      "status": "ativo"
+    },
+    "15401": {
+      "nome": "Chá-mate",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.4 Chás",
+      "status": "ativo"
+    },
+    "15402": {
+      "nome": "Chás, exceto mate",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.4 Chás",
+      "status": "ativo"
+    },
+    "16016": {
+      "nome": "Outros",
+      "nivel1": "",
+      "nivel2": "",
+      "status": "extinto"
+    },
+    "16101": {
+      "nome": "Frango assado ou defumado",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16102": {
+      "nome": "Massa preparada",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16103": {
+      "nome": "Outros produtos alimentícios",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16104": {
+      "nome": "Refeição pronta",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16105": {
+      "nome": "Salgadinho",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16106": {
+      "nome": "Misturas industriais de pães e bolos",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16107": {
+      "nome": "Aspargo em conserva",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16108": {
+      "nome": "Cenoura em conserva",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16109": {
+      "nome": "Repolho em conserva, cucrute",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16110": {
+      "nome": "Tomate em lata",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16111": {
+      "nome": "Palmito em conserva",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16112": {
+      "nome": "Cogumelo em conserva",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16113": {
+      "nome": "Carne vegetal e proteína de soja",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16201": {
+      "nome": "Alimentação fora do domicílio",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.2 Alimentação fora do domicílio",
+      "status": "ativo"
+    },
+    "16202": {
+      "nome": "Alimentação escolar",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.2 Alimentação fora do domicílio",
+      "status": "ativo"
+    },
+    "31001": {
+      "nome": "Aluguel",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31002": {
+      "nome": "Energia eletrica",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31003": {
+      "nome": "Telefonia e internet",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31005": {
+      "nome": "Gas domestico",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31006": {
+      "nome": "Agua e esgoto",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31007": {
+      "nome": "Outros servicos etc",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "32001": {
+      "nome": "Manutencao do lar, reparos e reforma",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "32002": {
+      "nome": "Artigos de limpeza",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "32003": {
+      "nome": "Mobiliarios e artigos do lar",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "32004": {
+      "nome": "Eletrodomesticos",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "32005": {
+      "nome": "Consertos de artigos do lar",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "33001": {
+      "nome": "Roupa de homem",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33002": {
+      "nome": "Roupa de mulher",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33003": {
+      "nome": "Roupa de crianca",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33004": {
+      "nome": "Calcados e apetrechos",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33005": {
+      "nome": "Joias e bijuterias",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33006": {
+      "nome": "Tecidos e armarinhos",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "34001": {
+      "nome": "Urbano",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34002": {
+      "nome": "Gasolina para veiculo proprio",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34003": {
+      "nome": "Alcool para veiculo proprio",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34004": {
+      "nome": "Manutencao de veiculo proprio",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34005": {
+      "nome": "Aquisicao de veiculos",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34006": {
+      "nome": "Viagens",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "extinto"
+    },
+    "34007": {
+      "nome": "Outros transporte",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34008": {
+      "nome": "Bicicleta",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34009": {
+      "nome": "Estacionamento e vaga cativa de estacionamento",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34010": {
+      "nome": "Oleo diesel",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34011": {
+      "nome": "Pedagio",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "35001": {
+      "nome": "Perfume",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35002": {
+      "nome": "Produtos para cabelo",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35003": {
+      "nome": "Sabonete",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35004": {
+      "nome": "Produtos de uso pessoal",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35005": {
+      "nome": "Creme dental e fio dental",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35006": {
+      "nome": "Fralda descartável infantil",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "36001": {
+      "nome": "Remedios",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36002": {
+      "nome": "Plano Seguro saude",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36003": {
+      "nome": "Consulta e tratamento dentario",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36004": {
+      "nome": "Consulta medica",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36005": {
+      "nome": "Tratamento ambulatorial",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36006": {
+      "nome": "Servicos de cirurgia",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36007": {
+      "nome": "Hospitalizacao",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36008": {
+      "nome": "Exames diversos",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36009": {
+      "nome": "Material de tratamento",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36010": {
+      "nome": "Outras assistencia saude",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "37001": {
+      "nome": "Cursos regulares",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37002": {
+      "nome": "Curso superior",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37003": {
+      "nome": "Outros cursos",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37004": {
+      "nome": "Livros e revistas tecnicas",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37005": {
+      "nome": "Artigos escolares",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37006": {
+      "nome": "Outras educacao",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37007": {
+      "nome": "Aulas de esporte e atividade fisica",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "38001": {
+      "nome": "Brinquedos e jogos",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38002": {
+      "nome": "Celular e acessorios",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38003": {
+      "nome": "Periodicos livros e revistas",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38004": {
+      "nome": "Diversoes e esportes",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "extinto"
+    },
+    "38005": {
+      "nome": "Outras recreações",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38006": {
+      "nome": "Gastos com viagens",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38007": {
+      "nome": "Instrumentos musicais",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38008": {
+      "nome": "Espetáculos, eventos e passeios",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38009": {
+      "nome": "Esporte e lazer ativo",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38010": {
+      "nome": "Mídia, streaming e jogos eletrônicos",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38011": {
+      "nome": "Academia",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38012": {
+      "nome": "Armas de fogo, munição, porte e registro",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "39001": {
+      "nome": "Fumo",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "39002": {
+      "nome": "Cabeleireiro",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "39003": {
+      "nome": "Manicuro e pedicuro",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "39004": {
+      "nome": "Consertos de artigos pessoais",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "39005": {
+      "nome": "Outras servicos pessoais",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "40001": {
+      "nome": "Jogos e apostas",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40002": {
+      "nome": "Comunicacao",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40003": {
+      "nome": "Cerimonias e festas",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40004": {
+      "nome": "Servicos profissionais",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40005": {
+      "nome": "Imoveis de uso ocasional",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40006": {
+      "nome": "Outras despesas diversas",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40007": {
+      "nome": "Apostas on-line (bets e jogos de azar on-line)",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "41001": {
+      "nome": "Impostos",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41002": {
+      "nome": "Contribuicoes trabalhistas",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41003": {
+      "nome": "Servicos bancarios",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41004": {
+      "nome": "Pensoes mesadas e doacoes",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41005": {
+      "nome": "Previdencia privada",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41006": {
+      "nome": "Outras despesas",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "42001": {
+      "nome": "Imovel aquisicao",
+      "nivel1": "42. Aumento_do_ativo",
+      "nivel2": "Aumento_do_ativo",
+      "status": "ativo"
+    },
+    "42002": {
+      "nome": "Jazigo e sepultura (construcao, reforma e aquisicao)",
+      "nivel1": "42. Aumento_do_ativo",
+      "nivel2": "Aumento_do_ativo",
+      "status": "ativo"
+    },
+    "42003": {
+      "nome": "Outros investimentos",
+      "nivel1": "42. Aumento_do_ativo",
+      "nivel2": "Aumento_do_ativo",
+      "status": "ativo"
+    },
+    "43001": {
+      "nome": "Emprestimo e carne",
+      "nivel1": "43. Diminuicao_do_passivo",
+      "nivel2": "Diminuicao_do_passivo",
+      "status": "ativo"
+    },
+    "43002": {
+      "nome": "Prestacao de imovel",
+      "nivel1": "43. Diminuicao_do_passivo",
+      "nivel2": "Diminuicao_do_passivo",
+      "status": "ativo"
+    },
+    "44001": {
+      "nome": "Empregado",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "44002": {
+      "nome": "Empregador",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "44003": {
+      "nome": "Conta propria",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "44004": {
+      "nome": "Trabalho Nao remunerado",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "44005": {
+      "nome": "Auxílios do empregador (alimentação, transporte, moradia e outros)",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "45001": {
+      "nome": "Aposentadoria prev publica",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45002": {
+      "nome": "Aposentadoria prev privada",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45003": {
+      "nome": "Bolsa de estudo",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45004": {
+      "nome": "Pensao aliment mesada doacao",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45005": {
+      "nome": "Transferencias transitorias",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45006": {
+      "nome": "Benefícios por doença, acidente e outros riscos",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "46001": {
+      "nome": "Aluguel de bens imoveis",
+      "nivel1": "46. Rendimento_de_aluguel",
+      "nivel2": "Rendimento_de_aluguel",
+      "status": "ativo"
+    },
+    "46002": {
+      "nome": "Aluguel de bens moveis",
+      "nivel1": "46. Rendimento_de_aluguel",
+      "nivel2": "Rendimento_de_aluguel",
+      "status": "ativo"
+    },
+    "47001": {
+      "nome": "Vendas esporadicas",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "47002": {
+      "nome": "Emprestimos",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "47003": {
+      "nome": "Aplicacoes de capital",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "47004": {
+      "nome": "Outros renda",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "47005": {
+      "nome": "PIS/PASEP, abono, FGTS, rescisão e indenização",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "48001": {
+      "nome": "Bens para animais",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "48002": {
+      "nome": "Serviços para animais",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "88888": {
+      "nome": "Inventário",
+      "nivel1": "88. Inventário",
+      "nivel2": "Inventário",
+      "status": "ativo"
+    },
+    "89001": {
+      "nome": "Valor declarado do imovel adquirido (nao somar a aquisicao)",
+      "nivel1": "42. Aumento_do_ativo",
+      "nivel2": "Aumento_do_ativo",
+      "status": "ativo"
+    }
+  },
+  "regras_ativas": [
+    {
+      "id": "2026-09-11_arthurwelle_cirurgia#r1",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2002:42015 o item implante de cabelo não propaga a R1: a célula segue o conceito dominante (outros tratamentos) e o implante fica registrado como contaminação.",
+      "celulas": "2002:42015#implante_cabelo",
+      "grupos": "36005;36006",
+      "anos": "2002",
+      "evidencia": "2002:42015 reúne outros tratamentos, massagem, enfermagem, dietético, acupuntura, hidroterapia e implante de cabelo (4201509/4201510). Em 2008 o IBGE tirou o implante dali e o pôs na célula de cirurgia (4200507/4200508). Junção isolada num ano e desfeita depois.",
+      "autor": "IA+arthur",
+      "onda": "2026-09-11_arthurwelle_cirurgia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-09-11_arthurwelle_cirurgia#r2",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2002:42016 o item instrumentador cirúrgico não propaga a R1: a célula segue o conceito dominante (enfermagem) e o instrumentador fica registrado como contaminação.",
+      "celulas": "2002:42016#instrumentador",
+      "grupos": "36005;36006;36010",
+      "anos": "2002",
+      "evidencia": "2002:42016 tem ENFERMEIRA (4201601) e INSTRUMENTADOR CIRURGICO (4201602). Em 2008 (4200509) e em 2017 (4202606) o instrumentador está dentro da célula de cirurgia.",
+      "autor": "IA+arthur",
+      "onda": "2026-09-11_arthurwelle_cirurgia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-09-11_arthurwelle_cirurgia#r3",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2002:42046 o item consulta médica nutricionista não propaga a R1: a célula segue o conceito dominante (consulta médica) e o nutricionista fica registrado como contaminação.",
+      "celulas": "2002:42046#nutricionista",
+      "grupos": "36004;36005",
+      "anos": "2002",
+      "evidencia": "2002:42046 lista 15 especialidades médicas e inclui CONSULTA MEDICA NUTRICIONISTA. Em 1987 (4215, tratamento com dietista) e em 2008 (42028, nutricionista e tratamento dietético) o nutricionista está com os tratamentos, e em 2017 tem célula própria (42015).",
+      "autor": "IA+arthur",
+      "onda": "2026-09-11_arthurwelle_cirurgia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-09-11_arthurwelle_cirurgia#r4",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2002:42008 os itens de exame ginecológico/pré-natal/preventivo e de exame oftalmológico não propagam a R1: a célula segue o conceito dominante (exames de laboratório) e eles ficam registrados como contaminação.",
+      "celulas": "2002:42008#exame_ginecologico;2002:42008#exame_oftalmologico",
+      "grupos": "36004;36008",
+      "anos": "2002",
+      "evidencia": "2002:42008 junta exames de laboratório com EXAME GINECOLOGICO, EXAME PRE-NATAL e EXAME OFTALMOLOGICO. Em 2008 (42011) e 2017 (42008, 42010) esses exames estão dentro da célula da consulta com ginecologista/oftalmologista.",
+      "autor": "IA+arthur",
+      "onda": "2026-09-11_arthurwelle_cirurgia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-10-16_claude-v4_recreacao-e-telefonia#r1",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "A telefonia celular começa no Brasil em 1990; a POF 1987-1988 não tem o produto.",
+      "celulas": "",
+      "grupos": "38002",
+      "anos": "1987",
+      "evidencia": "A telefonia celular começa no Brasil em 1990; a POF 1987-1988 não tem o produto.",
+      "autor": "IA+claude-ia (ADR 0007)",
+      "onda": "2026-10-16_claude-v4_recreacao-e-telefonia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-10-16_claude-v4_nao-consumo-e-alugueis#r1",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "O questionário de rendimentos de 1987 e 1995 não registra trabalho não remunerado; 44004 começa em 2002.",
+      "celulas": "",
+      "grupos": "44004",
+      "anos": "1987;1995",
+      "evidencia": "O questionário de rendimentos de 1987 e 1995 não registra trabalho não remunerado; 44004 começa em 2002.",
+      "autor": "IA+claude-ia (ADR 0007)",
+      "onda": "2026-10-16_claude-v4_nao-consumo-e-alugueis",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-10-16_claude-v4_nao-consumo-e-alugueis#r2",
+      "tipo": "convencao",
+      "enunciado": "Os gastos com viagens ficam em 38006 Gastos com viagens em todas as edições; 34006 Viagens (Transporte) nunca teve célula e é extinto.",
+      "celulas": "",
+      "grupos": "38006;34006",
+      "anos": "",
+      "evidencia": "Os gastos com viagens ficam em 38006 Gastos com viagens em todas as edições; 34006 Viagens (Transporte) nunca teve célula e é extinto.",
+      "autor": "IA+claude-ia (ADR 0007)",
+      "onda": "2026-10-16_claude-v4_nao-consumo-e-alugueis",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-21_arthurwelle_valor-imovel-2017#r1",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "A POF 2017-2018 não pergunta o valor total do imóvel adquirido; os quadros 12 e 47 só têm a aquisição paga (12001, 12002, 47001, 47002), que fica em 42001.",
+      "celulas": "",
+      "grupos": "89001",
+      "anos": "2017",
+      "evidencia": "De-para 2017, quadros 12 e 47: nenhum item 'VALOR DO IMOVEL ADQUIRIDO'; 1987-2008 têm (997, 4797, 1292-1295, 4794-4795, 12092-12095, 47094-47095, 48094-48095, 12026-12029).",
+      "autor": "IA+arthurwelle (delegado a claude-ia)",
+      "onda": "2026-11-21_arthurwelle_valor-imovel-2017",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r1",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "Apostas on-line não existiam ou não eram captadas pelo questionário antes de 2017; 40007 começa em 2017-2018.",
+      "celulas": "",
+      "grupos": "40007",
+      "anos": "1987;1995;2002;2008",
+      "evidencia": "Quadros de jogos e apostas de 1987-2008 só têm loterias, bicho, bolão, jogos presenciais; o primeiro item on-line é 2017:22029.",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r2",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2024:411005 o IBGE junta aluguel de roupa masculina, feminina e infantil; a célula fica em 33002 e não propaga a R1 para 33001/33003.",
+      "celulas": "2024:411005#aluguel_roupa_mfi",
+      "grupos": "33001;33002;33003",
+      "anos": "2024",
+      "evidencia": "Até 2017 são três células (34017→33001, 35020→33002, 36020→33003). Valor 2024: R$ 0,55/UC.",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r3",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2024:201005 o pacote de serviços inclui streaming junto com fixo, celular, internet e TV; a célula fica em 31003 (Telefonia) e não propaga a R1 para 38004.",
+      "celulas": "2024:201005#pacote_streaming",
+      "grupos": "31003;38004",
+      "anos": "2024",
+      "evidencia": "Até 2017 os pacotes (6008-6017) estão em 31003 e o streaming avulso (28xxx) em 38004; em 2024 o streaming avulso (407001) também vai para 38004.",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r4",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "A primeira divulgação dos microdados da POF 2024-2025 não traz o arquivo INVENTARIO.",
+      "celulas": "",
+      "grupos": "88888",
+      "anos": "2024",
+      "evidencia": "POF2024/DADOS: 8 arquivos, sem INVENTARIO.",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r5",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "A POF 2024-2025 não traz o valor total do imóvel adquirido; os quadros 208 e 428 só têm a aquisição paga (208001, 208002, 428001, 428002 → 42001).",
+      "celulas": "",
+      "grupos": "89001",
+      "anos": "2024",
+      "evidencia": "Mesma situação de 2017 (regra 2026-11-21_arthurwelle_valor-imovel-2017#r1).",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-12-28_arthurwelle_fila-revisao#r1",
+      "tipo": "convencao",
+      "enunciado": "Linha telefônica (residencial, móvel, ramal, central, 'aparelho e linha') fica em 32004 Eletrodomésticos em todas as edições, embora o IBGE 2008 a trate como aumento do ativo. A documentação do grupo avisa o leitor.",
+      "celulas": "",
+      "grupos": "32004;42003",
+      "anos": "",
+      "evidencia": "Comentário do revisor no item p11 da onda pendencias-formulario.",
+      "autor": "IA+arthur",
+      "onda": "2026-12-28_arthurwelle_fila-revisao",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-12-28_arthurwelle_fila-revisao#r2",
+      "tipo": "convencao",
+      "enunciado": "Células AGREGADO (gasto não discriminado dentro do quadro) e códigos-cabeçalho de quadro não são forçados num produto específico: vão para o grupo residual ('Outros ...') do próprio quadro.",
+      "celulas": "",
+      "grupos": "",
+      "anos": "",
+      "evidencia": "Pendência 2026-11-21_arthurwelle#q6; a Cynthia (folhas 37 e 40006) pede o mesmo.",
+      "autor": "IA+arthur",
+      "onda": "2026-12-28_arthurwelle_fila-revisao",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-12-29_arthurwelle_cursos-e-esporte#r1",
+      "tipo": "excecao_r1",
+      "enunciado": "1987:4302 reúne cursos livres (auto-escola, datilografia, música, supletivo, motorista) e aulas de ginástica, balé e ioga. Fica em 37003 pelo conceito dominante (curso) e não propaga a R1 entre curso e esporte; as aulas de esporte de 1987 são contaminação documentada de 37003 e 37007 fica vazio em 1987.",
+      "celulas": "1987:4302",
+      "grupos": "37003;37007",
+      "anos": "1987",
+      "evidencia": "Itens da célula: AUTO-ESCOLA; CURSO DE BALE; CURSO DE DATILOGRAFIA; CURSO DE DIRECAO DE VEICULOS; CURSO DE GINASTICA; CURSO DE IOGA; CURSO DE MOTORISTA; CURSO DE MUSICA; CURSO SUPLETIVO; OUTROS CURSOS (SUPLETIVO, GINASTICA, DATILOGRAFIA, ETC.). 7 de 10 itens são curso. 89% do valor de 37003 em 1987.",
+      "autor": "IA+arthur",
+      "onda": "2026-12-29_arthurwelle_cursos-e-esporte",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-12-29_arthurwelle_cursos-e-esporte#r2",
+      "tipo": "excecao_r1",
+      "enunciado": "2002:49040 reúne cursos livres, técnicos e profissionalizantes e escolinhas de esporte (futebol, vôlei, basquete, handebol, tênis, lutas) e curso de dança. Fica em 37003 pelo conceito dominante (curso) e não propaga a R1 entre curso e esporte; 37007 fica subestimado em 2002.",
+      "celulas": "2002:49040",
+      "grupos": "37003;37007",
+      "anos": "2002",
+      "evidencia": "26 itens: 17 de curso (auto-escola, cabeleireiro, capacitação, corte e costura, culinária, desenho, direção, eletricista, enfermagem, pintura, secretariado, teatro, vigilante, preparatório, profissionalizante, técnico, outros cursos) e 9 de esporte ou dança. 20,2% do valor de 37003 em 2002.",
+      "autor": "IA+arthur",
+      "onda": "2026-12-29_arthurwelle_cursos-e-esporte",
+      "status": "ativa",
+      "revogada_por": ""
+    }
+  ],
+  "escopo": {
+    "onda": "2026-12-31_arthurwelle_fila-m-3",
+    "autor": "arthurwelle",
+    "tipo": "global",
+    "grupos": [],
+    "celulas": [
+      "1987:4015",
+      "1987:4024",
+      "1987:4055",
+      "1987:5005",
+      "1987:6737",
+      "1987:6739",
+      "1987:6760",
+      "1987:6926",
+      "1987:6968",
+      "1987:7034",
+      "1987:7035",
+      "1987:7114",
+      "1987:7115",
+      "1987:7116",
+      "1987:8431",
+      "1987:8432",
+      "1987:8434",
+      "1987:9273",
+      "1987:9467",
+      "1995:2980",
+      "1995:3207",
+      "1995:4319",
+      "1995:5005",
+      "1995:6737",
+      "1995:6739",
+      "1995:6760",
+      "1995:6926",
+      "1995:7034",
+      "1995:7035",
+      "1995:7114",
+      "1995:7115",
+      "1995:7116",
+      "1995:8431",
+      "1995:8432",
+      "1995:8434",
+      "1995:9467",
+      "1995:9478",
+      "2002:31039",
+      "2002:32007",
+      "2002:43019",
+      "2002:50005",
+      "2002:64035",
+      "2002:65055",
+      "2002:67036",
+      "2002:67060",
+      "2002:69026",
+      "2002:69088",
+      "2002:71014",
+      "2002:84031",
+      "2002:84032",
+      "2002:84034",
+      "2008:50005",
+      "2008:55013",
+      "2008:55026",
+      "2008:55057",
+      "2008:55059",
+      "2008:65035",
+      "2008:67055",
+      "2008:69036",
+      "2008:69145",
+      "2008:71012",
+      "2008:71026",
+      "2008:72114",
+      "2008:74431",
+      "2008:74432",
+      "2008:74434",
+      "2008:80091",
+      "2008:82048",
+      "2017:32016",
+      "2017:55029",
+      "2017:55031",
+      "2017:65035",
+      "2017:67055",
+      "2017:69036",
+      "2017:69145",
+      "2017:71012",
+      "2017:71026",
+      "2017:72114",
+      "2017:74431",
+      "2017:74432",
+      "2017:74434",
+      "2017:80091",
+      "2017:82048",
+      "2024:365035",
+      "2024:367055",
+      "2024:369036",
+      "2024:371012",
+      "2024:371026",
+      "2024:372114",
+      "2024:374431",
+      "2024:374432",
+      "2024:374434",
+      "2024:380091",
+      "2024:380108",
+      "2024:381042",
+      "2024:382048",
+      "2024:389030",
+      "2024:407092",
+      "2024:407100",
+      "2024:408036",
+      "2024:412018",
+      "2024:503016",
+      "2024:503017",
+      "2024:509015",
+      "2024:509017",
+      "2024:509024",
+      "2024:509026"
+    ],
+    "pendencias": [],
+    "aberta_em": "2026-12-31"
+  }
+}

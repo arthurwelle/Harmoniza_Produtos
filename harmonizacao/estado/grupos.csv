@@ -112,6 +112,7 @@ Cod_harmo,nome,nivel1,nivel2,status,criado_em,extinto_em,substituido_por,nome_or
 07206,Pá,7. Carnes,7.2 Carnes bovinas de segunda,ativo,base,,,x.x.x Pá
 07207,Peito,7. Carnes,7.2 Carnes bovinas de segunda,ativo,base,,,x.x.x Peito
 07208,Outras carnes bovinas de segunda,7. Carnes,7.2 Carnes bovinas de segunda,ativo,base,,,x.x.x Outros Capa de filéx.x.x Carne não especificadax.x.x Carne de hambúrgerx.x.x Carne de solx.x.x Carne moída não especificadax.x.x Carne não especificadax.x.x Mocotóx.x.x Outras x.x.x Carne-seca
+07209,Cupim,7. Carnes,7.2 Carnes bovinas de segunda,ativo,2026-12-31_arthurwelle_fila-m-3,,,
 07401,Carré,7. Carnes,7.4 Carnes suínas com osso e sem osso,ativo,base,,,x.x.x Carré
 07402,Costela,7. Carnes,7.4 Carnes suínas com osso e sem osso,ativo,base,,,x.x.x Costela
 07403,Lombo,7. Carnes,7.4 Carnes suínas com osso e sem osso,ativo,base,,,x.x.x Lombo
@@ -136,7 +137,9 @@ Cod_harmo,nome,nivel1,nivel2,status,criado_em,extinto_em,substituido_por,nome_or
 09107,Sardinha em conserva,9. Pescados,9.1 Pescados de água salgada,ativo,base,,,x.x.xx Sardinha em conserva
 09108,Sardinha fresca,9. Pescados,9.1 Pescados de água salgada,ativo,base,,,x.x.xx Sardinha fresca
 09109,Outros pescados de água salgada,9. Pescados,9.1 Pescados de água salgada,ativo,base,,,x.x.xx Outrosx.x.x Anchova frescax.x.x Bagre frescox.x.x Cação frescox.x.x Meluza em filé congeladox.x.x Merluza em filé frescox.x.x Parati frescox.x.x Pescada em filé congeladox.x.xx Tainha frescax.x.xx Outros pescados em filé congeladox.x.xx Outros pescados em filé frescox.x.xx Outros pescados frescosx.x.x Outros pescados salgados
+09110,Sardinha salgada,9. Pescados,9.1 Pescados de água salgada,ativo,2026-12-31_arthurwelle_fila-m-3,,,
 09201,Pescados de água doce,9. Pescados,9.2 Pescados de água doce e congelados,ativo,base,,,x.x.x Pescados de água docex.x.x Acará frescax.x.x Acari frescox.x.x Anujá frescox.x.x Curimatã frescox.x.x Dourada frescax.x.x Jaraqui frescox.x.x Lambari frescox.x.x Mapará frescox.x.x Piau frescox.x.xx Surubim frescox.x.xx Tambaqui frescox.x.xx Tilápia frescax.x.xx Traíra frescax.x.xx Tucunaré frescox.x.xx Outros pescados em filé congeladox.x.xx Outros pescados em filé frescox.x.xx Outros pescados frescosx.x.xx Outros pescados salgadosx.x Pescados não especificadosx.x.x Peixe em filé congeladox.x.x Peixe em filé frescox.x.x Peixe frescox.x.x Peixe salgado
+09202,Camarão de água doce,9. Pescados,9.2 Pescados de água doce e congelados,ativo,2026-12-31_arthurwelle_fila-m-3,,,
 10101,Asa de frango (inclui coxa e asa juntas),10. Aves e ovos,10.1 Aves,ativo,base,,,xx.x.x Asa de frangoxx.x.x Asa de galinha
 10102,Frango não especificado,10. Aves e ovos,10.1 Aves,ativo,base,,,xx.x.x Carne de frango não especificadaxx.x.x Carne não especificada de galinha
 10103,Coxa de frango,10. Aves e ovos,10.1 Aves,ativo,base,,,xx.x.x Coxa de frangoxx.x.x Coxa de galinha

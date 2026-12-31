@@ -1,0 +1,1085 @@
+{
+ "onda": "2026-12-31_arthurwelle_fila-m-3",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Terceira leva de veredictos da Fila M: casos difíceis; grupos novos Cupim, Sardinha salgada e Camarão de água doce.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "Outra bebida não alcoólica 2024 (domicílio) → 15209",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:389030"
+     ],
+     "para": "15209"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 16201 Alimentação fora do domicílio; nativo 15104 Outras bebidas alcoólicas. Veredicto do Arthur: Rótulo errado. Nota: É bebida não alcoólica, encontre o lugar certo A célula 2024:389030 OUTRA BEBIDA NAO ALCOOLICA estava em 15104 Outras bebidas alcoólicas; a 2024:402144 é fora do domicílio e fica em 16201.",
+   "motivo_ia": "Bebida não alcoólica vai para o grupo de bebidas não alcoólicas.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 15209."
+  },
+  {
+   "id": "p02",
+   "tipo": "CRIAR",
+   "titulo": "Camarão de água doce",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:8431",
+      "1987:8432",
+      "1987:8434",
+      "1995:8431",
+      "1995:8432",
+      "1995:8434",
+      "2002:84031",
+      "2002:84032",
+      "2002:84034",
+      "2008:74431",
+      "2008:74432",
+      "2008:74434",
+      "2017:74431",
+      "2017:74432",
+      "2017:74434",
+      "2024:374431",
+      "2024:374432",
+      "2024:374434"
+     ],
+     "para": "NOVO:camarao_agua_doce"
+    }
+   ],
+   "novos_grupos": {
+    "camarao_agua_doce": {
+     "nome": "Camarão de água doce",
+     "nivel1": "9. Pescados",
+     "nivel2": "9.2 Pescados de água doce e congelados",
+     "codigo_sugerido": "09202"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 09201 Pescados de água doce; nativo 09102 Camarão fresco. Veredicto do Arthur: Mover p/ nativo. Nota: Chama a categoria de camarão de água doce",
+   "motivo_ia": "Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "18 células para NOVO:camarao_agua_doce."
+  },
+  {
+   "id": "p03",
+   "tipo": "MOVER",
+   "titulo": "~angu milho semipronto: Refeição pronta → Fubá e creme de milho",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:9467",
+      "1987:9467"
+     ],
+     "para": "05202"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 16104 Refeição pronta; nativo 05202 Fubá e creme de milho. Veredicto do Arthur: Mover p/ nativo. Nota: Verificar 1987",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 05202."
+  },
+  {
+   "id": "p04",
+   "tipo": "MOVER",
+   "titulo": "~arroz doce: Doce a base de leite → Doce a base de leite",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6760",
+      "1995:6760",
+      "2002:67060",
+      "2008:69145",
+      "2017:69145"
+     ],
+     "para": "12201"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "5 células para 12201."
+  },
+  {
+   "id": "p05",
+   "tipo": "MOVER",
+   "titulo": "~assistencia automobilistica mensalidade taxa: Outros transporte → Outros transporte",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5005",
+      "1995:5005",
+      "2002:50005",
+      "2008:50005"
+     ],
+     "para": "34007"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 34007 Outros transporte; nativo 34004 Manutencao de veiculo proprio. Veredicto do Arthur: Inverter. Nota: Verificar se não temos nada em 1987",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "4 células para 34007."
+  },
+  {
+   "id": "p06",
+   "tipo": "MOVER",
+   "titulo": "~batata caixa pure: Outros produtos alimentícios → Outros produtos alimentícios",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:64035",
+      "2008:65035",
+      "2017:65035",
+      "2024:365035"
+     ],
+     "para": "16103"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 16103 Outros produtos alimentícios; nativo 05105 Outras farinhas. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "4 células para 16103."
+  },
+  {
+   "id": "p07",
+   "tipo": "MOVER",
+   "titulo": "~boi carne marica;~boi marica: Outras carnes bovinas de segunda → Músculo",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6968"
+     ],
+     "para": "07205"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 07208 Outras carnes bovinas de segunda; nativo 07205 Músculo. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 07205."
+  },
+  {
+   "id": "p08",
+   "tipo": "MOVER",
+   "titulo": "~bomba qualquer: Doce a base de leite → Outros doces",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6737",
+      "1995:6737"
+     ],
+     "para": "12204"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 12204."
+  },
+  {
+   "id": "p09",
+   "tipo": "MOVER",
+   "titulo": "~brigadeiro: Doce a base de leite → Doce a base de leite",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:67036",
+      "2008:69036",
+      "2017:69036",
+      "2024:369036"
+     ],
+     "para": "12201"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "4 células para 12201."
+  },
+  {
+   "id": "p10",
+   "tipo": "MOVER",
+   "titulo": "~caixinha gorjeta: Outras despesas diversas → Pensoes mesadas e doacoes",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:4024"
+     ],
+     "para": "41004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 40006 Outras despesas diversas; nativo 41004 Pensoes mesadas e doacoes. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 41004."
+  },
+  {
+   "id": "p11",
+   "tipo": "MOVER",
+   "titulo": "~capa file: Outras carnes bovinas de segunda → Outras carnes bovinas de segunda",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:71012",
+      "2017:71012",
+      "2024:371012"
+     ],
+     "para": "07208"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 07208 Outras carnes bovinas de segunda; nativo 07205 Músculo. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "3 células para 07208."
+  },
+  {
+   "id": "p12",
+   "tipo": "MOVER",
+   "titulo": "~capacete motoqueiro: Outros transporte → Manutencao de veiculo proprio",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:4319",
+      "2002:43019"
+     ],
+     "para": "34004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 34007 Outros transporte; nativo 34004 Manutencao de veiculo proprio. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 34004."
+  },
+  {
+   "id": "p13",
+   "tipo": "MOVER",
+   "titulo": "~carne nao nascido terneiro: Carne não especificada → Outras vísceras bovinas",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:69088"
+     ],
+     "para": "08102"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 07103 Carne não especificada; nativo 08102 Outras vísceras bovinas. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 08102."
+  },
+  {
+   "id": "p14",
+   "tipo": "MOVER",
+   "titulo": "~congelado corvina file peixe: Outros pescados de água salgada → Corvina fresca",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:7035",
+      "1995:7035"
+     ],
+     "para": "09103"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 09109 Outros pescados de água salgada; nativo 09103 Corvina fresca. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 09103."
+  },
+  {
+   "id": "p15",
+   "tipo": "MOVER",
+   "titulo": "~congelado file peixe sardinha: Sardinha em conserva → Sardinha fresca",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:7115",
+      "1995:7115"
+     ],
+     "para": "09108"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 09107 Sardinha em conserva; nativo 09108 Sardinha fresca. Veredicto do Arthur: Mover p/ nativo. Nota: Podemos criar um item novo que é filé sardinha congelada",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 09108."
+  },
+  {
+   "id": "p16",
+   "tipo": "MOVER",
+   "titulo": "~corvina peixe salgado: Outros pescados de água salgada → Corvina fresca",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:7034",
+      "1995:7034"
+     ],
+     "para": "09103"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 09109 Outros pescados de água salgada; nativo 09103 Corvina fresca. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 09103."
+  },
+  {
+   "id": "p17",
+   "tipo": "MOVER",
+   "titulo": "~croquete massa peixe quibe salgadinho: Refeição pronta → Outras massas",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:381042"
+     ],
+     "para": "05303"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 16104 Refeição pronta; nativo 05303 Outras massas. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 05303."
+  },
+  {
+   "id": "p18",
+   "tipo": "MOVER",
+   "titulo": "~cubo gelo pedra: Outras bebidas não alcoólicas → Outras bebidas não alcoólicas",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:82048",
+      "2017:82048",
+      "2024:382048"
+     ],
+     "para": "15209"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 15209 Outras bebidas não alcoólicas; nativo 15201 Água mineral. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "3 células para 15209."
+  },
+  {
+   "id": "p19",
+   "tipo": "CRIAR",
+   "titulo": "Cupim",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6926",
+      "1995:6926",
+      "2002:69026",
+      "2008:71026",
+      "2017:71026",
+      "2024:371026"
+     ],
+     "para": "NOVO:cupim"
+    }
+   ],
+   "novos_grupos": {
+    "cupim": {
+     "nome": "Cupim",
+     "nivel1": "7. Carnes",
+     "nivel2": "7.2 Carnes bovinas de segunda",
+     "codigo_sugerido": "07209"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 07203 Carne moída; nativo 07103 Carne não especificada. Veredicto do Arthur: Mover p/ nativo. Nota: Além de juntar, pode criar uma categoria própria chamada cupim",
+   "motivo_ia": "Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "6 células para NOVO:cupim."
+  },
+  {
+   "id": "p20",
+   "tipo": "MOVER",
+   "titulo": "~defumado peixe sardinha: Sardinha em conserva → Sardinha fresca",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:7116",
+      "1995:7116"
+     ],
+     "para": "09108"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 09107 Sardinha em conserva; nativo 09108 Sardinha fresca. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 09108."
+  },
+  {
+   "id": "p21",
+   "tipo": "MOVER",
+   "titulo": "~empanado frango: Refeição pronta → Outras aves e cortes de frango",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:9478"
+     ],
+     "para": "10107"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 16104 Refeição pronta; nativo 10107 Outras aves e cortes de frango. Veredicto do Arthur: Mover p/ nativo. Nota: Marcar como nota, e podemos revisar mais depois, qual quadro é a fonte principal. Pq consigo ver ele em ambos as possibilidades",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 10107."
+  },
+  {
+   "id": "p22",
+   "tipo": "MOVER",
+   "titulo": "~ervilha vagem: Outras; Maxixe; Azeitona em conserva; Outros feijões → Outras; Maxixe; Azeitona em conserva; Outros feijões",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:65055",
+      "2008:67055",
+      "2017:67055",
+      "2024:367055"
+     ],
+     "para": "02212"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 02212 Outras; Maxixe; Azeitona em conserva; Outros feijões; nativo 02211 Vagem. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "4 células para 02212."
+  },
+  {
+   "id": "p23",
+   "tipo": "MOVER",
+   "titulo": "~especificado forma light nao pao: Pão de forma industrializado → Pão de forma industrializado",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:80091",
+      "2017:80091",
+      "2024:380091",
+      "2024:380108"
+     ],
+     "para": "06101"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 06101 Pão de forma industrializado; nativo 06104 Outros pães (exceto doces). Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "4 células para 06101."
+  },
+  {
+   "id": "p24",
+   "tipo": "MOVER",
+   "titulo": "~pacote salsichao;~salsichao varejo: Linguiça → Salsicha",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:9273"
+     ],
+     "para": "07503"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 07601 Linguiça; nativo 07503 Salsicha. Veredicto do Arthur: Mover p/ nativo. Nota: Não é possivel ficar sem 95 e 24",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 07503."
+  },
+  {
+   "id": "p25",
+   "tipo": "CRIAR",
+   "titulo": "Sardinha salgada",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:7114",
+      "1995:7114",
+      "2002:71014",
+      "2008:72114",
+      "2017:72114",
+      "2024:372114"
+     ],
+     "para": "NOVO:sardinha_salgada"
+    }
+   ],
+   "novos_grupos": {
+    "sardinha_salgada": {
+     "nome": "Sardinha salgada",
+     "nivel1": "9. Pescados",
+     "nivel2": "9.1 Pescados de água salgada",
+     "codigo_sugerido": "09110"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 09107 Sardinha em conserva; nativo 09108 Sardinha fresca. Veredicto do Arthur: Rótulo errado. Nota: Junte e crie o rótulo sardinha salgada",
+   "motivo_ia": "Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "6 células para NOVO:sardinha_salgada."
+  },
+  {
+   "id": "p26",
+   "tipo": "MOVER",
+   "titulo": "~pulseira relogio: Outras despesas diversas → Consertos de artigos pessoais",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:4015"
+     ],
+     "para": "39004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 40006 Outras despesas diversas; nativo 39004 Consertos de artigos pessoais. Veredicto do Arthur: Mover p/ nativo. Nota: Verifique se não temos nos outros anos. Senão talvez juntar com relógio geral",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 39004."
+  },
+  {
+   "id": "p27",
+   "tipo": "MOVER",
+   "titulo": "~queijada;~queijadinha: Doce a base de leite → Outros doces",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6739"
+     ],
+     "para": "12204"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 12204."
+  },
+  {
+   "id": "p28",
+   "tipo": "MOVER",
+   "titulo": "~queijadinha: Doce a base de leite → Outros doces",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:6739"
+     ],
+     "para": "12204"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 12201 Doce a base de leite; nativo 12204 Outros doces. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 12204."
+  },
+  {
+   "id": "p29",
+   "tipo": "MOVER",
+   "titulo": "album_foto: Outras recreações → Outras recreações",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:4055",
+      "1995:3207",
+      "2002:32007",
+      "2017:32016",
+      "2024:412018"
+     ],
+     "para": "38005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 38005 Outras recreações; nativo 37005 Artigos escolares. Veredicto do Arthur: Inverter.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "5 células para 38005."
+  },
+  {
+   "id": "p30",
+   "tipo": "MOVER",
+   "titulo": "auxilio_creche_educacao;programa_social: Empregado → Outros renda",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:55026"
+     ],
+     "para": "47004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 44001 Empregado; nativo 45005;47004 Transferencias transitorias / Outros renda. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 47004."
+  },
+  {
+   "id": "p31",
+   "tipo": "MOVER",
+   "titulo": "copia_encadernacao: Outras servicos pessoais → Artigos escolares",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:31039"
+     ],
+     "para": "37005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 39005 Outras servicos pessoais; nativo 37005 Artigos escolares. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 37005."
+  },
+  {
+   "id": "p32",
+   "tipo": "MOVER",
+   "titulo": "juros_emprestimo_recebido: Outros renda → Emprestimos",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:55013"
+     ],
+     "para": "47002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 47002 Emprestimos. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 47002."
+  },
+  {
+   "id": "p33",
+   "tipo": "MOVER",
+   "titulo": "lazer_outro: Espetáculos, eventos e passeios → Outras recreações",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:407092",
+      "2024:407100"
+     ],
+     "para": "38005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 38008 Espetáculos, eventos e passeios; nativo 38005 Outras recreações. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 38005."
+  },
+  {
+   "id": "p34",
+   "tipo": "MOVER",
+   "titulo": "remedio: Material de tratamento → Remedios",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:2980",
+      "2024:408036"
+     ],
+     "para": "36001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 36009 Material de tratamento; nativo 36001 Remedios. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 36001."
+  },
+  {
+   "id": "p35",
+   "tipo": "MOVER",
+   "titulo": "trabalho_eventual: Outros renda → Vendas esporadicas",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:503016"
+     ],
+     "para": "47001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 47001 Vendas esporadicas. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 47001."
+  },
+  {
+   "id": "p36",
+   "tipo": "MOVER",
+   "titulo": "trabalho_nao_remunerado: Transferencias transitorias → Trabalho Nao remunerado",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:55057",
+      "2008:55059"
+     ],
+     "para": "44004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 45005 Transferencias transitorias; nativo 44004 Trabalho Nao remunerado. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células para 44004."
+  },
+  {
+   "id": "p37",
+   "tipo": "MOVER",
+   "titulo": "trabalho_nao_remunerado: Outros renda → Trabalho Nao remunerado",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:55029",
+      "2017:55031",
+      "2024:509015",
+      "2024:509017",
+      "2024:509024",
+      "2024:509026"
+     ],
+     "para": "44004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 44004 Trabalho Nao remunerado. Veredicto do Arthur: Mover p/ nativo.",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "6 células para 44004."
+  },
+  {
+   "id": "p38",
+   "tipo": "MOVER",
+   "titulo": "trabalho_outro: Outros renda → Empregado",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:503017"
+     ],
+     "para": "44001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 44001 Empregado. Veredicto do Arthur: Mover p/ nativo. Nota: Possivelmente outras categorias estão soltas, não podemos deixar assim esburacadas, juntar é opção",
+   "motivo_ia": "Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células para 44001."
+  }
+ ]
+}
