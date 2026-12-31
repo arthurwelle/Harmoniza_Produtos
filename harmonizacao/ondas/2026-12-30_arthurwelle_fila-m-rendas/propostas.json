@@ -1,0 +1,855 @@
+{
+ "onda": "2026-12-30_arthurwelle_fila-m-rendas",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Rendas da Fila M: três grupos novos (PIS/FGTS, auxílios do empregador, benefícios por risco), deduções e veredictos de mover.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "CRIAR",
+   "titulo": "PIS/PASEP, abono, FGTS, rescisão e indenização",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5501",
+      "1987:5502",
+      "1995:5401",
+      "1995:5402",
+      "1995:5458",
+      "2002:54001",
+      "2002:54002",
+      "2002:54058",
+      "2008:55001",
+      "2008:55002",
+      "2008:55020",
+      "2008:55040",
+      "2008:55042",
+      "2008:55062",
+      "2008:55063",
+      "2017:55008",
+      "2017:55009",
+      "2017:55010",
+      "2017:55011",
+      "2017:55038",
+      "2017:55040",
+      "2017:55042",
+      "2024:504003",
+      "2024:504004",
+      "2024:504007",
+      "2024:504008",
+      "2024:504009",
+      "2024:504014",
+      "2024:504015",
+      "2024:504019"
+     ],
+     "para": "NOVO:pis_fgts"
+    }
+   ],
+   "novos_grupos": {
+    "pis_fgts": {
+     "nome": "PIS/PASEP, abono, FGTS, rescisão e indenização",
+     "nivel1": "47. Outros_rendimentos",
+     "nivel2": "Outros_rendimentos",
+     "codigo_sugerido": "47005"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Arthur, Fila M: juntar PIS/PASEP, abono, FGTS, rescisão e indenização em categoria própria de renda. Hoje em 44001, 45005 e 47004 conforme a edição. Família 47 escolhida pelo Arthur na conversa de 2026-12-30.",
+   "motivo_ia": "Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "30 células."
+  },
+  {
+   "id": "p02",
+   "tipo": "CRIAR",
+   "titulo": "Auxílios do empregador (alimentação, transporte, moradia e outros)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:5331",
+      "1995:5332",
+      "1995:5333",
+      "1995:5455",
+      "2002:53031",
+      "2002:53032",
+      "2002:53033",
+      "2002:53046",
+      "2002:54055",
+      "2008:54015",
+      "2008:54016",
+      "2008:54018",
+      "2008:54020",
+      "2008:54037",
+      "2008:54038",
+      "2008:55043",
+      "2017:54016",
+      "2017:54017",
+      "2017:54021",
+      "2017:54022",
+      "2017:54025",
+      "2017:54028",
+      "2017:54032",
+      "2017:54033",
+      "2017:54034",
+      "2017:55043",
+      "2024:503001",
+      "2024:503002",
+      "2024:503010",
+      "2024:503011",
+      "2024:503013",
+      "2024:503014",
+      "2024:503015",
+      "2024:504011",
+      "2024:504012",
+      "2024:504020"
+     ],
+     "para": "NOVO:auxilios"
+    }
+   ],
+   "novos_grupos": {
+    "auxilios": {
+     "nome": "Auxílios do empregador (alimentação, transporte, moradia e outros)",
+     "nivel1": "44. Rendimento_do_trabalho",
+     "nivel2": "Rendimento_do_trabalho",
+     "codigo_sugerido": "44005"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Arthur, Fila M: \"Vamos chamar essa categoria de auxílio transporte, moradia, etc\". Hoje dividido entre 44001 e 47004 (2017 e 2024 quase tudo em 47004). Família 44 escolhida pelo Arthur na conversa de 2026-12-30. 2002:53046 tem auxílio-estiagem junto (1 de 4 itens).",
+   "motivo_ia": "Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "36 células."
+  },
+  {
+   "id": "p03",
+   "tipo": "CRIAR",
+   "titulo": "Benefícios por doença, acidente e outros riscos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5513",
+      "1987:5526",
+      "1987:5527",
+      "1987:5528",
+      "1995:5413",
+      "1995:5427",
+      "1995:5428",
+      "2002:53040",
+      "2002:53044",
+      "2002:54013",
+      "2002:54027",
+      "2002:54028",
+      "2008:54023",
+      "2008:54024",
+      "2008:54025",
+      "2008:55022",
+      "2017:54009",
+      "2017:54024",
+      "2017:54029",
+      "2017:54030",
+      "2017:55045",
+      "2024:506009",
+      "2024:506011",
+      "2024:506012",
+      "2024:506016"
+     ],
+     "para": "NOVO:beneficio_risco"
+    }
+   ],
+   "novos_grupos": {
+    "beneficio_risco": {
+     "nome": "Benefícios por doença, acidente e outros riscos",
+     "nivel1": "45. Transferencia",
+     "nivel2": "Transferencia",
+     "codigo_sugerido": "45006"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Arthur, Fila M: \"benefícios (auxílio doença ou acidente)\", com nota sobre o auxílio a pessoa com deficiência (2002, 2008, 2017), que não é transitório. Auxílio-reclusão (2017, 2024) entra pelo mesmo conceito. Hoje em 45001, 45002, 45005 e 47004. Família 45 escolhida na conversa de 2026-12-30.",
+   "motivo_ia": "Série própria do benefício por risco.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "25 células."
+  },
+  {
+   "id": "p04",
+   "tipo": "MOVER",
+   "titulo": "Deduções de outros rendimentos de 2008 (quadro 55) para Impostos",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:55501",
+      "2008:55502",
+      "2008:55503",
+      "2008:55504",
+      "2008:55505",
+      "2008:55506",
+      "2008:55507",
+      "2008:55508",
+      "2008:55509",
+      "2008:55510",
+      "2008:55511",
+      "2008:55512",
+      "2008:55513",
+      "2008:55514",
+      "2008:55515",
+      "2008:55516",
+      "2008:55517",
+      "2008:55518",
+      "2008:55519",
+      "2008:55520",
+      "2008:55521",
+      "2008:55522",
+      "2008:55523",
+      "2008:55524",
+      "2008:55525",
+      "2008:55526",
+      "2008:55527",
+      "2008:55528",
+      "2008:55529",
+      "2008:55530",
+      "2008:55531",
+      "2008:55532",
+      "2008:55533",
+      "2008:55534",
+      "2008:55535",
+      "2008:55536",
+      "2008:55537",
+      "2008:55538",
+      "2008:55539",
+      "2008:55540",
+      "2008:55541",
+      "2008:55542",
+      "2008:55543",
+      "2008:55544",
+      "2008:55545",
+      "2008:55546",
+      "2008:55547",
+      "2008:55548",
+      "2008:55549",
+      "2008:55550",
+      "2008:55551",
+      "2008:55552",
+      "2008:55554",
+      "2008:55555",
+      "2008:55556",
+      "2008:55557",
+      "2008:55558",
+      "2008:55559",
+      "2008:55562",
+      "2008:55563",
+      "2008:55564",
+      "2008:55565",
+      "2008:55566"
+     ],
+     "para": "41001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Arthur, Fila M: acabar com a categoria dedução e pôr os itens em outras. O conceito deducao virou deducao_outra. Em 2008 as deduções do quadro 54 e as outras deduções do trabalho (quadro 53) estão em 41001; as do quadro 55 estavam em 41006.",
+   "motivo_ia": "Mesma natureza, mesmo grupo dentro de 2008.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "63 células."
+  },
+  {
+   "id": "p05",
+   "tipo": "MOVER",
+   "titulo": "aplicacao_financeira: Impostos → 47003",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:5502",
+      "1995:5512"
+     ],
+     "para": "47003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 41001 Impostos; nativo 47003 Aplicacoes de capital. Mover p/ nativo (palpite fácil da IA aceito em bloco pelo Arthur). Nota: IA fácil, aceito em bloco pelo dono: Aplicação financeira não é imposto",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células."
+  },
+  {
+   "id": "p06",
+   "tipo": "MOVER",
+   "titulo": "auxilio_creche_educacao: Transferencias transitorias → 47004",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5537",
+      "1995:5432"
+     ],
+     "para": "47004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 45005 Transferencias transitorias; nativo 47004 Outros renda. Mover p/ nativo (veredicto do Arthur na Fila M). Nota: ",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células."
+  },
+  {
+   "id": "p07",
+   "tipo": "MOVER",
+   "titulo": "decimo_terceiro_ferias: Transferencias transitorias → 44001",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:53045"
+     ],
+     "para": "44001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 45005 Transferencias transitorias; nativo 44001 Empregado. Mover p/ nativo (palpite fácil da IA aceito em bloco pelo Arthur). Nota: IA fácil, aceito em bloco pelo dono: Abono de férias é trabalho",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células."
+  },
+  {
+   "id": "p08",
+   "tipo": "MOVER",
+   "titulo": "decimo_terceiro_ferias: Outros renda → 44001",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:55002",
+      "2024:504001"
+     ],
+     "para": "44001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 44001 Empregado. Mover p/ nativo (palpite fácil da IA aceito em bloco pelo Arthur). Nota: IA fácil, aceito em bloco pelo dono: 13º de trabalho é trabalho",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células."
+  },
+  {
+   "id": "p09",
+   "tipo": "MOVER",
+   "titulo": "deducao_ir: Contribuicoes trabalhistas → 41001",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:5601",
+      "1995:5602",
+      "1995:5603",
+      "1995:5604",
+      "1995:5605",
+      "1995:5606",
+      "1995:5611",
+      "1995:5612"
+     ],
+     "para": "41001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 41002 Contribuicoes trabalhistas; nativo 41001 Impostos. Mover p/ nativo (palpite fácil da IA aceito em bloco pelo Arthur). Nota: IA fácil, aceito em bloco pelo dono: IR é imposto",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "8 células."
+  },
+  {
+   "id": "p10",
+   "tipo": "MOVER",
+   "titulo": "1987: contribuição para previdência pública (dedução) para Contribuições trabalhistas",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5404"
+     ],
+     "para": "41002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Arthur, Fila M: Mover deducao_outra de 47004. Contribuição previdenciária vai para 41002, como deducao_previdencia em 1995 e 2008.",
+   "motivo_ia": "Contribuição previdenciária é contribuição trabalhista.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células."
+  },
+  {
+   "id": "p11",
+   "tipo": "MOVER",
+   "titulo": "deducao_outra: Outros renda → 41001",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5400",
+      "1987:5405",
+      "1987:5406",
+      "1987:5600",
+      "1995:5300"
+     ],
+     "para": "41001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 41001 Impostos. Mover p/ nativo (veredicto do Arthur na Fila M). Nota: Esse não deve ficar quebrado assim com anos faltantes, verifique se eles não existem mesmo",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "5 células."
+  },
+  {
+   "id": "p12",
+   "tipo": "MOVER",
+   "titulo": "deducao_previdencia: Impostos → 41002",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:5701",
+      "1995:5702",
+      "1995:5703",
+      "1995:5704",
+      "1995:5705",
+      "1995:5706",
+      "1995:5713",
+      "1995:5714",
+      "1995:5722",
+      "1995:5731",
+      "1995:5732",
+      "1995:5733"
+     ],
+     "para": "41002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 41001 Impostos; nativo 41002 Contribuicoes trabalhistas. Mover p/ nativo (palpite fácil da IA aceito em bloco pelo Arthur). Nota: IA fácil, aceito em bloco pelo dono: INSS é contribuição trabalhista",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "12 células."
+  },
+  {
+   "id": "p13",
+   "tipo": "MOVER",
+   "titulo": "emprestimo_recebido: Aplicacoes de capital → 47002",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5500"
+     ],
+     "para": "47002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47003 Aplicacoes de capital; nativo 47002 Emprestimos. Mover p/ nativo (veredicto do Arthur na Fila M). Nota: ",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células."
+  },
+  {
+   "id": "p14",
+   "tipo": "MOVER",
+   "titulo": "emprestimo_recebido: Outros renda → 47002",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:55019",
+      "2017:55037"
+     ],
+     "para": "47002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 47002 Emprestimos. Mover p/ nativo (palpite fácil da IA aceito em bloco pelo Arthur). Nota: IA fácil, aceito em bloco pelo dono: Crédito educativo é empréstimo",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células."
+  },
+  {
+   "id": "p15",
+   "tipo": "MOVER",
+   "titulo": "heranca: Outros renda → 47004",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:5405",
+      "2002:54005",
+      "2008:55005"
+     ],
+     "para": "47004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 45005 Transferencias transitorias. Inverter (veredicto do Arthur na Fila M). Nota: Fico em dúvida sobre a palavra transitória aqui. Herança não é transitória, por isso penso em colocar em outras rendas. Mas se essa palavra estiver mal empregue aqui revemos",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "3 células."
+  },
+  {
+   "id": "p16",
+   "tipo": "MOVER",
+   "titulo": "juros_emprestimo_recebido: Aplicacoes de capital → 47002",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5531",
+      "2017:55060"
+     ],
+     "para": "47002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47003 Aplicacoes de capital; nativo 47002 Emprestimos. Mover p/ nativo (veredicto do Arthur na Fila M). Nota: Queria ter certeza que não temos a mesma conta em 2024",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células."
+  },
+  {
+   "id": "p17",
+   "tipo": "MOVER",
+   "titulo": "pensao_alimenticia: Outros renda → 45004",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:55063",
+      "2024:508006"
+     ],
+     "para": "45004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 45004 Pensao aliment mesada doacao. Mover p/ nativo (palpite fácil da IA aceito em bloco pelo Arthur). Nota: IA fácil, aceito em bloco pelo dono: 13º de pensão alimentícia é pensão",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células."
+  },
+  {
+   "id": "p18",
+   "tipo": "MOVER",
+   "titulo": "previdencia_privada: Aposentadoria prev publica → 45002",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:5311",
+      "1995:5312"
+     ],
+     "para": "45002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 45001 Aposentadoria prev publica; nativo 45002 Aposentadoria prev privada. Mover p/ nativo (palpite fácil da IA aceito em bloco pelo Arthur). Nota: IA fácil, aceito em bloco pelo dono: Aposentadoria privada é privada",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células."
+  },
+  {
+   "id": "p19",
+   "tipo": "MOVER",
+   "titulo": "previdencia_privada: Outros renda → 45002",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:55007",
+      "2017:55047",
+      "2024:508005",
+      "2024:509038"
+     ],
+     "para": "45002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 45002 Aposentadoria prev privada. Mover p/ nativo (palpite fácil da IA aceito em bloco pelo Arthur). Nota: IA fácil, aceito em bloco pelo dono: 13º de previdência privada é previdência privada",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "4 células."
+  },
+  {
+   "id": "p20",
+   "tipo": "MOVER",
+   "titulo": "previdencia_publica: Aposentadoria prev publica → 45001",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5530",
+      "1995:5430",
+      "2002:54030",
+      "2008:55024",
+      "2017:55003",
+      "2017:55004",
+      "2017:55005",
+      "2017:55006",
+      "2017:55046",
+      "2024:508001",
+      "2024:508002",
+      "2024:508003",
+      "2024:508004"
+     ],
+     "para": "45001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 45001 Aposentadoria prev publica; nativo 47004 Outros renda. Inverter (palpite fácil da IA aceito em bloco pelo Arthur). Nota: IA fácil, aceito em bloco pelo dono: Aposentadoria pública é aposentadoria pública",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "13 células."
+  },
+  {
+   "id": "p21",
+   "tipo": "MOVER",
+   "titulo": "rendimento_outro: Transferencias transitorias → 47004",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:5426",
+      "1995:5443",
+      "2002:54026",
+      "2002:54043",
+      "2008:55035"
+     ],
+     "para": "47004"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 45005 Transferencias transitorias; nativo 47004 Outros renda. Mover p/ nativo (veredicto do Arthur na Fila M). Nota: ",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "5 células."
+  },
+  {
+   "id": "p22",
+   "tipo": "MOVER",
+   "titulo": "restituicao_previdencia_privada: Outros renda → 45002",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:55033",
+      "2024:509028"
+     ],
+     "para": "45002"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 45002 Aposentadoria prev privada. Mover p/ nativo (palpite fácil da IA aceito em bloco pelo Arthur). Nota: IA fácil, aceito em bloco pelo dono: Restituição de previdência privada é previdência privada",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células."
+  },
+  {
+   "id": "p23",
+   "tipo": "MOVER",
+   "titulo": "restituicao_previdencia_publica: Outros renda → 45001",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:5529",
+      "2017:55050",
+      "2024:509041"
+     ],
+     "para": "45001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 45001 Aposentadoria prev publica. Mover p/ nativo (veredicto do Arthur na Fila M). Nota: ",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "3 células."
+  },
+  {
+   "id": "p24",
+   "tipo": "MOVER",
+   "titulo": "venda_veiculo: Outros renda → 47001",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:55016"
+     ],
+     "para": "47001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Fila M (ADR 0017). Atual 47004 Outros renda; nativo 47001 Vendas esporadicas. Mover p/ nativo (palpite fácil da IA aceito em bloco pelo Arthur). Nota: IA fácil, aceito em bloco pelo dono: Venda de barco é venda esporádica",
+   "motivo_ia": "Grupo cujo nome descreve o rendimento.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "1 células."
+  }
+ ]
+}

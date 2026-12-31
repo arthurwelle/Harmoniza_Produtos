@@ -1,10 +1,10 @@
 {
   "gerado_em": "2026-12-30",
-  "commit": "b8e5499 2026-12-30 Merge onda 2026-12-30_arthurwelle_armas (ADR 0019) e dicionário 38",
-  "folhas": 339,
+  "commit": "9fc471a 2026-12-30 onda 2026-12-30 fila-m-consumo: veredictos da Fila M (ADR 0017, 0020)",
+  "folhas": 342,
   "produtos": 53758,
   "celulas": 25683,
-  "decisoes_aplicadas": 8362,
+  "decisoes_aplicadas": 8545,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -293,6 +293,11 @@
     },
     {
       "onda": "2026-12-30_arthurwelle_fila-m-consumo",
+      "tipo": "global",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-30_arthurwelle_fila-m-rendas",
       "tipo": "global",
       "autor": "arthurwelle"
     },

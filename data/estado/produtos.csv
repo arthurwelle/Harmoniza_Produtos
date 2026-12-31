@@ -2189,16 +2189,16 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,45004,Pensao aliment mesada doacao,"PENSÃO ALIMENTICIA,MESADA E DOAÇÃO",5325,53,,,,,,
 1987,46001,Aluguel de bens imoveis,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMOVEIS",5331,53,,,,,,
 1987,46002,Aluguel de bens moveis,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS MOVEIS",5332,53,2026-10-16_claude-v3_pendencias-formulario#p06,2026-10-16_claude-v3_pendencias-formulario,"A própria descrição diz bens móveis; 2002, 2017 e a sugestão humana concordam. O grupo 46001 mantém os aluguéis de imóveis.",MOVER,2026-10-16,46001
-1987,47004,Outros renda,DEDUÇÕES DOS RENDIMENTOS HABITUAIS RECEBIDOS,5400,54,,,,,,
+1987,41001,Impostos,DEDUÇÕES DOS RENDIMENTOS HABITUAIS RECEBIDOS,5400,54,2026-12-30_arthurwelle_fila-m-rendas#p11,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 1987,47004,Outros renda,IMPOSTO DE RENDA RETIDO NA FONTE,5401,54,,,,,,
 1987,47004,Outros renda,IMPOSTO DE RENDA ANTECIPADO (CARNET-LEÃO),5402,54,,,,,,
 1987,47004,Outros renda,COMPLEMENTAÇÃO DO IMPOSTO DE RENDA (ULTIMO EXERCICIO),5403,54,,,,,,
-1987,47004,Outros renda,"CONTRIBUIÇÃO PARA PREVIDENCIA PUBLICA (FEDERAL, IAPAS, ESTADUAL, MUNICIPAL E MILITAR)",5404,54,,,,,,
-1987,47004,Outros renda,CONTRIBUIÇÃO SINDICAL,5405,54,,,,,,
-1987,47004,Outros renda,IMPOSTO SOBRE SERVIÇOS (ISS),5406,54,,,,,,
-1987,47003,Aplicacoes de capital,"OUTROS RENDIMENTOS, RECEITAS E EMPRESTIMOS",5500,55,,,,,,
-1987,47004,Outros renda,RENDIMENTOS E ABONO-SALARIO DO PIS E PASEP,5501,55,,,,,,
-1987,47004,Outros renda,SAQUES DO PIS E PASEP E DO FGTS E INDENIZAÇÕES TRABALHISTAS,5502,55,,,,,,
+1987,41002,Contribuicoes trabalhistas,"CONTRIBUIÇÃO PARA PREVIDENCIA PUBLICA (FEDERAL, IAPAS, ESTADUAL, MUNICIPAL E MILITAR)",5404,54,2026-12-30_arthurwelle_fila-m-rendas#p10,2026-12-30_arthurwelle_fila-m-rendas,Contribuição previdenciária é contribuição trabalhista.,MOVER,2026-12-30,47004
+1987,41001,Impostos,CONTRIBUIÇÃO SINDICAL,5405,54,2026-12-30_arthurwelle_fila-m-rendas#p11,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+1987,41001,Impostos,IMPOSTO SOBRE SERVIÇOS (ISS),5406,54,2026-12-30_arthurwelle_fila-m-rendas#p11,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+1987,47002,Emprestimos,"OUTROS RENDIMENTOS, RECEITAS E EMPRESTIMOS",5500,55,2026-12-30_arthurwelle_fila-m-rendas#p13,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47003
+1987,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RENDIMENTOS E ABONO-SALARIO DO PIS E PASEP,5501,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,47004
+1987,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",SAQUES DO PIS E PASEP E DO FGTS E INDENIZAÇÕES TRABALHISTAS,5502,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,47004
 1987,44002,Empregador,LUCROS DE NEGOCIOS,5503,55,,,,,,
 1987,47004,Outros renda,RESTITUIÇÃO DO IMPOSTO DE RENDA,5504,55,,,,,,
 1987,47004,Outros renda,HERANÇAS E OUTRAS TRANSFERENCIAS PATRIMONIAIS,5505,55,,,,,,
@@ -2210,7 +2210,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,47004,Outros renda,GANHOS COM VIAGENS A TRABALHO,5510,55,,,,,,
 1987,47004,Outros renda,SALARIO-FAMILIA,5511,55,,,,,,
 1987,45005,Transferencias transitorias,AUXILIO-NATALIDADE,5512,55,,,,,,
-1987,45005,Transferencias transitorias,AUXILIO-DOENÇA (PREVIDENCIA PUBLICA),5513,55,,,,,,
+1987,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO-DOENÇA (PREVIDENCIA PUBLICA),5513,55,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45005
 1987,47002,Emprestimos,EMPRESTIMOS,5514,55,2026-10-16_claude-v3_nao-consumo#p02,2026-10-16_claude-v3_nao-consumo,"Outlier pontual: os mesmos produtos estão em 47002 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 47004, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 47002) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005.",MOVER,2026-10-16,47004
 1987,47002,Emprestimos,PENHORA (EMPRESTIMO),5514,55,2026-10-16_claude-v3_nao-consumo#p02,2026-10-16_claude-v3_nao-consumo,"Outlier pontual: os mesmos produtos estão em 47002 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 47004, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 47002) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005.",MOVER,2026-10-16,47004
 1987,47003,Aplicacoes de capital,GANHOS COM OPERAÇÕES FINANCEIRAS DE TITULOS DE RENDA,5515,55,,,,,,
@@ -2225,24 +2225,24 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,45005,Transferencias transitorias,SEGURO-DESEMPREGO,5523,55,,,,,,
 1987,45005,Transferencias transitorias,AUXILIO-MATERNIDADE,5524,55,,,,,,
 1987,45005,Transferencias transitorias,CREDITO-EDUCATIVO,5525,55,,,,,,
-1987,45005,Transferencias transitorias,AUXILIO-DOENÇA (EMPREGADOR),5526,55,,,,,,
-1987,45005,Transferencias transitorias,AUXILIO-DOENÇA (PREVIDENCIA PRIVADA),5527,55,,,,,,
-1987,47004,Outros renda,ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA),5528,55,,,,,,
-1987,47004,Outros renda,DEVOLUÇÃO DA PREVIDENCIA,5529,55,,,,,,
-1987,47004,Outros renda,RESTITUIÇÃO DA PREVIDENCIA,5529,55,,,,,,
-1987,47004,Outros renda,PENSIONISTA (RENDIMENTO),5530,55,,,,,,
-1987,47003,Aplicacoes de capital,JUROS DE EMPRESTIMO,5531,55,,,,,,
+1987,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO-DOENÇA (EMPREGADOR),5526,55,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45005
+1987,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO-DOENÇA (PREVIDENCIA PRIVADA),5527,55,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45005
+1987,45006,"Benefícios por doença, acidente e outros riscos",ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA),5528,55,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,47004
+1987,45001,Aposentadoria prev publica,DEVOLUÇÃO DA PREVIDENCIA,5529,55,2026-12-30_arthurwelle_fila-m-rendas#p23,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+1987,45001,Aposentadoria prev publica,RESTITUIÇÃO DA PREVIDENCIA,5529,55,2026-12-30_arthurwelle_fila-m-rendas#p23,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+1987,45001,Aposentadoria prev publica,PENSIONISTA (RENDIMENTO),5530,55,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+1987,47002,Emprestimos,JUROS DE EMPRESTIMO,5531,55,2026-12-30_arthurwelle_fila-m-rendas#p16,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47003
 1987,47004,Outros renda,SALARIO-EDUCAÇÃO,5532,55,,,,,,
 1987,47004,Outros renda,CARNET PNL (LEITE),5533,55,,,,,,
 1987,47004,Outros renda,PNL (CARNET) (LEITE),5533,55,,,,,,
 1987,47004,Outros renda,RESTITUIÇÃO JUDICIAL,5534,55,,,,,,
 1987,47004,Outros renda,CAIXINHA,5535,55,,,,,,
 1987,45005,Transferencias transitorias,AUXILIO-FUNERAL,5536,55,,,,,,
-1987,45005,Transferencias transitorias,AUXILIO-CRECHE,5537,55,,,,,,
+1987,47004,Outros renda,AUXILIO-CRECHE,5537,55,2026-12-30_arthurwelle_fila-m-rendas#p06,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
 1987,45005,Transferencias transitorias,AUXILIO-VELHICE,5538,55,2026-10-16_claude-v3_nao-consumo#p01,2026-10-16_claude-v3_nao-consumo,"Outlier pontual: os mesmos produtos estão em 45005 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 47004, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 45005) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005.",MOVER,2026-10-16,47004
 1987,47004,Outros renda,DINHEIRO ACHADO,5539,55,,,,,,
 1987,47004,Outros renda,AGREGADO,5598,55,,,,,,
-1987,47004,Outros renda,DEDUÇÕES DE OUTROS RENDIMENTOS E RECEITAS,5600,56,,,,,,
+1987,41001,Impostos,DEDUÇÕES DE OUTROS RENDIMENTOS E RECEITAS,5600,56,2026-12-30_arthurwelle_fila-m-rendas#p11,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 1987,47004,Outros renda,IMPOSTO DE RENDA RETIDO NA FONTE E ANTECIPADO (CARNET-LEÃO),5601,56,,,,,,
 1987,47004,Outros renda,COMPLEMENTAÇÃO DO IMPOSTO DE RENDA (ULTIMO EXERCICIO),5602,56,,,,,,
 1987,01199,Outros cereais e amendoim,CEREAIS E LEGUMINOSAS,6300,63,2026-10-16_claude-v3_pendencias-formulario#p07,2026-10-16_claude-v3_pendencias-formulario,"Um agregado de cereais e leguminosas não é arroz; a folha de resíduo do nível é o destino coerente, como pede a sugestão humana.",MOVER,2026-10-16,01101
@@ -8814,48 +8814,48 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,34005,Aquisicao de veiculos,KART,5124,51,,,,,,
 1995,34005,Aquisicao de veiculos,AUTOMÓVEL DE PASSEIO OU UTILITARIO USADO,5151,51,,,,,,
 1995,34005,Aquisicao de veiculos,AGREGADO 35,5198,51,,,,,,
-1995,47004,Outros renda,RENDIMENTOS RECEBIDOS E DEDUÇÕES,5300,53,,,,,,
+1995,41001,Impostos,RENDIMENTOS RECEBIDOS E DEDUÇÕES,5300,53,2026-12-30_arthurwelle_fila-m-rendas#p11,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 1995,44001,Empregado,EMPREGADO PRIVADO,5301,53,,,,,,
 1995,44001,Empregado,EMPREGADO PÚBLICO,5302,53,,,,,,
 1995,44001,Empregado,EMPREGADO DOMÉSTICO,5303,53,,,,,,
 1995,44002,Empregador,EMPREGADOR,5304,53,,,,,,
 1995,44003,Conta propria,CONTA PRÓPRIA PERMANETE,5305,53,,,,,,
 1995,44003,Conta propria,CONTA PRÓPRIA EVENTUAL,5306,53,,,,,,
-1995,45001,Aposentadoria prev publica,APOSENTADORIA E PENSÃO DO INSTITUTO DE PREVIDENCIA PRIVADA (ABERTA OU FECHADA),5311,53,,,,,,
-1995,45001,Aposentadoria prev publica,"APOSENTADORIA, SUPLEMENTAÇÃO E COMPLEMENTAÇÃO DA PREVIDENCIA PRIVADA (ABERTA OU FECHADA)",5312,53,,,,,,
+1995,45002,Aposentadoria prev privada,APOSENTADORIA E PENSÃO DO INSTITUTO DE PREVIDENCIA PRIVADA (ABERTA OU FECHADA),5311,53,2026-12-30_arthurwelle_fila-m-rendas#p18,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45001
+1995,45002,Aposentadoria prev privada,"APOSENTADORIA, SUPLEMENTAÇÃO E COMPLEMENTAÇÃO DA PREVIDENCIA PRIVADA (ABERTA OU FECHADA)",5312,53,2026-12-30_arthurwelle_fila-m-rendas#p18,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45001
 1995,45003,Bolsa de estudo,BOLSA DE ESTUDO,5313,53,,,,,,
 1995,45004,Pensao aliment mesada doacao,"PENSÃO ALIMENTÍCIA, MESADA E DOAÇÃO",5314,53,,,,,,
 1995,46001,Aluguel de bens imoveis,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMOVEIS",5321,53,,,,,,
 1995,46002,Aluguel de bens moveis,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS MOVEIS",5322,53,2026-10-16_claude-v3_pendencias-formulario#p06,2026-10-16_claude-v3_pendencias-formulario,"A própria descrição diz bens móveis; 2002, 2017 e a sugestão humana concordam. O grupo 46001 mantém os aluguéis de imóveis.",MOVER,2026-10-16,46001
-1995,47004,Outros renda,AUXÍLIO-ALIMENTAÇÃO,5331,53,,,,,,
-1995,47004,Outros renda,AUXÍLIO-TRANSPORTE,5332,53,,,,,,
-1995,44001,Empregado,AUXÍLIO-COMBUSTÍVEL,5333,53,2026-10-16_claude-v4_nao-consumo-e-alugueis#p02,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
+1995,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXÍLIO-ALIMENTAÇÃO,5331,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
+1995,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXÍLIO-TRANSPORTE,5332,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
+1995,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXÍLIO-COMBUSTÍVEL,5333,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
 1995,47004,Outros renda,"OUTROS RECEBIMENTOS, RECEITAS, EMPRESTIMOS E DEDUÇÃO",5400,54,,,,,,
-1995,45005,Transferencias transitorias,RENDIMENTO E ABONO PIS-PASEP,5401,54,,,,,,
-1995,45005,Transferencias transitorias,"SAQUE DO PIS-PASEP, FGTS E INDENIZAÇÃO TRABALHISTA",5402,54,,,,,,
+1995,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RENDIMENTO E ABONO PIS-PASEP,5401,54,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,45005
+1995,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização","SAQUE DO PIS-PASEP, FGTS E INDENIZAÇÃO TRABALHISTA",5402,54,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,45005
 1995,47004,Outros renda,LUCRO DE NEGÓCIOS,5403,54,,,,,,
 1995,47004,Outros renda,RESTITUIÇÃO DO IMOSTO DE RENDA,5404,54,,,,,,
-1995,45005,Transferencias transitorias,HERANÇA E OUTRAS TRANSFERÊNCIAS PATRIMONIAIS,5405,54,2026-10-16_claude-v4_nao-consumo-e-alugueis#p03,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 45005, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
+1995,47004,Outros renda,HERANÇA E OUTRAS TRANSFERÊNCIAS PATRIMONIAIS,5405,54,2026-12-30_arthurwelle_fila-m-rendas#p15,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
 1995,47004,Outros renda,PRÊMIO RESTITUÍDO E INDENIZAÇÃO PAGA POR SEGURADORA,5406,54,,,,,,
 1995,45005,Transferencias transitorias,"GANHO EM JOGOS (LOTERIA, SENA, RASPADINHA, LOTO, ETC.) OU PREMIO",5407,54,,,,,,
 1995,47001,Vendas esporadicas,VENDA DE AUTOMÓVEL,5408,54,,,,,,
 1995,47001,Vendas esporadicas,VENDA DE IMÓVEL (EXCETO TERRENO),5409,54,,,,,,
 1995,44001,Empregado,GANHO COM VIAGEM A TRABALHO,5410,54,2026-12-24_cinthya-beneducci_despesas#p01,2026-12-24_cinthya-beneducci_despesas,"Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",MOVER,2026-12-24,47004
 1995,45005,Transferencias transitorias,AUXÍLIO-NATALIDADE,5412,54,,,,,,
-1995,45005,Transferencias transitorias,AUXÍLIO-DOENÇA (PREVIDÊNCIA PÚBLICA),5413,54,,,,,,
+1995,45006,"Benefícios por doença, acidente e outros riscos",AUXÍLIO-DOENÇA (PREVIDÊNCIA PÚBLICA),5413,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45005
 1995,47002,Emprestimos,EMPRÉSTIMO,5414,54,,,,,,
 1995,47003,Aplicacoes de capital,DIVIDENDOS DE AÇÕES (DINHEIRO),5415,54,,,,,,
 1995,47001,Vendas esporadicas,VENDA DE TERRENO,5416,54,,,,,,
 1995,45005,Transferencias transitorias,SEGURO-DESEMPREGO,5423,54,,,,,,
 1995,45005,Transferencias transitorias,AUXÍLIO-MATERNIDADE,5424,54,,,,,,
 1995,47002,Emprestimos,CRÉDITO-EDUCATIVO,5425,54,,,,,,
-1995,45005,Transferencias transitorias,AUXÍLIO-SAÚDE,5426,54,,,,,,
-1995,45005,Transferencias transitorias,AUXÍLIO-DOENÇA (PREVIDÊNCIA PRIVADA),5427,54,,,,,,
-1995,45005,Transferencias transitorias,ACIDENTE DE TRABALHO (PREVIDÊNCIA PÚBLICA),5428,54,,,,,,
+1995,47004,Outros renda,AUXÍLIO-SAÚDE,5426,54,2026-12-30_arthurwelle_fila-m-rendas#p21,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
+1995,45006,"Benefícios por doença, acidente e outros riscos",AUXÍLIO-DOENÇA (PREVIDÊNCIA PRIVADA),5427,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45005
+1995,45006,"Benefícios por doença, acidente e outros riscos",ACIDENTE DE TRABALHO (PREVIDÊNCIA PÚBLICA),5428,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45005
 1995,45001,Aposentadoria prev publica,RESTITUIÇÃO DA PREVIDÊNCIA PÚBLICA,5429,54,,,,,,
-1995,47004,Outros renda,PENSIONISTA (RENDIMENTO),5430,54,,,,,,
+1995,45001,Aposentadoria prev publica,PENSIONISTA (RENDIMENTO),5430,54,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 1995,47002,Emprestimos,JUROS DE EMPRÉSTIMOS,5431,54,,,,,,
-1995,45005,Transferencias transitorias,AUXÍLIO-EDUCAÇÃO,5432,54,,,,,,
+1995,47004,Outros renda,AUXÍLIO-EDUCAÇÃO,5432,54,2026-12-30_arthurwelle_fila-m-rendas#p06,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
 1995,47004,Outros renda,RESTITUIÇÃO JUDICIAL,5434,54,,,,,,
 1995,47003,Aplicacoes de capital,CAIXINHA,5435,54,,,,,,
 1995,45005,Transferencias transitorias,AUXÍLIO-FUNERAL,5436,54,,,,,,
@@ -8863,7 +8863,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,47004,Outros renda,DINHEIRO ACHADO,5439,54,,,,,,
 1995,45002,Aposentadoria prev privada,RESTITUIÇÃO DA PREVIDÊNCIA PRIVADA,5440,54,,,,,,
 1995,47004,Outros renda,SEGURO HABTITAÇÃO (RESTITUIÇÃO),5441,54,,,,,,
-1995,45005,Transferencias transitorias,AUXÍLIO-TRATAMENTO,5443,54,,,,,,
+1995,47004,Outros renda,AUXÍLIO-TRATAMENTO,5443,54,2026-12-30_arthurwelle_fila-m-rendas#p21,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
 1995,47001,Vendas esporadicas,"VENDA DE CONSÓRCIO, CARNE E OUTROS",5444,54,,,,,,
 1995,44001,Empregado,"DÉCIMO TERCEIRO SALARIO, FÉRIAS, ABONO DE FÉRIAS, ETC.",5445,54,,,,,,
 1995,47003,Aplicacoes de capital,TÍTULO DE CAPITALIZAÇÃO (RESGATE),5446,54,,,,,,
@@ -8875,10 +8875,10 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,47001,Vendas esporadicas,COMISSÃO DE VENDA (ESPORADICA),5452,54,,,,,,
 1995,47004,Outros renda,RESTITUIÇÃO DE CONVENIO DE SAÚDE,5453,54,,,,,,
 1995,47004,Outros renda,RESTITUIÇÃO DE MULTA DE TRÂNSITO,5454,54,,,,,,
-1995,47004,Outros renda,AUXÍLIO-MORADIA,5455,54,,,,,,
+1995,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXÍLIO-MORADIA,5455,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
 1995,47004,Outros renda,PRESENTE EM DINHEIRO (ESPORADICO),5456,54,,,,,,
 1995,45002,Aposentadoria prev privada,RECEBIMENTO DE PECÚLIO,5457,54,,,,,,
-1995,44001,Empregado,RESCISÃO CONTRATUAL,5458,54,2026-12-24_cinthya-beneducci_despesas#p01,2026-12-24_cinthya-beneducci_despesas,"Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",MOVER,2026-12-24,47004
+1995,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RESCISÃO CONTRATUAL,5458,54,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
 1995,47004,Outros renda,RESTITUIÇÃO DE MATRÍCULA ESCOLAR,5459,54,,,,,,
 1995,47004,Outros renda,IMPOSTO DE RENDA RETIDO NA FONTE E ANTECIPADO (CARNE LEÃO),5490,54,,,,,,
 1995,47001,Vendas esporadicas,VENDA DE MOTOCICLETA,5491,54,,,,,,
@@ -8886,21 +8886,21 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,47004,Outros renda,AGREGADO 36,5497,54,,,,,,
 1995,41001,Impostos,MOVIMENTAÇÃO DO ATIVO FINANCEIRO,5500,55,,,,,,
 1995,47003,Aplicacoes de capital,POUPANÇA (DEPÓSITO),5501,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p07,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 47003, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,41001
-1995,41001,Impostos,"FUNDO E DEPÓSITO DE APLICAÇÃO FINANCEIRA (CDB, RDB, COMMODITIES, ETC.)",5502,55,,,,,,
+1995,47003,Aplicacoes de capital,"FUNDO E DEPÓSITO DE APLICAÇÃO FINANCEIRA (CDB, RDB, COMMODITIES, ETC.)",5502,55,2026-12-30_arthurwelle_fila-m-rendas#p05,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
 1995,47003,Aplicacoes de capital,AÇÕES (APLICAÇÃO),5503,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p07,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 47003, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,41001
 1995,47003,Aplicacoes de capital,"OUTROS (OURO, MOEDAS ESTRANGEIRAS, ETC.) (APLICAÇÃO)",5504,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p07,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 47003, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,41001
 1995,47003,Aplicacoes de capital,POUPANÇA (RETIRADA),5511,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p07,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 47003, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,41001
-1995,41001,Impostos,"FUNDO DE APLICAÇÃO FINANCEIRA (CDB, RDB, COMMODITIES, ETC.) (RETIRADA OU RESGATE)",5512,55,,,,,,
+1995,47003,Aplicacoes de capital,"FUNDO DE APLICAÇÃO FINANCEIRA (CDB, RDB, COMMODITIES, ETC.) (RETIRADA OU RESGATE)",5512,55,2026-12-30_arthurwelle_fila-m-rendas#p05,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
 1995,47003,Aplicacoes de capital,AÇÕES (RESGATE),5513,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p07,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 47003, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,41001
 1995,47003,Aplicacoes de capital,"OUTROS (OURO, MOEDAS ESTRANGEIRAS, ETC.) (RESGATE)",5514,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p07,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 47003, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,41001
-1995,41002,Contribuicoes trabalhistas,EMPREGADO PRIVADO (IR),5601,56,,,,,,
-1995,41002,Contribuicoes trabalhistas,EMPREGADO PÚBLICO (IR),5602,56,,,,,,
-1995,41002,Contribuicoes trabalhistas,EMPREGADO DOMÉSTICO (IR),5603,56,,,,,,
-1995,41002,Contribuicoes trabalhistas,EMPREGADOR (IR),5604,56,,,,,,
-1995,41002,Contribuicoes trabalhistas,CONTA PRÓPRIA PERMANENTE (IR),5605,56,,,,,,
-1995,41002,Contribuicoes trabalhistas,CONTA PRÓPRIA EVENTUAL (IR),5606,56,,,,,,
-1995,41002,Contribuicoes trabalhistas,APOSENTADORIA E PENSÃO DO INSTITUTO DE PREVIDENCIA,5611,56,,,,,,
-1995,41002,Contribuicoes trabalhistas,"APOSENTADORIA, SUPLEMENTAÇÃO E COMPLEMENTAÇÃO DE PREVIDENCIA",5612,56,,,,,,
+1995,41001,Impostos,EMPREGADO PRIVADO (IR),5601,56,2026-12-30_arthurwelle_fila-m-rendas#p09,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41002
+1995,41001,Impostos,EMPREGADO PÚBLICO (IR),5602,56,2026-12-30_arthurwelle_fila-m-rendas#p09,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41002
+1995,41001,Impostos,EMPREGADO DOMÉSTICO (IR),5603,56,2026-12-30_arthurwelle_fila-m-rendas#p09,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41002
+1995,41001,Impostos,EMPREGADOR (IR),5604,56,2026-12-30_arthurwelle_fila-m-rendas#p09,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41002
+1995,41001,Impostos,CONTA PRÓPRIA PERMANENTE (IR),5605,56,2026-12-30_arthurwelle_fila-m-rendas#p09,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41002
+1995,41001,Impostos,CONTA PRÓPRIA EVENTUAL (IR),5606,56,2026-12-30_arthurwelle_fila-m-rendas#p09,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41002
+1995,41001,Impostos,APOSENTADORIA E PENSÃO DO INSTITUTO DE PREVIDENCIA,5611,56,2026-12-30_arthurwelle_fila-m-rendas#p09,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41002
+1995,41001,Impostos,"APOSENTADORIA, SUPLEMENTAÇÃO E COMPLEMENTAÇÃO DE PREVIDENCIA",5612,56,2026-12-30_arthurwelle_fila-m-rendas#p09,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41002
 1995,41001,Impostos,BOLSA DE ESTUDO (IR),5613,56,,,,,,
 1995,41001,Impostos,PENSÃO ALIMENTÍCIA MESADA E DOAÇÃO,5614,56,,,,,,
 1995,46001,Aluguel de bens imoveis,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMOVEIS",5621,56,2026-10-16_claude-v4_nao-consumo-e-alugueis#p06,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 46001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,41001
@@ -8908,21 +8908,21 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,41001,Impostos,AUXÍLIO-ALIMENTAÇÃO (IR),5631,56,,,,,,
 1995,41001,Impostos,AUXÍLIO-TRANSPORTE (IR),5632,56,,,,,,
 1995,41001,Impostos,AUXÍLIO-COMBUSTÍVEL(IR),5633,56,,,,,,
-1995,41001,Impostos,EMPREGADO PRIVADO (INSS),5701,57,,,,,,
-1995,41001,Impostos,EMPREGADO PÚBLICO (INSS),5702,57,,,,,,
-1995,41001,Impostos,EMPREGADO DOMÉSTICO (INSS),5703,57,,,,,,
-1995,41001,Impostos,EMPREGADOR (INSS),5704,57,,,,,,
-1995,41001,Impostos,CONTA PRÓPRIA PERMANENTE (INSS),5705,57,,,,,,
-1995,41001,Impostos,CONTA PRÓPRIA EVENTUAL (INSS),5706,57,,,,,,
+1995,41002,Contribuicoes trabalhistas,EMPREGADO PRIVADO (INSS),5701,57,2026-12-30_arthurwelle_fila-m-rendas#p12,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
+1995,41002,Contribuicoes trabalhistas,EMPREGADO PÚBLICO (INSS),5702,57,2026-12-30_arthurwelle_fila-m-rendas#p12,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
+1995,41002,Contribuicoes trabalhistas,EMPREGADO DOMÉSTICO (INSS),5703,57,2026-12-30_arthurwelle_fila-m-rendas#p12,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
+1995,41002,Contribuicoes trabalhistas,EMPREGADOR (INSS),5704,57,2026-12-30_arthurwelle_fila-m-rendas#p12,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
+1995,41002,Contribuicoes trabalhistas,CONTA PRÓPRIA PERMANENTE (INSS),5705,57,2026-12-30_arthurwelle_fila-m-rendas#p12,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
+1995,41002,Contribuicoes trabalhistas,CONTA PRÓPRIA EVENTUAL (INSS),5706,57,2026-12-30_arthurwelle_fila-m-rendas#p12,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
 1995,41002,Contribuicoes trabalhistas,APOSENTADORIA E PENSÃO DO INSTITUTO DE PREVIDÊNCIA,5711,57,,,,,,
 1995,41002,Contribuicoes trabalhistas,"APOSENTADORIA, SUPLEMENTAÇÃO E COMPLEMENTAÇÃO",5712,57,,,,,,
-1995,41001,Impostos,BOLSA DE ESTUDO (INSS),5713,57,,,,,,
-1995,41001,Impostos,"PENSÃO ALIMENTÍCIA, MESADA E DOAÇÃO",5714,57,,,,,,
+1995,41002,Contribuicoes trabalhistas,BOLSA DE ESTUDO (INSS),5713,57,2026-12-30_arthurwelle_fila-m-rendas#p12,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
+1995,41002,Contribuicoes trabalhistas,"PENSÃO ALIMENTÍCIA, MESADA E DOAÇÃO",5714,57,2026-12-30_arthurwelle_fila-m-rendas#p12,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
 1995,46001,Aluguel de bens imoveis,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMÓVEIS",5721,57,2026-10-16_claude-v4_nao-consumo-e-alugueis#p06,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 46001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,41001
-1995,41001,Impostos,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS MÓVEIS",5722,57,,,,,,
-1995,41001,Impostos,AUXÍLIO-ALIMENTAÇÃO (INSS),5731,57,,,,,,
-1995,41001,Impostos,AUXÍLIO-TRANSPORTE (INSS),5732,57,,,,,,
-1995,41001,Impostos,AUXÍLIO-COMBUSTÍVEL (INSS),5733,57,,,,,,
+1995,41002,Contribuicoes trabalhistas,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS MÓVEIS",5722,57,2026-12-30_arthurwelle_fila-m-rendas#p12,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
+1995,41002,Contribuicoes trabalhistas,AUXÍLIO-ALIMENTAÇÃO (INSS),5731,57,2026-12-30_arthurwelle_fila-m-rendas#p12,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
+1995,41002,Contribuicoes trabalhistas,AUXÍLIO-TRANSPORTE (INSS),5732,57,2026-12-30_arthurwelle_fila-m-rendas#p12,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
+1995,41002,Contribuicoes trabalhistas,AUXÍLIO-COMBUSTÍVEL (INSS),5733,57,2026-12-30_arthurwelle_fila-m-rendas#p12,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,41001
 1995,41002,Contribuicoes trabalhistas,EMPREGADO PRIVADO (OUTRAS),5801,58,,,,,,
 1995,41002,Contribuicoes trabalhistas,EMPREGADO PÚBLICO (OUTRAS),5802,58,,,,,,
 1995,41002,Contribuicoes trabalhistas,EMPREGADO DOMÉSTICO (OUTRAS),5803,58,,,,,,
@@ -14971,12 +14971,12 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,46001,Aluguel de bens imoveis,ALUGUEL/USO/EXPLORACAO DE BENS IMOVEIS,53021,53,,,,,,
 2002,46002,Aluguel de bens moveis,"ALUGUEL,USO OU EXPLORACAO DE BENS MOVEIS",53022,53,,,,,,
 2002,46002,Aluguel de bens moveis,ALUGUEL/USO/EXPLORACAO DE BENS MOVEIS,53022,53,,,,,,
-2002,44001,Empregado,AUXILIO-ALIMENTACAO,53031,53,,,,,,
-2002,44001,Empregado,TIQUETE-ALIMENTACAO,53031,53,,,,,,
-2002,44001,Empregado,TIQUETE-REFEICAO,53031,53,,,,,,
-2002,44001,Empregado,AUXILIO-TRANSPORTE,53032,53,,,,,,
-2002,44001,Empregado,VALE-TRANSPORTE,53032,53,,,,,,
-2002,44001,Empregado,AUXILIO-COMBUSTIVEL,53033,53,,,,,,
+2002,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO-ALIMENTACAO,53031,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2002,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",TIQUETE-ALIMENTACAO,53031,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2002,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",TIQUETE-REFEICAO,53031,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2002,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO-TRANSPORTE,53032,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2002,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",VALE-TRANSPORTE,53032,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2002,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO-COMBUSTIVEL,53033,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
 2002,45005,Transferencias transitorias,AUXILIO-LEITE,53035,53,,,,,,
 2002,45005,Transferencias transitorias,BOLSA - RENDA,53035,53,,,,,,
 2002,45005,Transferencias transitorias,CARTAO CIDADAO,53035,53,,,,,,
@@ -14988,34 +14988,34 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,45005,Transferencias transitorias,ADJUNTO DE SOLIDARIEDADE,53037,53,,,,,,
 2002,45005,Transferencias transitorias,AGENTE JOVEM - PROGRAMA GOVERN. P/ JOVEM DESEMPREGADO,53038,53,,,,,,
 2002,45005,Transferencias transitorias,AUXILIO-GAS,53039,53,,,,,,
-2002,45001,Aposentadoria prev publica,AUXILIO A PORTADORES DE DEFICIENCIA FISICA,53040,53,,,,,,
+2002,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO A PORTADORES DE DEFICIENCIA FISICA,53040,53,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45001
 2002,45005,Transferencias transitorias,AUXILIO ENERGIA ELETRICA,53041,53,,,,,,
 2002,44001,Empregado,SALARIO FAMILIA,53042,53,,,,,,
-2002,45001,Aposentadoria prev publica,AUXILIO - MEDICO,53044,53,,,,,,
-2002,45001,Aposentadoria prev publica,AUXILIO-DOENCA,53044,53,,,,,,
-2002,45005,Transferencias transitorias,ABONO DE FERIAS,53045,53,,,,,,
-2002,44001,Empregado,AUXILIO - ATIVIDADE,53046,53,,,,,,
-2002,44001,Empregado,AUXILIO - COMUNICACAO,53046,53,,,,,,
-2002,44001,Empregado,AUXILIO - FARDAMENTO,53046,53,,,,,,
-2002,44001,Empregado,AUXILIO- ESTIAGEM,53046,53,,,,,,
+2002,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO - MEDICO,53044,53,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45001
+2002,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO-DOENCA,53044,53,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45001
+2002,44001,Empregado,ABONO DE FERIAS,53045,53,2026-12-30_arthurwelle_fila-m-rendas#p07,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
+2002,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO - ATIVIDADE,53046,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2002,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO - COMUNICACAO,53046,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2002,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO - FARDAMENTO,53046,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2002,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO- ESTIAGEM,53046,53,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
 2002,44001,Empregado,COMISSAO DE VENDAS,53060,53,,,,,,
 2002,44001,Empregado,COMPLEMENTACAO SALARIAL,53060,53,,,,,,
 2002,44001,Empregado,GRATIFICACAO DE FUNCAO,53060,53,,,,,,
 2002,44001,Empregado,HORA EXTRA,53060,53,,,,,,
 2002,44001,Empregado,RENDA DE TRABALHO (NAO IDENTIFICADO),53060,53,,,,,,
-2002,44001,Empregado,ABONO DO PIS/PASEP,54001,54,,,,,,
-2002,44001,Empregado,PIS/PASEP (ABONO),54001,54,,,,,,
-2002,44001,Empregado,PIS/PASEP (RENDIMENTOS),54001,54,,,,,,
-2002,44001,Empregado,RENDIMENTO E ABONO DO PIS/PASEP,54001,54,,,,,,
-2002,44001,Empregado,RENDIMENTO E ABONO PIS/PASEP,54001,54,,,,,,
-2002,44001,Empregado,"SAQUE DO PIS/PASEP, FGTS E INDENIZACAO TRABALHISTA",54002,54,,,,,,
-2002,44001,Empregado,"SAQUE DO PIS/PASEP,FGTS E INDENIZACAO TRABALHISTA",54002,54,,,,,,
+2002,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",ABONO DO PIS/PASEP,54001,54,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2002,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",PIS/PASEP (ABONO),54001,54,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2002,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",PIS/PASEP (RENDIMENTOS),54001,54,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2002,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RENDIMENTO E ABONO DO PIS/PASEP,54001,54,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2002,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RENDIMENTO E ABONO PIS/PASEP,54001,54,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2002,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização","SAQUE DO PIS/PASEP, FGTS E INDENIZACAO TRABALHISTA",54002,54,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2002,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização","SAQUE DO PIS/PASEP,FGTS E INDENIZACAO TRABALHISTA",54002,54,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
 2002,47004,Outros renda,LUCRO DE NEGOCIOS,54003,54,,,,,,
 2002,47004,Outros renda,DEVOLUCAO DO IMPOSTO DE RENDA,54004,54,,,,,,
 2002,47004,Outros renda,RESTITUICAO DO IMPOSTO DE RENDA,54004,54,,,,,,
 2002,47004,Outros renda,RESTITUICAO IMPOSTO DE RENDA,54004,54,,,,,,
-2002,45005,Transferencias transitorias,HERANCA E OUTRAS TRANSFERENCIAS PATRIMONIAIS,54005,54,,,,,,
-2002,45005,Transferencias transitorias,HERANCA/TRANSFERENCIA PATRIMONIAL,54005,54,,,,,,
+2002,47004,Outros renda,HERANCA E OUTRAS TRANSFERENCIAS PATRIMONIAIS,54005,54,2026-12-30_arthurwelle_fila-m-rendas#p15,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
+2002,47004,Outros renda,HERANCA/TRANSFERENCIA PATRIMONIAL,54005,54,2026-12-30_arthurwelle_fila-m-rendas#p15,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
 2002,45005,Transferencias transitorias,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURADORA,54006,54,,,,,,
 2002,45005,Transferencias transitorias,"GANHO EM JOGOS (LOTERIA, SENA, RASPADINHA, LOTO, ETC.)",54007,54,,,,,,
 2002,45005,Transferencias transitorias,"GANHO EM JOGOS (LOTERIA,SENA,RASPADINHA,LOTO,ETC.) OU PREMIO",54007,54,,,,,,
@@ -15025,7 +15025,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,44001,Empregado,GANHO COM VIAGEM A TRABALHO,54010,54,2026-12-24_cinthya-beneducci_despesas#p01,2026-12-24_cinthya-beneducci_despesas,"Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",MOVER,2026-12-24,47004
 2002,45001,Aposentadoria prev publica,PENSAO DO INSTITUTO DE PREVIDENCIA PUBLICA,54011,54,,,,,,
 2002,45005,Transferencias transitorias,AUXILIO-NATALIDADE,54012,54,,,,,,
-2002,45005,Transferencias transitorias,AUXILIO-DOENCA (PREVIDENCIA PUBLICA),54013,54,,,,,,
+2002,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO-DOENCA (PREVIDENCIA PUBLICA),54013,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45005
 2002,47002,Emprestimos,EMPRESTIMO,54014,54,,,,,,
 2002,47002,Emprestimos,PENHORA (EMPRESTIMO),54014,54,,,,,,
 2002,47002,Emprestimos,RECEBIMENTO DE EMPRESTIMO,54014,54,,,,,,
@@ -15036,12 +15036,12 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,45005,Transferencias transitorias,SEGURO-DESEMPREGO,54023,54,,,,,,
 2002,45005,Transferencias transitorias,AUXILIO-MATERNIDADE,54024,54,,,,,,
 2002,47002,Emprestimos,CREDITO-EDUCATIVO,54025,54,,,,,,
-2002,45005,Transferencias transitorias,AUXILIO-SAUDE,54026,54,,,,,,
-2002,45005,Transferencias transitorias,AUXILIO-DOENCA (PREVIDENCIA PRIVADA),54027,54,,,,,,
-2002,45005,Transferencias transitorias,ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA),54028,54,,,,,,
+2002,47004,Outros renda,AUXILIO-SAUDE,54026,54,2026-12-30_arthurwelle_fila-m-rendas#p21,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
+2002,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO-DOENCA (PREVIDENCIA PRIVADA),54027,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45005
+2002,45006,"Benefícios por doença, acidente e outros riscos",ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA),54028,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45005
 2002,45001,Aposentadoria prev publica,DEVOLUCAO DA PREVIDENCIA PUBLICA,54029,54,,,,,,
 2002,45001,Aposentadoria prev publica,RESTITUICAO DA PREVIDENCIA PUBLICA,54029,54,,,,,,
-2002,47004,Outros renda,PENSIONISTA (RENDIMENTO),54030,54,,,,,,
+2002,45001,Aposentadoria prev publica,PENSIONISTA (RENDIMENTO),54030,54,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2002,47002,Emprestimos,JUROS DE EMPRESTIMO,54031,54,,,,,,
 2002,45005,Transferencias transitorias,AUXILIO-CRECHE,54032,54,,,,,,
 2002,45005,Transferencias transitorias,AUXILIO-EDUCACAO,54032,54,,,,,,
@@ -15066,7 +15066,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,47004,Outros renda,RESTITUICAO DE TAXA DE CONSERVACAO DE IMOVEL,54041,54,,,,,,
 2002,47004,Outros renda,SEGURO-HABITACAO (RESTITUICAO),54041,54,,,,,,
 2002,47004,Outros renda,TAXA DE CONSERVACAO DE IMOVEL (RESTITUICAO),54041,54,,,,,,
-2002,45005,Transferencias transitorias,AUXILIO-TRATAMENTO,54043,54,,,,,,
+2002,47004,Outros renda,AUXILIO-TRATAMENTO,54043,54,2026-12-30_arthurwelle_fila-m-rendas#p21,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
 2002,47001,Vendas esporadicas,VENDA DE ANTENA PARABOLICA,54044,54,,,,,,
 2002,47001,Vendas esporadicas,VENDA DE APARELHO CELULAR,54044,54,,,,,,
 2002,47001,Vendas esporadicas,VENDA DE APARELHO DE PRESSAO (TENSIOMETRO),54044,54,,,,,,
@@ -15130,11 +15130,11 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,47004,Outros renda,RESTITUICAO DE PLANO DE SAUDE,54053,54,,,,,,
 2002,47004,Outros renda,DEVOLUCAO DE MULTA DE TRANSITO,54054,54,,,,,,
 2002,47004,Outros renda,RESTITUICAO DE MULTA DE TRANSITO,54054,54,,,,,,
-2002,47004,Outros renda,AUXILIO-MORADIA,54055,54,,,,,,
+2002,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO-MORADIA,54055,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
 2002,47004,Outros renda,PRESENTE EM DINHEIRO (ESPORADICO),54056,54,,,,,,
 2002,45002,Aposentadoria prev privada,PECULIO (RECEBIMENTO),54057,54,,,,,,
 2002,45002,Aposentadoria prev privada,RECEBIMENTO DE PECULIO,54057,54,,,,,,
-2002,44001,Empregado,RESCISAO CONTRATUAL,54058,54,2026-12-24_cinthya-beneducci_despesas#p01,2026-12-24_cinthya-beneducci_despesas,"Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",MOVER,2026-12-24,47004
+2002,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RESCISAO CONTRATUAL,54058,54,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
 2002,47004,Outros renda,DEVOLUCAO DE MATRICULA ESCOLAR,54059,54,,,,,,
 2002,47004,Outros renda,MATRICULA ESCOLAR (RESTITUICAO OU DEVOLUCAO),54059,54,,,,,,
 2002,47004,Outros renda,RESTITUICAO DE MATRICULA ESCOLAR,54059,54,,,,,,
@@ -25972,26 +25972,26 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,45005,Transferencias transitorias,PROGRAMA DE ERRADICACAO DO TRABALHO INFANTIL (PETI),54012,54,,,,,,
 2008,45005,Transferencias transitorias,BOLSA-ESCOLA,54013,54,,,,,,
 2008,45005,Transferencias transitorias,PROGRAMAS DE RENDA MINIMA (OUTRAS; MUN.EST.FEDERAL),54014,54,,,,,,
-2008,44001,Empregado,AUXILIO/TIQUETE/CARTAO ALIMENTACAO,54015,54,,,,,,
-2008,44001,Empregado,CARTAO-REFEICAO,54015,54,,,,,,
-2008,44001,Empregado,TIQUETE-ALIMENTACAO,54015,54,,,,,,
-2008,44001,Empregado,TIQUETE-REFEICAO,54015,54,,,,,,
-2008,44001,Empregado,AUXILIO-COMBUSTIVEL,54016,54,,,,,,
-2008,44001,Empregado,AUXILIO/VALE/CARTAO TRANSPORTE E COMBUSTIVEL,54016,54,,,,,,
-2008,44001,Empregado,CARTAO-TRANSPORTE,54016,54,,,,,,
-2008,44001,Empregado,VALE-TRANSPORTE,54016,54,,,,,,
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO/TIQUETE/CARTAO ALIMENTACAO,54015,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",CARTAO-REFEICAO,54015,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",TIQUETE-ALIMENTACAO,54015,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",TIQUETE-REFEICAO,54015,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO-COMBUSTIVEL,54016,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO/VALE/CARTAO TRANSPORTE E COMBUSTIVEL,54016,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",CARTAO-TRANSPORTE,54016,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",VALE-TRANSPORTE,54016,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
 2008,44001,Empregado,ADICIONAL DE INSALUBRIDADE,54017,54,,,,,,
 2008,44001,Empregado,ADICIONAL DE PERICULOSIDADE,54017,54,,,,,,
 2008,44001,Empregado,ADICIONAL NOTURNO,54017,54,,,,,,
 2008,44001,Empregado,AUXILIO-ATIVIDADE,54017,54,,,,,,
-2008,44001,Empregado,AUXILIO-FARDAMENTO,54018,54,,,,,,
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO-FARDAMENTO,54018,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
 2008,45005,Transferencias transitorias,AUXILIO-ESTIAGEM,54019,54,,,,,,
-2008,44001,Empregado,AUXILIO-COMUNICACAO,54020,54,,,,,,
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO-COMUNICACAO,54020,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
 2008,45005,Transferencias transitorias,AUXILIO ENERGIA ELETRICA,54021,54,,,,,,
 2008,45005,Transferencias transitorias,AGENTE JOVEM - PROGRAMA GOVERNAMENTAL PARA JOVEM DESEMPREGADO,54022,54,,,,,,
-2008,45002,Aposentadoria prev privada,AUXILIO-DOENCA DA PREVIDENCIA PRIVADA,54023,54,,,,,,
-2008,45005,Transferencias transitorias,AUXILIO A PORTADORES DE DEFICIENCIA FISICA,54024,54,,,,,,
-2008,45005,Transferencias transitorias,AUXILIO-DOENCA DA PREVIDENCIA PUBLICA,54025,54,,,,,,
+2008,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO-DOENCA DA PREVIDENCIA PRIVADA,54023,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45002
+2008,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO A PORTADORES DE DEFICIENCIA FISICA,54024,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45005
+2008,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO-DOENCA DA PREVIDENCIA PUBLICA,54025,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45005
 2008,45004,Pensao aliment mesada doacao,MESADA DE NAO MORADOR,54026,54,,,,,,
 2008,45004,Pensao aliment mesada doacao,MESADA DE NAO-MORADOR,54026,54,,,,,,
 2008,45004,Pensao aliment mesada doacao,CESTA BASICA,54027,54,,,,,,
@@ -26005,8 +26005,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,47004,Outros renda,RENDIMENTO DE MENORES DE DEZ ANOS,54034,54,,,,,,
 2008,45005,Transferencias transitorias,AUXILIO DEFESO,54035,54,,,,,,
 2008,44001,Empregado,AUXILIO-CRECHE,54036,54,,,,,,
-2008,44001,Empregado,AUXILIO PARA PLANO MEDICO,54037,54,,,,,,
-2008,47004,Outros renda,AUXILIO MORADIA,54038,54,2026-10-16_claude-v3_nao-consumo#p03,2026-10-16_claude-v3_nao-consumo,"Outlier pontual: os mesmos produtos estão em 47004 em todas as outras edições em que aparecem (pelo menos 3); só em 2008 a célula está em 44001, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 47004) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005.",MOVER,2026-10-16,44001
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO PARA PLANO MEDICO,54037,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO MORADIA,54038,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
 2008,41001,Impostos,APOSENTADORIA (INSS) (DEDUCAO),54501,54,,,,,,
 2008,41001,Impostos,APOSENTADORIA DO INSTITUTO NACIONAL DE SEGURIDADE SOCIAL (INSS) (DEDUCAO),54501,54,,,,,,
 2008,41001,Impostos,PENSAO (INSS) (DEDUCAO),54502,54,,,,,,
@@ -26067,18 +26067,18 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,41001,Impostos,AUXILIO-CRECHE (DEDUCAO),54536,54,,,,,,
 2008,41001,Impostos,AUXILIO PARA PLANO MEDICO (DEDUCAO),54537,54,,,,,,
 2008,41001,Impostos,AUXILIO MORADIA (DEDUCAO),54538,54,,,,,,
-2008,44001,Empregado,ABONO DO PIS/PASEP,55001,55,,,,,,
-2008,44001,Empregado,PIS/PASEP (ABONO),55001,55,,,,,,
-2008,44001,Empregado,PIS/PASEP (RENDIMENTOS),55001,55,,,,,,
-2008,44001,Empregado,RENDIMENTO DO PIS/PASEP,55001,55,,,,,,
-2008,44001,Empregado,RENDIMENTO E ABONO DO PIS/PASEP,55001,55,,,,,,
-2008,44001,Empregado,SAQUE DO PIS/PASEP (TOTAL),55002,55,,,,,,
-2008,44001,Empregado,SAQUE TOTAL DO PIS/PASEP,55002,55,,,,,,
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",ABONO DO PIS/PASEP,55001,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",PIS/PASEP (ABONO),55001,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",PIS/PASEP (RENDIMENTOS),55001,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RENDIMENTO DO PIS/PASEP,55001,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RENDIMENTO E ABONO DO PIS/PASEP,55001,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",SAQUE DO PIS/PASEP (TOTAL),55002,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",SAQUE TOTAL DO PIS/PASEP,55002,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
 2008,44002,Empregador,PARTICIPACAO NOS LUCROS DE NEGOCIOS (EMPREGADOR),55003,55,,,,,,
 2008,47004,Outros renda,DEVOLUCAO DO IMPOSTO DE RENDA,55004,55,,,,,,
 2008,47004,Outros renda,RESTITUICAO DO IMPOSTO DE RENDA,55004,55,,,,,,
-2008,45005,Transferencias transitorias,HERANCA E OUTRAS TRANSFERENCIAS PATRIMONIAIS,55005,55,,,,,,
-2008,45005,Transferencias transitorias,HERANCA/TRANSFERENCIA PATRIMONIAL,55005,55,,,,,,
+2008,47004,Outros renda,HERANCA E OUTRAS TRANSFERENCIAS PATRIMONIAIS,55005,55,2026-12-30_arthurwelle_fila-m-rendas#p15,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
+2008,47004,Outros renda,HERANCA/TRANSFERENCIA PATRIMONIAL,55005,55,2026-12-30_arthurwelle_fila-m-rendas#p15,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
 2008,47001,Vendas esporadicas,VENDA DE TERRENO,55006,55,,,,,,
 2008,47001,Vendas esporadicas,VENDA DE AUTOMOVEL,55007,55,,,,,,
 2008,47001,Vendas esporadicas,VENDA DE IMOVEL (EXCETO TERRENO),55008,55,,,,,,
@@ -26094,19 +26094,19 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,47002,Emprestimos,PENHORA (EMPRESTIMO),55014,55,,,,,,
 2008,47002,Emprestimos,RECEBIMENTO DE EMPRESTIMO,55014,55,,,,,,
 2008,47003,Aplicacoes de capital,DIVIDENDOS DE ACOES (DINHEIRO),55015,55,2026-10-16_claude-v3_nao-consumo#p06,2026-10-16_claude-v3_nao-consumo,"Outlier pontual: os mesmos produtos estão em 47003 em todas as outras edições em que aparecem (pelo menos 3); só em 2008 a célula está em 47004, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 47003) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005.",MOVER,2026-10-16,47004
-2008,47004,Outros renda,VENDA DE BARCO,55016,55,,,,,,
+2008,47001,Vendas esporadicas,VENDA DE BARCO,55016,55,2026-12-30_arthurwelle_fila-m-rendas#p24,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2008,45005,Transferencias transitorias,AUXILIO-DESEMPREGO,55017,55,,,,,,
 2008,45005,Transferencias transitorias,SALARIO-DESEMPREGO,55017,55,,,,,,
 2008,45005,Transferencias transitorias,SEGURO-DESEMPREGO,55017,55,,,,,,
 2008,45005,Transferencias transitorias,AUXILIO-MATERNIDADE,55018,55,,,,,,
 2008,45005,Transferencias transitorias,AUXILIO-NATALIDADE,55018,55,,,,,,
-2008,47004,Outros renda,CREDITO-EDUCATIVO,55019,55,,,,,,
-2008,47004,Outros renda,ACAO JUDICIAL TRABALHISTA,55020,55,,,,,,
+2008,47002,Emprestimos,CREDITO-EDUCATIVO,55019,55,2026-12-30_arthurwelle_fila-m-rendas#p14,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",ACAO JUDICIAL TRABALHISTA,55020,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,47004
 2008,47004,Outros renda,INDENIZACAO JUDICIAL,55021,55,,,,,,
-2008,45001,Aposentadoria prev publica,ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA),55022,55,,,,,,
+2008,45006,"Benefícios por doença, acidente e outros riscos",ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA),55022,55,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45001
 2008,45001,Aposentadoria prev publica,DEVOLUCAO DA PREVIDENCIA PUBLICA,55023,55,,,,,,
 2008,45001,Aposentadoria prev publica,RESTITUICAO DA PREVIDENCIA PUBLICA,55023,55,,,,,,
-2008,47004,Outros renda,PENSIONISTA (RENDIMENTO),55024,55,,,,,,
+2008,45001,Aposentadoria prev publica,PENSIONISTA (RENDIMENTO),55024,55,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2008,45002,Aposentadoria prev privada,PECULIO (RECEBIMENTO),55025,55,,,,,,
 2008,45002,Aposentadoria prev privada,RECEBIMENTO DE PECULIO,55025,55,,,,,,
 2008,44001,Empregado,AUXILIO-CRECHE,55026,55,,,,,,
@@ -26131,7 +26131,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,47004,Outros renda,RESTITUICAO DE TAXA DE CONSERVACAO DE IMOVEL,55034,55,,,,,,
 2008,47004,Outros renda,SEGURO-HABITACAO (RESTITUICAO),55034,55,,,,,,
 2008,47004,Outros renda,TAXA DE CONSERVACAO DE IMOVEL (RESTITUICAO),55034,55,,,,,,
-2008,45005,Transferencias transitorias,AUXILIO-TRATAMENTO,55035,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p01,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 45005, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,44001
+2008,47004,Outros renda,AUXILIO-TRATAMENTO,55035,55,2026-12-30_arthurwelle_fila-m-rendas#p21,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,45005
 2008,47001,Vendas esporadicas,VENDA DE ANTENA PARABOLICA,55036,55,2026-10-16_claude-v3_nao-consumo#p05,2026-10-16_claude-v3_nao-consumo,"Outlier pontual: os mesmos produtos estão em 47001 em todas as outras edições em que aparecem (pelo menos 3); só em 2008 a célula está em 47004, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 47001) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005.",MOVER,2026-10-16,47004
 2008,47001,Vendas esporadicas,VENDA DE APARELHO CELULAR,55036,55,2026-10-16_claude-v3_nao-consumo#p05,2026-10-16_claude-v3_nao-consumo,"Outlier pontual: os mesmos produtos estão em 47001 em todas as outras edições em que aparecem (pelo menos 3); só em 2008 a célula está em 47004, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 47001) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005.",MOVER,2026-10-16,47004
 2008,47001,Vendas esporadicas,VENDA DE APARELHO DE PRESSAO (TENSIOMETRO),55036,55,2026-10-16_claude-v3_nao-consumo#p05,2026-10-16_claude-v3_nao-consumo,"Outlier pontual: os mesmos produtos estão em 47001 em todas as outras edições em que aparecem (pelo menos 3); só em 2008 a célula está em 47004, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 47001) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005.",MOVER,2026-10-16,47004
@@ -26175,11 +26175,11 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,44001,Empregado,BONIFICACAO RECEBIDA DA EMPRESA,55039,55,,,,,,
 2008,44001,Empregado,DIFERENCA SALARIAL,55039,55,,,,,,
 2008,44001,Empregado,PREMIO POR DESEMPENHO DE ATIVIDADE,55039,55,,,,,,
-2008,44001,Empregado,AVISO PREVIO,55040,55,,,,,,
-2008,44001,Empregado,RESCISAO CONTRATUAL,55040,55,,,,,,
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",AVISO PREVIO,55040,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RESCISAO CONTRATUAL,55040,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
 2008,44001,Empregado,HORA EXTRA,55041,55,,,,,,
-2008,44001,Empregado,REVISAO CONTRATUAL,55042,55,,,,,,
-2008,44001,Empregado,AJUDA DE CUSTO DE TRANSFERENCIA DE LOCAL DE TRABALHO,55043,55,,,,,,
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",REVISAO CONTRATUAL,55042,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2008,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AJUDA DE CUSTO DE TRANSFERENCIA DE LOCAL DE TRABALHO,55043,55,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
 2008,47003,Aplicacoes de capital,RESGATE DE TITULO DE CAPITALIZACAO,55044,55,,,,,,
 2008,47003,Aplicacoes de capital,TITULO DE CAPITALIZACAO (RESGATE),55044,55,,,,,,
 2008,44001,Empregado,PARTICIPACAO NOS LUCROS DE EMPRESA (EMPREGADO),55045,55,,,,,,
@@ -26211,160 +26211,160 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,45005,Transferencias transitorias,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE MOTO,55058,55,,,,,,
 2008,45005,Transferencias transitorias,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO,55059,55,,,,,,
 2008,45005,Transferencias transitorias,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE MOTO,55059,55,,,,,,
-2008,44001,Empregado,SAQUE DO FGTS,55062,55,,,,,,
-2008,44001,Empregado,INDENIZACAO TRABALISTA,55063,55,,,,,,
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",SAQUE DO FGTS,55062,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",INDENIZACAO TRABALISTA,55063,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
 2008,45001,Aposentadoria prev publica,DECIMO TERCEIRO SALARIO APOSENTADORIA/PENSAO INSS,55064,55,,,,,,
 2008,45001,Aposentadoria prev publica,DECIMO TERCEIRO SALARIO APOSENTADORIA/PENSAO FED/EST/MUN,55065,55,,,,,,
 2008,45002,Aposentadoria prev privada,DECIMO TERCEIRO SALARIO APOSENTADORIA/PENSAO PREV/PRIVADA,55066,55,,,,,,
-2008,41006,Outras despesas,ABONO DO PIS/PASEP (DEDUCAO),55501,55,,,,,,
-2008,41006,Outras despesas,PIS/PASEP (ABONO) (DEDUCAO),55501,55,,,,,,
-2008,41006,Outras despesas,PIS/PASEP (RENDIMENTOS) (DEDUCAO),55501,55,,,,,,
-2008,41006,Outras despesas,RENDIMENTO DO PIS/PASEP (DEDUCAO),55501,55,,,,,,
-2008,41006,Outras despesas,RENDIMENTO E ABONO DO PIS/PASEP (DEDUCAO),55501,55,,,,,,
-2008,41006,Outras despesas,SAQUE DO PIS/PASEP (TOTAL) (DEDUCAO),55502,55,,,,,,
-2008,41006,Outras despesas,SAQUE TOTAL DO PIS/PASEP (DEDUCAO),55502,55,,,,,,
-2008,41006,Outras despesas,PARTICIPACAO NOS LUCROS DE NEGOCIOS (EMPREGADOR) (DEDUCAO),55503,55,,,,,,
-2008,41006,Outras despesas,DEVOLUCAO DO IMPOSTO DE RENDA (DEDUCAO),55504,55,,,,,,
-2008,41006,Outras despesas,RESTITUICAO DO IMPOSTO DE RENDA (DEDUCAO),55504,55,,,,,,
-2008,41006,Outras despesas,HERANCA E OUTRAS TRANSFERENCIAS PATRIMONIAIS (DEDUCAO),55505,55,,,,,,
-2008,41006,Outras despesas,HERANCA/TRANSFERENCIA PATRIMONIAL (DEDUCAO),55505,55,,,,,,
-2008,41006,Outras despesas,VENDA DE TERRENO (DEDUCAO),55506,55,,,,,,
-2008,41006,Outras despesas,VENDA DE AUTOMOVEL (DEDUCAO),55507,55,,,,,,
-2008,41006,Outras despesas,VENDA DE IMOVEL (EXCETO TERRENO) (DEDUCAO),55508,55,,,,,,
-2008,41006,Outras despesas,VENDA DE MOTOCICLETA (DEDUCAO),55509,55,,,,,,
-2008,41006,Outras despesas,"GANHO EM JOGOS (LOTERIA, MEGA, ETC.) (DEDUCAO)",55510,55,,,,,,
-2008,41006,Outras despesas,"GANHO EM JOGOS (LOTERIA, MEGA, ETC.) OU PREMIO (DEDUCAO)",55510,55,,,,,,
-2008,41006,Outras despesas,"PREMIO OU GANHO EM JOGOS (LOTERIA, MEGA, ETC.) (DEDUCAO)",55510,55,,,,,,
-2008,41006,Outras despesas,AJUDA DE CUSTO EM TRABALHO (DEDUCAO),55511,55,,,,,,
-2008,41006,Outras despesas,GANHO COM VIAGEM A TRABALHO (DEDUCAO),55511,55,,,,,,
-2008,41006,Outras despesas,RESTITUICAO DE DINHEIRO NA COMPRA POR CARNET (DEDUCAO),55512,55,,,,,,
-2008,41006,Outras despesas,JUROS DE EMPRESTIMO (DEDUCAO),55513,55,,,,,,
-2008,41006,Outras despesas,EMPRESTIMO (DEDUCAO),55514,55,,,,,,
-2008,41006,Outras despesas,PENHORA (EMPRESTIMO) (DEDUCAO),55514,55,,,,,,
-2008,41006,Outras despesas,RECEBIMENTO DE EMPRESTIMO (DEDUCAO),55514,55,,,,,,
-2008,41006,Outras despesas,DIVIDENDOS DE ACOES (DINHEIRO) (DEDUCAO),55515,55,,,,,,
-2008,41006,Outras despesas,VENDA DE BARCO (DEDUCAO),55516,55,,,,,,
-2008,41006,Outras despesas,AUXILIO-DESEMPREGO (DEDUCAO),55517,55,,,,,,
-2008,41006,Outras despesas,SALARIO-DESEMPREGO (DEDUCAO),55517,55,,,,,,
-2008,41006,Outras despesas,SEGURO-DESEMPREGO (DEDUCAO),55517,55,,,,,,
-2008,41006,Outras despesas,AUXILIO-MATERNIDADE (DEDUCAO),55518,55,,,,,,
-2008,41006,Outras despesas,AUXILIO-NATALIDADE (DEDUCAO),55518,55,,,,,,
-2008,41006,Outras despesas,CREDITO-EDUCATIVO (DEDUCAO),55519,55,,,,,,
-2008,41006,Outras despesas,ACAO JUDICIAL TRABALHISTA (DEDUCAO),55520,55,,,,,,
-2008,41006,Outras despesas,INDENIZACAO JUDICIAL (DEDUCAO),55521,55,,,,,,
-2008,41006,Outras despesas,ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA) (DEDUCAO),55522,55,,,,,,
-2008,41006,Outras despesas,DEVOLUCAO DA PREVIDENCIA PUBLICA (DEDUCAO),55523,55,,,,,,
-2008,41006,Outras despesas,RESTITUICAO DA PREVIDENCIA PUBLICA (DEDUCAO),55523,55,,,,,,
-2008,41006,Outras despesas,PENSIONISTA (RENDIMENTO) (DEDUCAO),55524,55,,,,,,
-2008,41006,Outras despesas,PECULIO (RECEBIMENTO) (DEDUCAO),55525,55,,,,,,
-2008,41006,Outras despesas,RECEBIMENTO DE PECULIO (DEDUCAO),55525,55,,,,,,
-2008,41006,Outras despesas,AUXILIO-CRECHE (DEDUCAO),55526,55,,,,,,
-2008,41006,Outras despesas,AUXILIO-EDUCACAO (DEDUCAO),55526,55,,,,,,
-2008,41006,Outras despesas,AUXILIO-ESCOLA (DEDUCAO),55526,55,,,,,,
-2008,41006,Outras despesas,AUXILIO-MAE GUARDIA (DEDUCAO),55526,55,,,,,,
-2008,41006,Outras despesas,SALARIO-EDUCACAO (DEDUCAO),55526,55,,,,,,
-2008,41006,Outras despesas,DEVOLUCAO JUDICIAL (DEDUCAO),55527,55,,,,,,
-2008,41006,Outras despesas,RESTITUICAO JUDICIAL (DEDUCAO),55527,55,,,,,,
-2008,41006,Outras despesas,CAIXINHA (DEDUCAO),55528,55,,,,,,
-2008,41006,Outras despesas,AUXILIO-FUNERAL (DEDUCAO),55529,55,,,,,,
-2008,41006,Outras despesas,"DEVOLUCAO DE PENSAO ALIMENTICIA (DEDUCAO) ,",55530,55,,,,,,
-2008,41006,Outras despesas,RESTITUICAO DE PENSAO ALIMENTICIA (DEDUCAO),55530,55,,,,,,
-2008,41006,Outras despesas,AUXILIO-VELHICE (DEDUCAO),55531,55,,,,,,
-2008,41006,Outras despesas,DINHEIRO ACHADO (DEDUCAO),55532,55,,,,,,
-2008,41006,Outras despesas,DEVOLUCAO DA PREVIDENCIA PRIVADA (DEDUCAO),55533,55,,,,,,
-2008,41006,Outras despesas,RESTITUICAO DA PREVIDENCIA PRIVADA (DEDUCAO),55533,55,,,,,,
-2008,41006,Outras despesas,DEVOLUCAO DE SEGURO-HABITACAO (DEDUCAO),55534,55,,,,,,
-2008,41006,Outras despesas,DEVOLUCAO DE TAXA DE CONSERVACAO DE IMOVEL (DEDUCAO),55534,55,,,,,,
-2008,41006,Outras despesas,DEVOLUCAO DE TAXA DE ESGOTO (CIA DE SANEAMENTO ESTADUAL) (DEDUCAO),55534,55,,,,,,
-2008,41006,Outras despesas,RESTITUICAO DE SEGURO-HABITACAO (DEDUCAO),55534,55,,,,,,
-2008,41006,Outras despesas,RESTITUICAO DE TAXA DE CONSERVACAO DE IMOVEL (DEDUCAO),55534,55,,,,,,
-2008,41006,Outras despesas,SEGURO-HABITACAO (RESTITUICAO) (DEDUCAO),55534,55,,,,,,
-2008,41006,Outras despesas,TAXA DE CONSERVACAO DE IMOVEL (RESTITUICAO) (DEDUCAO),55534,55,,,,,,
-2008,41006,Outras despesas,AUXILIO-TRATAMENTO (DEDUCAO),55535,55,,,,,,
-2008,41006,Outras despesas,VENDA DE ANTENA PARABOLICA (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE APARELHO CELULAR (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE APARELHO DE PRESSAO (TENSIOMETRO) (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE APARELHO ELETRODOMESTICO (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE APARELHO SONORO (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE BOTIJAO DE GAS (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE BUJAO DE GAS (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE CALCA (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE CAMISA (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE CHURRASQUEIRA (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE COLCHA (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,"VENDA DE CONSORCIO, CARNE E OUTROS (DEDUCAO)",55536,55,,,,,,
-2008,41006,Outras despesas,"VENDA DE CONSORCIO, CARNET E OUTROS (DEDUCAO)",55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE FRUTAS (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE FURADEIRA (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE GAIOLA (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE INSTRUMENTO MUSICAL (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE JOIA (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE MAQUINA AGRICOLA (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE MAQUINA DE COSTURA (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE MICROCOMPUTADOR (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE MIUDEZAS EM GERAL (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE MOVEL (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE PANELA (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE PECAS DE VEICULO (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE PRODUTOS AGRICOLAS (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE REDE (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE RELOGIO (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE ROUPA (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE TECIDO (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE TELEVISAO (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE VIDEOCASSETE (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,VENDA DE VIDEOGAME (DEDUCAO),55536,55,,,,,,
-2008,41006,Outras despesas,13° SALARIO (DEDUCAO),55537,55,,,,,,
-2008,41006,Outras despesas,DECIMO TERCEIRO SALARIO (DEDUCAO),55537,55,,,,,,
-2008,41006,Outras despesas,ABONO DE FERIAS (DEDUCAO),55538,55,,,,,,
-2008,41006,Outras despesas,ABONO PECUNIARIO DE FERIAS (DEDUCAO),55538,55,,,,,,
-2008,41006,Outras despesas,ADIANTAMENTO DE FERIAS (DEDUCAO),55538,55,,,,,,
-2008,41006,Outras despesas,AGREGADO FERIAS E DECIMO TERCEIRO (DEDUCAO),55538,55,,,,,,
-2008,41006,Outras despesas,FERIAS (DEDUCAO),55538,55,,,,,,
-2008,41006,Outras despesas,BONIFICACAO RECEBIDA DA EMPRESA (DEDUCAO),55539,55,,,,,,
-2008,41006,Outras despesas,DIFERENCA SALARIAL (DEDUCAO),55539,55,,,,,,
-2008,41006,Outras despesas,PREMIO POR DESEMPENHO DE ATIVIDADE (DEDUCAO),55539,55,,,,,,
-2008,41006,Outras despesas,AVISO PREVIO (DEDUCAO),55540,55,,,,,,
-2008,41006,Outras despesas,RESCISAO CONTRATUAL (DEDUCAO),55540,55,,,,,,
-2008,41006,Outras despesas,HORA EXTRA (DEDUCAO),55541,55,,,,,,
-2008,41006,Outras despesas,REVISAO CONTRATUAL (DEDUCAO),55542,55,,,,,,
-2008,41006,Outras despesas,AJUDA DE CUSTO DE TRANSFERENCIA DE LOCAL DE TRABALHO (DEDUCAO),55543,55,,,,,,
-2008,41006,Outras despesas,RESGATE DE TITULO DE CAPITALIZACAO (DEDUCAO),55544,55,,,,,,
-2008,41006,Outras despesas,TITULO DE CAPITALIZACAO (RESGATE) (DEDUCAO),55544,55,,,,,,
-2008,41006,Outras despesas,PARTICIPACAO NOS LUCROS DE EMPRESA (EMPREGADO) (DEDUCAO),55545,55,,,,,,
-2008,41006,Outras despesas,VENDA DE MATERIAL DE CONSTRUCAO (DEDUCAO),55546,55,,,,,,
-2008,41006,Outras despesas,VENDA DE TIJOLO (DEDUCAO),55546,55,,,,,,
-2008,41006,Outras despesas,VENDA DE ANIMAL (DEDUCAO),55547,55,,,,,,
-2008,41006,Outras despesas,VENDA DE ANIMAL DE TRACAO (DEDUCAO),55547,55,,,,,,
-2008,41006,Outras despesas,VENDA DE ANIMAL DOMESTICO (DEDUCAO),55547,55,,,,,,
-2008,41006,Outras despesas,VENDA DE CARROCA (DEDUCAO),55547,55,,,,,,
-2008,41006,Outras despesas,VENDA DE VEICULO DE TRACAO ANIMAL OU ANIMAL DE TRACAO (DEDUCAO),55547,55,,,,,,
-2008,41006,Outras despesas,VENDA DE BICICLETA (DEDUCAO),55548,55,,,,,,
-2008,41006,Outras despesas,VENDA DE LINHA TELEFONICA (DEDUCAO),55549,55,,,,,,
-2008,41006,Outras despesas,COMISSAO DE VENDA (ESPORADICA) (DEDUCAO),55550,55,,,,,,
-2008,41006,Outras despesas,TRABALHOS EVENTUAIS (DEDUCAO),55550,55,,,,,,
-2008,41006,Outras despesas,DEVOLUCAO DE CONVENIO DE SAUDE (DEDUCAO),55551,55,,,,,,
-2008,41006,Outras despesas,DEVOLUCAO DE PLANO DE SAUDE (DEDUCAO),55551,55,,,,,,
-2008,41006,Outras despesas,RESTITUICAO DE CONVENIO DE SAUDE (DEDUCAO),55551,55,,,,,,
-2008,41006,Outras despesas,RESTITUICAO DE PLANO DE SAUDE (DEDUCAO),55551,55,,,,,,
-2008,41006,Outras despesas,DEVOLUCAO DE MULTA DE TRANSITO (DEDUCAO),55552,55,,,,,,
-2008,41006,Outras despesas,RESTITUICAO DE MULTA DE TRANSITO (DEDUCAO),55552,55,,,,,,
-2008,41006,Outras despesas,PRESENTE EM DINHEIRO (ESPORADICO) (DEDUCAO),55554,55,,,,,,
-2008,41006,Outras despesas,INDENIZACAO E RESTITUICAO DE SEGURO PESSOAL (DEDUCAO),55555,55,,,,,,
-2008,41006,Outras despesas,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO PESSOAL (DEDUCAO),55555,55,,,,,,
-2008,41006,Outras despesas,INDENIZACAO E RESTITUICAO DE SEGURO OBRIGATORIO DE AUTO/UTILITARIOS PESSOAL (DEDUCAO),55556,55,,,,,,
-2008,41006,Outras despesas,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE AUTO/UTILITARIOS (DEDUCAO),55556,55,,,,,,
-2008,41006,Outras despesas,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE AUTO/UTILITARIOS PESSOAL (DEDUCAO),55557,55,,,,,,
-2008,41006,Outras despesas,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE AUTO/UTILITARIOS (DEDUCAO),55557,55,,,,,,
-2008,41006,Outras despesas,INDENIZACAO E RESTITUICAO DE SEGURO OBRIGATORIO DE MOTO (DEDUCAO),55558,55,,,,,,
-2008,41006,Outras despesas,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE MOTO (DEDUCAO),55558,55,,,,,,
-2008,41006,Outras despesas,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO (DEDUCAO),55559,55,,,,,,
-2008,41006,Outras despesas,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE MOTO (DEDUCAO),55559,55,,,,,,
-2008,41006,Outras despesas,SAQUE DO FGTS (DEDUCAO),55562,55,,,,,,
-2008,41006,Outras despesas,INDENIZACAO TRABALISTA (DEDUCAO),55563,55,,,,,,
-2008,41006,Outras despesas,DECIMO TERCEIRO SALARIO APOSENTADORIA/PENSAO INSS (DEDUCAO),55564,55,,,,,,
-2008,41006,Outras despesas,DECIMO TERCEIRO SALARIO APOSENTADORIA/PENSAO FED/EST/MUN (DEDUCAO),55565,55,,,,,,
-2008,41006,Outras despesas,DECIMO TERCEIRO SALARIO APOSENTADORIA/PENSAO PREV/PRIVADA (DEDUCAO),55566,55,,,,,,
+2008,41001,Impostos,ABONO DO PIS/PASEP (DEDUCAO),55501,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PIS/PASEP (ABONO) (DEDUCAO),55501,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PIS/PASEP (RENDIMENTOS) (DEDUCAO),55501,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RENDIMENTO DO PIS/PASEP (DEDUCAO),55501,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RENDIMENTO E ABONO DO PIS/PASEP (DEDUCAO),55501,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,SAQUE DO PIS/PASEP (TOTAL) (DEDUCAO),55502,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,SAQUE TOTAL DO PIS/PASEP (DEDUCAO),55502,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PARTICIPACAO NOS LUCROS DE NEGOCIOS (EMPREGADOR) (DEDUCAO),55503,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DEVOLUCAO DO IMPOSTO DE RENDA (DEDUCAO),55504,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESTITUICAO DO IMPOSTO DE RENDA (DEDUCAO),55504,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,HERANCA E OUTRAS TRANSFERENCIAS PATRIMONIAIS (DEDUCAO),55505,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,HERANCA/TRANSFERENCIA PATRIMONIAL (DEDUCAO),55505,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE TERRENO (DEDUCAO),55506,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE AUTOMOVEL (DEDUCAO),55507,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE IMOVEL (EXCETO TERRENO) (DEDUCAO),55508,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE MOTOCICLETA (DEDUCAO),55509,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,"GANHO EM JOGOS (LOTERIA, MEGA, ETC.) (DEDUCAO)",55510,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,"GANHO EM JOGOS (LOTERIA, MEGA, ETC.) OU PREMIO (DEDUCAO)",55510,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,"PREMIO OU GANHO EM JOGOS (LOTERIA, MEGA, ETC.) (DEDUCAO)",55510,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AJUDA DE CUSTO EM TRABALHO (DEDUCAO),55511,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,GANHO COM VIAGEM A TRABALHO (DEDUCAO),55511,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESTITUICAO DE DINHEIRO NA COMPRA POR CARNET (DEDUCAO),55512,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,JUROS DE EMPRESTIMO (DEDUCAO),55513,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,EMPRESTIMO (DEDUCAO),55514,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PENHORA (EMPRESTIMO) (DEDUCAO),55514,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RECEBIMENTO DE EMPRESTIMO (DEDUCAO),55514,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DIVIDENDOS DE ACOES (DINHEIRO) (DEDUCAO),55515,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE BARCO (DEDUCAO),55516,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AUXILIO-DESEMPREGO (DEDUCAO),55517,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,SALARIO-DESEMPREGO (DEDUCAO),55517,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,SEGURO-DESEMPREGO (DEDUCAO),55517,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AUXILIO-MATERNIDADE (DEDUCAO),55518,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AUXILIO-NATALIDADE (DEDUCAO),55518,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,CREDITO-EDUCATIVO (DEDUCAO),55519,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,ACAO JUDICIAL TRABALHISTA (DEDUCAO),55520,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,INDENIZACAO JUDICIAL (DEDUCAO),55521,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA) (DEDUCAO),55522,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DEVOLUCAO DA PREVIDENCIA PUBLICA (DEDUCAO),55523,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESTITUICAO DA PREVIDENCIA PUBLICA (DEDUCAO),55523,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PENSIONISTA (RENDIMENTO) (DEDUCAO),55524,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PECULIO (RECEBIMENTO) (DEDUCAO),55525,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RECEBIMENTO DE PECULIO (DEDUCAO),55525,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AUXILIO-CRECHE (DEDUCAO),55526,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AUXILIO-EDUCACAO (DEDUCAO),55526,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AUXILIO-ESCOLA (DEDUCAO),55526,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AUXILIO-MAE GUARDIA (DEDUCAO),55526,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,SALARIO-EDUCACAO (DEDUCAO),55526,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DEVOLUCAO JUDICIAL (DEDUCAO),55527,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESTITUICAO JUDICIAL (DEDUCAO),55527,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,CAIXINHA (DEDUCAO),55528,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AUXILIO-FUNERAL (DEDUCAO),55529,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,"DEVOLUCAO DE PENSAO ALIMENTICIA (DEDUCAO) ,",55530,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESTITUICAO DE PENSAO ALIMENTICIA (DEDUCAO),55530,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AUXILIO-VELHICE (DEDUCAO),55531,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DINHEIRO ACHADO (DEDUCAO),55532,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DEVOLUCAO DA PREVIDENCIA PRIVADA (DEDUCAO),55533,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESTITUICAO DA PREVIDENCIA PRIVADA (DEDUCAO),55533,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DEVOLUCAO DE SEGURO-HABITACAO (DEDUCAO),55534,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DEVOLUCAO DE TAXA DE CONSERVACAO DE IMOVEL (DEDUCAO),55534,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DEVOLUCAO DE TAXA DE ESGOTO (CIA DE SANEAMENTO ESTADUAL) (DEDUCAO),55534,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESTITUICAO DE SEGURO-HABITACAO (DEDUCAO),55534,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESTITUICAO DE TAXA DE CONSERVACAO DE IMOVEL (DEDUCAO),55534,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,SEGURO-HABITACAO (RESTITUICAO) (DEDUCAO),55534,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,TAXA DE CONSERVACAO DE IMOVEL (RESTITUICAO) (DEDUCAO),55534,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AUXILIO-TRATAMENTO (DEDUCAO),55535,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE ANTENA PARABOLICA (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE APARELHO CELULAR (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE APARELHO DE PRESSAO (TENSIOMETRO) (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE APARELHO ELETRODOMESTICO (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE APARELHO SONORO (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE BOTIJAO DE GAS (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE BUJAO DE GAS (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE CALCA (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE CAMISA (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE CHURRASQUEIRA (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE COLCHA (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,"VENDA DE CONSORCIO, CARNE E OUTROS (DEDUCAO)",55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,"VENDA DE CONSORCIO, CARNET E OUTROS (DEDUCAO)",55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE FRUTAS (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE FURADEIRA (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE GAIOLA (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE INSTRUMENTO MUSICAL (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE JOIA (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE MAQUINA AGRICOLA (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE MAQUINA DE COSTURA (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE MICROCOMPUTADOR (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE MIUDEZAS EM GERAL (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE MOVEL (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE PANELA (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE PECAS DE VEICULO (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE PRODUTOS AGRICOLAS (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE REDE (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE RELOGIO (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE ROUPA (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE TECIDO (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE TELEVISAO (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE VIDEOCASSETE (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE VIDEOGAME (DEDUCAO),55536,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,13° SALARIO (DEDUCAO),55537,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DECIMO TERCEIRO SALARIO (DEDUCAO),55537,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,ABONO DE FERIAS (DEDUCAO),55538,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,ABONO PECUNIARIO DE FERIAS (DEDUCAO),55538,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,ADIANTAMENTO DE FERIAS (DEDUCAO),55538,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AGREGADO FERIAS E DECIMO TERCEIRO (DEDUCAO),55538,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,FERIAS (DEDUCAO),55538,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,BONIFICACAO RECEBIDA DA EMPRESA (DEDUCAO),55539,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DIFERENCA SALARIAL (DEDUCAO),55539,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PREMIO POR DESEMPENHO DE ATIVIDADE (DEDUCAO),55539,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AVISO PREVIO (DEDUCAO),55540,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESCISAO CONTRATUAL (DEDUCAO),55540,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,HORA EXTRA (DEDUCAO),55541,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,REVISAO CONTRATUAL (DEDUCAO),55542,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,AJUDA DE CUSTO DE TRANSFERENCIA DE LOCAL DE TRABALHO (DEDUCAO),55543,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESGATE DE TITULO DE CAPITALIZACAO (DEDUCAO),55544,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,TITULO DE CAPITALIZACAO (RESGATE) (DEDUCAO),55544,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PARTICIPACAO NOS LUCROS DE EMPRESA (EMPREGADO) (DEDUCAO),55545,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE MATERIAL DE CONSTRUCAO (DEDUCAO),55546,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE TIJOLO (DEDUCAO),55546,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE ANIMAL (DEDUCAO),55547,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE ANIMAL DE TRACAO (DEDUCAO),55547,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE ANIMAL DOMESTICO (DEDUCAO),55547,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE CARROCA (DEDUCAO),55547,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE VEICULO DE TRACAO ANIMAL OU ANIMAL DE TRACAO (DEDUCAO),55547,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE BICICLETA (DEDUCAO),55548,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,VENDA DE LINHA TELEFONICA (DEDUCAO),55549,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,COMISSAO DE VENDA (ESPORADICA) (DEDUCAO),55550,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,TRABALHOS EVENTUAIS (DEDUCAO),55550,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DEVOLUCAO DE CONVENIO DE SAUDE (DEDUCAO),55551,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DEVOLUCAO DE PLANO DE SAUDE (DEDUCAO),55551,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESTITUICAO DE CONVENIO DE SAUDE (DEDUCAO),55551,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESTITUICAO DE PLANO DE SAUDE (DEDUCAO),55551,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DEVOLUCAO DE MULTA DE TRANSITO (DEDUCAO),55552,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,RESTITUICAO DE MULTA DE TRANSITO (DEDUCAO),55552,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PRESENTE EM DINHEIRO (ESPORADICO) (DEDUCAO),55554,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,INDENIZACAO E RESTITUICAO DE SEGURO PESSOAL (DEDUCAO),55555,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO PESSOAL (DEDUCAO),55555,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,INDENIZACAO E RESTITUICAO DE SEGURO OBRIGATORIO DE AUTO/UTILITARIOS PESSOAL (DEDUCAO),55556,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE AUTO/UTILITARIOS (DEDUCAO),55556,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE AUTO/UTILITARIOS PESSOAL (DEDUCAO),55557,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE AUTO/UTILITARIOS (DEDUCAO),55557,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,INDENIZACAO E RESTITUICAO DE SEGURO OBRIGATORIO DE MOTO (DEDUCAO),55558,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE MOTO (DEDUCAO),55558,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO (DEDUCAO),55559,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE MOTO (DEDUCAO),55559,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,SAQUE DO FGTS (DEDUCAO),55562,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,INDENIZACAO TRABALISTA (DEDUCAO),55563,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DECIMO TERCEIRO SALARIO APOSENTADORIA/PENSAO INSS (DEDUCAO),55564,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DECIMO TERCEIRO SALARIO APOSENTADORIA/PENSAO FED/EST/MUN (DEDUCAO),55565,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
+2008,41001,Impostos,DECIMO TERCEIRO SALARIO APOSENTADORIA/PENSAO PREV/PRIVADA (DEDUCAO),55566,55,2026-12-30_arthurwelle_fila-m-rendas#p04,2026-12-30_arthurwelle_fila-m-rendas,"Mesma natureza, mesmo grupo dentro de 2008.",MOVER,2026-12-30,41006
 2008,47003,Aplicacoes de capital,POUPANCA (DEPOSITO),56001,56,,,,,,
 2008,47003,Aplicacoes de capital,POUPANCA (DEPOSITO/APLICACAO),56001,56,,,,,,
 2008,47003,Aplicacoes de capital,"DEPOSITO DE APLICACAO FINANCEIRA (CDB, RDB, COMMODITIES, ETC.)",56002,56,,,,,,
@@ -39347,7 +39347,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,45001,Aposentadoria prev publica,"APOSENTADORIA (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA",54006,54,,,,,,
 2017,45001,Aposentadoria prev publica,"PENSAO (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA",54007,54,,,,,,
 2017,45002,Aposentadoria prev privada,APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA (INCLUI COMPLEMENTOS E SUPLEMENTOS PRIVADOS),54008,54,,,,,,
-2017,45001,Aposentadoria prev publica,AUXILIO-DOENCA DA PREVIDENCIA PUBLICA,54009,54,,,,,,
+2017,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO-DOENCA DA PREVIDENCIA PUBLICA,54009,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45001
 2017,45003,Bolsa de estudo,BOLSA DE ESTUDO,54010,54,,,,,,
 2017,45004,Pensao aliment mesada doacao,PENSAO ALIMENTICIA DE NAO MORADOR,54011,54,,,,,,
 2017,45004,Pensao aliment mesada doacao,MESADA DE NAO MORADOR,54012,54,,,,,,
@@ -39355,8 +39355,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,46001,Aluguel de bens imoveis,"ALUGUEL, ARRENDAMENTO, USO OU EXPLORACAO DE BENS IMOVEIS",54014,54,,,,,,
 2017,46002,Aluguel de bens moveis,"ALUGUEL, DIREITOS AUTORAIS OU PATENTES DE BENS MOVEIS",54015,54,,,,,,
 2017,46002,Aluguel de bens moveis,"ALUGUEL, USO OU EXPLORACAO DE BENS MOVEIS",54015,54,,,,,,
-2017,47004,Outros renda,AUXILIO/TIQUETE/CARTAO ALIMENTACAO,54016,54,,,,,,
-2017,47004,Outros renda,AUXILIO/VALE/CARTAO TRANSPORTE E COMBUSTIVEL,54017,54,,,,,,
+2017,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO/TIQUETE/CARTAO ALIMENTACAO,54016,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
+2017,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO/VALE/CARTAO TRANSPORTE E COMBUSTIVEL,54017,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
 2017,47004,Outros renda,RENDIMENTO DE MORADOR AUSENTE,54018,54,,,,,,
 2017,47004,Outros renda,RENDIMENTO DE MENORES DE DEZ ANOS,54019,54,,,,,,
 2017,47004,Outros renda,AUXILIO A QUALIFICACAO,54020,54,,,,,,
@@ -39367,37 +39367,37 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,47004,Outros renda,AUXILIO-ESCOLA,54020,54,,,,,,
 2017,47004,Outros renda,AUXILIO-MAE GUARDIA,54020,54,,,,,,
 2017,47004,Outros renda,SALARIO-EDUCACAO,54020,54,,,,,,
-2017,47004,Outros renda,AUXILIO PARA PLANO MEDICO,54021,54,,,,,,
-2017,47004,Outros renda,AUXILIO-MORADIA,54022,54,,,,,,
+2017,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO PARA PLANO MEDICO,54021,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
+2017,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO-MORADIA,54022,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
 2017,47004,Outros renda,CESTA BASICA (EM DINHEIRO),54023,54,,,,,,
-2017,47004,Outros renda,AUXILIO A PORTADORES DE DEFICIENCIA FISICA,54024,54,,,,,,
-2017,44001,Empregado,AUXILIO-ATIVIDADE,54025,54,2026-10-16_claude-v4_nao-consumo-e-alugueis#p09,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
+2017,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO A PORTADORES DE DEFICIENCIA FISICA,54024,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,47004
+2017,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO-ATIVIDADE,54025,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
 2017,44001,Empregado,ADICIONAL DE INSALUBRIDADE,54026,54,2026-10-16_claude-v4_nao-consumo-e-alugueis#p09,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
 2017,44001,Empregado,ADICIONAL DE PERICULOSIDADE,54026,54,2026-10-16_claude-v4_nao-consumo-e-alugueis#p09,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
 2017,44001,Empregado,ADICIONAL NOTURNO,54026,54,2026-10-16_claude-v4_nao-consumo-e-alugueis#p09,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
 2017,44001,Empregado,AUXILIO-FARDAMENTO,54026,54,2026-10-16_claude-v4_nao-consumo-e-alugueis#p09,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
 2017,47004,Outros renda,AUXILIO-ESTIAGEM,54027,54,,,,,,
-2017,44001,Empregado,AUXILIO-COMUNICACAO,54028,54,2026-10-16_claude-v4_nao-consumo-e-alugueis#p09,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
-2017,47004,Outros renda,AUXILIO-DOENCA DA PREVIDENCIA PRIVADA,54029,54,,,,,,
-2017,47004,Outros renda,AUXIILIO RECLUSAO,54030,54,,,,,,
+2017,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO-COMUNICACAO,54028,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2017,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO-DOENCA DA PREVIDENCIA PRIVADA,54029,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,47004
+2017,45006,"Benefícios por doença, acidente e outros riscos",AUXIILIO RECLUSAO,54030,54,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,47004
 2017,47004,Outros renda,APOSENTADORIA PUBLICA DE OUTRO PAIS,54031,54,,,,,,
-2017,47004,Outros renda,AUXILIO/TIQUETE/CARTAO ROUPA E VESTIMENTA,54032,54,,,,,,
-2017,47004,Outros renda,AGREGADO AUXILIO ALIMENTACAO E TRANSPORTE,54033,54,,,,,,
-2017,47004,Outros renda,AUXILIO DE TRABALHO DE DIFICIL ACESSO,54034,54,,,,,,
+2017,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO/TIQUETE/CARTAO ROUPA E VESTIMENTA,54032,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
+2017,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AGREGADO AUXILIO ALIMENTACAO E TRANSPORTE,54033,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
+2017,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO DE TRABALHO DE DIFICIL ACESSO,54034,54,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
 2017,47004,Outros renda,OUTROS RENDIMENTOS MENSAIS,54035,54,,,,,,
 2017,44001,Empregado,ABONO PECUNIARIO DE FERIAS ( ' VENDA ' DE FERIAS),55001,55,,,,,,
 2017,44001,Empregado,AGREGADO FERIAS E DECIMO TERCEIRO,55001,55,,,,,,
 2017,44001,Empregado,FERIAS (INCLUI ABONO E ADIANTAMENTO DE FERIAS),55001,55,,,,,,
-2017,47004,Outros renda,"13°, 14°, ETC. SALARIO DE TRABALHO",55002,55,,,,,,
-2017,47004,Outros renda,"13°, 14°, ETC. SALARIO DE APOSENTADORIA DO INSS",55003,55,,,,,,
-2017,47004,Outros renda,"13°, 14°, ETC. SALARIO DE PENSAO DO INSS",55004,55,,,,,,
-2017,47004,Outros renda,"13°, 14°, ETC. SALARIO DE APOSENTADORIA (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA",55005,55,,,,,,
-2017,47004,Outros renda,"13°, 14°, ETC. SALARIO DE PENSAO (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA",55006,55,,,,,,
-2017,47004,Outros renda,"13°, 14°, ETC. SALARIO DE APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA",55007,55,,,,,,
-2017,47004,Outros renda,SAQUE DO PIS/PASEP (TOTAL),55008,55,,,,,,
-2017,44001,Empregado,RENDIMENTO E ABONO DO PIS/PASEP,55009,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p09,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
-2017,47004,Outros renda,SAQUE DO FGTS,55010,55,,,,,,
-2017,44001,Empregado,INDENIZACAO TRABALHISTA,55011,55,,,,,,
+2017,44001,Empregado,"13°, 14°, ETC. SALARIO DE TRABALHO",55002,55,2026-12-30_arthurwelle_fila-m-rendas#p08,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2017,45001,Aposentadoria prev publica,"13°, 14°, ETC. SALARIO DE APOSENTADORIA DO INSS",55003,55,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2017,45001,Aposentadoria prev publica,"13°, 14°, ETC. SALARIO DE PENSAO DO INSS",55004,55,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2017,45001,Aposentadoria prev publica,"13°, 14°, ETC. SALARIO DE APOSENTADORIA (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA",55005,55,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2017,45001,Aposentadoria prev publica,"13°, 14°, ETC. SALARIO DE PENSAO (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA",55006,55,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2017,45002,Aposentadoria prev privada,"13°, 14°, ETC. SALARIO DE APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA",55007,55,2026-12-30_arthurwelle_fila-m-rendas#p19,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2017,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",SAQUE DO PIS/PASEP (TOTAL),55008,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,47004
+2017,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RENDIMENTO E ABONO DO PIS/PASEP,55009,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2017,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",SAQUE DO FGTS,55010,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,47004
+2017,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",INDENIZACAO TRABALHISTA,55011,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
 2017,44002,Empregador,PARTICIPACAO NOS LUCROS DE NEGOCIOS (EMPREGADOR),55012,55,,,,,,
 2017,44001,Empregado,PARTICIPACAO NOS LUCROS DE EMPRESA (EMPREGADO),55013,55,,,,,,
 2017,47001,Vendas esporadicas,COMISSAO DE VENDA (ESPORADICA),55014,55,,,,,,
@@ -39455,7 +39455,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,47004,Outros renda,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO OBRIGATORIO DE MOTO",55030,55,,,,,,
 2017,47004,Outros renda,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE MOTO",55031,55,,,,,,
 2017,47004,Outros renda,DINHEIRO ACHADO,55032,55,,,,,,
-2017,47004,Outros renda,RESTITUICAO OU DEVOLUCAO DA PREVIDENCIA PRIVADA,55033,55,,,,,,
+2017,45002,Aposentadoria prev privada,RESTITUICAO OU DEVOLUCAO DA PREVIDENCIA PRIVADA,55033,55,2026-12-30_arthurwelle_fila-m-rendas#p22,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2017,47004,Outros renda,DEVOLUCAO DE SEGURO-HABITACAO,55034,55,,,,,,
 2017,47004,Outros renda,DEVOLUCAO DE TAXA DE CONSERVACAO DE IMOVEL,55034,55,,,,,,
 2017,47004,Outros renda,DEVOLUCAO DE TAXA DE ESGOTO (CIA DE SANEAMENTO ESTADUAL),55034,55,,,,,,
@@ -39467,23 +39467,23 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,47004,Outros renda,AUXILIO-NATALIDADE,55036,55,,,,,,
 2017,47004,Outros renda,AUXILIO-NATALIDADE (BENEFICIO EVENTUAL - LOAS),55036,55,,,,,,
 2017,47004,Outros renda,SALARIO-MATERNIDADE (AUXILIO-MATERNIDADE),55036,55,,,,,,
-2017,47004,Outros renda,CREDITO-EDUCATIVO,55037,55,,,,,,
-2017,47004,Outros renda,ACAO JUDICIAL TRABALHISTA,55038,55,,,,,,
+2017,47002,Emprestimos,CREDITO-EDUCATIVO,55037,55,2026-12-30_arthurwelle_fila-m-rendas#p14,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2017,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",ACAO JUDICIAL TRABALHISTA,55038,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,47004
 2017,44001,Empregado,BONIFICACAO RECEBIDA DA EMPRESA,55039,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p09,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
 2017,44001,Empregado,DIFERENCA SALARIAL,55039,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p09,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
 2017,44001,Empregado,PREMIO POR DESEMPENHO DE ATIVIDADE,55039,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p09,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
-2017,44001,Empregado,AVISO PREVIO,55040,55,2026-12-24_cinthya-beneducci_despesas#p01,2026-12-24_cinthya-beneducci_despesas,"Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",MOVER,2026-12-24,47004
-2017,44001,Empregado,RESCISAO CONTRATUAL,55040,55,2026-12-24_cinthya-beneducci_despesas#p01,2026-12-24_cinthya-beneducci_despesas,"Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",MOVER,2026-12-24,47004
+2017,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",AVISO PREVIO,55040,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2017,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RESCISAO CONTRATUAL,55040,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
 2017,47004,Outros renda,INDENIZACAO JUDICIAL,55041,55,,,,,,
-2017,44001,Empregado,REVISAO CONTRATUAL,55042,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p09,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
-2017,44001,Empregado,AJUDA DE CUSTO DE TRANSFERENCIA DE LOCAL DE TRABALHO,55043,55,2026-10-16_claude-v4_nao-consumo-e-alugueis#p09,2026-10-16_claude-v4_nao-consumo-e-alugueis,"As outras edições põem os mesmos produtos em 44001, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,47004
+2017,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",REVISAO CONTRATUAL,55042,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2017,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AJUDA DE CUSTO DE TRANSFERENCIA DE LOCAL DE TRABALHO,55043,55,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
 2017,47003,Aplicacoes de capital,TITULO DE CAPITALIZACAO ( RESGATE ),55044,55,,,,,,
-2017,47004,Outros renda,ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA),55045,55,,,,,,
-2017,47004,Outros renda,PENSIONISTA (RENDIMENTO),55046,55,,,,,,
-2017,47004,Outros renda,PECULIO (RECEBIDO),55047,55,,,,,,
+2017,45006,"Benefícios por doença, acidente e outros riscos",ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA),55045,55,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,47004
+2017,45001,Aposentadoria prev publica,PENSIONISTA (RENDIMENTO),55046,55,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2017,45002,Aposentadoria prev privada,PECULIO (RECEBIDO),55047,55,2026-12-30_arthurwelle_fila-m-rendas#p19,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2017,47003,Aplicacoes de capital,DIVIDENDOS DE ACOES (DINHEIRO),55048,55,,,,,,
 2017,47004,Outros renda,RESTITUICAO OU DEVOLUCAO JUDICIAL,55049,55,,,,,,
-2017,47004,Outros renda,RESTITUICAO OU DEVOLUCAO DA PREVIDENCIA PUBLICA,55050,55,,,,,,
+2017,45001,Aposentadoria prev publica,RESTITUICAO OU DEVOLUCAO DA PREVIDENCIA PUBLICA,55050,55,2026-12-30_arthurwelle_fila-m-rendas#p23,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2017,47004,Outros renda,RESTITUICAO OU DEVOLUCAO DE CONVENIO DE SAUDE,55051,55,,,,,,
 2017,47004,Outros renda,RESTITUICAO OU DEVOLUCAO DE PLANO DE SAUDE,55051,55,,,,,,
 2017,47004,Outros renda,RESTITUICAO OU DEVOLUCAO DE MULTA DE TRANSITO,55052,55,,,,,,
@@ -39495,10 +39495,10 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,44001,Empregado,AJUDA DE CUSTO EM TRABALHO,55058,55,2026-12-24_cinthya-beneducci_despesas#p01,2026-12-24_cinthya-beneducci_despesas,"Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",MOVER,2026-12-24,45005
 2017,44001,Empregado,GANHO COM VIAGEM A TRABALHO,55058,55,2026-12-24_cinthya-beneducci_despesas#p01,2026-12-24_cinthya-beneducci_despesas,"Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",MOVER,2026-12-24,45005
 2017,45005,Transferencias transitorias,RESTITUICAO DE DINHEIRO NA COMPRA POR CARNE,55059,55,,,,,,
-2017,47003,Aplicacoes de capital,JUROS DE EMPRESTIMO,55060,55,,,,,,
+2017,47002,Emprestimos,JUROS DE EMPRESTIMO,55060,55,2026-12-30_arthurwelle_fila-m-rendas#p16,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47003
 2017,47004,Outros renda,CONSORCIO (RESGATE),55061,55,,,,,,
 2017,47004,Outros renda,"13°, 14°, ETC. DE AUXILIOS E OUTROS BENEFICIOS DA PREVIDENCIA SOCIAL",55062,55,,,,,,
-2017,47004,Outros renda,"13°, 14°, ETC. SALARIO DE PENSAO ALIMENTICIA",55063,55,,,,,,
+2017,45004,Pensao aliment mesada doacao,"13°, 14°, ETC. SALARIO DE PENSAO ALIMENTICIA",55063,55,2026-12-30_arthurwelle_fila-m-rendas#p17,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2017,47004,Outros renda,"13°, 14°, ETC. SALARIO DE APOSENTADORIA PUBLICA DE OUTRO PAIS",55064,55,,,,,,
 2017,47004,Outros renda,AJUDA DE CUSTO AOS USUARIOS DO SUS,55065,55,,,,,,
 2017,47004,Outros renda,ABONO NATALINO DO BOLSA FAMILIA,55066,55,,,,,,
@@ -53604,8 +53604,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,44002,Empregador,EMPREGADOR,502005,502,2026-11-27_arthurwelle_entrada-2024#a5383,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44002,ATRIBUIR,2026-11-27,
 2024,44003,Conta propria,CONTA PROPRIA,502006,502,2026-11-27_arthurwelle_entrada-2024#a5384,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44003,ATRIBUIR,2026-11-27,
 2024,44004,Trabalho Nao remunerado,TRABALHADOR NAO REMUNERADO EM AJUDA A MEMBRO DO DOMICILIO OU PARENTE,502007,502,2026-11-27_arthurwelle_entrada-2024#a5385,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,AUXILIO/TIQUETE/CARTAO (ALIMENTACAO),503001,503,2026-11-27_arthurwelle_entrada-2024#a5386,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,AUXILIO/VALE/CARTAO (TRANSPORTE E/OU COMBUSTIVEL),503002,503,2026-11-27_arthurwelle_entrada-2024#a5387,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'AUXILIO/VALE/CARTAO TRANSPORTE E COMBUSTIVEL' (2017:54017, score 0.99), mesmo quadro",ATRIBUIR,2026-11-27,
+2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO/TIQUETE/CARTAO (ALIMENTACAO),503001,503,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
+2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO/VALE/CARTAO (TRANSPORTE E/OU COMBUSTIVEL),503002,503,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
 2024,44001,Empregado,ADICIONAL NOTURNO,503003,503,2026-11-27_arthurwelle_entrada-2024#a5388,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
 2024,44001,Empregado,ADICIONAL DE INSALUBRIDADE,503004,503,2026-11-27_arthurwelle_entrada-2024#a5389,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
 2024,45005,Transferencias transitorias,SALARIO FAMILIA,503005,503,2026-11-27_arthurwelle_entrada-2024#a5390,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 45005,ATRIBUIR,2026-11-27,
@@ -53613,34 +53613,34 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,44001,Empregado,HORA EXTRA,503007,503,2026-11-27_arthurwelle_entrada-2024#a5392,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001; quadro sem correspondência no mapa,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,AUXILIO-CRECHE,503008,503,2026-11-27_arthurwelle_entrada-2024#a5393,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,AUXILIO PARA QUALIFICACAO,503009,503,2026-11-27_arthurwelle_entrada-2024#a5394,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'AUXILIO A QUALIFICACAO' (2017:54020, score 0.97), mesmo quadro",ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,AUXILIO PARA PLANO MEDICO,503010,503,2026-11-27_arthurwelle_entrada-2024#a5395,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,AUXILIO-MORADIA,503011,503,2026-11-27_arthurwelle_entrada-2024#a5396,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
+2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO PARA PLANO MEDICO,503010,503,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
+2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO-MORADIA,503011,503,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
 2024,47004,Outros renda,CESTA BASICA (EM DINHEIRO),503012,503,2026-11-27_arthurwelle_entrada-2024#a5397,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,AUXILIO/TIQUETE/CARTAO ROUPA E VESTIMENTA,503013,503,2026-11-27_arthurwelle_entrada-2024#a5398,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,AGREGADO AUXILIO ALIMENTACAO E TRANSPORTE,503014,503,2026-11-27_arthurwelle_entrada-2024#a5399,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,AUXILIO DE TRABALHO DE DIFICIL ACESSO,503015,503,2026-11-27_arthurwelle_entrada-2024#a5400,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
+2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO/TIQUETE/CARTAO ROUPA E VESTIMENTA,503013,503,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
+2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AGREGADO AUXILIO ALIMENTACAO E TRANSPORTE,503014,503,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
+2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO DE TRABALHO DE DIFICIL ACESSO,503015,503,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
 2024,47004,Outros renda,RENDIMENTO DE TRABALHOS EVENTUAIS,503016,503,2026-11-27_arthurwelle_entrada-2024#a5401,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.39)),ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,OUTROS RENDIMENTOS HABITUAIS DE TRABALHO,503017,503,2026-11-27_arthurwelle_entrada-2024#a5402,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.60)),ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,"13°, 14°, ETC. SALARIO DE TRABALHO",504001,504,2026-11-27_arthurwelle_entrada-2024#a5403,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
+2024,44001,Empregado,"13°, 14°, ETC. SALARIO DE TRABALHO",504001,504,2026-12-30_arthurwelle_fila-m-rendas#p08,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2024,44001,Empregado,FERIAS (INCLUI ABONO E ADIANTAMENTO DE FERIAS),504002,504,2026-11-27_arthurwelle_entrada-2024#a5404,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,SAQUE DO PIS/PASEP (TOTAL),504003,504,2026-11-27_arthurwelle_entrada-2024#a5405,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,SAQUE DO FGTS,504004,504,2026-11-27_arthurwelle_entrada-2024#a5406,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
+2024,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",SAQUE DO PIS/PASEP (TOTAL),504003,504,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,47004
+2024,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",SAQUE DO FGTS,504004,504,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,47004
 2024,44002,Empregador,PARTICIPACAO NOS LUCROS DE NEGOCIOS (EMPREGADOR),504005,504,2026-11-27_arthurwelle_entrada-2024#a5407,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44002,ATRIBUIR,2026-11-27,
 2024,44001,Empregado,PARTICIPACAO NOS LUCROS DE EMPRESA (EMPREGADO),504006,504,2026-11-27_arthurwelle_entrada-2024#a5408,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
-2024,44001,Empregado,AVISO PREVIO,504007,504,2026-12-24_cinthya-beneducci_despesas#p01,2026-12-24_cinthya-beneducci_despesas,"Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",MOVER,2026-12-24,47004
-2024,47004,Outros renda,ACAO JUDICIAL TRABALHISTA,504008,504,2026-11-27_arthurwelle_entrada-2024#a5410,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,44001,Empregado,INDENIZACAO TRABALHISTA,504009,504,2026-11-27_arthurwelle_entrada-2024#a5411,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
+2024,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",AVISO PREVIO,504007,504,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2024,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",ACAO JUDICIAL TRABALHISTA,504008,504,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,47004
+2024,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",INDENIZACAO TRABALHISTA,504009,504,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
 2024,44001,Empregado,DIFERENCA SALARIAL,504010,504,2026-11-27_arthurwelle_entrada-2024#a5412,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
-2024,44001,Empregado,AUXILIO FARDAMENTO,504011,504,2026-11-27_arthurwelle_entrada-2024#a5413,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001; quadro sem correspondência no mapa,ATRIBUIR,2026-11-27,
-2024,44001,Empregado,AJUDA DE CUSTO DE TRANSFERENCIA DE LOCAL DE TRABALHO,504012,504,2026-11-27_arthurwelle_entrada-2024#a5414,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
+2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO FARDAMENTO,504011,504,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
+2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AJUDA DE CUSTO DE TRANSFERENCIA DE LOCAL DE TRABALHO,504012,504,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
 2024,44001,Empregado,GANHO COM VIAGEM A TRABALHO,504013,504,2026-12-24_cinthya-beneducci_despesas#p01,2026-12-24_cinthya-beneducci_despesas,"Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",MOVER,2026-12-24,45005
-2024,44001,Empregado,REVISAO CONTRATUAL,504014,504,2026-11-27_arthurwelle_entrada-2024#a5416,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
-2024,44001,Empregado,RENDIMENTO E ABONO DO PIS/PASEP,504015,504,2026-11-27_arthurwelle_entrada-2024#a5417,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
+2024,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",REVISAO CONTRATUAL,504014,504,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2024,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RENDIMENTO E ABONO DO PIS/PASEP,504015,504,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
 2024,44001,Empregado,AGREGADO FERIAS E DECIMO TERCEIRO,504016,504,2026-11-27_arthurwelle_entrada-2024#a5418,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
 2024,44001,Empregado,PREMIO POR DESEMPENHO DE ATIVIDADE,504017,504,2026-11-27_arthurwelle_entrada-2024#a5419,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
 2024,44001,Empregado,BONIFICACAO RECEBIDA DA EMPRESA,504018,504,2026-11-27_arthurwelle_entrada-2024#a5420,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
-2024,44001,Empregado,RESCISAO CONTRATUAL,504019,504,2026-12-24_cinthya-beneducci_despesas#p01,2026-12-24_cinthya-beneducci_despesas,"Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",MOVER,2026-12-24,47004
-2024,44001,Empregado,AJUDA DE CUSTO EM TRABALHO,504020,504,2026-12-24_cinthya-beneducci_despesas#p01,2026-12-24_cinthya-beneducci_despesas,"Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001.",MOVER,2026-12-24,45005
+2024,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",RESCISAO CONTRATUAL,504019,504,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
+2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AJUDA DE CUSTO EM TRABALHO,504020,504,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,44001
 2024,44001,Empregado,ABONO SALARIAL,504021,504,2026-11-27_arthurwelle_entrada-2024#a5423,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.45); candidatos próximos em grupos diferentes),ATRIBUIR,2026-11-27,
 2024,47001,Vendas esporadicas,OUTROS RENDIMENTOS ESPORADICOS OU IRREGULARES DE TRABALHO,504022,504,2026-11-27_arthurwelle_entrada-2024#a5424,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.68)),ATRIBUIR,2026-11-27,
 2024,45005,Transferencias transitorias,BOLSA FAMILIA,505001,505,2026-11-27_arthurwelle_entrada-2024#a5425,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 45005,ATRIBUIR,2026-11-27,
@@ -53659,14 +53659,14 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,45005,Transferencias transitorias,SEGURO-DESEMPREGO,506006,506,2026-11-27_arthurwelle_entrada-2024#a5438,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 45005,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,AUXILIO-ESTIAGEM,506007,506,2026-11-27_arthurwelle_entrada-2024#a5439,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,SEGURO DEFESO,506008,506,2026-11-27_arthurwelle_entrada-2024#a5440,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,45001,Aposentadoria prev publica,AUXILIO-DOENCA DA PREVIDENCIA PUBLICA,506009,506,2026-11-27_arthurwelle_entrada-2024#a5441,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 45001,ATRIBUIR,2026-11-27,
+2024,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO-DOENCA DA PREVIDENCIA PUBLICA,506009,506,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,45001
 2024,47004,Outros renda,SALARIO-MATERNIDADE,506010,506,2026-11-27_arthurwelle_entrada-2024#a5442,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'SALARIO-MATERNIDADE (AUXILIO-MATERNIDADE)' (2017:55036, score 1.00), mesmo quadro",ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA),506011,506,2026-11-27_arthurwelle_entrada-2024#a5443,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,AUXILIO RECLUSAO,506012,506,2026-11-27_arthurwelle_entrada-2024#a5444,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.59)),ATRIBUIR,2026-11-27,
+2024,45006,"Benefícios por doença, acidente e outros riscos",ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA),506011,506,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,47004
+2024,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO RECLUSAO,506012,506,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,47004
 2024,45005,Transferencias transitorias,GARANTIA-SAFRA,506013,506,2026-11-27_arthurwelle_entrada-2024#a5445,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 45005,ATRIBUIR,2026-11-27,
 2024,45005,Transferencias transitorias,BOLSA FLORESTA,506014,506,2026-11-27_arthurwelle_entrada-2024#a5446,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 45005,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,AUXILIO-MAE GUARDIA,506015,506,2026-11-27_arthurwelle_entrada-2024#a5447,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,AUXILIO-DOENCA DA PREVIDENCIA PRIVADA,506016,506,2026-11-27_arthurwelle_entrada-2024#a5448,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
+2024,45006,"Benefícios por doença, acidente e outros riscos",AUXILIO-DOENCA DA PREVIDENCIA PRIVADA,506016,506,2026-12-30_arthurwelle_fila-m-rendas#p03,2026-12-30_arthurwelle_fila-m-rendas,Série própria do benefício por risco.,CRIAR,2026-12-30,47004
 2024,47004,Outros renda,APOSENTADORIA PUBLICA DE OUTRO PAIS,506017,506,2026-11-27_arthurwelle_entrada-2024#a5449,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,OUTROS BENEFICIOS SOCIAIS MENSAIS,506018,506,2026-11-27_arthurwelle_entrada-2024#a5450,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.60)),ATRIBUIR,2026-11-27,
 2024,45005,Transferencias transitorias,MEI RS CALAMIDADES,506019,506,2026-11-27_arthurwelle_entrada-2024#a5451,2026-11-27_arthurwelle_entrada-2024,[decisão explícita] MEI RS calamidades: auxílio governamental transitório → 45005,ATRIBUIR,2026-11-27,
@@ -53680,12 +53680,12 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,45003,Bolsa de estudo,BOLSA DE ESTUDO,507008,507,2026-11-27_arthurwelle_entrada-2024#a5459,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 45003,ATRIBUIR,2026-11-27,
 2024,46002,Aluguel de bens moveis,"ALUGUEL, USO OU EXPLORACAO DE BENS MOVEIS",507009,507,2026-11-27_arthurwelle_entrada-2024#a5460,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 46002,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,OUTROS RENDIMENTOS HABITUAIS MENSAIS,507010,507,2026-11-27_arthurwelle_entrada-2024#a5461,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'OUTROS RENDIMENTOS MENSAIS' (2017:54035, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,"13°, 14°, ETC. SALARIO DE APOSENTADORIA DO INSS",508001,508,2026-11-27_arthurwelle_entrada-2024#a5462,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,"13°, 14°, ETC. SALARIO DE PENSAO DO INSS",508002,508,2026-11-27_arthurwelle_entrada-2024#a5463,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,"13°, 14°, ETC. SALARIO DE APOSENTADORIA DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL)",508003,508,2026-11-27_arthurwelle_entrada-2024#a5464,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a '13°, 14°, ETC. SALARIO DE APOSENTADORIA (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA' (2017:55005, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,"13°, 14°, ETC. SALARIO DE PENSAO DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL)",508004,508,2026-11-27_arthurwelle_entrada-2024#a5465,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a '13°, 14°, ETC. SALARIO DE PENSAO (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA' (2017:55006, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,"13°, 14°, ETC. SALARIO DE APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA",508005,508,2026-11-27_arthurwelle_entrada-2024#a5466,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,"13°, 14°, ETC. SALARIO DE PENSAO ALIMENTICIA",508006,508,2026-11-27_arthurwelle_entrada-2024#a5467,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
+2024,45001,Aposentadoria prev publica,"13°, 14°, ETC. SALARIO DE APOSENTADORIA DO INSS",508001,508,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2024,45001,Aposentadoria prev publica,"13°, 14°, ETC. SALARIO DE PENSAO DO INSS",508002,508,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2024,45001,Aposentadoria prev publica,"13°, 14°, ETC. SALARIO DE APOSENTADORIA DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL)",508003,508,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2024,45001,Aposentadoria prev publica,"13°, 14°, ETC. SALARIO DE PENSAO DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL)",508004,508,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2024,45002,Aposentadoria prev privada,"13°, 14°, ETC. SALARIO DE APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA",508005,508,2026-12-30_arthurwelle_fila-m-rendas#p19,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
+2024,45004,Pensao aliment mesada doacao,"13°, 14°, ETC. SALARIO DE PENSAO ALIMENTICIA",508006,508,2026-12-30_arthurwelle_fila-m-rendas#p17,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2024,47004,Outros renda,"13°, 14°, ETC. SALARIO DE APOSENTADORIA PUBLICA DE OUTRO PAIS",508007,508,2026-11-27_arthurwelle_entrada-2024#a5468,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,ABONO NATALINO DO BOLSA FAMILIA,508008,508,2026-11-27_arthurwelle_entrada-2024#a5469,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,ABONO NATALINO DO BPC-LOAS,508009,508,2026-11-27_arthurwelle_entrada-2024#a5470,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.51)),ATRIBUIR,2026-11-27,
@@ -53717,7 +53717,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,47004,Outros renda,RESTITUICAO  DE SEGURO OBRIGATORIO DE MOTO,509025,509,2026-11-27_arthurwelle_entrada-2024#a5496,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO OBRIGATORIO DE MOTO' (2017:55030, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO,509026,509,2026-11-27_arthurwelle_entrada-2024#a5497,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE MOTO' (2017:55031, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,DINHEIRO ACHADO,509027,509,2026-11-27_arthurwelle_entrada-2024#a5498,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,RESTITUICAO OU DEVOLUCAO DA PREVIDENCIA PRIVADA,509028,509,2026-11-27_arthurwelle_entrada-2024#a5499,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
+2024,45002,Aposentadoria prev privada,RESTITUICAO OU DEVOLUCAO DA PREVIDENCIA PRIVADA,509028,509,2026-12-30_arthurwelle_fila-m-rendas#p22,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2024,47004,Outros renda,SEGURO-HABITACAO (RESTITUICAO),509029,509,2026-11-27_arthurwelle_entrada-2024#a5500,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,TAXA DE CONSERVACAO DE IMOVEL (RESTITUICAO),509030,509,2026-11-27_arthurwelle_entrada-2024#a5501,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,RESTITUICAO DE SEGURO-HABITACAO,509031,509,2026-11-27_arthurwelle_entrada-2024#a5502,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
@@ -53727,10 +53727,10 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,47004,Outros renda,DEVOLUCAO DE TAXA DE ESGOTO (CIA DE SANEAMENTO ESTADUAL),509035,509,2026-11-27_arthurwelle_entrada-2024#a5506,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,AUXILIO-NATALIDADE,509036,509,2026-11-27_arthurwelle_entrada-2024#a5507,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,AUXILIO-NATALIDADE (BENEFICIO EVENTUAL - LOAS),509037,509,2026-11-27_arthurwelle_entrada-2024#a5508,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,PECULIO (RECEBIDO),509038,509,2026-11-27_arthurwelle_entrada-2024#a5509,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
+2024,45002,Aposentadoria prev privada,PECULIO (RECEBIDO),509038,509,2026-12-30_arthurwelle_fila-m-rendas#p19,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2024,47003,Aplicacoes de capital,DIVIDENDOS DE ACÕES (DINHEIRO),509039,509,2026-11-27_arthurwelle_entrada-2024#a5510,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47003,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,RESTITUICAO OU DEVOLUCAO JUDICIAL,509040,509,2026-11-27_arthurwelle_entrada-2024#a5511,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,RESTITUICAO OU DEVOLUCAO DA PREVIDENCIA PUBLICA,509041,509,2026-11-27_arthurwelle_entrada-2024#a5512,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
+2024,45001,Aposentadoria prev publica,RESTITUICAO OU DEVOLUCAO DA PREVIDENCIA PUBLICA,509041,509,2026-12-30_arthurwelle_fila-m-rendas#p23,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2024,47004,Outros renda,RESTITUICAO OU DEVOLUCAO DE PLANO DE SAUDE,509042,509,2026-11-27_arthurwelle_entrada-2024#a5513,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,RESTITUICAO OU DEVOLUCAO DE MULTA DE TRANSITO,509043,509,2026-11-27_arthurwelle_entrada-2024#a5514,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,PRESENTE EM DINHEIRO (ESPORADICO),509044,509,2026-11-27_arthurwelle_entrada-2024#a5515,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,

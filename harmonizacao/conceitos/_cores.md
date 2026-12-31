@@ -27,13 +27,13 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 39. Servicos_pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 0/8/0 | az 0/0/0 | az 0/0/0 | 4 |
 | 4. Cocos, castanhas e nozes | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 40. Despesas_diversas | az 0/0/0 | az 0/0/0 | ve 9/0/0 | az 0/0/0 | am 1/0/0 | az 0/0/0 | 7 |
-| 41. Outras_despesas_correntes | az 0/0/11 | az 0/0/7 | am 0/4/0 | az 1/0/0 | az 0/1/6 | az 0/0/8 | 86 |
+| 41. Outras_despesas_correntes | az 0/0/3 | az 0/0/5 | am 0/4/0 | az 1/0/0 | az 0/1/6 | az 0/0/8 | 86 |
 | 42. Aumento_do_ativo | az 0/0/0 | az 0/0/0 | az 0/0/9 | az 0/0/6 | az 0/0/0 | az 0/0/0 | 100 |
 | 43. Diminuicao_do_passivo | ve 40/0/0 | az 0/0/0 | ve 40/0/0 | az 0/0/0 | az 0/0/12 | az 0/0/17 | 100 |
-| 44. Rendimento_do_trabalho | az 0/0/43 | az 0/0/35 | ve 9/2/10 | az 0/0/20 | az 0/0/30 | az 0/0/40 | 100 |
-| 45. Transferencia | ve 0/6/49 | az 0/0/27 | ve 9/5/22 | az 0/0/33 | am 0/5/42 | az 0/0/69 | 100 |
+| 44. Rendimento_do_trabalho | az 0/0/20 | az 0/0/7 | ve 35/0/5 | az 0/0/21 | az 0/0/6 | az 0/0/17 | 100 |
+| 45. Transferencia | am 0/5/10 | az 0/0/6 | ve 10/6/10 | az 0/0/17 | am 0/3/14 | az 0/0/29 | 100 |
 | 46. Rendimento_de_aluguel | az 0/0/0 | az 0/0/60 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 47. Outros_rendimentos | am 5/0/38 | az 0/0/30 | am 5/4/11 | az 0/0/19 | ve 6/0/28 | az 0/0/42 | 100 |
+| 47. Outros_rendimentos | ve 6/0/8 | az 0/0/9 | am 4/5/4 | az 0/0/8 | ve 7/0/10 | az 0/0/22 | 100 |
 | 5. Farinhas, féculas e massas | am 4/0/0 | az 0/0/0 | am 4/0/0 | az 0/0/0 | az 0/1/0 | az 0/0/1 | 0 |
 | 6. Panificados | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 7. Carnes | az 0/0/0 | az 0/0/0 | az 1/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -80,13 +80,13 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | Servicos_pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 0/8/0 | az 0/0/0 | az 0/0/0 | 4 |
 | 4.1 Cocos | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | Despesas_diversas | az 0/0/0 | az 0/0/0 | ve 9/0/0 | az 0/0/0 | am 1/0/0 | az 0/0/0 | 7 |
-| Outras_despesas_correntes | az 0/0/11 | az 0/0/7 | am 0/4/0 | az 1/0/0 | az 0/1/6 | az 0/0/8 | 86 |
+| Outras_despesas_correntes | az 0/0/3 | az 0/0/5 | am 0/4/0 | az 1/0/0 | az 0/1/6 | az 0/0/8 | 86 |
 | Aumento_do_ativo | az 0/0/0 | az 0/0/0 | az 0/0/9 | az 0/0/6 | az 0/0/0 | az 0/0/0 | 100 |
 | Diminuicao_do_passivo | ve 40/0/0 | az 0/0/0 | ve 40/0/0 | az 0/0/0 | az 0/0/12 | az 0/0/17 | 100 |
-| Rendimento_do_trabalho | az 0/0/43 | az 0/0/35 | ve 9/2/10 | az 0/0/20 | az 0/0/30 | az 0/0/40 | 100 |
-| Transferencia | ve 0/6/49 | az 0/0/27 | ve 9/5/22 | az 0/0/33 | am 0/5/42 | az 0/0/69 | 100 |
+| Rendimento_do_trabalho | az 0/0/20 | az 0/0/7 | ve 35/0/5 | az 0/0/21 | az 0/0/6 | az 0/0/17 | 100 |
+| Transferencia | am 0/5/10 | az 0/0/6 | ve 10/6/10 | az 0/0/17 | am 0/3/14 | az 0/0/29 | 100 |
 | Rendimento_de_aluguel | az 0/0/0 | az 0/0/60 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| Outros_rendimentos | am 5/0/38 | az 0/0/30 | am 5/4/11 | az 0/0/19 | ve 6/0/28 | az 0/0/42 | 100 |
+| Outros_rendimentos | ve 6/0/8 | az 0/0/9 | am 4/5/4 | az 0/0/8 | ve 7/0/10 | az 0/0/22 | 100 |
 | 5.1 Farinhas | ve 14/10/0 | az 0/0/1 | ve 20/0/0 | az 1/0/0 | am 1/0/0 | az 0/0/0 | 0 |
 | 5.2 Féculas | ve 56/8/0 | az 0/0/0 | ve 0/9/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 5.3 Massas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | am 0/1/0 | az 0/0/1 | 0 |
@@ -413,32 +413,35 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 40005 Imoveis de uso ocasional | az 0/0/0 | az 0/0/0 | ve 39/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/1 | 22 |
 | 40006 Outras despesas diversas | az 0/0/8 | az 0/0/0 | ve 99/7/0 | az 0/0/0 | az 0/0/1 | az 0/0/2 | 100 |
 | 40007 Apostas on-line (bets e jogos de azar o | — 0/0/0 | — 0/0/0 | — 0/0/0 | — 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 41001 Impostos | az 0/0/45 | az 0/0/71 | am 0/4/0 | az 0/0/59 | az 0/0/0 | az 0/0/6 | 92 |
-| 41002 Contribuicoes trabalhistas | az 0/0/17 | az 0/0/49 | az 0/0/6 | az 0/0/4 | az 0/0/0 | az 0/0/0 | 94 |
+| 41001 Impostos | az 0/0/9 | az 0/0/26 | am 0/4/0 | az 0/0/0 | az 0/0/0 | az 0/0/6 | 97 |
+| 41002 Contribuicoes trabalhistas | az 0/0/24 | az 0/0/14 | az 0/0/6 | az 0/0/4 | az 0/0/0 | az 0/0/0 | 94 |
 | 41003 Servicos bancarios | az 0/0/0 | az 0/0/0 | am 0/4/4 | am 0/3/3 | am 0/4/4 | az 0/0/6 | 100 |
 | 41004 Pensoes mesadas e doacoes | az 0/0/10 | az 0/0/18 | az 0/0/0 | am 0/3/0 | ve 0/8/8 | az 0/0/8 | 42 |
 | 41005 Previdencia privada | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 41006 Outras despesas | az 0/0/18 | az 0/0/23 | ve 14/19/18 | am 4/0/85 | ve 28/0/20 | az 0/0/13 | 89 |
+| 41006 Outras despesas | az 0/0/18 | az 0/0/23 | ve 14/19/18 | ve 27/0/13 | ve 28/0/20 | az 0/0/13 | 52 |
 | 42001 Imovel aquisicao | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 42002 Jazigo e sepultura (construcao, reforma | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 42003 Outros investimentos | az 0/0/0 | az 0/0/0 | az 0/0/50 | az 0/0/33 | az 0/0/0 | az 0/0/0 | 100 |
 | 43001 Emprestimo e carne | ve 44/0/0 | az 0/0/0 | ve 60/0/0 | az 0/0/0 | az 0/0/17 | az 0/0/20 | 100 |
 | 43002 Prestacao de imovel | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 44001 Empregado | az 0/0/75 | az 0/0/38 | ve 10/2/9 | az 0/0/15 | az 0/0/30 | az 0/0/38 | 100 |
+| 44001 Empregado | az 0/0/50 | az 0/0/0 | ve 43/0/4 | ve 21/0/21 | ve 32/0/0 | az 0/0/11 | 100 |
 | 44002 Empregador | az 0/0/0 | az 0/0/50 | az 0/0/50 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 44003 Conta propria | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 44004 Trabalho Nao remunerado | — 0/0/0 | — 0/0/0 | az 0/0/0 | az 0/0/57 | az 0/0/67 | az 0/0/80 | 100 |
-| 45001 Aposentadoria prev publica | az 0/0/150 | az 0/0/67 | az 0/0/78 | az 0/0/85 | az 0/0/117 | az 0/0/117 | 100 |
-| 45002 Aposentadoria prev privada | az 0/0/0 | az 0/0/50 | az 0/0/0 | az 0/0/12 | az 0/0/75 | az 0/0/75 | 100 |
+| 44005 Auxílios do empregador (alimentação, tr | — 0/0/0 | az 0/0/0 | ve 36/8/0 | ve 0/13/0 | ve 0/17/0 | az 0/0/0 | 100 |
+| 45001 Aposentadoria prev publica | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 45002 Aposentadoria prev privada | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 45003 Bolsa de estudo | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 45004 Pensao aliment mesada doacao | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/33 | az 0/0/25 | az 0/0/25 | 100 |
-| 45005 Transferencias transitorias | ve 0/8/40 | az 0/0/40 | ve 14/8/29 | az 0/0/46 | ve 0/6/34 | az 0/0/63 | 100 |
+| 45004 Pensao aliment mesada doacao | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/33 | az 0/0/0 | az 0/0/0 | 100 |
+| 45005 Transferencias transitorias | ve 0/12/27 | az 0/0/17 | ve 18/10/18 | az 0/0/45 | ve 0/6/23 | az 0/0/55 | 100 |
+| 45006 Benefícios por doença, acidente e outro | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 46001 Aluguel de bens imoveis | az 0/0/0 | az 0/0/75 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 46002 Aluguel de bens moveis | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 47001 Vendas esporadicas | az 0/0/0 | az 0/0/0 | am 0/2/0 | am 0/2/2 | az 0/0/2 | az 0/0/22 | 100 |
-| 47002 Emprestimos | az 0/0/60 | az 0/0/0 | az 0/0/0 | az 0/0/40 | az 0/0/50 | az 0/0/0 | 100 |
-| 47003 Aplicacoes de capital | az 0/0/20 | az 0/0/29 | ve 20/0/4 | ve 21/0/0 | az 0/0/9 | az 0/0/0 | 100 |
-| 47004 Outros renda | ve 7/0/52 | az 0/0/58 | ve 16/11/36 | az 0/0/55 | ve 11/0/52 | az 0/0/58 | 100 |
+| 47001 Vendas esporadicas | az 0/0/0 | az 0/0/0 | am 0/2/0 | am 0/2/0 | az 0/0/2 | az 0/0/22 | 100 |
+| 47002 Emprestimos | az 0/0/20 | az 0/0/0 | az 0/0/0 | az 0/0/20 | az 0/0/0 | az 0/0/0 | 100 |
+| 47003 Aplicacoes de capital | az 0/0/0 | az 0/0/9 | ve 20/0/4 | ve 21/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 47004 Outros renda | ve 10/0/10 | az 0/0/27 | ve 15/11/19 | az 0/0/29 | ve 17/0/25 | az 0/0/40 | 100 |
+| 47005 PIS/PASEP, abono, FGTS, rescisão e inde | az 0/0/0 | az 0/0/0 | ve 0/27/11 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 48001 Bens para animais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 48002 Serviços para animais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 88888 Inventário | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | — 0/0/0 | 0 |
