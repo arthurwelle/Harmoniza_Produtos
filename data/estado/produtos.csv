@@ -1655,7 +1655,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,33004,Calcados e apetrechos,BONE,4012,40,2026-10-16_claude-v4_vestuario-transporte-saude#p06,2026-10-16_claude-v4_vestuario-transporte-saude,"As outras edições põem os mesmos produtos em 33004, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,40006
 1987,33004,Calcados e apetrechos,VISEIRA,4013,40,2026-10-16_claude-v4_vestuario-transporte-saude#p06,2026-10-16_claude-v4_vestuario-transporte-saude,"As outras edições põem os mesmos produtos em 33004, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,40006
 1987,33004,Calcados e apetrechos,PALMILHA COMUM,4014,40,,,,,,
-1987,40006,Outras despesas diversas,PULSEIRA PARA RELOGIO,4015,40,,,,,,
+1987,39004,Consertos de artigos pessoais,PULSEIRA PARA RELOGIO,4015,40,2026-12-31_arthurwelle_fila-m-3#p26,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,40006
 1987,32003,Mobiliarios e artigos do lar,MOLDURA PARA RETRATO OU FOTO,4016,40,,,,,,
 1987,32003,Mobiliarios e artigos do lar,PORTA-RETRATO,4016,40,,,,,,
 1987,40004,Servicos profissionais,DOCUMENTAÇÃO (CARTEIRA DE SAUDE),4017,40,2026-11-19_claude-v4_edicoes-drive-cynthia#p04,2026-11-19_claude-v4_edicoes-drive-cynthia,Revisão humana (Cynthia) aplicada na planilha e ainda não incorporada ao repositório; pela ADR 0008 a edição humana prevalece sobre a decisão da IA.,MOVER,2026-11-19,40006
@@ -1673,8 +1673,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,40006,Outras despesas diversas,ADESIVO PLASTICO OU PANFLETO,4022,40,,,,,,
 1987,40006,Outras despesas diversas,PANFLETO OU ADESIVO PLASTICO,4022,40,,,,,,
 1987,40006,Outras despesas diversas,MOEDAS,4023,40,,,,,,
-1987,40006,Outras despesas diversas,CAIXINHA OU GORJETA,4024,40,,,,,,
-1987,40006,Outras despesas diversas,GORJETA OU CAIXINHA,4024,40,,,,,,
+1987,41004,Pensoes mesadas e doacoes,CAIXINHA OU GORJETA,4024,40,2026-12-31_arthurwelle_fila-m-3#p10,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,40006
+1987,41004,Pensoes mesadas e doacoes,GORJETA OU CAIXINHA,4024,40,2026-12-31_arthurwelle_fila-m-3#p10,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,40006
 1987,38001,Brinquedos e jogos,ALBUM DE SELOS,4025,40,2026-12-30_arthurwelle_fila-m-consumo#p010,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,40006
 1987,38001,Brinquedos e jogos,SELOS (HOBBY),4025,40,2026-12-30_arthurwelle_fila-m-consumo#p010,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,40006
 1987,40006,Outras despesas diversas,BATERIA PARA RELOGIO,4026,40,,,,,,
@@ -1719,7 +1719,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,33006,Tecidos e armarinhos,CORDÃO (BARBANTE),4052,40,2026-10-16_claude-v3_vestuario-transporte-higiene-saude#p03,2026-10-16_claude-v3_vestuario-transporte-higiene-saude,"Outlier pontual: os mesmos produtos estão em 33006 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 40006, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 33006) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005.",MOVER,2026-10-16,40006
 1987,33004,Calcados e apetrechos,SALTO PARA CALÇADO,4053,40,,,,,,
 1987,33004,Calcados e apetrechos,TINTA PARA CALÇADO,4054,40,,,,,,
-1987,37005,Artigos escolares,ALBUM COM FOTOGRAFIAS (NÃO CERIMONIA FAMILIAR),4055,40,2026-11-19_claude-v4_edicoes-drive-cynthia#p02,2026-11-19_claude-v4_edicoes-drive-cynthia,Revisão humana (Cynthia) aplicada na planilha e ainda não incorporada ao repositório; pela ADR 0008 a edição humana prevalece sobre a decisão da IA.,MOVER,2026-11-19,40006
+1987,38005,Outras recreações,ALBUM COM FOTOGRAFIAS (NÃO CERIMONIA FAMILIAR),4055,40,2026-12-31_arthurwelle_fila-m-3#p29,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,37005
 1987,40006,Outras despesas diversas,QUEIMA DE PEÇAS DE ARGILA,4056,40,,,,,,
 1987,40006,Outras despesas diversas,USO DIORF (BNHPBC),4097,40,,,,,,
 1987,40006,Outras despesas diversas,AGREGADO,4098,40,,,,,,
@@ -2143,7 +2143,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,34007,Outros transporte,SEGURO OBRIGATORIO DE VEICULO,5003,50,2026-10-16_claude-v4_vestuario-transporte-saude#p11,2026-10-16_claude-v4_vestuario-transporte-saude,Seguro obrigatório e voluntário estão em 34007 em 2002-2017 e no IBGE (Transporte > Outras); seguro não é manutenção. Gás veicular em 34007 em 2008/2017.,MOVER,2026-10-16,34004
 1987,41001,Impostos,IMPOSTO SOBRE PROPRIEDADE DE VEICULOS AUTOMOTORES (IPVA),5004,50,2026-12-24_cinthya-beneducci_despesas#p03,2026-12-24_cinthya-beneducci_despesas,"Impostos: o IPVA é imposto sobre a propriedade de veículos e está em 41001 em 2002, 2008, 2017 e 2024. Em 1987 e 1995 estava em 34004 (Manutenção de veículo). A ação alinha a série. O oficial classifica o IPVA em Impostos (2008 faixa 12.1; 2017 Nivel_3 Impostos).",MOVER,2026-12-24,34004
 1987,41001,Impostos,IPVA (IMPOSTO SOBRE PROPRIEDADE DE VEICULO),5004,50,2026-12-24_cinthya-beneducci_despesas#p03,2026-12-24_cinthya-beneducci_despesas,"Impostos: o IPVA é imposto sobre a propriedade de veículos e está em 41001 em 2002, 2008, 2017 e 2024. Em 1987 e 1995 estava em 34004 (Manutenção de veículo). A ação alinha a série. O oficial classifica o IPVA em Impostos (2008 faixa 12.1; 2017 Nivel_3 Impostos).",MOVER,2026-12-24,34004
-1987,34004,Manutencao de veiculo proprio,ASSOCIAÇÃO DE ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA),5005,50,,,,,,
+1987,34007,Outros transporte,ASSOCIAÇÃO DE ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA),5005,50,2026-12-31_arthurwelle_fila-m-3#p05,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,34004
 1987,34007,Outros transporte,SEGURO VOLUNTARIO PARA VEICULO,5006,50,2026-12-28_arthurwelle_incorpora-pr2-pr3#p08,2026-12-28_arthurwelle_incorpora-pr2-pr3,"Vem do p15 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada).",MOVER,2026-12-28,34004
 1987,34009,Estacionamento e vaga cativa de estacionamento,VAGA DE ESTACIONAMENTO DE VEICULO,5007,50,,,,,,
 1987,34009,Estacionamento e vaga cativa de estacionamento,VAGAS CATIVAS DE ESTACIONAMENTO DE VEICULO,5007,50,,,,,,
@@ -3682,10 +3682,10 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,12202,Doce de fruta,DOCE DE ABOBORA,6734,67,2026-12-28_arthurwelle_fila-revisao#p47,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,12204
 1987,12202,Doce de fruta,DOCE DE BATATA DOCE,6735,67,2026-12-28_arthurwelle_fila-revisao#p47,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,12204
 1987,12201,Doce a base de leite,BRIGADEIRO,6736,67,,,,,,
-1987,12201,Doce a base de leite,BOMBA DE QUALQUER TIPO,6737,67,,,,,,
+1987,12204,Outros doces,BOMBA DE QUALQUER TIPO,6737,67,2026-12-31_arthurwelle_fila-m-3#p08,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12201
 1987,12204,Outros doces,MIL FOLHAS,6738,67,,,,,,
-1987,12201,Doce a base de leite,QUEIJADA,6739,67,,,,,,
-1987,12201,Doce a base de leite,QUEIJADINHA,6739,67,,,,,,
+1987,12204,Outros doces,QUEIJADA,6739,67,2026-12-31_arthurwelle_fila-m-3#p27,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12201
+1987,12204,Outros doces,QUEIJADINHA,6739,67,2026-12-31_arthurwelle_fila-m-3#p27,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12201
 1987,12201,Doce a base de leite,DOCE DE QUEIJO,6740,67,,,,,,
 1987,12204,Outros doces,CAÇAROLA ITALIANA,6741,67,,,,,,
 1987,12204,Outros doces,DOCE A BASE DE OVOS,6741,67,,,,,,
@@ -3731,7 +3731,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,12204,Outros doces,OVO DE PASCOA,6758,67,2026-12-30_arthurwelle_fila-m-consumo#p221,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,12201
 1987,12204,Outros doces,DOCE TORRONE,6759,67,,,,,,
 1987,12204,Outros doces,TORRONE,6759,67,,,,,,
-1987,12204,Outros doces,ARROZ-DOCE,6760,67,,,,,,
+1987,12201,Doce a base de leite,ARROZ-DOCE,6760,67,2026-12-31_arthurwelle_fila-m-3#p04,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
 1987,12303,"Mel, própolis e geleia real",PROPOLIS,6761,67,2026-12-28_arthurwelle_fila-revisao#p48,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,12204
 1987,13102,Sal refinado,SAL E CONDIMENTOS,6800,68,,,,,,
 1987,13102,Sal refinado,SAL IODADO,6801,68,,,,,,
@@ -3960,8 +3960,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,08102,Outras vísceras bovinas,FATO DE BOI,6924,69,,,,,,
 1987,08102,Outras vísceras bovinas,TRIPA DE BOI,6924,69,,,,,,
 1987,08101,Bovina Fígado,FIGADO DE BOI,6925,69,,,,,,
-1987,07203,Carne moída,CUPIM,6926,69,,,,,,
-1987,07203,Carne moída,CUPIM DE BOI,6926,69,,,,,,
+1987,07209,Cupim,CUPIM,6926,69,2026-12-31_arthurwelle_fila-m-3#p19,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,07203
+1987,07209,Cupim,CUPIM DE BOI,6926,69,2026-12-31_arthurwelle_fila-m-3#p19,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,07203
 1987,08102,Outras vísceras bovinas,LINGUA DE BOI,6927,69,,,,,,
 1987,08102,Outras vísceras bovinas,RABADA DE BOI,6928,69,,,,,,
 1987,08102,Outras vísceras bovinas,RABO DE BOI,6928,69,,,,,,
@@ -4036,8 +4036,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,07602,Carnes de outros animais,LEBRE VIVA,6965,69,,,,,,
 1987,07602,Carnes de outros animais,CARNE DE PREA,6966,69,,,,,,
 1987,07602,Carnes de outros animais,PREA VIVA,6967,69,,,,,,
-1987,07208,Outras carnes bovinas de segunda,CARNE MARICA DE BOI,6968,69,,,,,,
-1987,07208,Outras carnes bovinas de segunda,MARICA DE BOI,6968,69,,,,,,
+1987,07205,Músculo,CARNE MARICA DE BOI,6968,69,2026-12-31_arthurwelle_fila-m-3#p07,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07208
+1987,07205,Músculo,MARICA DE BOI,6968,69,2026-12-31_arthurwelle_fila-m-3#p07,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07208
 1987,07208,Outras carnes bovinas de segunda,BAÇO DE BOI,6969,69,,,,,,
 1987,07208,Outras carnes bovinas de segunda,PASSARINHA DE BOI,6969,69,,,,,,
 1987,07506,Outras carnes suínas salgadas e embutidos,BAÇO DE PORCO,6970,69,,,,,,
@@ -4121,8 +4121,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,09103,Corvina fresca,PEIXE INTEIRO DENTUDA,7031,70,,,,,,
 1987,09103,Corvina fresca,PEIXE EM POSTAS CORVINA,7032,70,,,,,,
 1987,09103,Corvina fresca,PEIXE EM FILE FRESCO CORVINA,7033,70,,,,,,
-1987,09109,Outros pescados de água salgada,PEIXE SALGADO CORVINA,7034,70,,,,,,
-1987,09109,Outros pescados de água salgada,PEIXE EM FILE CONGELADO CORVINA,7035,70,,,,,,
+1987,09103,Corvina fresca,PEIXE SALGADO CORVINA,7034,70,2026-12-31_arthurwelle_fila-m-3#p16,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,09109
+1987,09103,Corvina fresca,PEIXE EM FILE CONGELADO CORVINA,7035,70,2026-12-31_arthurwelle_fila-m-3#p14,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,09109
 1987,09109,Outros pescados de água salgada,PEIXE INTEIRO CASTANHA,7041,70,,,,,,
 1987,09109,Outros pescados de água salgada,PEIXE EM POSTAS CASTANHA,7042,70,,,,,,
 1987,09109,Outros pescados de água salgada,PEIXE EM FILE FRESCO CASTANHA,7043,70,,,,,,
@@ -4262,9 +4262,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,09108,Sardinha fresca,PEIXE INTEIRO SARDINHA VERDADEIRA,7111,71,,,,,,
 1987,09108,Sardinha fresca,PEIXE EM POSTAS SARDINHA,7112,71,,,,,,
 1987,09108,Sardinha fresca,PEIXE EM FILE FRESCO SARDINHA,7113,71,,,,,,
-1987,09107,Sardinha em conserva,PEIXE SALGADO SARDINHA,7114,71,,,,,,
-1987,09107,Sardinha em conserva,PEIXE EM FILE CONGELADO SARDINHA,7115,71,,,,,,
-1987,09107,Sardinha em conserva,PEIXE DEFUMADO SARDINHA,7116,71,,,,,,
+1987,09110,Sardinha salgada,PEIXE SALGADO SARDINHA,7114,71,2026-12-31_arthurwelle_fila-m-3#p25,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09107
+1987,09108,Sardinha fresca,PEIXE EM FILE CONGELADO SARDINHA,7115,71,2026-12-31_arthurwelle_fila-m-3#p15,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,09107
+1987,09108,Sardinha fresca,PEIXE DEFUMADO SARDINHA,7116,71,2026-12-31_arthurwelle_fila-m-3#p20,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,09107
 1987,09109,Outros pescados de água salgada,PEIXE INTEIRO ARIACO,7121,71,,,,,,
 1987,09109,Outros pescados de água salgada,PEIXE INTEIRO ARICO,7121,71,,,,,,
 1987,09109,Outros pescados de água salgada,PEIXE INTEIRO ARIECO,7121,71,,,,,,
@@ -5897,16 +5897,16 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,09201,Pescados de água doce,PEIXE EM FILE FRESCO SAIRU,8423,84,,,,,,
 1987,09201,Pescados de água doce,PEIXE SALGADO SAIRU,8424,84,,,,,,
 1987,09201,Pescados de água doce,PEIXE EM FILE CONGELADO SAIRU,8425,84,,,,,,
-1987,09201,Pescados de água doce,CAMARÃO BRAÇO FORTE (AGUA DOCE),8431,84,,,,,,
-1987,09201,Pescados de água doce,CAMARÃO CASTANHO (AGUA DOCE),8431,84,,,,,,
-1987,09201,Pescados de água doce,CAMARÃO DE AGUA DOCE,8431,84,,,,,,
-1987,09201,Pescados de água doce,CAMARÃO LAGOSTA (AGUA DOCE),8431,84,,,,,,
-1987,09201,Pescados de água doce,CAMARÃO ZABUMBA (AGUA DOCE),8431,84,,,,,,
-1987,09201,Pescados de água doce,PITU (CAMARÃO DE AGUA DOCE),8431,84,,,,,,
-1987,09201,Pescados de água doce,ZABUMBA,8431,84,,,,,,
-1987,09201,Pescados de água doce,CAMARÃO DE AGUA DOCE SEM CASCA,8432,84,,,,,,
+1987,09202,Camarão de água doce,CAMARÃO BRAÇO FORTE (AGUA DOCE),8431,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09201
+1987,09202,Camarão de água doce,CAMARÃO CASTANHO (AGUA DOCE),8431,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09201
+1987,09202,Camarão de água doce,CAMARÃO DE AGUA DOCE,8431,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09201
+1987,09202,Camarão de água doce,CAMARÃO LAGOSTA (AGUA DOCE),8431,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09201
+1987,09202,Camarão de água doce,CAMARÃO ZABUMBA (AGUA DOCE),8431,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09201
+1987,09202,Camarão de água doce,PITU (CAMARÃO DE AGUA DOCE),8431,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09201
+1987,09202,Camarão de água doce,ZABUMBA,8431,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09201
+1987,09202,Camarão de água doce,CAMARÃO DE AGUA DOCE SEM CASCA,8432,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09201
 1987,09201,Pescados de água doce,CODIGO TRUNCADO,8433,84,,,,,,
-1987,09201,Pescados de água doce,CAMARÃO DE AGUA DOCE SALGADO,8434,84,,,,,,
+1987,09202,Camarão de água doce,CAMARÃO DE AGUA DOCE SALGADO,8434,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09201
 1987,09201,Pescados de água doce,CODIGO TRUNCADO,8435,84,,,,,,
 1987,09201,Pescados de água doce,AIAÇA,8441,84,,,,,,
 1987,09201,Pescados de água doce,AIUÇA,8441,84,,,,,,
@@ -6581,8 +6581,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,07503,Salsicha,SALSICHA (VAREJO),9271,92,,,,,,
 1987,07601,Linguiça,LINGUIÇA (PACOTE),9272,92,,,,,,
 1987,07601,Linguiça,LINGUIÇA (VAREJO),9272,92,,,,,,
-1987,07601,Linguiça,SALSICHÃO (PACOTE),9273,92,,,,,,
-1987,07601,Linguiça,SALSICHÃO (VAREJO),9273,92,,,,,,
+1987,07503,Salsicha,SALSICHÃO (PACOTE),9273,92,2026-12-31_arthurwelle_fila-m-3#p24,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07601
+1987,07503,Salsicha,SALSICHÃO (VAREJO),9273,92,2026-12-31_arthurwelle_fila-m-3#p24,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07601
 1987,07601,Linguiça,CHOURIÇO,9274,92,,,,,,
 1987,07601,Linguiça,CODEGUIM,9275,92,,,,,,
 1987,07601,Linguiça,PAIO,9275,92,,,,,,
@@ -6873,7 +6873,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,16104,Refeição pronta,MILHO VERDE COZIDO,9464,94,,,,,,
 1987,16104,Refeição pronta,BATATA FRITA,9465,94,,,,,,
 1987,16104,Refeição pronta,ACARAJE EM CAIXA,9466,94,,,,,,
-1987,16104,Refeição pronta,ANGU DE MILHO,9467,94,,,,,,
+1987,05202,Fubá e creme de milho,ANGU DE MILHO,9467,94,2026-12-31_arthurwelle_fila-m-3#p03,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,16104
 1987,16104,Refeição pronta,PEIXE FRITO,9468,94,,,,,,
 1987,16104,Refeição pronta,MUNGUNZA,9469,94,,,,,,
 1987,16104,Refeição pronta,MUNGUZA,9469,94,,,,,,
@@ -8115,7 +8115,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,36009,Material de tratamento,GEL REDUTOR DE GORDURA,2977,29,,,,,,
 1995,36009,Material de tratamento,DUCHA DE BORRACHA (PRODUTO FARMACEUTICO),2978,29,,,,,,
 1995,36001,Remedios,NENE DENTE (MEDICAMENTO PARA GENGIVA),2979,29,2026-12-30_arthurwelle_fila-m-consumo#p022,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,36010
-1995,36009,Material de tratamento,ÓLEO PARA ASSADURA,2980,29,,,,,,
+1995,36001,Remedios,ÓLEO PARA ASSADURA,2980,29,2026-12-31_arthurwelle_fila-m-3#p34,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,36009
 1995,36009,Material de tratamento,LÍQUIDO PARA CONTRASTE (EXAME),2981,29,,,,,,
 1995,36009,Material de tratamento,MANTEIGA DE CACAU,2982,29,,,,,,
 1995,36010,Outras assistencia saude,AGREGADO 18,2998,29,,,,,,
@@ -8192,7 +8192,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,38003,Periodicos livros e revistas,LIVRO NÃO DIDÁTICO,3204,32,,,,,,
 1995,38003,Periodicos livros e revistas,"ASSINATURA DE PERIÓDICO INFORMATATIVO (JORNAL, REVISTA, ETC.)",3205,32,,,,,,
 1995,37005,Artigos escolares,FOTOCÓPIA,3206,32,2026-12-24_cinthya-beneducci_despesas-diversas#p02,2026-12-24_cinthya-beneducci_despesas-diversas,"Artigos escolares: fotocópia, pasta suspensa e cartão de aniversário, natal e postal são papelaria e material de escritório, do mesmo tipo dos itens que as outras edições já têm em 37005. As 5 células (1995, 2002, 2017 e 2024) ainda estavam em 40006.",MOVER,2026-12-24,40006
-1995,37005,Artigos escolares,ALBUM DE FOTOGRAFIAS (EXCETO DE CERIMÔNIA FAMILIAR),3207,32,2026-11-19_claude-v4_edicoes-drive-cynthia#p02,2026-11-19_claude-v4_edicoes-drive-cynthia,Revisão humana (Cynthia) aplicada na planilha e ainda não incorporada ao repositório; pela ADR 0008 a edição humana prevalece sobre a decisão da IA.,MOVER,2026-11-19,40006
+1995,38005,Outras recreações,ALBUM DE FOTOGRAFIAS (EXCETO DE CERIMÔNIA FAMILIAR),3207,32,2026-12-31_arthurwelle_fila-m-3#p29,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,37005
 1995,37005,Artigos escolares,PASTA PLÁSTICA (EXCETO ESCOLAR),3208,32,2026-11-19_claude-v4_edicoes-drive-cynthia#p02,2026-11-19_claude-v4_edicoes-drive-cynthia,Revisão humana (Cynthia) aplicada na planilha e ainda não incorporada ao repositório; pela ADR 0008 a edição humana prevalece sobre a decisão da IA.,MOVER,2026-11-19,40006
 1995,37005,Artigos escolares,MASSA DE MODELAR,3209,32,,,,,,
 1995,37005,Artigos escolares,FICHÁRIO DE CARTAS,3210,32,2026-11-19_claude-v4_edicoes-drive-cynthia#p02,2026-11-19_claude-v4_edicoes-drive-cynthia,Revisão humana (Cynthia) aplicada na planilha e ainda não incorporada ao repositório; pela ADR 0008 a edição humana prevalece sobre a decisão da IA.,MOVER,2026-11-19,40006
@@ -8597,7 +8597,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,34004,Manutencao de veiculo proprio,LIMPA-PARA-BRISA,4316,43,,,,,,
 1995,34004,Manutencao de veiculo proprio,PINTURA (MATERIAL + MÃO-DE-OBRA) DE VEÍCULO,4317,43,,,,,,
 1995,34004,Manutencao de veiculo proprio,CERA,4318,43,,,,,,
-1995,34007,Outros transporte,CAPACETE DE MOTOQUEIRO,4319,43,,,,,,
+1995,34004,Manutencao de veiculo proprio,CAPACETE DE MOTOQUEIRO,4319,43,2026-12-31_arthurwelle_fila-m-3#p12,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,34007
 1995,34004,Manutencao de veiculo proprio,TINTA (VEÍCULO),4320,43,2026-12-30_arthurwelle_fila-m-consumo#p243,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,34007
 1995,34004,Manutencao de veiculo proprio,CARGA DE BATERIA,4321,43,,,,,,
 1995,34004,Manutencao de veiculo proprio,GAS DE AR CONDICIONADO (VEÍCULO),4322,43,,,,,,
@@ -8784,7 +8784,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,41001,Impostos,MULTA,5002,50,2026-10-16_claude-v4_vestuario-transporte-saude#p13,2026-10-16_claude-v4_vestuario-transporte-saude,"MULTAS (quadro 50) estão em 41001 em 2002, 2008 e 2017; 1987/1995 em 34004.",MOVER,2026-10-16,34004
 1995,34007,Outros transporte,SEGURO OBRIGATÓRIO,5003,50,2026-10-16_claude-v4_vestuario-transporte-saude#p11,2026-10-16_claude-v4_vestuario-transporte-saude,Seguro obrigatório e voluntário estão em 34007 em 2002-2017 e no IBGE (Transporte > Outras); seguro não é manutenção. Gás veicular em 34007 em 2008/2017.,MOVER,2026-10-16,34004
 1995,41001,Impostos,IMPOSTO SOBRE PROPRIEDADE DE VEÍCULOS AUTOMOTORES (IPVA),5004,50,2026-12-24_cinthya-beneducci_despesas#p03,2026-12-24_cinthya-beneducci_despesas,"Impostos: o IPVA é imposto sobre a propriedade de veículos e está em 41001 em 2002, 2008, 2017 e 2024. Em 1987 e 1995 estava em 34004 (Manutenção de veículo). A ação alinha a série. O oficial classifica o IPVA em Impostos (2008 faixa 12.1; 2017 Nivel_3 Impostos).",MOVER,2026-12-24,34004
-1995,34004,Manutencao de veiculo proprio,ASSISTÊNCIA AUTOMOBILÍSTICA (MENSALIDADE E TAXA),5005,50,,,,,,
+1995,34007,Outros transporte,ASSISTÊNCIA AUTOMOBILÍSTICA (MENSALIDADE E TAXA),5005,50,2026-12-31_arthurwelle_fila-m-3#p05,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,34004
 1995,34007,Outros transporte,SEGURO VOLUNTARIO DE VEÍCULO,5006,50,2026-10-16_claude-v4_vestuario-transporte-saude#p11,2026-10-16_claude-v4_vestuario-transporte-saude,Seguro obrigatório e voluntário estão em 34007 em 2002-2017 e no IBGE (Transporte > Outras); seguro não é manutenção. Gás veicular em 34007 em 2008/2017.,MOVER,2026-10-16,34004
 1995,34009,Estacionamento e vaga cativa de estacionamento,VAGA CATIVA DE ESTACIONAMENTO,5007,50,,,,,,
 1995,34007,Outros transporte,ALUGUEL DE VEÍCULO,5008,50,2026-12-30_arthurwelle_fila-m-consumo#p078,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,34004
@@ -9237,9 +9237,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,12202,Doce de fruta,DOCE DE ABÓBORA,6734,67,2026-12-30_arthurwelle_fila-m-consumo#p060,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,12204
 1995,12202,Doce de fruta,DOCE DE BATATA DOCE,6735,67,2026-12-28_arthurwelle_fila-revisao#p47,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,12204
 1995,12201,Doce a base de leite,BRIGADEIRO,6736,67,,,,,,
-1995,12201,Doce a base de leite,BOMBA DE QUALQUER TIPO,6737,67,,,,,,
+1995,12204,Outros doces,BOMBA DE QUALQUER TIPO,6737,67,2026-12-31_arthurwelle_fila-m-3#p08,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12201
 1995,12204,Outros doces,MIL FOLHAS,6738,67,,,,,,
-1995,12201,Doce a base de leite,QUEIJADINHA,6739,67,,,,,,
+1995,12204,Outros doces,QUEIJADINHA,6739,67,2026-12-31_arthurwelle_fila-m-3#p28,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12201
 1995,12201,Doce a base de leite,DOCE DE QUEIJO,6740,67,,,,,,
 1995,12204,Outros doces,DOCE A BASE DE OVOS,6741,67,,,,,,
 1995,12201,Doce a base de leite,DOCE A BASE DE LEITE,6742,67,,,,,,
@@ -9260,7 +9260,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,15209,Outras bebidas não alcoólicas,GUARANA EM PÓ (NATURAL),6757,67,2026-12-30_arthurwelle_fila-m-consumo#p192,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,12201
 1995,12204,Outros doces,OVO DE PASCOA,6758,67,2026-12-30_arthurwelle_fila-m-consumo#p221,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,12201
 1995,12204,Outros doces,TORRONE,6759,67,,,,,,
-1995,12204,Outros doces,ARROZ-DOCE,6760,67,,,,,,
+1995,12201,Doce a base de leite,ARROZ-DOCE,6760,67,2026-12-31_arthurwelle_fila-m-3#p04,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
 1995,12303,"Mel, própolis e geleia real",PRÓPOLIS,6761,67,2026-12-28_arthurwelle_fila-revisao#p48,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,12204
 1995,12303,"Mel, própolis e geleia real",GELEIA REAL,6762,67,2026-12-28_arthurwelle_fila-revisao#p48,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,12302
 1995,12204,Outros doces,DOCE SÍRIO,6763,67,,,,,,
@@ -9366,7 +9366,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,08102,Outras vísceras bovinas,BUCHO DE BOI,6923,69,,,,,,
 1995,08102,Outras vísceras bovinas,TRIPA DE BOI,6924,69,,,,,,
 1995,08101,Bovina Fígado,FÍGADO DE BOI,6925,69,,,,,,
-1995,07203,Carne moída,CUPIM,6926,69,,,,,,
+1995,07209,Cupim,CUPIM,6926,69,2026-12-31_arthurwelle_fila-m-3#p19,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,07203
 1995,08102,Outras vísceras bovinas,LÍNGUA DE BOI,6927,69,,,,,,
 1995,08102,Outras vísceras bovinas,RABADA DE BOI,6928,69,,,,,,
 1995,08102,Outras vísceras bovinas,TESTÍCULO DE BOI,6929,69,,,,,,
@@ -9433,8 +9433,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,09103,Corvina fresca,PEIXE INTEIRO CORVINA,7031,70,,,,,,
 1995,09103,Corvina fresca,PEIXE EM POSTAS CORVINA,7032,70,,,,,,
 1995,09103,Corvina fresca,PEIXE EM FILÉ FRESCO CORVINA,7033,70,,,,,,
-1995,09109,Outros pescados de água salgada,PEIXE SALGADO CORVINA,7034,70,,,,,,
-1995,09109,Outros pescados de água salgada,PEIXE EM FILÉ CONGELADO CORVINA,7035,70,,,,,,
+1995,09103,Corvina fresca,PEIXE SALGADO CORVINA,7034,70,2026-12-31_arthurwelle_fila-m-3#p16,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,09109
+1995,09103,Corvina fresca,PEIXE EM FILÉ CONGELADO CORVINA,7035,70,2026-12-31_arthurwelle_fila-m-3#p14,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,09109
 1995,09109,Outros pescados de água salgada,PEIXE INTEIRO CASTANHA,7041,70,,,,,,
 1995,09109,Outros pescados de água salgada,PEIXE EM POSTAS CASTANHA,7042,70,,,,,,
 1995,09109,Outros pescados de água salgada,PEIXE EM FILÉ FRESCO CASTANHA,7043,70,,,,,,
@@ -9472,9 +9472,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,09108,Sardinha fresca,PEIXE INTEIRO SARDINHA,7111,71,,,,,,
 1995,09108,Sardinha fresca,PEIXE EM POSTAS SARDINHA,7112,71,,,,,,
 1995,09108,Sardinha fresca,PEIXE EM FILÉ FRESCO SARDINHA,7113,71,,,,,,
-1995,09107,Sardinha em conserva,PEIXE SALGADO SARDINHA,7114,71,,,,,,
-1995,09107,Sardinha em conserva,PEIXE EM FILÉ CONGELADO SARDINHA,7115,71,,,,,,
-1995,09107,Sardinha em conserva,PEIXE DEFUMADO SARDINHA,7116,71,,,,,,
+1995,09110,Sardinha salgada,PEIXE SALGADO SARDINHA,7114,71,2026-12-31_arthurwelle_fila-m-3#p25,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09107
+1995,09108,Sardinha fresca,PEIXE EM FILÉ CONGELADO SARDINHA,7115,71,2026-12-31_arthurwelle_fila-m-3#p15,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,09107
+1995,09108,Sardinha fresca,PEIXE DEFUMADO SARDINHA,7116,71,2026-12-31_arthurwelle_fila-m-3#p20,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,09107
 1995,09109,Outros pescados de água salgada,PEIXE INTEIRO VERMELHO,7121,71,,,,,,
 1995,09109,Outros pescados de água salgada,PEIXE EM POSTAS VERMELHO,7122,71,,,,,,
 1995,09109,Outros pescados de água salgada,PEIXE EM FILÉ FRESCO VERMELHO,7123,71,,,,,,
@@ -10031,9 +10031,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,09201,Pescados de água doce,PEIXE EM FILÉ FRESCO SAIRU,8423,84,,,,,,
 1995,09201,Pescados de água doce,PEIXE SALGADO SAIRU,8424,84,,,,,,
 1995,09201,Pescados de água doce,PEIXE EM FILÉ CONGELADO SAIRU,8425,84,,,,,,
-1995,09201,Pescados de água doce,CAMARÃO DE AGUA DOCE,8431,84,,,,,,
-1995,09201,Pescados de água doce,CAMARÃO DE AGUA DOCE SEM CASCA,8432,84,,,,,,
-1995,09201,Pescados de água doce,CAMARÃO DE AGUA DOCE SALGADO,8434,84,,,,,,
+1995,09202,Camarão de água doce,CAMARÃO DE AGUA DOCE,8431,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09201
+1995,09202,Camarão de água doce,CAMARÃO DE AGUA DOCE SEM CASCA,8432,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09201
+1995,09202,Camarão de água doce,CAMARÃO DE AGUA DOCE SALGADO,8434,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09201
 1995,09201,Pescados de água doce,TRACAJA,8441,84,,,,,,
 1995,09201,Pescados de água doce,TRACAJA EM POSTAS,8442,84,,,,,,
 1995,09201,Pescados de água doce,TRACAJA EM FILÉ FRESCO,8443,84,,,,,,
@@ -10386,7 +10386,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,16104,Refeição pronta,MILHO VERDE COZIDO PARA VIAGEM,9464,94,,,,,,
 1995,16104,Refeição pronta,BATATA FRITA PARA VIAGEM,9465,94,,,,,,
 1995,16104,Refeição pronta,ACARAJÉ EM CAIXA PARA VIAGEM,9466,94,,,,,,
-1995,16104,Refeição pronta,ANGÚ DE MILHO (SEMIPRONTO),9467,94,,,,,,
+1995,05202,Fubá e creme de milho,ANGÚ DE MILHO (SEMIPRONTO),9467,94,2026-12-31_arthurwelle_fila-m-3#p03,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,16104
 1995,16104,Refeição pronta,PEIXE FRITO PARA VIAGEM,9468,94,,,,,,
 1995,16104,Refeição pronta,MUNGUZA PARA VIAGEM,9469,94,,,,,,
 1995,16102,Massa preparada,MASSA DE ARROZ PREPARADA PARA VIAGEM,9470,94,,,,,,
@@ -10397,7 +10397,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,16104,Refeição pronta,BATATA DOCE COZIDA PARA VIAGEM,9475,94,,,,,,
 1995,16104,Refeição pronta,PERÚ ASSADO OU DEFUMADO PARA VIAGEM,9476,94,,,,,,
 1995,16104,Refeição pronta,RISOTO PARA VIAGEM,9477,94,,,,,,
-1995,16104,Refeição pronta,FRANGO EMPANADO,9478,94,,,,,,
+1995,10107,Outras aves e cortes de frango,FRANGO EMPANADO,9478,94,2026-12-31_arthurwelle_fila-m-3#p21,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,16104
 1995,16104,Refeição pronta,FAROFA PRONTA EM PACOTE (INDUSTRIALIZADA),9479,94,,,,,,
 1995,16104,Refeição pronta,CARPACCIO (CARNE LAMINADA COM ORÉGANO),9480,94,,,,,,
 1995,16104,Refeição pronta,BATATA CONGELADA (SEMIPRONTA),9481,94,,,,,,
@@ -13068,7 +13068,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,39005,Outras servicos pessoais,FOTOGRAFIA 3X4,31038,31,,,,,,
 2002,39005,Outras servicos pessoais,FOTOGRAFIA 5X7,31038,31,,,,,,
 2002,39005,Outras servicos pessoais,FOTOGRAFO (EXCETO DE CERIMONIAS FAMILIARES),31038,31,,,,,,
-2002,39005,Outras servicos pessoais,ENCADERNACAO,31039,31,,,,,,
+2002,37005,Artigos escolares,ENCADERNACAO,31039,31,2026-12-31_arthurwelle_fila-m-3#p31,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,39005
 2002,39004,Consertos de artigos pessoais,CONSERTO DE LANTERNA,31040,31,,,,,,
 2002,39005,Outras servicos pessoais,TATUAGEM,31041,31,,,,,,
 2002,39005,Outras servicos pessoais,SAUNA,31042,31,,,,,,
@@ -13142,8 +13142,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,37005,Artigos escolares,FOTOCOPIA XEROX,32006,32,2026-11-19_claude-v4_edicoes-drive-cynthia#p02,2026-11-19_claude-v4_edicoes-drive-cynthia,Revisão humana (Cynthia) aplicada na planilha e ainda não incorporada ao repositório; pela ADR 0008 a edição humana prevalece sobre a decisão da IA.,MOVER,2026-11-19,40006
 2002,37005,Artigos escolares,"PLASTIFICACAO, ENCADERNACAO",32006,32,2026-11-19_claude-v4_edicoes-drive-cynthia#p02,2026-11-19_claude-v4_edicoes-drive-cynthia,Revisão humana (Cynthia) aplicada na planilha e ainda não incorporada ao repositório; pela ADR 0008 a edição humana prevalece sobre a decisão da IA.,MOVER,2026-11-19,40006
 2002,37005,Artigos escolares,XEROX,32006,32,2026-11-19_claude-v4_edicoes-drive-cynthia#p02,2026-11-19_claude-v4_edicoes-drive-cynthia,Revisão humana (Cynthia) aplicada na planilha e ainda não incorporada ao repositório; pela ADR 0008 a edição humana prevalece sobre a decisão da IA.,MOVER,2026-11-19,40006
-2002,37005,Artigos escolares,ALBUM DE FOTOGRAFIA,32007,32,2026-11-19_claude-v4_edicoes-drive-cynthia#p02,2026-11-19_claude-v4_edicoes-drive-cynthia,Revisão humana (Cynthia) aplicada na planilha e ainda não incorporada ao repositório; pela ADR 0008 a edição humana prevalece sobre a decisão da IA.,MOVER,2026-11-19,40006
-2002,37005,Artigos escolares,ALBUM DE FOTOGRAFIAS (EXCETO DE CERIMONIA FAMILIAR),32007,32,2026-11-19_claude-v4_edicoes-drive-cynthia#p02,2026-11-19_claude-v4_edicoes-drive-cynthia,Revisão humana (Cynthia) aplicada na planilha e ainda não incorporada ao repositório; pela ADR 0008 a edição humana prevalece sobre a decisão da IA.,MOVER,2026-11-19,40006
+2002,38005,Outras recreações,ALBUM DE FOTOGRAFIA,32007,32,2026-12-31_arthurwelle_fila-m-3#p29,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,37005
+2002,38005,Outras recreações,ALBUM DE FOTOGRAFIAS (EXCETO DE CERIMONIA FAMILIAR),32007,32,2026-12-31_arthurwelle_fila-m-3#p29,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,37005
 2002,37005,Artigos escolares,PASTA PLASTICA NAO ESCOLAR,32008,32,2026-11-19_claude-v4_edicoes-drive-cynthia#p02,2026-11-19_claude-v4_edicoes-drive-cynthia,Revisão humana (Cynthia) aplicada na planilha e ainda não incorporada ao repositório; pela ADR 0008 a edição humana prevalece sobre a decisão da IA.,MOVER,2026-11-19,40006
 2002,37005,Artigos escolares,MASSA DE MODELAR,32009,32,,,,,,
 2002,37005,Artigos escolares,FICHARIO,32010,32,2026-11-19_claude-v4_edicoes-drive-cynthia#p02,2026-11-19_claude-v4_edicoes-drive-cynthia,Revisão humana (Cynthia) aplicada na planilha e ainda não incorporada ao repositório; pela ADR 0008 a edição humana prevalece sobre a decisão da IA.,MOVER,2026-11-19,40006
@@ -14329,7 +14329,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,34004,Manutencao de veiculo proprio,PINTURA (MATERIAL+MAO-DE-OBRA),43017,43,,,,,,
 2002,34004,Manutencao de veiculo proprio,CERA,43018,43,,,,,,
 2002,34004,Manutencao de veiculo proprio,POLIDOR,43018,43,,,,,,
-2002,34007,Outros transporte,CAPACETE DE MOTOQUEIRO,43019,43,,,,,,
+2002,34004,Manutencao de veiculo proprio,CAPACETE DE MOTOQUEIRO,43019,43,2026-12-31_arthurwelle_fila-m-3#p12,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,34007
 2002,34004,Manutencao de veiculo proprio,TINTA,43020,43,,,,,,
 2002,34004,Manutencao de veiculo proprio,TINTA DE PINTURA,43020,43,,,,,,
 2002,34004,Manutencao de veiculo proprio,CARGA DE BATERIA,43021,43,,,,,,
@@ -14878,9 +14878,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,41001,Impostos,IMPOSTO SOBRE PROPRIEDADE (IPVA),50004,50,,,,,,
 2002,41001,Impostos,IMPOSTO SOBRE PROPRIEDADE DE VEICULOS AUTOMOTORES (IPVA),50004,50,,,,,,
 2002,41001,Impostos,IPVA (IMPOSTO SOBRE PROPRIEDADE DE VEICULOS AUTOMOTORES),50004,50,,,,,,
-2002,34004,Manutencao de veiculo proprio,ASSISTENCIA AUTOMOBILISTICA,50005,50,,,,,,
-2002,34004,Manutencao de veiculo proprio,ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA),50005,50,,,,,,
-2002,34004,Manutencao de veiculo proprio,ASSOCIACAO DE ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA),50005,50,,,,,,
+2002,34007,Outros transporte,ASSISTENCIA AUTOMOBILISTICA,50005,50,2026-12-31_arthurwelle_fila-m-3#p05,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,34004
+2002,34007,Outros transporte,ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA),50005,50,2026-12-31_arthurwelle_fila-m-3#p05,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,34004
+2002,34007,Outros transporte,ASSOCIACAO DE ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA),50005,50,2026-12-31_arthurwelle_fila-m-3#p05,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,34004
 2002,34007,Outros transporte,SEGURO PARCIAL DE VEICULO,50006,50,,,,,,
 2002,34007,Outros transporte,SEGURO TOTAL DE VEICULO,50006,50,,,,,,
 2002,34007,Outros transporte,SEGURO VOLUNTARIO,50006,50,,,,,,
@@ -15648,7 +15648,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,05301,Macarrão,MASSA DE SEMOLA (NAO ESPECIFICADA),64034,64,,,,,,
 2002,05301,Macarrão,MASSA DE SOPA (NAO ESPECIFICADA),64034,64,,,,,,
 2002,05301,Macarrão,TALHARIM (NAO ESPECIFICADO),64034,64,,,,,,
-2002,05105,Outras farinhas,PURE DE BATATA EM CAIXA,64035,64,,,,,,
+2002,16103,Outros produtos alimentícios,PURE DE BATATA EM CAIXA,64035,64,2026-12-31_arthurwelle_fila-m-3#p06,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,05105
 2002,16113,Carne vegetal e proteína de soja,BIFE VEGETAL,64036,64,2026-12-28_arthurwelle_fila-revisao#p30,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,CRIAR,2026-12-28,05105
 2002,16113,Carne vegetal e proteína de soja,CARNE DE SOJA,64036,64,2026-12-28_arthurwelle_fila-revisao#p30,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,CRIAR,2026-12-28,05105
 2002,16113,Carne vegetal e proteína de soja,CARNE VEGETAL,64036,64,2026-12-28_arthurwelle_fila-revisao#p30,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,CRIAR,2026-12-28,05105
@@ -16024,8 +16024,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,COGUMELO (FRESCO),65053,65,,,,,,
 2002,02203,Berinjela,BERINJELA,65054,65,,,,,,
 2002,02203,Berinjela,BRINJELA,65054,65,,,,,,
-2002,02211,Vagem,ERVILHA (EM VAGEM),65055,65,,,,,,
-2002,02211,Vagem,ERVILHA DE VAGEM,65055,65,,,,,,
+2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,ERVILHA (EM VAGEM),65055,65,2026-12-31_arthurwelle_fila-m-3#p22,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,02211
+2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,ERVILHA DE VAGEM,65055,65,2026-12-31_arthurwelle_fila-m-3#p22,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,02211
 2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,CABACA,65056,65,,,,,,
 2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,CABACA PORONGO,65056,65,,,,,,
 2002,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,CABACA PURUNGA,65056,65,,,,,,
@@ -16814,7 +16814,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,12204,Outros doces,AMENDOIM TORRADO,67033,67,,,,,,
 2002,12202,Doce de fruta,DOCE DE ABOBORA,67034,67,,,,,,
 2002,12202,Doce de fruta,DOCE DE BATATA DOCE,67035,67,,,,,,
-2002,12204,Outros doces,BRIGADEIRO,67036,67,,,,,,
+2002,12201,Doce a base de leite,BRIGADEIRO,67036,67,2026-12-31_arthurwelle_fila-m-3#p09,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
 2002,12204,Outros doces,BOMBA DE QUALQUER TIPO,67037,67,,,,,,
 2002,12204,Outros doces,MIL FOLHAS,67038,67,,,,,,
 2002,12204,Outros doces,QUEIJADA,67039,67,,,,,,
@@ -16873,7 +16873,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,12204,Outros doces,OVO DE PASCOA,67058,67,2026-12-30_arthurwelle_fila-m-consumo#p221,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,12201
 2002,12204,Outros doces,DOCE TORRONE,67059,67,,,,,,
 2002,12204,Outros doces,TORRONE,67059,67,,,,,,
-2002,12204,Outros doces,ARROZ-DOCE,67060,67,,,,,,
+2002,12201,Doce a base de leite,ARROZ-DOCE,67060,67,2026-12-31_arthurwelle_fila-m-3#p04,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
 2002,12303,"Mel, própolis e geleia real",PROPOLIS,67061,67,2026-12-28_arthurwelle_fila-revisao#p48,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,12204
 2002,12303,"Mel, própolis e geleia real",GELEIA REAL,67062,67,2026-12-28_arthurwelle_fila-revisao#p48,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,12302
 2002,12204,Outros doces,DOCE SIRIO,67063,67,,,,,,
@@ -17229,8 +17229,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,08102,Outras vísceras bovinas,MONDONGO (BOVINO),69024,69,,,,,,
 2002,08102,Outras vísceras bovinas,TRIPA DE BOI,69024,69,,,,,,
 2002,08101,Bovina Fígado,FIGADO DE BOI,69025,69,,,,,,
-2002,07103,Carne não especificada,CUPIM,69026,69,,,,,,
-2002,07103,Carne não especificada,CUPIM DE BOI,69026,69,,,,,,
+2002,07209,Cupim,CUPIM,69026,69,2026-12-31_arthurwelle_fila-m-3#p19,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,07103
+2002,07209,Cupim,CUPIM DE BOI,69026,69,2026-12-31_arthurwelle_fila-m-3#p19,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,07103
 2002,08102,Outras vísceras bovinas,LINGUA DE BOI,69027,69,,,,,,
 2002,08102,Outras vísceras bovinas,RABADA DE BOI,69028,69,,,,,,
 2002,08102,Outras vísceras bovinas,RABO DE BOI,69028,69,,,,,,
@@ -17375,7 +17375,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,08103,Vísceras suínas,GARGANTA DE BOI,69086,69,,,,,,
 2002,08104,Outras vísceras,CABECA DE BODE,69087,69,,,,,,
 2002,08104,Outras vísceras,CABECA DE CARNEIRO,69087,69,,,,,,
-2002,07103,Carne não especificada,CARNE DE TERNEIRO NAO NASCIDO,69088,69,,,,,,
+2002,08102,Outras vísceras bovinas,CARNE DE TERNEIRO NAO NASCIDO,69088,69,2026-12-31_arthurwelle_fila-m-3#p13,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07103
 2002,07103,Carne não especificada,CARNE DE PRIMEIRA COM OSSO NAO ESPECIFICADA,69089,69,,,,,,
 2002,07103,Carne não especificada,CARNE DE PRIMEIRA NAO ESPECIFICADA,69089,69,,,,,,
 2002,07103,Carne não especificada,CARNE DE SEGUNDA NAO ESPECIFICADA,69089,69,,,,,,
@@ -17618,7 +17618,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,09108,Sardinha fresca,PEIXE INTEIRO SARDINHA VERDADEIRA,71011,71,,,,,,
 2002,09108,Sardinha fresca,PEIXE EM POSTAS SARDINHA,71012,71,,,,,,
 2002,09108,Sardinha fresca,PEIXE EM FILE FRESCO SARDINHA,71013,71,,,,,,
-2002,09108,Sardinha fresca,PEIXE SALGADO SARDINHA,71014,71,,,,,,
+2002,09110,Sardinha salgada,PEIXE SALGADO SARDINHA,71014,71,2026-12-31_arthurwelle_fila-m-3#p25,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09108
 2002,09108,Sardinha fresca,PEIXE EM FILE CONGELADO SARDINHA,71015,71,,,,,,
 2002,09108,Sardinha fresca,PEIXE DEFUMADO SARDINHA,71016,71,,,,,,
 2002,09109,Outros pescados de água salgada,PEIXE INTEIRO ARIACO,71021,71,,,,,,
@@ -19183,15 +19183,15 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,09201,Pescados de água doce,PEIXE EM FILE FRESCO SAIRU,84023,84,,,,,,
 2002,09201,Pescados de água doce,PEIXE SALGADO SAIRU,84024,84,,,,,,
 2002,09201,Pescados de água doce,PEIXE EM FILE CONGELADO SAIRU,84025,84,,,,,,
-2002,09102,Camarão fresco,CAMARAO BRACO FORTE (AGUA DOCE),84031,84,,,,,,
-2002,09102,Camarão fresco,CAMARAO CASTANHO (AGUA DOCE),84031,84,,,,,,
-2002,09102,Camarão fresco,CAMARAO DE AGUA DOCE,84031,84,,,,,,
-2002,09102,Camarão fresco,CAMARAO LAGOSTA (AGUA DOCE),84031,84,,,,,,
-2002,09102,Camarão fresco,CAMARAO ZABUMBA (AGUA DOCE),84031,84,,,,,,
-2002,09102,Camarão fresco,PITU (CAMARAO DE AGUA DOCE),84031,84,,,,,,
-2002,09102,Camarão fresco,ZABUMBA,84031,84,,,,,,
-2002,09102,Camarão fresco,CAMARAO DE AGUA DOCE SEM CASCA,84032,84,,,,,,
-2002,09102,Camarão fresco,CAMARAO DE AGUA DOCE SALGADO,84034,84,,,,,,
+2002,09202,Camarão de água doce,CAMARAO BRACO FORTE (AGUA DOCE),84031,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2002,09202,Camarão de água doce,CAMARAO CASTANHO (AGUA DOCE),84031,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2002,09202,Camarão de água doce,CAMARAO DE AGUA DOCE,84031,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2002,09202,Camarão de água doce,CAMARAO LAGOSTA (AGUA DOCE),84031,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2002,09202,Camarão de água doce,CAMARAO ZABUMBA (AGUA DOCE),84031,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2002,09202,Camarão de água doce,PITU (CAMARAO DE AGUA DOCE),84031,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2002,09202,Camarão de água doce,ZABUMBA,84031,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2002,09202,Camarão de água doce,CAMARAO DE AGUA DOCE SEM CASCA,84032,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2002,09202,Camarão de água doce,CAMARAO DE AGUA DOCE SALGADO,84034,84,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
 2002,09201,Pescados de água doce,AIACA,84041,84,,,,,,
 2002,09201,Pescados de água doce,AIUCA,84041,84,,,,,,
 2002,09201,Pescados de água doce,ANURI,84041,84,,,,,,
@@ -25828,10 +25828,10 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,41001,Impostos,IMPOSTO SOBRE PROPRIEDADE (IPVA),50004,50,,,,,,
 2008,41001,Impostos,IMPOSTO SOBRE PROPRIEDADE DE VEICULOS AUTOMOTORES (IPVA),50004,50,,,,,,
 2008,41001,Impostos,IPVA (IMPOSTO SOBRE PROPRIEDADE DE VEICULOS AUTOMOTORES),50004,50,,,,,,
-2008,34004,Manutencao de veiculo proprio,ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA),50005,50,2026-10-16_claude-v4_vestuario-transporte-saude#p09,2026-10-16_claude-v4_vestuario-transporte-saude,"As outras edições põem os mesmos produtos em 34004, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,34007
-2008,34004,Manutencao de veiculo proprio,ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE),50005,50,2026-10-16_claude-v4_vestuario-transporte-saude#p09,2026-10-16_claude-v4_vestuario-transporte-saude,"As outras edições põem os mesmos produtos em 34004, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,34007
-2008,34004,Manutencao de veiculo proprio,ASSISTENCIA AUTOMOBILISTICA (TAXAS),50005,50,2026-10-16_claude-v4_vestuario-transporte-saude#p09,2026-10-16_claude-v4_vestuario-transporte-saude,"As outras edições põem os mesmos produtos em 34004, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,34007
-2008,34004,Manutencao de veiculo proprio,ASSOCIACAO DE ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA),50005,50,2026-10-16_claude-v4_vestuario-transporte-saude#p09,2026-10-16_claude-v4_vestuario-transporte-saude,"As outras edições põem os mesmos produtos em 34004, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,34007
+2008,34007,Outros transporte,ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA),50005,50,2026-12-31_arthurwelle_fila-m-3#p05,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,34004
+2008,34007,Outros transporte,ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE),50005,50,2026-12-31_arthurwelle_fila-m-3#p05,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,34004
+2008,34007,Outros transporte,ASSISTENCIA AUTOMOBILISTICA (TAXAS),50005,50,2026-12-31_arthurwelle_fila-m-3#p05,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,34004
+2008,34007,Outros transporte,ASSOCIACAO DE ASSISTENCIA AUTOMOBILISTICA (MENSALIDADE E TAXA),50005,50,2026-12-31_arthurwelle_fila-m-3#p05,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,34004
 2008,34007,Outros transporte,SEGURO PARCIAL DE AUTOMOVEIS/UTILITARIOS,50006,50,,,,,,
 2008,34007,Outros transporte,SEGURO TOTAL DE AUTOMOVEIS/UTILITARIOS,50006,50,,,,,,
 2008,34007,Outros transporte,SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS,50006,50,,,,,,
@@ -26089,7 +26089,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,44001,Empregado,AJUDA DE CUSTO EM TRABALHO,55011,55,,,,,,
 2008,44001,Empregado,GANHO COM VIAGEM A TRABALHO,55011,55,,,,,,
 2008,47004,Outros renda,RESTITUICAO DE DINHEIRO NA COMPRA POR CARNET,55012,55,,,,,,
-2008,47004,Outros renda,JUROS DE EMPRESTIMO,55013,55,,,,,,
+2008,47002,Emprestimos,JUROS DE EMPRESTIMO,55013,55,2026-12-31_arthurwelle_fila-m-3#p32,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,47004
 2008,47002,Emprestimos,EMPRESTIMO,55014,55,,,,,,
 2008,47002,Emprestimos,PENHORA (EMPRESTIMO),55014,55,,,,,,
 2008,47002,Emprestimos,RECEBIMENTO DE EMPRESTIMO,55014,55,,,,,,
@@ -26109,11 +26109,11 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,45001,Aposentadoria prev publica,PENSIONISTA (RENDIMENTO),55024,55,2026-12-30_arthurwelle_fila-m-rendas#p20,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2008,45002,Aposentadoria prev privada,PECULIO (RECEBIMENTO),55025,55,,,,,,
 2008,45002,Aposentadoria prev privada,RECEBIMENTO DE PECULIO,55025,55,,,,,,
-2008,44001,Empregado,AUXILIO-CRECHE,55026,55,,,,,,
-2008,44001,Empregado,AUXILIO-EDUCACAO,55026,55,,,,,,
-2008,44001,Empregado,AUXILIO-ESCOLA,55026,55,,,,,,
-2008,44001,Empregado,AUXILIO-MAE GUARDIA,55026,55,,,,,,
-2008,44001,Empregado,SALARIO-EDUCACAO,55026,55,,,,,,
+2008,47004,Outros renda,AUXILIO-CRECHE,55026,55,2026-12-31_arthurwelle_fila-m-3#p30,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,44001
+2008,47004,Outros renda,AUXILIO-EDUCACAO,55026,55,2026-12-31_arthurwelle_fila-m-3#p30,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,44001
+2008,47004,Outros renda,AUXILIO-ESCOLA,55026,55,2026-12-31_arthurwelle_fila-m-3#p30,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,44001
+2008,47004,Outros renda,AUXILIO-MAE GUARDIA,55026,55,2026-12-31_arthurwelle_fila-m-3#p30,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,44001
+2008,47004,Outros renda,SALARIO-EDUCACAO,55026,55,2026-12-31_arthurwelle_fila-m-3#p30,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,44001
 2008,47004,Outros renda,DEVOLUCAO JUDICIAL,55027,55,,,,,,
 2008,47004,Outros renda,RESTITUICAO JUDICIAL,55027,55,,,,,,
 2008,47004,Outros renda,CAIXINHA,55028,55,,,,,,
@@ -26205,12 +26205,12 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,45005,Transferencias transitorias,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO PESSOAL,55055,55,,,,,,
 2008,45005,Transferencias transitorias,INDENIZACAO E RESTITUICAO DE SEGURO OBRIGATORIO DE AUTO/UTILITARIOS PESSOAL,55056,55,,,,,,
 2008,45005,Transferencias transitorias,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE AUTO/UTILITARIOS,55056,55,,,,,,
-2008,45005,Transferencias transitorias,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE AUTO/UTILITARIOS PESSOAL,55057,55,,,,,,
-2008,45005,Transferencias transitorias,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE AUTO/UTILITARIOS,55057,55,,,,,,
+2008,44004,Trabalho Nao remunerado,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE AUTO/UTILITARIOS PESSOAL,55057,55,2026-12-31_arthurwelle_fila-m-3#p36,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,45005
+2008,44004,Trabalho Nao remunerado,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE AUTO/UTILITARIOS,55057,55,2026-12-31_arthurwelle_fila-m-3#p36,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,45005
 2008,45005,Transferencias transitorias,INDENIZACAO E RESTITUICAO DE SEGURO OBRIGATORIO DE MOTO,55058,55,,,,,,
 2008,45005,Transferencias transitorias,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE MOTO,55058,55,,,,,,
-2008,45005,Transferencias transitorias,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO,55059,55,,,,,,
-2008,45005,Transferencias transitorias,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE MOTO,55059,55,,,,,,
+2008,44004,Trabalho Nao remunerado,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO,55059,55,2026-12-31_arthurwelle_fila-m-3#p36,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,45005
+2008,44004,Trabalho Nao remunerado,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE MOTO,55059,55,2026-12-31_arthurwelle_fila-m-3#p36,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,45005
 2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",SAQUE DO FGTS,55062,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
 2008,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",INDENIZACAO TRABALISTA,55063,55,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,44001
 2008,45001,Aposentadoria prev publica,DECIMO TERCEIRO SALARIO APOSENTADORIA/PENSAO INSS,55064,55,,,,,,
@@ -27005,7 +27005,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,05301,Macarrão,MASSA NAO-ESPECIFICADA,65034,65,,,,,,
 2008,05301,Macarrão,TALHARIM (NAO-ESPECIFICADO),65034,65,,,,,,
 2008,05301,Macarrão,TALHARIM NAO-ESPECIFICADO,65034,65,,,,,,
-2008,05105,Outras farinhas,PURE DE BATATA EM CAIXA,65035,65,,,,,,
+2008,16103,Outros produtos alimentícios,PURE DE BATATA EM CAIXA,65035,65,2026-12-31_arthurwelle_fila-m-3#p06,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,05105
 2008,16113,Carne vegetal e proteína de soja,ALIMENTO DE SOJA,65036,65,2026-12-28_arthurwelle_fila-revisao#p30,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,CRIAR,2026-12-28,05105
 2008,16113,Carne vegetal e proteína de soja,BIFE VEGETAL,65036,65,2026-12-28_arthurwelle_fila-revisao#p30,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,CRIAR,2026-12-28,05105
 2008,16113,Carne vegetal e proteína de soja,CARNE DE SOJA,65036,65,2026-12-28_arthurwelle_fila-revisao#p30,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,CRIAR,2026-12-28,05105
@@ -27482,8 +27482,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,COGUMELO IN NATURA,67053,67,,,,,,
 2008,02203,Berinjela,BERINJELA,67054,67,,,,,,
 2008,02203,Berinjela,BRINJELA,67054,67,,,,,,
-2008,02211,Vagem,ERVILHA DE VAGEM,67055,67,,,,,,
-2008,02211,Vagem,ERVILHA EM VAGEM,67055,67,,,,,,
+2008,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,ERVILHA DE VAGEM,67055,67,2026-12-31_arthurwelle_fila-m-3#p22,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,02211
+2008,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,ERVILHA EM VAGEM,67055,67,2026-12-31_arthurwelle_fila-m-3#p22,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,02211
 2008,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,CABACA,67056,67,,,,,,
 2008,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,CABACA PORONGO,67056,67,,,,,,
 2008,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,CABACA PURUNGA,67056,67,,,,,,
@@ -28445,9 +28445,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,01199,Outros cereais e amendoim,AMENDOIM TORRADO,69033,69,2026-12-28_arthurwelle_fila-revisao#p22,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor; a série 1987-2002 do amendoim salgado continua dentro de Outros doces por causa da R1.,MOVER,2026-12-28,01299
 2008,12202,Doce de fruta,DOCE DE ABOBORA,69034,69,,,,,,
 2008,12202,Doce de fruta,DOCE DE BATATA DOCE,69035,69,,,,,,
-2008,12204,Outros doces,BOLINHO DE BRIGADEIRO,69036,69,,,,,,
-2008,12204,Outros doces,BRIGADEIRO,69036,69,,,,,,
-2008,12204,Outros doces,DOCE DE CHOCOLATE,69036,69,,,,,,
+2008,12201,Doce a base de leite,BOLINHO DE BRIGADEIRO,69036,69,2026-12-31_arthurwelle_fila-m-3#p09,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
+2008,12201,Doce a base de leite,BRIGADEIRO,69036,69,2026-12-31_arthurwelle_fila-m-3#p09,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
+2008,12201,Doce a base de leite,DOCE DE CHOCOLATE,69036,69,2026-12-31_arthurwelle_fila-m-3#p09,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
 2008,12204,Outros doces,BOMBA DE QUALQUER TIPO,69037,69,,,,,,
 2008,12204,Outros doces,MIL FOLHAS,69038,69,,,,,,
 2008,12204,Outros doces,QUEIJADA,69039,69,,,,,,
@@ -28967,7 +28967,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,12204,Outros doces,ARROZ CARAMELIZADO,69142,69,,,,,,
 2008,12204,Outros doces,DOCE DE GERGELIM,69143,69,,,,,,
 2008,12204,Outros doces,CREME DE AVELA,69144,69,,,,,,
-2008,12204,Outros doces,ARROZ DOCE,69145,69,,,,,,
+2008,12201,Doce a base de leite,ARROZ DOCE,69145,69,2026-12-31_arthurwelle_fila-m-3#p04,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
 2008,12103,Outros açúcares e adoçantes,GLICOSE DE MANDIOCA,69146,69,,,,,,
 2008,16103,Outros produtos alimentícios,VITAMINA CONCENTRADA (SHAKE),69147,69,2026-12-28_arthurwelle_fila-revisao#p46,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,12103
 2008,12203,Sorvete,CASQUINHA DE SORVETE,69148,69,,,,,,
@@ -29329,12 +29329,12 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,07207,Peito,MIOLO DE PEITO BOVINO,71011,71,,,,,,
 2008,07207,Peito,PEITO BOVINO,71011,71,,,,,,
 2008,07207,Peito,PONTA DE PEITO,71011,71,,,,,,
-2008,07205,Músculo,ABA DE FILE,71012,71,,,,,,
-2008,07205,Músculo,CAPA DE BISTECA BOVINA,71012,71,,,,,,
-2008,07205,Músculo,CAPA DE CONTRAFILE,71012,71,,,,,,
-2008,07205,Músculo,CAPA DE FILE,71012,71,,,,,,
-2008,07205,Músculo,CAPA DE MIGNON,71012,71,,,,,,
-2008,07205,Músculo,FRALDINHA (CAPA DE FILE),71012,71,,,,,,
+2008,07208,Outras carnes bovinas de segunda,ABA DE FILE,71012,71,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
+2008,07208,Outras carnes bovinas de segunda,CAPA DE BISTECA BOVINA,71012,71,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
+2008,07208,Outras carnes bovinas de segunda,CAPA DE CONTRAFILE,71012,71,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
+2008,07208,Outras carnes bovinas de segunda,CAPA DE FILE,71012,71,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
+2008,07208,Outras carnes bovinas de segunda,CAPA DE MIGNON,71012,71,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
+2008,07208,Outras carnes bovinas de segunda,FRALDINHA (CAPA DE FILE),71012,71,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
 2008,07204,Costela,CARNE CHUPA MOLHO,71013,71,,,,,,
 2008,07204,Costela,COSTELA BOVINA,71013,71,,,,,,
 2008,07204,Costela,COSTELA DE BOI,71013,71,,,,,,
@@ -29377,8 +29377,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,08102,Outras vísceras bovinas,TRIPA BOVINA,71024,71,,,,,,
 2008,08101,Bovina Fígado,FIGADO BOVINO,71025,71,,,,,,
 2008,08101,Bovina Fígado,FIGADO DE BOI,71025,71,,,,,,
-2008,07103,Carne não especificada,CUPIM,71026,71,,,,,,
-2008,07103,Carne não especificada,CUPIM BOVINO,71026,71,,,,,,
+2008,07209,Cupim,CUPIM,71026,71,2026-12-31_arthurwelle_fila-m-3#p19,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,07103
+2008,07209,Cupim,CUPIM BOVINO,71026,71,2026-12-31_arthurwelle_fila-m-3#p19,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,07103
 2008,08102,Outras vísceras bovinas,LINGUA BOVINA,71027,71,,,,,,
 2008,07208,Outras carnes bovinas de segunda,RABADA BOVINA,71028,71,,,,,,
 2008,07208,Outras carnes bovinas de segunda,RABO BOVINO,71028,71,,,,,,
@@ -29838,7 +29838,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,09108,Sardinha fresca,PEIXE INTEIRO SARDINHA VERDADEIRA,72111,72,,,,,,
 2008,09108,Sardinha fresca,PEIXE EM POSTAS SARDINHA,72112,72,,,,,,
 2008,09108,Sardinha fresca,PEIXE EM FILE FRESCO SARDINHA,72113,72,,,,,,
-2008,09108,Sardinha fresca,PEIXE SALGADO SARDINHA,72114,72,,,,,,
+2008,09110,Sardinha salgada,PEIXE SALGADO SARDINHA,72114,72,2026-12-31_arthurwelle_fila-m-3#p25,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09108
 2008,09108,Sardinha fresca,PEIXE EM FILE CONGELADO SARDINHA,72115,72,,,,,,
 2008,09108,Sardinha fresca,PEIXE DEFUMADO SARDINHA,72116,72,,,,,,
 2008,09109,Outros pescados de água salgada,PEIXE INTEIRO ARIACO,72121,72,,,,,,
@@ -31409,15 +31409,15 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,09201,Pescados de água doce,PEIXE EM FILE FRESCO SAIRU,74423,74,,,,,,
 2008,09201,Pescados de água doce,PEIXE SALGADO SAIRU,74424,74,,,,,,
 2008,09201,Pescados de água doce,PEIXE EM FILE CONGELADO SAIRU,74425,74,,,,,,
-2008,09102,Camarão fresco,CAMARAO BRACO FORTE (AGUA DOCE),74431,74,,,,,,
-2008,09102,Camarão fresco,CAMARAO CASTANHO (AGUA DOCE),74431,74,,,,,,
-2008,09102,Camarão fresco,CAMARAO DE AGUA DOCE,74431,74,,,,,,
-2008,09102,Camarão fresco,CAMARAO LAGOSTA (AGUA DOCE),74431,74,,,,,,
-2008,09102,Camarão fresco,CAMARAO ZABUMBA (AGUA DOCE),74431,74,,,,,,
-2008,09102,Camarão fresco,PITU (CAMARAO DE AGUA DOCE),74431,74,,,,,,
-2008,09102,Camarão fresco,ZABUMBA,74431,74,,,,,,
-2008,09102,Camarão fresco,CAMARAO DE AGUA DOCE SEM CASCA,74432,74,,,,,,
-2008,09102,Camarão fresco,CAMARAO DE AGUA DOCE SALGADO,74434,74,,,,,,
+2008,09202,Camarão de água doce,CAMARAO BRACO FORTE (AGUA DOCE),74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2008,09202,Camarão de água doce,CAMARAO CASTANHO (AGUA DOCE),74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2008,09202,Camarão de água doce,CAMARAO DE AGUA DOCE,74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2008,09202,Camarão de água doce,CAMARAO LAGOSTA (AGUA DOCE),74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2008,09202,Camarão de água doce,CAMARAO ZABUMBA (AGUA DOCE),74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2008,09202,Camarão de água doce,PITU (CAMARAO DE AGUA DOCE),74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2008,09202,Camarão de água doce,ZABUMBA,74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2008,09202,Camarão de água doce,CAMARAO DE AGUA DOCE SEM CASCA,74432,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2008,09202,Camarão de água doce,CAMARAO DE AGUA DOCE SALGADO,74434,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
 2008,09201,Pescados de água doce,AIACA,74441,74,,,,,,
 2008,09201,Pescados de água doce,AIUCA,74441,74,,,,,,
 2008,09201,Pescados de água doce,ANURI,74441,74,,,,,,
@@ -32852,7 +32852,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,06104,Outros pães (exceto doces),PAO CARTEIRA NAO-ESPECIFICADO LIGHT,80089,80,,,,,,
 2008,06104,Outros pães (exceto doces),PAO CARTEIRA NAO-ESPECIFICADO DIET,80090,80,,,,,,
 2008,06104,Outros pães (exceto doces),PAO CARTEIRA NAO-ESPECIFICADO DIETETICO,80090,80,,,,,,
-2008,06104,Outros pães (exceto doces),PAO DE FORMA NAO-ESPECIFICADO LIGHT,80091,80,,,,,,
+2008,06101,Pão de forma industrializado,PAO DE FORMA NAO-ESPECIFICADO LIGHT,80091,80,2026-12-31_arthurwelle_fila-m-3#p23,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,06104
 2008,06104,Outros pães (exceto doces),PAO DE FORMA NAO-ESPECIFICADO DIET,80092,80,,,,,,
 2008,06104,Outros pães (exceto doces),PAO DE FORMA NAO-ESPECIFICADO DIETETICO,80092,80,,,,,,
 2008,06104,Outros pães (exceto doces),PAO DE SANDUICHE NAO-ESPECIFICADO LIGHT,80093,80,,,,,,
@@ -33515,9 +33515,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,15208,Suco de fruta envasado,SUCO DE FRUTA OU VEGETAL ENCARTONADO,82047,82,,,,,,
 2008,15208,Suco de fruta envasado,XAROPE DE FRUTA OU VEGETAL EM CAIXA,82047,82,,,,,,
 2008,15208,Suco de fruta envasado,XAROPE DE FRUTA OU VEGETAL ENCARTONADO,82047,82,,,,,,
-2008,15201,Água mineral,GELIKO EM CUBO,82048,82,,,,,,
-2008,15201,Água mineral,GELITO,82048,82,,,,,,
-2008,15201,Água mineral,"GELO EM CUBO, PEDRA, ETC.",82048,82,,,,,,
+2008,15209,Outras bebidas não alcoólicas,GELIKO EM CUBO,82048,82,2026-12-31_arthurwelle_fila-m-3#p18,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,15201
+2008,15209,Outras bebidas não alcoólicas,GELITO,82048,82,2026-12-31_arthurwelle_fila-m-3#p18,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,15201
+2008,15209,Outras bebidas não alcoólicas,"GELO EM CUBO, PEDRA, ETC.",82048,82,2026-12-31_arthurwelle_fila-m-3#p18,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,15201
 2008,15206,Outros refrigerantes e bebidas energéticas,AGUA TONICA,82049,82,,,,,,
 2008,15206,Outros refrigerantes e bebidas energéticas,REFRIGERANTE AGUA TONICA,82049,82,,,,,,
 2008,15206,Outros refrigerantes e bebidas energéticas,REFRIGERANTE DE QUININO,82049,82,,,,,,
@@ -37386,7 +37386,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,37005,Artigos escolares,PASTA SUSPENSA,32014,32,,,,,,
 2017,37005,Artigos escolares,PORTIFOLIO,32014,32,,,,,,
 2017,37005,Artigos escolares,CALENDARIO,32015,32,2026-11-19_claude-v4_edicoes-drive-cynthia#p25,2026-11-19_claude-v4_edicoes-drive-cynthia,A Cynthia passou o material de papelaria (inclusive calendário) para 37005; a v3 tinha tirado 2017 de 37005 (educacao-despesas-diversas#p13).,MOVER,2026-11-19,40006
-2017,37005,Artigos escolares,ALBUM DE FOTOGRAFIAS (ARTIGO DE PAPELARIA),32016,32,,,,,,
+2017,38005,Outras recreações,ALBUM DE FOTOGRAFIAS (ARTIGO DE PAPELARIA),32016,32,2026-12-31_arthurwelle_fila-m-3#p29,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,37005
 2017,38003,Periodicos livros e revistas,BIBLIA IMPRESSA,32017,32,2026-12-28_arthurwelle_incorpora-pr2-pr3#p06,2026-12-28_arthurwelle_incorpora-pr2-pr3,"Vem do p11 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada); 2024:412001 encontrado na conferência.",MOVER,2026-12-28,37004
 2017,38003,Periodicos livros e revistas,FASCICULO IMPRESSO,32017,32,2026-12-28_arthurwelle_incorpora-pr2-pr3#p06,2026-12-28_arthurwelle_incorpora-pr2-pr3,"Vem do p11 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada); 2024:412001 encontrado na conferência.",MOVER,2026-12-28,37004
 2017,38003,Periodicos livros e revistas,LIVRO DE CATECISMO IMPRESSO,32017,32,2026-12-28_arthurwelle_incorpora-pr2-pr3#p06,2026-12-28_arthurwelle_incorpora-pr2-pr3,"Vem do p11 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada); 2024:412001 encontrado na conferência.",MOVER,2026-12-28,37004
@@ -39451,9 +39451,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,47001,Vendas esporadicas,VENDA DE VIDEOGAME,55026,55,,,,,,
 2017,47004,Outros renda,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO PESSOAL",55027,55,,,,,,
 2017,47004,Outros renda,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO OBRIGATORIO DE AUTOMOVEIS/UTILITARIOS",55028,55,,,,,,
-2017,47004,Outros renda,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS",55029,55,,,,,,
+2017,44004,Trabalho Nao remunerado,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS",55029,55,2026-12-31_arthurwelle_fila-m-3#p37,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,47004
 2017,47004,Outros renda,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO OBRIGATORIO DE MOTO",55030,55,,,,,,
-2017,47004,Outros renda,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE MOTO",55031,55,,,,,,
+2017,44004,Trabalho Nao remunerado,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE MOTO",55031,55,2026-12-31_arthurwelle_fila-m-3#p37,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,47004
 2017,47004,Outros renda,DINHEIRO ACHADO,55032,55,,,,,,
 2017,45002,Aposentadoria prev privada,RESTITUICAO OU DEVOLUCAO DA PREVIDENCIA PRIVADA,55033,55,2026-12-30_arthurwelle_fila-m-rendas#p22,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2017,47004,Outros renda,DEVOLUCAO DE SEGURO-HABITACAO,55034,55,,,,,,
@@ -40145,7 +40145,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,05301,Macarrão,MASSA NAO-ESPECIFICADA,65034,65,,,,,,
 2017,05301,Macarrão,TALHARIM (NAO-ESPECIFICADO),65034,65,,,,,,
 2017,05301,Macarrão,TALHARIM NAO-ESPECIFICADO,65034,65,,,,,,
-2017,05105,Outras farinhas,PURE DE BATATA EM CAIXA,65035,65,,,,,,
+2017,16103,Outros produtos alimentícios,PURE DE BATATA EM CAIXA,65035,65,2026-12-31_arthurwelle_fila-m-3#p06,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,05105
 2017,16113,Carne vegetal e proteína de soja,ALIMENTO DE SOJA,65036,65,2026-12-28_arthurwelle_fila-revisao#p30,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,CRIAR,2026-12-28,05105
 2017,16113,Carne vegetal e proteína de soja,BIFE VEGETAL,65036,65,2026-12-28_arthurwelle_fila-revisao#p30,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,CRIAR,2026-12-28,05105
 2017,16113,Carne vegetal e proteína de soja,CARNE DE SOJA,65036,65,2026-12-28_arthurwelle_fila-revisao#p30,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,CRIAR,2026-12-28,05105
@@ -40664,8 +40664,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,COGUMELO IN NATURA,67053,67,,,,,,
 2017,02203,Berinjela,BERINJELA,67054,67,,,,,,
 2017,02203,Berinjela,BRINJELA,67054,67,,,,,,
-2017,02211,Vagem,ERVILHA DE VAGEM,67055,67,,,,,,
-2017,02211,Vagem,ERVILHA EM VAGEM,67055,67,,,,,,
+2017,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,ERVILHA DE VAGEM,67055,67,2026-12-31_arthurwelle_fila-m-3#p22,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,02211
+2017,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,ERVILHA EM VAGEM,67055,67,2026-12-31_arthurwelle_fila-m-3#p22,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,02211
 2017,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,CABACA,67056,67,,,,,,
 2017,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,CABACA PORONGO,67056,67,,,,,,
 2017,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,CABACA PURUNGA,67056,67,,,,,,
@@ -41693,9 +41693,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,01199,Outros cereais e amendoim,AMENDOIM TORRADO,69033,69,2026-12-28_arthurwelle_fila-revisao#p22,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor; a série 1987-2002 do amendoim salgado continua dentro de Outros doces por causa da R1.,MOVER,2026-12-28,01299
 2017,12202,Doce de fruta,DOCE DE ABOBORA,69034,69,,,,,,
 2017,12202,Doce de fruta,DOCE DE BATATA DOCE,69035,69,,,,,,
-2017,12204,Outros doces,BOLINHO DE BRIGADEIRO,69036,69,,,,,,
-2017,12204,Outros doces,BRIGADEIRO,69036,69,,,,,,
-2017,12204,Outros doces,DOCE DE CHOCOLATE,69036,69,,,,,,
+2017,12201,Doce a base de leite,BOLINHO DE BRIGADEIRO,69036,69,2026-12-31_arthurwelle_fila-m-3#p09,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
+2017,12201,Doce a base de leite,BRIGADEIRO,69036,69,2026-12-31_arthurwelle_fila-m-3#p09,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
+2017,12201,Doce a base de leite,DOCE DE CHOCOLATE,69036,69,2026-12-31_arthurwelle_fila-m-3#p09,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
 2017,12204,Outros doces,BOMBA DE QUALQUER TIPO,69037,69,,,,,,
 2017,12204,Outros doces,MIL FOLHAS,69038,69,,,,,,
 2017,12204,Outros doces,QUEIJADA,69039,69,,,,,,
@@ -42229,7 +42229,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,12204,Outros doces,ARROZ CARAMELIZADO,69142,69,,,,,,
 2017,12204,Outros doces,DOCE DE GERGELIM,69143,69,,,,,,
 2017,12204,Outros doces,CREME DE AVELA,69144,69,,,,,,
-2017,12204,Outros doces,ARROZ DOCE,69145,69,,,,,,
+2017,12201,Doce a base de leite,ARROZ DOCE,69145,69,2026-12-31_arthurwelle_fila-m-3#p04,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
 2017,12103,Outros açúcares e adoçantes,GLICOSE DE MANDIOCA,69146,69,,,,,,
 2017,16103,Outros produtos alimentícios,VITAMINA CONCENTRADA (SHAKE),69147,69,2026-12-28_arthurwelle_fila-revisao#p46,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,12103
 2017,12203,Sorvete,CASQUINHA DE SORVETE,69148,69,,,,,,
@@ -42655,12 +42655,12 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,07207,Peito,MIOLO DE PEITO BOVINO,71011,71,,,,,,
 2017,07207,Peito,PEITO BOVINO,71011,71,,,,,,
 2017,07207,Peito,PONTA DE PEITO,71011,71,,,,,,
-2017,07205,Músculo,ABA DE FILE,71012,71,,,,,,
-2017,07205,Músculo,CAPA DE BISTECA BOVINA,71012,71,,,,,,
-2017,07205,Músculo,CAPA DE CONTRAFILE,71012,71,,,,,,
-2017,07205,Músculo,CAPA DE FILE,71012,71,,,,,,
-2017,07205,Músculo,CAPA DE MIGNON,71012,71,,,,,,
-2017,07205,Músculo,FRALDINHA (CAPA DE FILE),71012,71,,,,,,
+2017,07208,Outras carnes bovinas de segunda,ABA DE FILE,71012,71,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
+2017,07208,Outras carnes bovinas de segunda,CAPA DE BISTECA BOVINA,71012,71,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
+2017,07208,Outras carnes bovinas de segunda,CAPA DE CONTRAFILE,71012,71,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
+2017,07208,Outras carnes bovinas de segunda,CAPA DE FILE,71012,71,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
+2017,07208,Outras carnes bovinas de segunda,CAPA DE MIGNON,71012,71,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
+2017,07208,Outras carnes bovinas de segunda,FRALDINHA (CAPA DE FILE),71012,71,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
 2017,07204,Costela,CARNE CHUPA MOLHO,71013,71,,,,,,
 2017,07204,Costela,COSTELA BOVINA,71013,71,,,,,,
 2017,07204,Costela,COSTELA DE BOI,71013,71,,,,,,
@@ -42703,8 +42703,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,08102,Outras vísceras bovinas,TRIPA BOVINA,71024,71,,,,,,
 2017,08101,Bovina Fígado,FIGADO BOVINO,71025,71,,,,,,
 2017,08101,Bovina Fígado,FIGADO DE BOI,71025,71,,,,,,
-2017,07103,Carne não especificada,CUPIM,71026,71,,,,,,
-2017,07103,Carne não especificada,CUPIM BOVINO,71026,71,,,,,,
+2017,07209,Cupim,CUPIM,71026,71,2026-12-31_arthurwelle_fila-m-3#p19,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,07103
+2017,07209,Cupim,CUPIM BOVINO,71026,71,2026-12-31_arthurwelle_fila-m-3#p19,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,07103
 2017,08102,Outras vísceras bovinas,LINGUA BOVINA,71027,71,,,,,,
 2017,07208,Outras carnes bovinas de segunda,RABADA BOVINA,71028,71,,,,,,
 2017,07208,Outras carnes bovinas de segunda,RABO BOVINO,71028,71,,,,,,
@@ -43193,7 +43193,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,09108,Sardinha fresca,PEIXE INTEIRO SARDINHA VERDADEIRA,72111,72,,,,,,
 2017,09108,Sardinha fresca,PEIXE EM POSTAS SARDINHA,72112,72,,,,,,
 2017,09108,Sardinha fresca,PEIXE EM FILE FRESCO SARDINHA,72113,72,,,,,,
-2017,09108,Sardinha fresca,PEIXE SALGADO SARDINHA,72114,72,,,,,,
+2017,09110,Sardinha salgada,PEIXE SALGADO SARDINHA,72114,72,2026-12-31_arthurwelle_fila-m-3#p25,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09108
 2017,09108,Sardinha fresca,PEIXE EM FILE CONGELADO SARDINHA,72115,72,,,,,,
 2017,09108,Sardinha fresca,PEIXE DEFUMADO SARDINHA,72116,72,,,,,,
 2017,09109,Outros pescados de água salgada,PEIXE INTEIRO ARIACO,72121,72,,,,,,
@@ -44769,15 +44769,15 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,09201,Pescados de água doce,PEIXE EM FILE FRESCO SAIRU,74423,74,,,,,,
 2017,09201,Pescados de água doce,PEIXE SALGADO SAIRU,74424,74,,,,,,
 2017,09201,Pescados de água doce,PEIXE EM FILE CONGELADO SAIRU,74425,74,,,,,,
-2017,09102,Camarão fresco,CAMARAO BRACO FORTE (AGUA DOCE),74431,74,,,,,,
-2017,09102,Camarão fresco,CAMARAO CASTANHO (AGUA DOCE),74431,74,,,,,,
-2017,09102,Camarão fresco,CAMARAO DE AGUA DOCE,74431,74,,,,,,
-2017,09102,Camarão fresco,CAMARAO LAGOSTA (AGUA DOCE),74431,74,,,,,,
-2017,09102,Camarão fresco,CAMARAO ZABUMBA (AGUA DOCE),74431,74,,,,,,
-2017,09102,Camarão fresco,PITU (CAMARAO DE AGUA DOCE),74431,74,,,,,,
-2017,09102,Camarão fresco,ZABUMBA,74431,74,,,,,,
-2017,09102,Camarão fresco,CAMARAO DE AGUA DOCE SEM CASCA,74432,74,,,,,,
-2017,09102,Camarão fresco,CAMARAO DE AGUA DOCE SALGADO,74434,74,,,,,,
+2017,09202,Camarão de água doce,CAMARAO BRACO FORTE (AGUA DOCE),74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2017,09202,Camarão de água doce,CAMARAO CASTANHO (AGUA DOCE),74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2017,09202,Camarão de água doce,CAMARAO DE AGUA DOCE,74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2017,09202,Camarão de água doce,CAMARAO LAGOSTA (AGUA DOCE),74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2017,09202,Camarão de água doce,CAMARAO ZABUMBA (AGUA DOCE),74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2017,09202,Camarão de água doce,PITU (CAMARAO DE AGUA DOCE),74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2017,09202,Camarão de água doce,ZABUMBA,74431,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2017,09202,Camarão de água doce,CAMARAO DE AGUA DOCE SEM CASCA,74432,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2017,09202,Camarão de água doce,CAMARAO DE AGUA DOCE SALGADO,74434,74,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
 2017,09201,Pescados de água doce,AIACA,74441,74,,,,,,
 2017,09201,Pescados de água doce,AIUCA,74441,74,,,,,,
 2017,09201,Pescados de água doce,ANURI,74441,74,,,,,,
@@ -46277,7 +46277,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,06104,Outros pães (exceto doces),PAO CARTEIRA NAO-ESPECIFICADO LIGHT,80089,80,,,,,,
 2017,06104,Outros pães (exceto doces),PAO CARTEIRA NAO-ESPECIFICADO DIET,80090,80,,,,,,
 2017,06104,Outros pães (exceto doces),PAO CARTEIRA NAO-ESPECIFICADO DIETETICO,80090,80,,,,,,
-2017,06104,Outros pães (exceto doces),PAO DE FORMA NAO-ESPECIFICADO LIGHT,80091,80,,,,,,
+2017,06101,Pão de forma industrializado,PAO DE FORMA NAO-ESPECIFICADO LIGHT,80091,80,2026-12-31_arthurwelle_fila-m-3#p23,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,06104
 2017,06104,Outros pães (exceto doces),PAO DE FORMA NAO-ESPECIFICADO DIET,80092,80,,,,,,
 2017,06104,Outros pães (exceto doces),PAO DE FORMA NAO-ESPECIFICADO DIETETICO,80092,80,,,,,,
 2017,06104,Outros pães (exceto doces),PAO DE SANDUICHE NAO-ESPECIFICADO LIGHT,80093,80,,,,,,
@@ -47006,9 +47006,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,15208,Suco de fruta envasado,SUCO DE FRUTA OU VEGETAL ENCARTONADO,82047,82,,,,,,
 2017,15208,Suco de fruta envasado,XAROPE DE FRUTA OU VEGETAL EM CAIXA,82047,82,,,,,,
 2017,15208,Suco de fruta envasado,XAROPE DE FRUTA OU VEGETAL ENCARTONADO,82047,82,,,,,,
-2017,15201,Água mineral,GELIKO EM CUBO,82048,82,,,,,,
-2017,15201,Água mineral,GELITO,82048,82,,,,,,
-2017,15201,Água mineral,"GELO EM CUBO, PEDRA, ETC.",82048,82,,,,,,
+2017,15209,Outras bebidas não alcoólicas,GELIKO EM CUBO,82048,82,2026-12-31_arthurwelle_fila-m-3#p18,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,15201
+2017,15209,Outras bebidas não alcoólicas,GELITO,82048,82,2026-12-31_arthurwelle_fila-m-3#p18,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,15201
+2017,15209,Outras bebidas não alcoólicas,"GELO EM CUBO, PEDRA, ETC.",82048,82,2026-12-31_arthurwelle_fila-m-3#p18,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,15201
 2017,15206,Outros refrigerantes e bebidas energéticas,AGUA TONICA,82049,82,,,,,,
 2017,15206,Outros refrigerantes e bebidas energéticas,REFRIGERANTE AGUA TONICA,82049,82,,,,,,
 2017,15206,Outros refrigerantes e bebidas energéticas,REFRIGERANTE DE QUININO,82049,82,,,,,,
@@ -49190,7 +49190,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,05301,Macarrão,MACARRAO SEM OVOS,365032,365,2026-11-27_arthurwelle_entrada-2024#a0969,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 05301,ATRIBUIR,2026-11-27,
 2024,05301,Macarrão,MACARRAO COM OVOS,365033,365,2026-11-27_arthurwelle_entrada-2024#a0970,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 05301,ATRIBUIR,2026-11-27,
 2024,05301,Macarrão,MACARRAO (NAO-ESPECIFICADO),365034,365,2026-11-27_arthurwelle_entrada-2024#a0971,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 05301,ATRIBUIR,2026-11-27,
-2024,05105,Outras farinhas,PURE DE BATATA EM CAIXA,365035,365,2026-11-27_arthurwelle_entrada-2024#a0972,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 05105,ATRIBUIR,2026-11-27,
+2024,16103,Outros produtos alimentícios,PURE DE BATATA EM CAIXA,365035,365,2026-12-31_arthurwelle_fila-m-3#p06,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,05105
 2024,16113,Carne vegetal e proteína de soja,BIFE VEGETAL,365036,365,2026-12-28_arthurwelle_fila-revisao#p30,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,CRIAR,2026-12-28,05105
 2024,05105,Outras farinhas,FARINHA DE AMENDOIM,365037,365,2026-11-27_arthurwelle_entrada-2024#a0974,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 05105,ATRIBUIR,2026-11-27,
 2024,05105,Outras farinhas,FARINHA DE PEIXE,365038,365,2026-11-27_arthurwelle_entrada-2024#a0975,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 05105,ATRIBUIR,2026-11-27,
@@ -49343,7 +49343,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,02211,Vagem,VAGEM,367052,367,2026-11-27_arthurwelle_entrada-2024#a1122,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02211,ATRIBUIR,2026-11-27,
 2024,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,COGUMELO IN NATURA,367053,367,2026-11-27_arthurwelle_entrada-2024#a1123,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02212,ATRIBUIR,2026-11-27,
 2024,02203,Berinjela,BERINJELA,367054,367,2026-11-27_arthurwelle_entrada-2024#a1124,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02203,ATRIBUIR,2026-11-27,
-2024,02211,Vagem,ERVILHA EM VAGEM,367055,367,2026-11-27_arthurwelle_entrada-2024#a1125,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02211,ATRIBUIR,2026-11-27,
+2024,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,ERVILHA EM VAGEM,367055,367,2026-12-31_arthurwelle_fila-m-3#p22,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,02211
 2024,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,CABACA,367056,367,2026-11-27_arthurwelle_entrada-2024#a1126,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02212,ATRIBUIR,2026-11-27,
 2024,02204,Cebola,CEBOLA,367057,367,2026-11-27_arthurwelle_entrada-2024#a1127,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02204,ATRIBUIR,2026-11-27,
 2024,02212,Outras; Maxixe; Azeitona em conserva; Outros feijões,CATALONHA,367058,367,2026-11-27_arthurwelle_entrada-2024#a1128,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 02212,ATRIBUIR,2026-11-27,
@@ -49592,7 +49592,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,01199,Outros cereais e amendoim,AMENDOIM SALGADO,369033,369,2026-12-28_arthurwelle_fila-revisao#p22,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor; a série 1987-2002 do amendoim salgado continua dentro de Outros doces por causa da R1.,MOVER,2026-12-28,01299
 2024,12202,Doce de fruta,DOCE DE ABOBORA,369034,369,2026-11-27_arthurwelle_entrada-2024#a1372,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12202,ATRIBUIR,2026-11-27,
 2024,12202,Doce de fruta,DOCE DE BATATA DOCE,369035,369,2026-11-27_arthurwelle_entrada-2024#a1373,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12202,ATRIBUIR,2026-11-27,
-2024,12204,Outros doces,BRIGADEIRO,369036,369,2026-11-27_arthurwelle_entrada-2024#a1374,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12204,ATRIBUIR,2026-11-27,
+2024,12201,Doce a base de leite,BRIGADEIRO,369036,369,2026-12-31_arthurwelle_fila-m-3#p09,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,12204
 2024,12204,Outros doces,BOMBA DE QUALQUER TIPO,369037,369,2026-11-27_arthurwelle_entrada-2024#a1375,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12204,ATRIBUIR,2026-11-27,
 2024,12204,Outros doces,MIL FOLHAS,369038,369,2026-11-27_arthurwelle_entrada-2024#a1376,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12204,ATRIBUIR,2026-11-27,
 2024,12204,Outros doces,QUEIJADINHA,369039,369,2026-11-27_arthurwelle_entrada-2024#a1377,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12204,ATRIBUIR,2026-11-27,
@@ -49896,7 +49896,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,07206,Pá,PA,371009,371,2026-11-27_arthurwelle_entrada-2024#a1675,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07206,ATRIBUIR,2026-11-27,
 2024,07205,Músculo,MUSCULO BOVINO,371010,371,2026-11-27_arthurwelle_entrada-2024#a1676,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07205,ATRIBUIR,2026-11-27,
 2024,07207,Peito,PEITO BOVINO,371011,371,2026-11-27_arthurwelle_entrada-2024#a1677,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07207,ATRIBUIR,2026-11-27,
-2024,07205,Músculo,CAPA DE FILE,371012,371,2026-11-27_arthurwelle_entrada-2024#a1678,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07205,ATRIBUIR,2026-11-27,
+2024,07208,Outras carnes bovinas de segunda,CAPA DE FILE,371012,371,2026-12-31_arthurwelle_fila-m-3#p11,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07205
 2024,07204,Costela,COSTELA BOVINA,371013,371,2026-11-27_arthurwelle_entrada-2024#a1679,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07204,ATRIBUIR,2026-11-27,
 2024,07102,Carne moída,CARNE MOIDA DE PRIMEIRA,371014,371,2026-11-27_arthurwelle_entrada-2024#a1680,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07102,ATRIBUIR,2026-11-27,
 2024,07203,Carne moída,CARNE MOIDA DE SEGUNDA,371015,371,2026-11-27_arthurwelle_entrada-2024#a1681,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07203,ATRIBUIR,2026-11-27,
@@ -49910,7 +49910,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,08102,Outras vísceras bovinas,BUCHO BOVINO,371023,371,2026-11-27_arthurwelle_entrada-2024#a1689,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08102,ATRIBUIR,2026-11-27,
 2024,08102,Outras vísceras bovinas,TRIPA BOVINA,371024,371,2026-11-27_arthurwelle_entrada-2024#a1690,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08102,ATRIBUIR,2026-11-27,
 2024,08101,Bovina Fígado,FIGADO BOVINO,371025,371,2026-11-27_arthurwelle_entrada-2024#a1691,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08101,ATRIBUIR,2026-11-27,
-2024,07103,Carne não especificada,CUPIM,371026,371,2026-11-27_arthurwelle_entrada-2024#a1692,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07103,ATRIBUIR,2026-11-27,
+2024,07209,Cupim,CUPIM,371026,371,2026-12-31_arthurwelle_fila-m-3#p19,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,07103
 2024,08102,Outras vísceras bovinas,LINGUA BOVINA,371027,371,2026-11-27_arthurwelle_entrada-2024#a1693,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08102,ATRIBUIR,2026-11-27,
 2024,07208,Outras carnes bovinas de segunda,RABADA BOVINA,371028,371,2026-11-27_arthurwelle_entrada-2024#a1694,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07208,ATRIBUIR,2026-11-27,
 2024,08102,Outras vísceras bovinas,TESTICULO BOVINO,371029,371,2026-11-27_arthurwelle_entrada-2024#a1695,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08102,ATRIBUIR,2026-11-27,
@@ -50096,7 +50096,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,09108,Sardinha fresca,PEIXE INTEIRO SARDINHA,372111,372,2026-11-27_arthurwelle_entrada-2024#a1875,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09108,ATRIBUIR,2026-11-27,
 2024,09108,Sardinha fresca,PEIXE EM POSTAS SARDINHA,372112,372,2026-11-27_arthurwelle_entrada-2024#a1876,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09108,ATRIBUIR,2026-11-27,
 2024,09108,Sardinha fresca,PEIXE EM FILE FRESCO SARDINHA,372113,372,2026-11-27_arthurwelle_entrada-2024#a1877,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09108,ATRIBUIR,2026-11-27,
-2024,09108,Sardinha fresca,PEIXE SALGADO SARDINHA,372114,372,2026-11-27_arthurwelle_entrada-2024#a1878,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09108,ATRIBUIR,2026-11-27,
+2024,09110,Sardinha salgada,PEIXE SALGADO SARDINHA,372114,372,2026-12-31_arthurwelle_fila-m-3#p25,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09108
 2024,09108,Sardinha fresca,PEIXE EM FILE CONGELADO SARDINHA,372115,372,2026-11-27_arthurwelle_entrada-2024#a1879,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09108,ATRIBUIR,2026-11-27,
 2024,09108,Sardinha fresca,PEIXE DEFUMADO SARDINHA,372116,372,2026-11-27_arthurwelle_entrada-2024#a1880,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09108,ATRIBUIR,2026-11-27,
 2024,09109,Outros pescados de água salgada,PEIXE INTEIRO VERMELHO,372121,372,2026-11-27_arthurwelle_entrada-2024#a1881,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09109,ATRIBUIR,2026-11-27,
@@ -50631,9 +50631,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,09201,Pescados de água doce,PEIXE EM FILE FRESCO SAIRU,374423,374,2026-11-27_arthurwelle_entrada-2024#a2410,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09201,ATRIBUIR,2026-11-27,
 2024,09201,Pescados de água doce,PEIXE SALGADO SAIRU,374424,374,2026-11-27_arthurwelle_entrada-2024#a2411,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09201,ATRIBUIR,2026-11-27,
 2024,09201,Pescados de água doce,PEIXE EM FILE CONGELADO SAIRU,374425,374,2026-11-27_arthurwelle_entrada-2024#a2412,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09201,ATRIBUIR,2026-11-27,
-2024,09102,Camarão fresco,CAMARAO DE AGUA DOCE,374431,374,2026-11-27_arthurwelle_entrada-2024#a2413,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09102,ATRIBUIR,2026-11-27,
-2024,09102,Camarão fresco,CAMARAO DE AGUA DOCE SEM CASCA,374432,374,2026-11-27_arthurwelle_entrada-2024#a2414,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09102,ATRIBUIR,2026-11-27,
-2024,09102,Camarão fresco,CAMARAO DE AGUA DOCE SALGADO,374434,374,2026-11-27_arthurwelle_entrada-2024#a2415,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09102,ATRIBUIR,2026-11-27,
+2024,09202,Camarão de água doce,CAMARAO DE AGUA DOCE,374431,374,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2024,09202,Camarão de água doce,CAMARAO DE AGUA DOCE SEM CASCA,374432,374,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
+2024,09202,Camarão de água doce,CAMARAO DE AGUA DOCE SALGADO,374434,374,2026-12-31_arthurwelle_fila-m-3#p02,2026-12-31_arthurwelle_fila-m-3,"Produto com código próprio nas seis edições ganha série própria (R2), como pedido na nota.",CRIAR,2026-12-31,09102
 2024,09201,Pescados de água doce,TRACAJA,374441,374,2026-11-27_arthurwelle_entrada-2024#a2416,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09201,ATRIBUIR,2026-11-27,
 2024,09201,Pescados de água doce,TRACAJA EM POSTAS,374442,374,2026-11-27_arthurwelle_entrada-2024#a2417,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09201,ATRIBUIR,2026-11-27,
 2024,09201,Pescados de água doce,TRACAJA EM FILE FRESCO,374443,374,2026-11-27_arthurwelle_entrada-2024#a2418,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09201,ATRIBUIR,2026-11-27,
@@ -51067,7 +51067,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,06303,Biscoitos e roscas,BOLACHA NAO-ESPECIFICADA DIET,380088,380,2026-11-27_arthurwelle_entrada-2024#a2846,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 06303,ATRIBUIR,2026-11-27,
 2024,06104,Outros pães (exceto doces),PAO CARTEIRA NAO-ESPECIFICADO LIGHT,380089,380,2026-11-27_arthurwelle_entrada-2024#a2847,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 06104,ATRIBUIR,2026-11-27,
 2024,06104,Outros pães (exceto doces),PAO CARTEIRA NAO-ESPECIFICADO DIET,380090,380,2026-11-27_arthurwelle_entrada-2024#a2848,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 06104,ATRIBUIR,2026-11-27,
-2024,06104,Outros pães (exceto doces),PAO DE FORMA NAO-ESPECIFICADO LIGHT,380091,380,2026-11-27_arthurwelle_entrada-2024#a2849,2026-11-27_arthurwelle_entrada-2024,"[sugestão aceita] aceita a sugestão do passo 2 (descrição idêntica em células 2017 de grupos diferentes (06101, 06104); escolher pelo contexto do quadro)",ATRIBUIR,2026-11-27,
+2024,06101,Pão de forma industrializado,PAO DE FORMA NAO-ESPECIFICADO LIGHT,380091,380,2026-12-31_arthurwelle_fila-m-3#p23,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,06104
 2024,06104,Outros pães (exceto doces),PAO DE FORMA NAO-ESPECIFICADO DIET,380092,380,2026-11-27_arthurwelle_entrada-2024#a2850,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 06104,ATRIBUIR,2026-11-27,
 2024,06104,Outros pães (exceto doces),PAO DE SANDUICHE NAO-ESPECIFICADO LIGHT,380093,380,2026-11-27_arthurwelle_entrada-2024#a2851,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 06104,ATRIBUIR,2026-11-27,
 2024,06104,Outros pães (exceto doces),PAO DE SANDUICHE NAO-ESPECIFICADO DIET,380094,380,2026-11-27_arthurwelle_entrada-2024#a2852,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 06104,ATRIBUIR,2026-11-27,
@@ -51084,7 +51084,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,06301,Biscoito doce,BISCOITO DOCE DIET,380105,380,2026-11-27_arthurwelle_entrada-2024#a2863,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 06301,ATRIBUIR,2026-11-27,
 2024,06201,Bolos,BOLO DE BANANA,380106,380,2026-11-27_arthurwelle_entrada-2024#a2864,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 06201,ATRIBUIR,2026-11-27,
 2024,06303,Biscoitos e roscas,BROA DE QUEIJO,380107,380,2026-11-27_arthurwelle_entrada-2024#a2865,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 06303,ATRIBUIR,2026-11-27,
-2024,06104,Outros pães (exceto doces),PAO DE FORMA NAO ESPECIFICADO LIGHT,380108,380,2026-11-27_arthurwelle_entrada-2024#a2866,2026-11-27_arthurwelle_entrada-2024,"[sugestão aceita] aceita a sugestão do passo 2 (descrição idêntica em células 2017 de grupos diferentes (06101, 06104); escolher pelo contexto do quadro)",ATRIBUIR,2026-11-27,
+2024,06101,Pão de forma industrializado,PAO DE FORMA NAO ESPECIFICADO LIGHT,380108,380,2026-12-31_arthurwelle_fila-m-3#p23,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,06104
 2024,06104,Outros pães (exceto doces),PAO PRETO LIGHT,380109,380,2026-11-27_arthurwelle_entrada-2024#a2867,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 06104,ATRIBUIR,2026-11-27,
 2024,06104,Outros pães (exceto doces),AVOADOR,380110,380,2026-11-27_arthurwelle_entrada-2024#a2868,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 06104,ATRIBUIR,2026-11-27,
 2024,06104,Outros pães (exceto doces),PAO DE LINHO OU LINHACA,380111,380,2026-11-27_arthurwelle_entrada-2024#a2869,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 06104,ATRIBUIR,2026-11-27,
@@ -51171,7 +51171,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,16104,Refeição pronta,PURURUCA DE PORCO,381039,381,2026-11-27_arthurwelle_entrada-2024#a2950,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 16104,ATRIBUIR,2026-11-27,
 2024,10107,Outras aves e cortes de frango,PATE NAO-ESPECIFICADO,381040,381,2026-11-27_arthurwelle_entrada-2024#a2951,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 10107,ATRIBUIR,2026-11-27,
 2024,10107,Outras aves e cortes de frango,CARNE DE AVES DEFUMADA,381041,381,2026-12-28_arthurwelle_fila-revisao#p35,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,07506
-2024,16104,Refeição pronta,"MASSA DE QUIBE, CROQUETE, SALGADINHO DE PEIXE, ETC.",381042,381,2026-11-27_arthurwelle_entrada-2024#a2953,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 16104,ATRIBUIR,2026-11-27,
+2024,05303,Outras massas,"MASSA DE QUIBE, CROQUETE, SALGADINHO DE PEIXE, ETC.",381042,381,2026-12-31_arthurwelle_fila-m-3#p17,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,16104
 2024,07506,Outras carnes suínas salgadas e embutidos,CARNE SALGADA DE FEIJOADA,381043,381,2026-11-27_arthurwelle_entrada-2024#a2954,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07506,ATRIBUIR,2026-11-27,
 2024,07208,Outras carnes bovinas de segunda,CARNE BOVINA EMPANADA,381044,381,2026-11-27_arthurwelle_entrada-2024#a2955,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07208,ATRIBUIR,2026-11-27,
 2024,07208,Outras carnes bovinas de segunda,ALMONDEGA CONGELADA DE QUALQUER ANIMAL (CRUA),381045,381,2026-11-27_arthurwelle_entrada-2024#a2956,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07208,ATRIBUIR,2026-11-27,
@@ -51261,7 +51261,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,15212,Chocolate engarrafado ou encartonado,CHOCOLATE ENGARRAFADO OU ENCARTONADO,382045,382,2026-11-27_arthurwelle_entrada-2024#a3040,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15212,ATRIBUIR,2026-11-27,
 2024,15206,Outros refrigerantes e bebidas energéticas,REFRIGERANTE DE CAJU,382046,382,2026-11-27_arthurwelle_entrada-2024#a3041,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15206,ATRIBUIR,2026-11-27,
 2024,15208,Suco de fruta envasado,SUCO DE FRUTA OU VEGETAL ENCARTONADO,382047,382,2026-11-27_arthurwelle_entrada-2024#a3042,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15208,ATRIBUIR,2026-11-27,
-2024,15201,Água mineral,"GELO EM CUBO, PEDRA, ETC.",382048,382,2026-11-27_arthurwelle_entrada-2024#a3043,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15201,ATRIBUIR,2026-11-27,
+2024,15209,Outras bebidas não alcoólicas,"GELO EM CUBO, PEDRA, ETC.",382048,382,2026-12-31_arthurwelle_fila-m-3#p18,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,15201
 2024,15206,Outros refrigerantes e bebidas energéticas,REFRIGERANTE AGUA TONICA,382049,382,2026-11-27_arthurwelle_entrada-2024#a3044,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15206,ATRIBUIR,2026-11-27,
 2024,15302,Café solúvel,CAFE DESCAFEINADO,382050,382,2026-11-27_arthurwelle_entrada-2024#a3045,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15302,ATRIBUIR,2026-11-27,
 2024,15208,Suco de fruta envasado,SUCO DE FRUTA OU VEGETAL EM LATA,382051,382,2026-11-27_arthurwelle_entrada-2024#a3046,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15208,ATRIBUIR,2026-11-27,
@@ -51744,7 +51744,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,16201,Alimentação fora do domicílio,OUTRA BEBIDA,389027,389,2026-11-27_arthurwelle_entrada-2024#a3523,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.55); sugestão pelo nivel3 IBGE),ATRIBUIR,2026-11-27,
 2024,16201,Alimentação fora do domicílio,OUTRO REFRIGERANTE,389028,389,2026-11-27_arthurwelle_entrada-2024#a3524,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.52); candidatos próximos em grupos diferentes; sugestão pelo nivel3 IBGE),ATRIBUIR,2026-11-27,
 2024,16201,Alimentação fora do domicílio,OUTRO SUCO,389029,389,2026-11-27_arthurwelle_entrada-2024#a3525,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.49); candidatos próximos em grupos diferentes; sugestão pelo nivel3 IBGE),ATRIBUIR,2026-11-27,
-2024,15104,Outras bebidas alcoólicas,OUTRA BEBIDA NAO ALCOOLICA,389030,389,2026-11-27_arthurwelle_entrada-2024#a3526,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.68); candidatos próximos em grupos diferentes),ATRIBUIR,2026-11-27,
+2024,15209,Outras bebidas não alcoólicas,OUTRA BEBIDA NAO ALCOOLICA,389030,389,2026-12-31_arthurwelle_fila-m-3#p01,2026-12-31_arthurwelle_fila-m-3,Bebida não alcoólica vai para o grupo de bebidas não alcoólicas.,MOVER,2026-12-31,15104
 2024,15104,Outras bebidas alcoólicas,OUTRA BEBIDA ALCOOLICA,389031,389,2026-12-30_arthurwelle_fila-m-consumo#p248,2026-12-30_arthurwelle_fila-m-consumo,Bebida alcoólica não pode ficar em não alcoólicas.,MOVER,2026-12-30,15209
 2024,16201,Alimentação fora do domicílio,OUTRO ENLATADO,389032,389,2026-11-27_arthurwelle_entrada-2024#a3528,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.46); candidatos próximos em grupos diferentes; nível 3 IBGE difere do melhor candidato; sugestão pelo nivel3 IBGE),ATRIBUIR,2026-11-27,
 2024,16201,Alimentação fora do domicílio,OUTRA CONSERVA,389033,389,2026-11-27_arthurwelle_entrada-2024#a3529,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.52); candidatos próximos em grupos diferentes; sugestão pelo nivel3 IBGE),ATRIBUIR,2026-11-27,
@@ -52145,7 +52145,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,38008,"Espetáculos, eventos e passeios",SOCIO TORCEDOR,407089,407,2026-12-30_arthurwelle_recreacao-assistir-praticar#p01,2026-12-30_arthurwelle_recreacao-assistir-praticar,"Reúne o que o domicílio paga para assistir ou visitar, hoje espalhado entre 38004 e 38005 sem critério estável entre edições (pendência 2026-11-21_arthurwelle#q3).",CRIAR,2026-12-30,38005
 2024,38008,"Espetáculos, eventos e passeios",PONTO TURISTICO (INGRESSO),407090,407,2026-12-30_arthurwelle_recreacao-assistir-praticar#p01,2026-12-30_arthurwelle_recreacao-assistir-praticar,"Reúne o que o domicílio paga para assistir ou visitar, hoje espalhado entre 38004 e 38005 sem critério estável entre edições (pendência 2026-11-21_arthurwelle#q3).",CRIAR,2026-12-30,38005
 2024,38010,"Mídia, streaming e jogos eletrônicos",JOGOS ELETRONICOS (INTERNET),407091,407,2026-12-30_arthurwelle_recreacao-assistir-praticar#p03,2026-12-30_arthurwelle_recreacao-assistir-praticar,"Série de conteúdo gravado, de fita cassete (1987) a streaming (2024). Em 2024 o streaming é 27% de 38004+38005; misturado a outros itens a tendência some.",CRIAR,2026-12-30,38004
-2024,38008,"Espetáculos, eventos e passeios",BRINQUEDO (INGRESSO),407092,407,2026-12-30_arthurwelle_recreacao-assistir-praticar#p01,2026-12-30_arthurwelle_recreacao-assistir-praticar,"Reúne o que o domicílio paga para assistir ou visitar, hoje espalhado entre 38004 e 38005 sem critério estável entre edições (pendência 2026-11-21_arthurwelle#q3).",CRIAR,2026-12-30,38005
+2024,38005,Outras recreações,BRINQUEDO (INGRESSO),407092,407,2026-12-31_arthurwelle_fila-m-3#p33,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,38008
 2024,38005,Outras recreações,GRAVACAO DE MUSICAS,407093,407,2026-11-27_arthurwelle_entrada-2024#a3928,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 38005,ATRIBUIR,2026-11-27,
 2024,38010,"Mídia, streaming e jogos eletrônicos",ASSINATURA/DESPESAS ADICIONAIS COM REDES SOCIAIS OU CANAIS DE INTERNET.,407094,407,2026-12-30_arthurwelle_recreacao-assistir-praticar#p03,2026-12-30_arthurwelle_recreacao-assistir-praticar,"Série de conteúdo gravado, de fita cassete (1987) a streaming (2024). Em 2024 o streaming é 27% de 38004+38005; misturado a outros itens a tendência some.",CRIAR,2026-12-30,38005
 2024,38006,Gastos com viagens,TRIATLO (INGRESSO),407095,407,2026-11-27_arthurwelle_entrada-2024#a3930,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 38006; quadro sem correspondência no mapa,ATRIBUIR,2026-11-27,
@@ -52153,7 +52153,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,38006,Gastos com viagens,GUIA TURISTICO,407097,407,2026-11-27_arthurwelle_entrada-2024#a3932,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 38006; quadro sem correspondência no mapa,ATRIBUIR,2026-11-27,
 2024,38006,Gastos com viagens,GOLFE (INGRESSO),407098,407,2026-11-27_arthurwelle_entrada-2024#a3933,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 38006; quadro sem correspondência no mapa,ATRIBUIR,2026-11-27,
 2024,38006,Gastos com viagens,HIPODROMO (INGRESSO),407099,407,2026-11-27_arthurwelle_entrada-2024#a3934,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 38006; quadro sem correspondência no mapa,ATRIBUIR,2026-11-27,
-2024,38008,"Espetáculos, eventos e passeios",OUTRA ATIVIDADE CULTURAL,407100,407,2026-12-30_arthurwelle_recreacao-assistir-praticar#p01,2026-12-30_arthurwelle_recreacao-assistir-praticar,"Reúne o que o domicílio paga para assistir ou visitar, hoje espalhado entre 38004 e 38005 sem critério estável entre edições (pendência 2026-11-21_arthurwelle#q3).",CRIAR,2026-12-30,38005
+2024,38005,Outras recreações,OUTRA ATIVIDADE CULTURAL,407100,407,2026-12-31_arthurwelle_fila-m-3#p33,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,38008
 2024,38009,Esporte e lazer ativo,OUTRA ATIVIDADE ESPORTIVA,407101,407,2026-12-30_arthurwelle_recreacao-assistir-praticar#p02,2026-12-30_arthurwelle_recreacao-assistir-praticar,Separa a prática do espetáculo. A academia de 2024 (quadro 429) pesa 39% de 38004+38005 e explica o salto do grupo; a série de academia começa em 2002.,CRIAR,2026-12-30,38005
 2024,38005,Outras recreações,OUTRA ATIVIDADE RECREATIVA,407102,407,2026-11-27_arthurwelle_entrada-2024#a3937,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.45); sugestão pelo nivel4 IBGE),ATRIBUIR,2026-11-27,
 2024,38005,Outras recreações,OUTRO SERVICO RELACIONADO A DIVERSAO,407103,407,2026-11-27_arthurwelle_entrada-2024#a3938,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.45); sugestão pelo nivel4 IBGE),ATRIBUIR,2026-11-27,
@@ -52193,7 +52193,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,36009,Material de tratamento,"ANTI-SEPTICO (MERCURIO CROMO, MERTHIOLATHE, ETC.)",408033,408,2026-11-27_arthurwelle_entrada-2024#a3972,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 36009,ATRIBUIR,2026-11-27,
 2024,36009,Material de tratamento,"DESINFETANTE TOPICO (AGUA OXIGENADA, ALCOOL IODADO, ETC.)",408034,408,2026-11-27_arthurwelle_entrada-2024#a3973,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 36009,ATRIBUIR,2026-11-27,
 2024,36009,Material de tratamento,"MATERIAL PARA CURATIVO (ALGODAO, ESPARADRAPO, ETC.)",408035,408,2026-11-27_arthurwelle_entrada-2024#a3974,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 36009,ATRIBUIR,2026-11-27,
-2024,36009,Material de tratamento,MASCARA DESCARTAVEL,408036,408,2026-11-27_arthurwelle_entrada-2024#a3975,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (sem descrição correspondente em 2017; sugestão = grupo mais pesado com o mesmo nivel4 IBGE; possível produto novo (CRIAR) ou ausência estrutural (R5)),ATRIBUIR,2026-11-27,
+2024,36001,Remedios,MASCARA DESCARTAVEL,408036,408,2026-12-31_arthurwelle_fila-m-3#p34,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,36009
 2024,36009,Material de tratamento,TERMOMETRO,408037,408,2026-11-27_arthurwelle_entrada-2024#a3976,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 36009,ATRIBUIR,2026-11-27,
 2024,36009,Material de tratamento,TESTE DE GRAVIDEZ,408038,408,2026-11-27_arthurwelle_entrada-2024#a3977,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 36009,ATRIBUIR,2026-11-27,
 2024,36009,Material de tratamento,"MATERIAL PARA APOIO TERAPEUTICO (SONDA, BOMBA PARA INALACAO, ETC.)",408039,408,2026-11-27_arthurwelle_entrada-2024#a3978,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 36009,ATRIBUIR,2026-11-27,
@@ -52359,7 +52359,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,37005,Artigos escolares,CARTOLINA,412015,412,2026-11-27_arthurwelle_entrada-2024#a4138,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 37005,ATRIBUIR,2026-11-27,
 2024,37005,Artigos escolares,PASTA (ARTIGO DE PAPELARIA),412016,412,2026-11-27_arthurwelle_entrada-2024#a4139,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 37005,ATRIBUIR,2026-11-27,
 2024,37005,Artigos escolares,CALENDARIO,412017,412,2026-11-27_arthurwelle_entrada-2024#a4140,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 37005,ATRIBUIR,2026-11-27,
-2024,37005,Artigos escolares,ALBUM DE FOTOGRAFIAS (ARTIGO DE PAPELARIA),412018,412,2026-11-27_arthurwelle_entrada-2024#a4141,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 37005,ATRIBUIR,2026-11-27,
+2024,38005,Outras recreações,ALBUM DE FOTOGRAFIAS (ARTIGO DE PAPELARIA),412018,412,2026-12-31_arthurwelle_fila-m-3#p29,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,37005
 2024,38005,Outras recreações,"ACESSORIOS DE MAQUINA FOTOGRAFICA (CARTAO DE MEMORIA, FILME, ETC.)",412019,412,2026-11-27_arthurwelle_entrada-2024#a4142,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 38005,ATRIBUIR,2026-11-27,
 2024,38005,Outras recreações,"AQUISICAO, REVELACAO, COPIA OU AMPLIACAO DE FOTOGRAFIAS",412020,412,2026-11-27_arthurwelle_entrada-2024#a4143,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 38005,ATRIBUIR,2026-11-27,
 2024,38010,"Mídia, streaming e jogos eletrônicos",PEN-DRIVE,412021,412,2026-12-30_arthurwelle_recreacao-assistir-praticar#p03,2026-12-30_arthurwelle_recreacao-assistir-praticar,"Série de conteúdo gravado, de fita cassete (1987) a streaming (2024). Em 2024 o streaming é 27% de 38004+38005; misturado a outros itens a tendência some.",CRIAR,2026-12-30,38004
@@ -53619,8 +53619,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO/TIQUETE/CARTAO ROUPA E VESTIMENTA,503013,503,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
 2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AGREGADO AUXILIO ALIMENTACAO E TRANSPORTE,503014,503,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
 2024,44005,"Auxílios do empregador (alimentação, transporte, moradia e outros)",AUXILIO DE TRABALHO DE DIFICIL ACESSO,503015,503,2026-12-30_arthurwelle_fila-m-rendas#p02,2026-12-30_arthurwelle_fila-m-rendas,Benefício pago pelo empregador; série própria nas 6 edições onde existe (1995 a 2024).,CRIAR,2026-12-30,47004
-2024,47004,Outros renda,RENDIMENTO DE TRABALHOS EVENTUAIS,503016,503,2026-11-27_arthurwelle_entrada-2024#a5401,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.39)),ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,OUTROS RENDIMENTOS HABITUAIS DE TRABALHO,503017,503,2026-11-27_arthurwelle_entrada-2024#a5402,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.60)),ATRIBUIR,2026-11-27,
+2024,47001,Vendas esporadicas,RENDIMENTO DE TRABALHOS EVENTUAIS,503016,503,2026-12-31_arthurwelle_fila-m-3#p35,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,47004
+2024,44001,Empregado,OUTROS RENDIMENTOS HABITUAIS DE TRABALHO,503017,503,2026-12-31_arthurwelle_fila-m-3#p38,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,47004
 2024,44001,Empregado,"13°, 14°, ETC. SALARIO DE TRABALHO",504001,504,2026-12-30_arthurwelle_fila-m-rendas#p08,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2024,44001,Empregado,FERIAS (INCLUI ABONO E ADIANTAMENTO DE FERIAS),504002,504,2026-11-27_arthurwelle_entrada-2024#a5404,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 44001,ATRIBUIR,2026-11-27,
 2024,47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",SAQUE DO PIS/PASEP (TOTAL),504003,504,2026-12-30_arthurwelle_fila-m-rendas#p01,2026-12-30_arthurwelle_fila-m-rendas,"Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros.",CRIAR,2026-12-30,47004
@@ -53704,18 +53704,18 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,47004,Outros renda,CAIXINHA,509012,509,2026-11-27_arthurwelle_entrada-2024#a5483,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,INDENIZACAO DE SEGURO PESSOAL,509013,509,2026-11-27_arthurwelle_entrada-2024#a5484,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO PESSOAL' (2017:55027, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,INDENIZACAO DE SEGURO OBRIGATORIO DE AUTOMOVEIS/UTILITARIOS,509014,509,2026-11-27_arthurwelle_entrada-2024#a5485,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO OBRIGATORIO DE AUTOMOVEIS/UTILITARIOS' (2017:55028, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,INDENIZACAO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS,509015,509,2026-11-27_arthurwelle_entrada-2024#a5486,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS' (2017:55029, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
+2024,44004,Trabalho Nao remunerado,INDENIZACAO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS,509015,509,2026-12-31_arthurwelle_fila-m-3#p37,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,47004
 2024,47004,Outros renda,INDENIZACAO DE SEGURO OBRIGATORIO DE MOTO,509016,509,2026-11-27_arthurwelle_entrada-2024#a5487,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO OBRIGATORIO DE MOTO' (2017:55030, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,INDENIZACAO DE SEGURO VOLUNTARIO DE MOTO,509017,509,2026-11-27_arthurwelle_entrada-2024#a5488,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE MOTO' (2017:55031, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
+2024,44004,Trabalho Nao remunerado,INDENIZACAO DE SEGURO VOLUNTARIO DE MOTO,509017,509,2026-12-31_arthurwelle_fila-m-3#p37,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,47004
 2024,45005,Transferencias transitorias,RESTITUICAO DE PENSAO ALIMENTICIA,509018,509,2026-11-27_arthurwelle_entrada-2024#a5489,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 45005,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,RESTITUICAO OU DEVOLUCAO DE CONVENIO DE SAUDE,509019,509,2026-11-27_arthurwelle_entrada-2024#a5490,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,47002,Emprestimos,PENHORA (EMPRESTIMO),509020,509,2026-11-27_arthurwelle_entrada-2024#a5491,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47002,ATRIBUIR,2026-11-27,
 2024,47001,Vendas esporadicas,VENDA DE OUTROS BENS,509021,509,2026-11-27_arthurwelle_entrada-2024#a5492,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47001,ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,RESTITUICAO DE SEGURO PESSOAL,509022,509,2026-11-27_arthurwelle_entrada-2024#a5493,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO PESSOAL' (2017:55027, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
 2024,47004,Outros renda,RESTITUICAO DE SEGURO OBRIGATORIO DE AUTOMOVEIS/UTILITARIOS,509023,509,2026-11-27_arthurwelle_entrada-2024#a5494,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO OBRIGATORIO DE AUTOMOVEIS/UTILITARIOS' (2017:55028, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,RESTITUICAO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS,509024,509,2026-11-27_arthurwelle_entrada-2024#a5495,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS' (2017:55029, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
+2024,44004,Trabalho Nao remunerado,RESTITUICAO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS,509024,509,2026-12-31_arthurwelle_fila-m-3#p37,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,47004
 2024,47004,Outros renda,RESTITUICAO  DE SEGURO OBRIGATORIO DE MOTO,509025,509,2026-11-27_arthurwelle_entrada-2024#a5496,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO OBRIGATORIO DE MOTO' (2017:55030, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
-2024,47004,Outros renda,RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO,509026,509,2026-11-27_arthurwelle_entrada-2024#a5497,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO VOLUNTARIO DE MOTO' (2017:55031, score 0.90), mesmo quadro",ATRIBUIR,2026-11-27,
+2024,44004,Trabalho Nao remunerado,RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO,509026,509,2026-12-31_arthurwelle_fila-m-3#p37,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,47004
 2024,47004,Outros renda,DINHEIRO ACHADO,509027,509,2026-11-27_arthurwelle_entrada-2024#a5498,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,
 2024,45002,Aposentadoria prev privada,RESTITUICAO OU DEVOLUCAO DA PREVIDENCIA PRIVADA,509028,509,2026-12-30_arthurwelle_fila-m-rendas#p22,2026-12-30_arthurwelle_fila-m-rendas,Grupo cujo nome descreve o rendimento.,MOVER,2026-12-30,47004
 2024,47004,Outros renda,SEGURO-HABITACAO (RESTITUICAO),509029,509,2026-11-27_arthurwelle_entrada-2024#a5500,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 47004,ATRIBUIR,2026-11-27,

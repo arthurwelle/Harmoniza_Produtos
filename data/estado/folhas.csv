@@ -36,8 +36,8 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 02208,2. Hortaliças,2.2 Hortaliças frutosas,Pimentão,ativo,27,9,6,,,food
 02209,2. Hortaliças,2.2 Hortaliças frutosas,Quiabo,ativo,16,8,6,,,food
 02210,2. Hortaliças,2.2 Hortaliças frutosas,Tomate,ativo,52,11,6,,,food
-02211,2. Hortaliças,2.2 Hortaliças frutosas,Vagem,ativo,26,13,6,,,food
-02212,2. Hortaliças,2.2 Hortaliças frutosas,Outras; Maxixe; Azeitona em conserva; Outros feijões,ativo,408,157,6,,,food
+02211,2. Hortaliças,2.2 Hortaliças frutosas,Vagem,ativo,19,9,6,,,food
+02212,2. Hortaliças,2.2 Hortaliças frutosas,Outras; Maxixe; Azeitona em conserva; Outros feijões,ativo,415,161,6,,,food
 02301,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Alho,ativo,30,6,6,,,food
 02302,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Batata-doce,ativo,26,8,6,,,food
 02303,2. Hortaliças,2.3 Hortaliças tuberosas e outras,Batata-inglesa,ativo,59,10,6,,,food
@@ -78,19 +78,19 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 05102,"5. Farinhas, féculas e massas",5.1 Farinhas,Farinha de rosca,ativo,6,6,6,,,food
 05103,"5. Farinhas, féculas e massas",5.1 Farinhas,Farinha de trigo,ativo,32,10,6,,,food
 05104,"5. Farinhas, féculas e massas",5.1 Farinhas,Farinha vitaminada,ativo,74,21,6,,,food
-05105,"5. Farinhas, féculas e massas",5.1 Farinhas,Outras farinhas,ativo,129,88,6,,,food
+05105,"5. Farinhas, féculas e massas",5.1 Farinhas,Outras farinhas,ativo,125,84,6,,,food
 05201,"5. Farinhas, féculas e massas",5.2 Féculas,Amido de milho,ativo,27,6,6,,,food
-05202,"5. Farinhas, féculas e massas",5.2 Féculas,Fubá e creme de milho,ativo,78,10,6,,,food
+05202,"5. Farinhas, féculas e massas",5.2 Féculas,Fubá e creme de milho,ativo,80,12,6,,,food
 05203,"5. Farinhas, féculas e massas",5.2 Féculas,Fécula de mandioca,ativo,72,6,6,,,food
 05204,"5. Farinhas, féculas e massas",5.2 Féculas,Flocos de milho,ativo,22,9,6,,,food
 05206,"5. Farinhas, féculas e massas",5.2 Féculas,"Flocos de cereais (arroz, aveia, mix)",ativo,124,72,6,,,food
 05301,"5. Farinhas, féculas e massas",5.3 Massas,Macarrão,ativo,233,43,6,,,food
 05302,"5. Farinhas, féculas e massas",5.3 Massas,Massa de pastel,ativo,18,6,6,,,food
-05303,"5. Farinhas, féculas e massas",5.3 Massas,Outras massas,ativo,144,88,6,,,food
-06101,6. Panificados,6.1 Pães,Pão de forma industrializado,ativo,141,14,6,,,food
+05303,"5. Farinhas, féculas e massas",5.3 Massas,Outras massas,ativo,145,89,6,,,food
+06101,6. Panificados,6.1 Pães,Pão de forma industrializado,ativo,145,18,6,,,food
 06102,6. Panificados,6.1 Pães,Pão doce,ativo,349,18,6,,,food
 06103,6. Panificados,6.1 Pães,Pão francês,ativo,207,14,6,,,food
-06104,6. Panificados,6.1 Pães,Outros pães (exceto doces),ativo,356,205,6,,,food
+06104,6. Panificados,6.1 Pães,Outros pães (exceto doces),ativo,352,201,6,,,food
 06201,6. Panificados,6.2 Bolos,Bolos,ativo,308,148,6,,,food
 06202,6. Panificados,6.2 Bolos,Tortas doces e salgadas,ativo,39,33,6,,,food
 06301,6. Panificados,"6.3 Biscoitos, roscas, etc.",Biscoito doce,ativo,556,28,6,,,food
@@ -98,7 +98,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 06303,6. Panificados,"6.3 Biscoitos, roscas, etc.",Biscoitos e roscas,ativo,234,78,6,,,food
 07101,7. Carnes,7.1 Carnes bovinas de primeira,Alcatra,ativo,53,13,6,,,food
 07102,7. Carnes,7.1 Carnes bovinas de primeira,Carne moída,ativo,15,9,6,,,food
-07103,7. Carnes,7.1 Carnes bovinas de primeira,Carne não especificada,ativo,47,26,6,,,food
+07103,7. Carnes,7.1 Carnes bovinas de primeira,Carne não especificada,ativo,39,21,6,,,food
 07104,7. Carnes,7.1 Carnes bovinas de primeira,Chã-de-dentro,ativo,27,12,6,,,food
 07105,7. Carnes,7.1 Carnes bovinas de primeira,Contrafilé,ativo,45,9,6,,,food
 07106,7. Carnes,7.1 Carnes bovinas de primeira,Filé mignon,ativo,27,9,6,,,food
@@ -106,12 +106,13 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 07108,7. Carnes,7.1 Carnes bovinas de primeira,Lagarto redondo,ativo,51,9,6,,,food
 07109,7. Carnes,7.1 Carnes bovinas de primeira,Patinho,ativo,26,9,6,,,food
 07201,7. Carnes,7.2 Carnes bovinas de segunda,Acém,ativo,33,6,6,,,food
-07203,7. Carnes,7.2 Carnes bovinas de segunda,Carne moída,ativo,13,8,6,,,food
+07203,7. Carnes,7.2 Carnes bovinas de segunda,Carne moída,ativo,10,6,6,,,food
 07204,7. Carnes,7.2 Carnes bovinas de segunda,Costela,ativo,18,6,6,,,food
-07205,7. Carnes,7.2 Carnes bovinas de segunda,Músculo,ativo,70,14,6,,,food
+07205,7. Carnes,7.2 Carnes bovinas de segunda,Músculo,ativo,59,12,6,,,food
 07206,7. Carnes,7.2 Carnes bovinas de segunda,Pá,ativo,40,6,6,,,food
 07207,7. Carnes,7.2 Carnes bovinas de segunda,Peito,ativo,12,6,6,,,food
-07208,7. Carnes,7.2 Carnes bovinas de segunda,Outras carnes bovinas de segunda,ativo,275,144,6,,,food
+07208,7. Carnes,7.2 Carnes bovinas de segunda,Outras carnes bovinas de segunda,ativo,286,146,6,,,food
+07209,7. Carnes,7.2 Carnes bovinas de segunda,Cupim,ativo,10,6,6,,,food
 07401,7. Carnes,7.4 Carnes suínas com osso e sem osso,Carré,ativo,24,6,6,,,food
 07402,7. Carnes,7.4 Carnes suínas com osso e sem osso,Costela,ativo,34,26,6,,,food
 07403,7. Carnes,7.4 Carnes suínas com osso e sem osso,Lombo,ativo,46,24,6,,,food
@@ -119,31 +120,33 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 07405,7. Carnes,7.4 Carnes suínas com osso e sem osso,Outras carnes suínas,ativo,65,49,6,,,food
 07501,7. Carnes,7.5 Carnes suínas outras,Mortadela,ativo,48,14,6,,,food
 07502,7. Carnes,7.5 Carnes suínas outras,Presunto,ativo,68,35,6,,,food
-07503,7. Carnes,7.5 Carnes suínas outras,Salsicha,ativo,31,15,6,,,food
+07503,7. Carnes,7.5 Carnes suínas outras,Salsicha,ativo,33,16,6,,,food
 07504,7. Carnes,7.5 Carnes suínas outras,Toucinho,ativo,56,18,6,,,food
 07506,7. Carnes,7.5 Carnes suínas outras,Outras carnes suínas salgadas e embutidos,ativo,212,122,6,,,food
 07507,7. Carnes,7.5 Carnes suínas outras,Salame,ativo,16,9,6,,,food
-07601,7. Carnes,7.6 Carnes de outros animais,Linguiça,ativo,103,24,6,,,food
+07601,7. Carnes,7.6 Carnes de outros animais,Linguiça,ativo,101,23,6,,,food
 07602,7. Carnes,7.6 Carnes de outros animais,Carnes de outros animais,ativo,244,95,6,,,food
 08101,7. Carnes,7.7 Vísceras,Bovina Fígado,ativo,30,20,6,,,food
-08102,7. Carnes,7.7 Vísceras,Outras vísceras bovinas,ativo,192,96,6,,,food
+08102,7. Carnes,7.7 Vísceras,Outras vísceras bovinas,ativo,193,97,6,,,food
 08103,7. Carnes,7.7 Vísceras,Vísceras suínas,ativo,184,112,6,,,food
 08104,7. Carnes,7.7 Vísceras,Outras vísceras,ativo,100,57,6,,,food
 09101,9. Pescados,9.1 Pescados de água salgada,Bacalhau,ativo,6,6,6,,,food
-09102,9. Pescados,9.1 Pescados de água salgada,Camarão fresco,ativo,133,37,6,,,food
-09103,9. Pescados,9.1 Pescados de água salgada,Corvina fresca,ativo,86,35,6,,,food
+09102,9. Pescados,9.1 Pescados de água salgada,Camarão fresco,ativo,103,25,6,,,food
+09103,9. Pescados,9.1 Pescados de água salgada,Corvina fresca,ativo,90,39,6,,,food
 09104,9. Pescados,9.1 Pescados de água salgada,Pescada em filé fresco,ativo,241,39,6,,,food
-09107,9. Pescados,9.1 Pescados de água salgada,Sardinha em conserva,ativo,28,17,6,,,food
+09107,9. Pescados,9.1 Pescados de água salgada,Sardinha em conserva,ativo,22,11,6,,,food
 09108,9. Pescados,9.1 Pescados de água salgada,Sardinha fresca,ativo,114,30,6,,,food
-09109,9. Pescados,9.1 Pescados de água salgada,Outros pescados de água salgada,ativo,4978,2241,6,,,food
-09201,9. Pescados,9.2 Pescados de água doce e congelados,Pescados de água doce,ativo,3432,1631,6,,,food
+09109,9. Pescados,9.1 Pescados de água salgada,Outros pescados de água salgada,ativo,4974,2237,6,,,food
+09110,9. Pescados,9.1 Pescados de água salgada,Sardinha salgada,ativo,6,6,6,,,food
+09201,9. Pescados,9.2 Pescados de água doce e congelados,Pescados de água doce,ativo,3420,1625,6,,,food
+09202,9. Pescados,9.2 Pescados de água doce e congelados,Camarão de água doce,ativo,42,18,6,,,food
 10101,10. Aves e ovos,10.1 Aves,Asa de frango (inclui coxa e asa juntas),ativo,36,14,6,,,food
 10102,10. Aves e ovos,10.1 Aves,Frango não especificado,ativo,87,45,6,,,food
 10103,10. Aves e ovos,10.1 Aves,Coxa de frango,ativo,45,21,6,,,food
 10104,10. Aves e ovos,10.1 Aves,Frango inteiro,ativo,76,22,6,,,food
 10105,10. Aves e ovos,10.1 Aves,Frango vivo,ativo,18,6,6,,,food
 10106,10. Aves e ovos,10.1 Aves,Peito de frango,ativo,30,12,6,,,food
-10107,10. Aves e ovos,10.1 Aves,Outras aves e cortes de frango,ativo,466,256,6,,,food
+10107,10. Aves e ovos,10.1 Aves,Outras aves e cortes de frango,ativo,467,257,6,,,food
 10201,10. Aves e ovos,10.2 Ovos,Ovo de galinha,ativo,17,9,6,,,food
 10202,10. Aves e ovos,10.2 Ovos,Outros ovos,ativo,36,36,6,,,food
 11101,11. Laticínios,11.1 Leite e creme de leite,Creme de leite,ativo,38,26,6,,,food
@@ -165,10 +168,10 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 12101,12. Açúcares e produtos de confeitaria,"12.1 Açúcares, doces e produtos de confeitaria",Açúcar cristal,ativo,35,16,6,,,food
 12102,12. Açúcares e produtos de confeitaria,"12.1 Açúcares, doces e produtos de confeitaria",Açúcar,ativo,56,19,6,,,food
 12103,12. Açúcares e produtos de confeitaria,"12.1 Açúcares, doces e produtos de confeitaria",Outros açúcares e adoçantes,ativo,134,59,6,,,food
-12201,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce a base de leite,ativo,242,87,6,,,food
+12201,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce a base de leite,ativo,250,92,6,,,food
 12202,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Doce de fruta,ativo,447,78,6,,,food
 12203,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Sorvete,ativo,105,32,6,,,food
-12204,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Outros doces,ativo,909,299,6,,,food
+12204,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Outros doces,ativo,901,294,6,,,food
 12205,12. Açúcares e produtos de confeitaria,12.2 Doces e derivados,Pamonha,ativo,6,6,6,,,food
 12301,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Chocolate em pó,ativo,225,14,6,,,food
 12302,12. Açúcares e produtos de confeitaria,12.3 Outros açucares e produtos de confeitaria,Outros produtos de confeitaria,ativo,70,41,6,,,food
@@ -198,8 +201,8 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 15101,15. Bebidas e infusões,15.1 Bebidas alcoólicas,Aguardentes,ativo,98,59,6,,,food
 15102,15. Bebidas e infusões,15.1 Bebidas alcoólicas,Cerveja,ativo,56,30,6,,,food
 15103,15. Bebidas e infusões,15.1 Bebidas alcoólicas,Vinho,ativo,99,11,6,,,food
-15104,15. Bebidas e infusões,15.1 Bebidas alcoólicas,Outras bebidas alcoólicas,ativo,165,147,6,,,food
-15201,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Água mineral,ativo,65,12,6,,,food
+15104,15. Bebidas e infusões,15.1 Bebidas alcoólicas,Outras bebidas alcoólicas,ativo,164,146,6,,,food
+15201,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Água mineral,ativo,58,9,6,,,food
 15202,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Refrigerante de cola,ativo,70,20,6,,,food
 15203,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Refrigerante de guaraná,ativo,60,21,6,,,food
 15204,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Refrigerante de laranja,ativo,70,19,6,,,food
@@ -207,7 +210,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 15206,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Outros refrigerantes e bebidas energéticas,ativo,439,253,6,,,food
 15207,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Suco de fruta em pó,ativo,85,12,6,,,food
 15208,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Suco de fruta envasado,ativo,190,95,6,,,food
-15209,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Outras bebidas não alcoólicas,ativo,61,39,6,,,food
+15209,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Outras bebidas não alcoólicas,ativo,69,43,6,,,food
 15210,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Agua de coco,ativo,6,6,6,,,food
 15211,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Caldo de cana,ativo,10,6,6,,,food
 15212,15. Bebidas e infusões,15.2 Bebidas não alcoólicas,Chocolate engarrafado ou encartonado,ativo,35,12,6,,,food
@@ -220,8 +223,8 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 16016,(sem nível 1),(sem nível 2),Outros,extinto,0,0,0,1987;1995;2002;2008;2017;2024,,food
 16101,16. Outros produtos,16.1 Outros produtos,Frango assado ou defumado,ativo,42,6,6,,,food
 16102,16. Outros produtos,16.1 Outros produtos,Massa preparada,ativo,97,12,6,,,food
-16103,16. Outros produtos,16.1 Outros produtos,Outros produtos alimentícios,ativo,330,192,6,,,food
-16104,16. Outros produtos,16.1 Outros produtos,Refeição pronta,ativo,913,487,6,,,food
+16103,16. Outros produtos,16.1 Outros produtos,Outros produtos alimentícios,ativo,334,196,6,,,food
+16104,16. Outros produtos,16.1 Outros produtos,Refeição pronta,ativo,909,483,6,,,food
 16105,16. Outros produtos,16.1 Outros produtos,Salgadinho,ativo,121,21,6,,,food
 16106,16. Outros produtos,16.1 Outros produtos,Misturas industriais de pães e bolos,ativo,35,12,6,,,food
 16107,16. Outros produtos,16.1 Outros produtos,Aspargo em conserva,ativo,6,6,6,,,food
@@ -253,10 +256,10 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 34001,34. Transporte,Transporte,Urbano,ativo,202,121,6,,,outros
 34002,34. Transporte,Transporte,Gasolina para veiculo proprio,ativo,13,10,6,,,outros
 34003,34. Transporte,Transporte,Alcool para veiculo proprio,ativo,7,6,6,,,outros
-34004,34. Transporte,Transporte,Manutencao de veiculo proprio,ativo,472,269,6,,,outros
+34004,34. Transporte,Transporte,Manutencao de veiculo proprio,ativo,465,267,6,,,outros
 34005,34. Transporte,Transporte,Aquisicao de veiculos,ativo,154,136,6,,,outros
 34006,34. Transporte,Transporte,Viagens,extinto,0,0,0,1987;1995;2002;2008;2017;2024,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
-34007,34. Transporte,Transporte,Outros transporte,ativo,179,86,6,,,outros
+34007,34. Transporte,Transporte,Outros transporte,ativo,186,88,6,,,outros
 34008,34. Transporte,Transporte,Bicicleta,ativo,6,6,6,,,outros
 34009,34. Transporte,Transporte,Estacionamento e vaga cativa de estacionamento,ativo,26,16,6,,,outros
 34010,34. Transporte,Transporte,Oleo diesel,ativo,8,8,6,,,outros
@@ -267,7 +270,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 35004,35. Higiene_e_cuidados_pessoais,Higiene_e_cuidados_pessoais,Produtos de uso pessoal,ativo,535,212,6,,,outros
 35005,35. Higiene_e_cuidados_pessoais,Higiene_e_cuidados_pessoais,Creme dental e fio dental,ativo,24,8,6,,,outros
 35006,35. Higiene_e_cuidados_pessoais,Higiene_e_cuidados_pessoais,Fralda descartável infantil,ativo,7,6,6,,,outros
-36001,36. Assistencia_a_saude,Assistencia_a_saude,Remedios,ativo,874,331,6,,,outros
+36001,36. Assistencia_a_saude,Assistencia_a_saude,Remedios,ativo,876,333,6,,,outros
 36002,36. Assistencia_a_saude,Assistencia_a_saude,Plano Seguro saude,ativo,44,23,6,,,outros
 36003,36. Assistencia_a_saude,Assistencia_a_saude,Consulta e tratamento dentario,ativo,52,13,6,,,outros
 36004,36. Assistencia_a_saude,Assistencia_a_saude,Consulta medica,ativo,157,101,6,,2026-09-11_arthurwelle_cirurgia#r3 (excecao_r1);2026-09-11_arthurwelle_cirurgia#r4 (excecao_r1),outros
@@ -275,23 +278,23 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 36006,36. Assistencia_a_saude,Assistencia_a_saude,Servicos de cirurgia,ativo,40,12,6,,2026-09-11_arthurwelle_cirurgia#r1 (excecao_r1);2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1),outros
 36007,36. Assistencia_a_saude,Assistencia_a_saude,Hospitalizacao,ativo,18,6,6,,,outros
 36008,36. Assistencia_a_saude,Assistencia_a_saude,Exames diversos,ativo,157,73,6,,2026-09-11_arthurwelle_cirurgia#r4 (excecao_r1),outros
-36009,36. Assistencia_a_saude,Assistencia_a_saude,Material de tratamento,ativo,409,158,6,,,outros
+36009,36. Assistencia_a_saude,Assistencia_a_saude,Material de tratamento,ativo,407,156,6,,,outros
 36010,36. Assistencia_a_saude,Assistencia_a_saude,Outras assistencia saude,ativo,143,76,6,,2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1),outros
 37001,37. Educacao,Educacao,Cursos regulares,ativo,59,40,6,,,outros
 37002,37. Educacao,Educacao,Curso superior,ativo,63,30,6,,,outros
 37003,37. Educacao,Educacao,Outros cursos,ativo,261,176,6,,2026-12-29_arthurwelle_cursos-e-esporte#r1 (excecao_r1);2026-12-29_arthurwelle_cursos-e-esporte#r2 (excecao_r1),outros
 37004,37. Educacao,Educacao,Livros e revistas tecnicas,ativo,76,28,6,,,outros
-37005,37. Educacao,Educacao,Artigos escolares,ativo,421,218,6,,,outros
+37005,37. Educacao,Educacao,Artigos escolares,ativo,416,214,6,,,outros
 37006,37. Educacao,Educacao,Outras educacao,ativo,206,109,6,,,outros
 37007,37. Educacao,Educacao,Aulas de esporte e atividade fisica,ativo,83,72,5,1987,2026-12-29_arthurwelle_cursos-e-esporte#r1 (excecao_r1);2026-12-29_arthurwelle_cursos-e-esporte#r2 (excecao_r1),outros
 38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,234,57,6,,,outros
 38002,38. Recreacao_e_cultura,Recreacao_e_cultura,Celular e acessorios,ativo,50,20,5,1987,2026-10-16_claude-v4_recreacao-e-telefonia#r1 (ausencia_estrutural),outros
 38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,148,103,6,,,outros
 38004,38. Recreacao_e_cultura,Recreacao_e_cultura,Diversoes e esportes,extinto,0,0,0,1987;1995;2002;2008;2017;2024,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
-38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreações,ativo,234,172,6,,,outros
+38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreações,ativo,242,179,6,,,outros
 38006,38. Recreacao_e_cultura,Recreacao_e_cultura,Gastos com viagens,ativo,399,300,6,,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
 38007,38. Recreacao_e_cultura,Recreacao_e_cultura,Instrumentos musicais,ativo,136,111,6,,,outros
-38008,38. Recreacao_e_cultura,Recreacao_e_cultura,"Espetáculos, eventos e passeios",ativo,194,136,6,,,outros
+38008,38. Recreacao_e_cultura,Recreacao_e_cultura,"Espetáculos, eventos e passeios",ativo,192,134,6,,,outros
 38009,38. Recreacao_e_cultura,Recreacao_e_cultura,Esporte e lazer ativo,ativo,401,166,6,,,outros
 38010,38. Recreacao_e_cultura,Recreacao_e_cultura,"Mídia, streaming e jogos eletrônicos",ativo,153,94,6,,,outros
 38011,38. Recreacao_e_cultura,Recreacao_e_cultura,Academia,ativo,13,6,4,1987;1995,,outros
@@ -299,19 +302,19 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 39001,39. Servicos_pessoais,Servicos_pessoais,Fumo,ativo,170,155,6,,,outros
 39002,39. Servicos_pessoais,Servicos_pessoais,Cabeleireiro,ativo,75,28,6,,,outros
 39003,39. Servicos_pessoais,Servicos_pessoais,Manicuro e pedicuro,ativo,17,8,6,,,outros
-39004,39. Servicos_pessoais,Servicos_pessoais,Consertos de artigos pessoais,ativo,143,101,6,,,outros
-39005,39. Servicos_pessoais,Servicos_pessoais,Outras servicos pessoais,ativo,178,144,6,,,outros
+39004,39. Servicos_pessoais,Servicos_pessoais,Consertos de artigos pessoais,ativo,144,102,6,,,outros
+39005,39. Servicos_pessoais,Servicos_pessoais,Outras servicos pessoais,ativo,177,143,6,,,outros
 40001,40. Despesas_diversas,Despesas_diversas,Jogos e apostas,ativo,146,130,6,,,outros
 40002,40. Despesas_diversas,Despesas_diversas,Comunicacao,ativo,85,30,6,,,outros
 40003,40. Despesas_diversas,Despesas_diversas,Cerimonias e festas,ativo,260,139,6,,,outros
 40004,40. Despesas_diversas,Despesas_diversas,Servicos profissionais,ativo,187,115,6,,,outros
 40005,40. Despesas_diversas,Despesas_diversas,Imoveis de uso ocasional,ativo,188,101,6,,,outros
-40006,40. Despesas_diversas,Despesas_diversas,Outras despesas diversas,ativo,95,80,6,,,outros
+40006,40. Despesas_diversas,Despesas_diversas,Outras despesas diversas,ativo,92,78,6,,,outros
 40007,40. Despesas_diversas,Despesas_diversas,Apostas on-line (bets e jogos de azar on-line),ativo,3,3,2,1987;1995;2002;2008,2026-11-27_arthurwelle_entrada-2024-estruturais#r1 (ausencia_estrutural),outros
 41001,41. Outras_despesas_correntes,Outras_despesas_correntes,Impostos,ativo,359,223,6,,,outros
 41002,41. Outras_despesas_correntes,Outras_despesas_correntes,Contribuicoes trabalhistas,ativo,208,144,6,,,outros
 41003,41. Outras_despesas_correntes,Outras_despesas_correntes,Servicos bancarios,ativo,111,75,6,,,outros
-41004,41. Outras_despesas_correntes,Outras_despesas_correntes,Pensoes mesadas e doacoes,ativo,129,63,6,,,outros
+41004,41. Outras_despesas_correntes,Outras_despesas_correntes,Pensoes mesadas e doacoes,ativo,131,64,6,,,outros
 41005,41. Outras_despesas_correntes,Outras_despesas_correntes,Previdencia privada,ativo,17,8,6,,,outros
 41006,41. Outras_despesas_correntes,Outras_despesas_correntes,Outras despesas,ativo,125,92,6,,,outros
 42001,42. Aumento_do_ativo,Aumento_do_ativo,Imovel aquisicao,ativo,55,28,6,,,outros
@@ -319,23 +322,23 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 42003,42. Aumento_do_ativo,Aumento_do_ativo,Outros investimentos,ativo,24,13,6,,2026-12-28_arthurwelle_fila-revisao#r1 (convencao),outros
 43001,43. Diminuicao_do_passivo,Diminuicao_do_passivo,Emprestimo e carne,ativo,42,26,6,,,outros
 43002,43. Diminuicao_do_passivo,Diminuicao_do_passivo,Prestacao de imovel,ativo,15,10,6,,,outros
-44001,44. Rendimento_do_trabalho,Rendimento_do_trabalho,Empregado,ativo,94,58,6,,,outros
+44001,44. Rendimento_do_trabalho,Rendimento_do_trabalho,Empregado,ativo,90,58,6,,,outros
 44002,44. Rendimento_do_trabalho,Rendimento_do_trabalho,Empregador,ativo,10,10,6,,,outros
 44003,44. Rendimento_do_trabalho,Rendimento_do_trabalho,Conta propria,ativo,7,7,6,,,outros
-44004,44. Rendimento_do_trabalho,Rendimento_do_trabalho,Trabalho Nao remunerado,ativo,9,9,4,1987;1995,2026-10-16_claude-v4_nao-consumo-e-alugueis#r1 (ausencia_estrutural),outros
+44004,44. Rendimento_do_trabalho,Rendimento_do_trabalho,Trabalho Nao remunerado,ativo,19,17,4,1987;1995,2026-10-16_claude-v4_nao-consumo-e-alugueis#r1 (ausencia_estrutural),outros
 44005,44. Rendimento_do_trabalho,Rendimento_do_trabalho,"Auxílios do empregador (alimentação, transporte, moradia e outros)",ativo,48,36,5,1987,,outros
 45001,45. Transferencia,Transferencia,Aposentadoria prev publica,ativo,46,37,6,,,outros
 45002,45. Transferencia,Transferencia,Aposentadoria prev privada,ativo,26,20,6,,,outros
 45003,45. Transferencia,Transferencia,Bolsa de estudo,ativo,6,6,6,,,outros
 45004,45. Transferencia,Transferencia,Pensao aliment mesada doacao,ativo,21,16,6,,,outros
-45005,45. Transferencia,Transferencia,Transferencias transitorias,ativo,117,70,6,,,outros
+45005,45. Transferencia,Transferencia,Transferencias transitorias,ativo,113,68,6,,,outros
 45006,45. Transferencia,Transferencia,"Benefícios por doença, acidente e outros riscos",ativo,26,25,6,,,outros
 46001,46. Rendimento_de_aluguel,Rendimento_de_aluguel,Aluguel de bens imoveis,ativo,11,9,6,,,outros
 46002,46. Rendimento_de_aluguel,Rendimento_de_aluguel,Aluguel de bens moveis,ativo,13,7,6,,,outros
-47001,47. Outros_rendimentos,Outros_rendimentos,Vendas esporadicas,ativo,157,47,6,,,outros
-47002,47. Outros_rendimentos,Outros_rendimentos,Emprestimos,ativo,23,17,6,,,outros
+47001,47. Outros_rendimentos,Outros_rendimentos,Vendas esporadicas,ativo,158,48,6,,,outros
+47002,47. Outros_rendimentos,Outros_rendimentos,Emprestimos,ativo,24,18,6,,,outros
 47003,47. Outros_rendimentos,Outros_rendimentos,Aplicacoes de capital,ativo,95,67,6,,,outros
-47004,47. Outros_rendimentos,Outros_rendimentos,Outros renda,ativo,206,153,6,,,outros
+47004,47. Outros_rendimentos,Outros_rendimentos,Outros renda,ativo,202,145,6,,,outros
 47005,47. Outros_rendimentos,Outros_rendimentos,"PIS/PASEP, abono, FGTS, rescisão e indenização",ativo,42,30,6,,,outros
 48001,40. Despesas_diversas,Despesas_diversas,Bens para animais,ativo,233,68,6,,,outros
 48002,40. Despesas_diversas,Despesas_diversas,Serviços para animais,ativo,61,22,6,,,outros

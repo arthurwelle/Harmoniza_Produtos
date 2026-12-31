@@ -112,6 +112,7 @@ Cod_harmo,nome,n1,h0,h1,h2,h3,h4,h5
 07206,Pá,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes bovinas de segunda,07206 Pá
 07207,Peito,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes bovinas de segunda,07207 Peito
 07208,Outras carnes bovinas de segunda,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes bovinas de segunda,07208 Outras carnes bovinas de segunda
+07209,Cupim,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes bovinas de segunda,07209 Cupim
 07401,Carré,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes suínas com osso e sem osso,07401 Carré
 07402,Costela,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes suínas com osso e sem osso,07402 Costela
 07403,Lombo,7,Despesas de consumo,Alimentação,No domicílio,Carnes,Carnes suínas com osso e sem osso,07403 Lombo
@@ -136,7 +137,9 @@ Cod_harmo,nome,n1,h0,h1,h2,h3,h4,h5
 09107,Sardinha em conserva,9,Despesas de consumo,Alimentação,No domicílio,Pescados,Pescados de água salgada,09107 Sardinha em conserva
 09108,Sardinha fresca,9,Despesas de consumo,Alimentação,No domicílio,Pescados,Pescados de água salgada,09108 Sardinha fresca
 09109,Outros pescados de água salgada,9,Despesas de consumo,Alimentação,No domicílio,Pescados,Pescados de água salgada,09109 Outros pescados de água salgada
+09110,Sardinha salgada,9,Despesas de consumo,Alimentação,No domicílio,Pescados,Pescados de água salgada,09110 Sardinha salgada
 09201,Pescados de água doce,9,Despesas de consumo,Alimentação,No domicílio,Pescados,Pescados de água doce e congelados,09201 Pescados de água doce
+09202,Camarão de água doce,9,Despesas de consumo,Alimentação,No domicílio,Pescados,Pescados de água doce e congelados,09202 Camarão de água doce
 10101,Asa de frango (inclui coxa e asa juntas),10,Despesas de consumo,Alimentação,No domicílio,Aves e ovos,Aves,10101 Asa de frango (inclui coxa e asa juntas)
 10102,Frango não especificado,10,Despesas de consumo,Alimentação,No domicílio,Aves e ovos,Aves,10102 Frango não especificado
 10103,Coxa de frango,10,Despesas de consumo,Alimentação,No domicílio,Aves e ovos,Aves,10103 Coxa de frango
