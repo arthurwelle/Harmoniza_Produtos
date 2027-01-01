@@ -1,6 +1,6 @@
 {
   "gerado_em": "2027-01-01",
-  "commit": "bbe3716 2027-01-01 Merge onda fecha-pendencias-q8-q9",
+  "commit": "f3bfb57 2027-01-01 leitura dos microdados harmonizados em Parquet",
   "folhas": 350,
   "produtos": 53969,
   "celulas": 25894,
