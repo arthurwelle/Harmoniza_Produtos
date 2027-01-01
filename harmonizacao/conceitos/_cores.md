@@ -22,9 +22,9 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 34. Transporte | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 4 |
 | 35. Higiene_e_cuidados_pessoais | az 0/0/0 | az 0/0/0 | ve 11/0/0 | ve 14/0/0 | ve 7/0/0 | az 0/0/0 | 100 |
 | 36. Assistencia_a_saude | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 37. Educacao | am 4/0/0 | az 0/0/0 | am 1/0/0 | am 2/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 37. Educacao | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38. Recreacao_e_cultura | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/1/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 39. Servicos_pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 0/8/0 | az 0/0/0 | az 0/0/0 | 4 |
+| 39. Servicos_pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 0/8/0 | az 0/0/0 | az 0/0/0 | 5 |
 | 4. Cocos, castanhas e nozes | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 40. Despesas_diversas | az 0/0/0 | az 0/0/0 | ve 9/0/0 | az 0/0/0 | am 1/0/0 | az 0/0/0 | 6 |
 | 41. Outras_despesas_correntes | az 0/0/3 | az 0/0/1 | am 0/3/6 | az 1/0/0 | az 0/1/7 | az 0/0/8 | 86 |
@@ -76,9 +76,9 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | Transporte | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 4 |
 | Higiene_e_cuidados_pessoais | az 0/0/0 | az 0/0/0 | ve 11/0/0 | ve 14/0/0 | ve 7/0/0 | az 0/0/0 | 100 |
 | Assistencia_a_saude | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| Educacao | am 4/0/0 | az 0/0/0 | am 1/0/0 | am 2/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| Educacao | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | Recreacao_e_cultura | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/1/0 | az 0/0/0 | az 0/0/0 | 100 |
-| Servicos_pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 0/8/0 | az 0/0/0 | az 0/0/0 | 4 |
+| Servicos_pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 0/8/0 | az 0/0/0 | az 0/0/0 | 5 |
 | 4.1 Cocos | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | Despesas_diversas | az 0/0/0 | az 0/0/0 | ve 9/0/0 | az 0/0/0 | am 1/0/0 | az 0/0/0 | 6 |
 | Outras_despesas_correntes | az 0/0/3 | az 0/0/1 | am 0/3/6 | az 1/0/0 | az 0/1/7 | az 0/0/8 | 86 |
@@ -395,13 +395,13 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 37002 Curso superior | ve 0/99/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 37003 Outros cursos | ve 89/0/0 | az 0/0/0 | ve 23/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 37004 Livros e revistas tecnicas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 37005 Artigos escolares | ve 38/0/0 | az 0/0/0 | ve 22/0/0 | ve 41/0/0 | az 0/0/0 | az 0/0/7 | 100 |
+| 37005 Artigos escolares | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/7 | 100 |
 | 37006 Outras educacao | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 37007 Aulas de esporte e atividade fisica | ve 0/100/0 | az 0/0/0 | ve 0/26/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38001 Brinquedos e jogos | am 5/0/0 | az 0/0/0 | ve 6/0/0 | az 0/0/0 | ve 12/0/0 | az 0/0/0 | 100 |
 | 38002 Celular e acessorios | — 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38003 Periodicos livros e revistas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 38005 Outras recreações | az 0/1/0 | az 0/0/0 | az 0/1/0 | am 0/3/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 38005 Outras recreações | az 0/0/0 | az 0/0/0 | az 0/0/2 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38006 Gastos com viagens | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38007 Instrumentos musicais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38008 Espetáculos, eventos e passeios | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
@@ -409,11 +409,12 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 38010 Mídia, streaming e jogos eletrônicos | ve 0/21/0 | az 0/0/0 | ve 0/9/0 | ve 0/12/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38011 Academia | — 0/0/0 | — 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 38012 Armas de fogo, munição, porte e registr | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 38013 Fotografia, filmagem e óptica | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 93 |
 | 39001 Fumo | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 39002 Cabeleireiro | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 39003 Manicuro e pedicuro | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 39004 Consertos de artigos pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 39005 Outras servicos pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 0/49/0 | az 0/0/0 | az 0/0/1 | 11 |
+| 39005 Outras servicos pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 0/49/0 | az 0/0/0 | az 0/0/1 | 14 |
 | 40001 Jogos e apostas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 40002 Comunicacao | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 40003 Cerimonias e festas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 8/0/0 | az 0/0/0 | 0 |
@@ -480,20 +481,17 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 2002:28005 [38009] outros=38010 val=0.163 · clube_mensalidade;aluguel_midia · ASSOCIACAO RECREATIVA (MENSALIDADE E TAXA) / CLUBE ( MENSALIDADE E TAXA ) / CLUBE (MENSALIDADE E TAXA) / VIDEOCLUBE (TAXA)
 - **E** 2008:28005 [38009] outros=38010 val=0.136 · clube_mensalidade;aluguel_midia · ASSOCIACAO RECREATIVA (MENSALIDADE E TAXA) / CLUBE (MENSALIDADE E TAXA) / MENSALIDADE DE CLUBE / TAXA DE CLUBE / VIDEOCLUBE (TAXA)
 - **E** 2002:29015 [36001] outros=36011 val=0.118 · remedio;massagem_estetica · ANTIFUNGICO / ANTIMICOTICO / CREME ANTIMICOTICO / CREME DERMATOLOGICO / CREME PARA O CORPO (MAO,PE, ETC.) / CREME PARA QUEIMADURAS / DERMATOLOGICO / GEL MASSAGE
-- **E** 1987:2803 [37005] outros=38005 val=0.116 · papelaria;carnaval_artigo · AGENDA / ARRANJO PARA BOLO / BANDEIRINHAS PARA FESTA / BLOCO DE PAPEL / CARTOLINA / CARTÃO DE ANIVERSARIO / CARTÃO DE NATAL / CARTÃO DE VISITA / CLIPS / COLA / 
 - **E** 2008:17024 [32003] outros=38009 val=0.108 · ~adulto colchao quarto;~adulto colchao;camping_artigo · COLCHAO (QUARTO ADULTO) / COLCHAO DE ADULTO / COLCHAO INFLAVEL
 - **E** 1987:9451 [16104] outros=32003 val=0.107 · ~marmita;~marmitex quentinha;~quentinha;~pronta refeicao · MARMITA / MARMITEX (QUENTINHA) / QUENTINHA / REFEIÇÕES PRONTAS
 - **E** 2008:43008 [34004] outros=34007 val=0.100 · ~34004:alarme;~alarme tranca;~aro farol;~cadeirinha carro infantil;~camioneta carroceria;~cd player;~cera;~compact disc player;~carro dvd;~estofamento;~estopa;~farol;~fluido freio;~gps veicular;~insulfilm;~brisa limpa;~34004:ferro lixa;~lanternagem massa;~lancha motor;~motocicleta motor;~freio oleo;~acessorio material motorizado outra peca veiculo;~choque;~plastic;~polidor;~radio;~34004:fita radio toca;~retrovisor;~shampoo;~34004:solvente;~tapete;~34004:tinta;~pintura tinta;~34004:fita toca;~tranca · ALARME / ALARME E TRANCA / ARO DE FAROL / CADEIRINHA INFANTIL PARA CARRO / CARROCERIA DE CAMIONETA / CD PLAYER / CERA / COMPACT DISC PLAYER / DVD PARA CARRO / E
 - **E** 2002:42046 [36004] outros=36005 val=0.098 · consulta_medica;nutricionista · CONSULTA MEDICA (ALERGISTA) / CONSULTA MEDICA GASTROENTEROLOGICA / CONSULTA MEDICA GERAL / CONSULTA MEDICA GERIATRICA / CONSULTA MEDICA HOMEOPATICA / CONSULTA M
 - **E** 2008:29003 [36001] outros=36009 val=0.097 · remedio;higiene_medicinal · ANTIALERGICO / ANTIALERGICO HOMEOPATICO / CREME ANTIALERGICO / PARA ALERGIA (ANTIALERGICO) / SABONETE ANTIALERGICO
-- **E** 2008:32002 [37005] outros=38005 val=0.096 · papelaria;album_foto;carnaval_artigo · AGENDA / ALBUM DE FOTOGRAFIA / ALBUM DE FOTOGRAFIAS (EXCETO DE CERIMONIA FAMILIAR) / APONTADOR / ARRANJO DE BOLO / BANDEIRINHAS DE FESTA / BLOCO DE PAPEL / BOBI
 - **E** 2002:92002 [06102] outros=06103 val=0.087 · ~bisnaguinha;~chineque;~chineque farofa;~chisbag;~doce forrozinho pao;~doce massinha pao;~baguete mini;~bengala mini;~mini pao;~france mini pao;~panetone;~alemao pao;~almofadinha pao;~amanteigado doce pao;~bolachao pao;~careca doce pao;~carteira doce pao;~coco pao;~lanche pao;~doce leite pao;~mel pao;~doce pao;~coco doce pao;~creme doce pao;~doce mel pao;~doce ovo pao;~doce pao recheio;~comum doce pao;~doce pao trigo;~doce especial pao;~mandi pao;~mandim pao;~manteiga pao;~doce pao recheado;~fofo pao super;~farofa pao tranca;~doce pao vita;~xisbag · BISNAGUINHA / CHINEQUE / CHINEQUE COM FAROFA / CHISBAG / FORROZINHO (PAO DOCE) / MASSINHA DOCE (PAO DOCE) / MINI BAGUETE / MINI BENGALA / MINI PAO / MINI PAO FR
 - **E** 1987:9374 [15103] outros=15206 val=0.072 · ~cajuina;~jurubeba vinho;~branco vinho;~outro uva vinho;~licoroso vinho;~moscatel vinho;~quinado vinho;~rose vinho;~seco vinho;~tinto vinho;~verde vinho · CAJUINA / JURUBEBA (VINHO) / VINHO BRANCO / VINHO DE UVA E OUTROS / VINHO LICOROSO / VINHO MOSCATEL / VINHO QUINADO / VINHO ROSE / VINHO SECO / VINHO TINTO / VI
 - **E** 2008:80002 [06102] outros=06301 val=0.072 · ~bisnaguinha;~chineque;~chineque farofa;~chisbag;~chocotone;~colomba pascoa;~croissant;~doce forrozinho pao;~doce massinha pao;~panetone;~alemao pao;~almofadinha pao;~amanteigado doce pao;~australiano doce pao;~bisnaguinha pao;~bolachao pao;~cabritinho pao;~careca doce pao;~carteira doce pao;~chocolate pao;~coco pao;~lanche pao;~doce leite pao;~mel pao;~doce pao;~coco doce pao;~creme doce pao;~doce mel pao;~doce ovo pao;~doce pao recheio;~comum doce pao;~doce pao trigo;~doce especial pao;~folhado pao;~madrilenho pao;~mandi pao;~mandim pao;~mandinho pao;~manteiga pao;~doce pao recheado;~fofo pao super;~farofa pao tranca;~doce pao vita;~xisbag · BISNAGUINHA / CHINEQUE / CHINEQUE COM FAROFA / CHISBAG / CHOCOTONE / COLOMBA DE PASCOA / CROISSANT / FORROZINHO (PAO DOCE) / MASSINHA DOCE (PAO DOCE) / PANETONE
 - **E** 2002:42008 [36008] outros=36004 val=0.072 · exames;exame_ginecologico;exame_oftalmologico · BIOPSIA (EM GERAL) / EXAME DE BACILO / EXAME DE FEZES / EXAME DE LABORATORIO / EXAME DE SANGUE / EXAME DE URINA / EXAME GINECOLOGICO / EXAME OFTALMOLOGICO / EXA
 - **E** 2017:80002 [06102] outros=06301 val=0.069 · ~bisnaguinha;~bisnaguinha integral;~chineque;~chineque farofa;~chisbag;~chocotone;~colomba pascoa;~croissant;~doce forrozinho pao;~doce massinha pao;~panetone;~alemao pao;~almofadinha pao;~amanteigado doce pao;~australiano doce pao;~bisnaguinha pao;~bolachao pao;~cabritinho pao;~careca doce pao;~carteira doce pao;~chocolate pao;~coco pao;~lanche pao;~doce leite pao;~mel pao;~doce pao;~coco doce pao;~creme doce pao;~doce mel pao;~doce ovo pao;~doce pao recheio;~comum doce pao;~doce pao trigo;~doce especial pao;~folhado pao;~madrilenho pao;~mandi pao;~mandim pao;~mandinho pao;~manteiga pao;~doce pao recheado;~fofo pao super;~farofa pao tranca;~doce pao vita;~xisbag · BISNAGUINHA / BISNAGUINHA INTEGRAL / CHINEQUE / CHINEQUE COM FAROFA / CHISBAG / CHOCOTONE / COLOMBA DE PASCOA / CROISSANT / FORROZINHO (PAO DOCE) / MASSINHA DOC
 - **E** 2002:29012 [36001] outros=36010 val=0.069 · anticoncepcional;preservativo · ANTICONCEPCIONAL / PRESERVATIVO FEMININO
-- **E** 2002:32003 [37005] outros=38005 val=0.067 · papelaria;carnaval_artigo · AGENDA / ARRANJO DE BOLO / BANDEIRINHAS DE FESTA / BLOCO DE PAPEL / CARTAO DE ANIVERSARIO / CARTAO DE NATAL / CARTAO DE VISITA / CARTELA DE RIFAR PREMIO / CARTO
 - **E** 2002:94001 [14101] outros=14103;14104 val=0.059 · ~azeite;~azeite babacu coco;~azeite girassol;~azeite macauba;~azeite mamona;~azeite oliva;~azeite soja;~azeite doce;~azeite importado oliva;~azeite misto oliva soja · AZEITE / AZEITE DE COCO BABACU / AZEITE DE GIRASSOL / AZEITE DE MACAUBA / AZEITE DE MAMONA / AZEITE DE OLIVA / AZEITE DE SOJA / AZEITE DOCE / AZEITE IMPORTADO (
 - **E** 2002:92076 [07501] outros=07506 val=0.056 · ~mortadela;~bolonhesa mortadela;~boi mortadela;~chester mortadela;~frango mortadela;~galinha mortadela;~mortadela peru;~mortadela porco;~defumada mortadela;~especificada fatiada mortadela nao;~light mortadela;~mista mortadela;~mortadela retalho · MORTADELA / MORTADELA BOLONHESA / MORTADELA DE BOI / MORTADELA DE CHESTER / MORTADELA DE FRANGO / MORTADELA DE GALINHA / MORTADELA DE PERU / MORTADELA DE PORCO 
 - **E** 2002:91059 [11102] outros=12201 val=0.054 · ~beijinho;~condensado leite;~leite moca;~festa moca · BEIJINHO / LEITE CONDENSADO / LEITE MOCA / MOCA FESTA
@@ -593,7 +591,7 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 1987:9186 [11204] outros=16103 val=0.001 · ~otofu queijo soja;~feijao queijo soja;~queijo soja;~queijo soja tofu · OTOFU (QUEIJO DE SOJA) / QUEIJO DE FEIJÃO SOJA / QUEIJO DE SOJA / TOFU (QUEIJO DE SOJA)
 - **E** 1987:9348 [15209] outros=15208 val=0.001 · ~cubo geliko gelo;~gelitro gelo;~cubo gelo pedra · GELIKO (GELO EM CUBO) / GELITRO (GELO) / GELO EM CUBO,PEDRA,ETC
 - **E** 2008:86038 [33006] outros=32003 val=0.001 · ~corda roupa;~corda varal · CORDA DE ROUPA / CORDA DE VARAL
-- **E** 2008:45014 [38008] outros=38005 val=0.001 · festa_baile;carnaval_artigo · ABADA / BAILE DE CARNAVAL / CARNAVAL (INGRESSO) / DESFILE DE ESCOLA DE SAMBA / PRODUTOS DE CARNAVAL
+- **E** 2008:45014 [38008] outros=37005 val=0.001 · festa_baile;carnaval_artigo · ABADA / BAILE DE CARNAVAL / CARNAVAL (INGRESSO) / DESFILE DE ESCOLA DE SAMBA / PRODUTOS DE CARNAVAL
 - **E** 1987:6725 [12204] outros=12302 val=0.001 · ~doce infanti marca pote qualquer sabor;~infanti marca qualquer sabor sobremesa · DOCES INFANTIS EM POTE DE QUALQUER MARCA E SABOR / SOBREMESAS INFANTIS DE QUALQUER MARCA E SABOR
 - **E** 2002:91086 [16103] outros=11204 val=0.001 · ~otofu queijo soja;~feijao queijo soja;~queijo soja;~queijo soja tofu · OTOFU (QUEIJO DE SOJA) / QUEIJO DE FEIJAO SOJA / QUEIJO DE SOJA / TOFU (QUEIJO DE SOJA)
 - **E** 2017:71083 [07506] outros=08103 val=0.001 · ~joelho suino;~fresco pe porco;~fresco pe suino · JOELHO SUINO / PE DE PORCO FRESCO / PE SUINO FRESCO
@@ -611,3 +609,6 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 1987:6856 [13210] outros=16104 val=0.000 · ~cebola pate;~cebola pure · PATE DE CEBOLA / PURE DE CEBOLA
 - **E** 1987:6335 [01199] outros=13210 val=0.000 · ~gergelim grao;~gergelim semente · GERGELIM (GRÃO) / GERGELIM (SEMENTE) / SEMENTE DE GERGELIM
 - **E** 2017:65013 [05105] outros=05103 val=0.000 · ~cereal fibra trigo;~fibra trigo;~germe trigo;~gluten · FIBRA DE CEREAL TRIGO / FIBRA DE TRIGO / GERME DE TRIGO / GLUTEN
+- **E** 1987:1104 [32001] outros=40003 val=0.000 · ~exumacao;~osso transferencia · EXUMAÇÃO / TRANSFERENCIA DE OSSOS
+- **E** 1987:3012 [35004] outros=35002 val=0.000 · uso_pessoal;cabelo_produto · LOÇÃO TONICA OU TONIFICANTE / OLEO PARA CABELO / USO DIORF (PRODUTOS PARA CABELO - USO PESSOAL)
+- **E** 1987:4812 [43001] outros=37006 val=0.000 · financiamento_educacao;emprestimo_pagamento · CREDITO EDUCATIVO (PAGAMENTO) / EMPRESTIMO (PAGAMENTO) / PAGAMENTO DE CREDITO EDUCATIVO / PAGAMENTO DE EMPRESTIMO
