@@ -135,8 +135,10 @@ m17 = pd.read_csv(P17 / "RDS/MORADORES_H.RDS", usecols=["id_uc", "V0306", "PESO_
 peso17 = m17.drop_duplicates("id_uc").set_index("id_uc")["PESO_FINAL"]
 nf17 = m17.loc[m17.V0306 == 1, "PESO_FINAL"].sum()
 for arq, col in [("Despesas_POF_2017.gz", "valor_despesa17"), ("Rendas_POF_2017.gz", "valor_renda17")]:
-    cols = ["Codigo", "Valor_Mensal"] + (["id_uc"] if arq.startswith("Desp") else ["id_pes"])
+    cols = ["Codigo", "Valor_Mensal"] + (["id_uc", "in_total_IBGE"] if arq.startswith("Desp") else ["id_pes"])
     d = pd.read_csv(P17 / "GZ" / arq, usecols=cols, compression="gzip")
+    if "in_total_IBGE" in d:  # sem serviços não monetários (fora do total IBGE)
+        d = d[d.pop("in_total_IBGE")]
     if "id_pes" in d:
         d["id_uc"] = d.pop("id_pes") // 100
     d["vp"] = d.Valor_Mensal.fillna(0) * d.id_uc.map(peso17)

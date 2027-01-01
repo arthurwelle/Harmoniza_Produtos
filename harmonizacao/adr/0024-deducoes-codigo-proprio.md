@@ -102,10 +102,13 @@ corrigir o mapeamento de 2002 e seguir com a onda".
 - Os registros de serviços não monetários de 2017 (`SERVICO_NAO_MONETARIO_POF2` e `POF4`, cerca de R$ 24 bilhões por
   mês, R$ 354 por UC, quase tudo educação e saúde recebidas por doação) ficam fora da despesa e do rendimento publicados
   pelo IBGE em 2017 (a memória de cálculo da edição não os lê). Em 2024 o IBGE inclui esses serviços na despesa total
-  (formas de aquisição 7 e seguintes). Para a comparação, o script 3 de 2017 grava esses registros à parte, em
-  `POF2017/GZ/Servicos_Nao_Monetarios_POF_2017.gz`, com as colunas do arquivo de despesas e `Tipo`
-  `Servico_Nao_Monetario_Coletiva`, `_INSS` e `_Individual`; o pacote os devolve em `servicos_nao_monetarios`. O arquivo
-  principal não muda e segue reproduzindo o total do IBGE. Somados, a educação não monetária é 4,4% da despesa total em
+  (formas de aquisição 7 e seguintes) e na renda não monetária. Para a comparação, o script 3 de 2017 põe esses
+  registros no fim de `Despesas_POF_2017.gz`, com `Tipo` `Servico_Nao_Monetario_Coletiva`, `_INSS` e `_Individual` e a
+  coluna nova `in_total_IBGE` (`FALSE` neles, `TRUE` no resto; filtrar `TRUE` reproduz o IBGE e as linhas de antes).
+  `MORADORES_H` de 2017 ganha `RENDA_SERVICOS_NM` (valor desses serviços por UC; `RENDA_TOTAL` segue a do IBGE). Os
+  scripts que leem a despesa de 2017 filtram `in_total_IBGE` por padrão (Arthur, 2026-12-31: "Sim renda também,
+  filtrar por padrão"). O pacote traz as mesmas linhas, marca e coluna em `despesas` e `socio$moradores`. Somados, a
+  educação não monetária é 4,4% da despesa total em
   2017 e em 2024 (relatório de harmonização, seção 5.3).
 - 1995:5400 (título do quadro 54, "OUTROS RECEBIMENTOS, RECEITAS, EMPRESTIMOS E DEDUÇÃO", sem linhas nos dados) foi
   para 41001 na onda 2026-12-31_arthurwelle_titulo-quadro-54-1995, como o título 1995:5300; o caso da Fila M se resolve.
