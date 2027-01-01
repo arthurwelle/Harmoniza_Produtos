@@ -133,8 +133,9 @@ def main():
             d.loc[d.Codigo.str.lstrip("0") == ALUG_EST[a], "mon"] = False
         checagem[a] = {"sem_grupo_%valor": round(100 * d.loc[d.g.isna(), "Valor_Mensal"].abs().sum()
                                                   / d.Valor_Mensal.abs().sum(), 4)}
-        if "Tipo" in d:  # como pofanalise: INSS de doméstico e deduções não são consumo
-            fora = (d.Tipo == "INSS") | d.Tipo.str.startswith("Deducao")
+        if "Tipo" in d:  # como pofanalise: INSS de doméstico e deduções não são consumo;
+            # serviços não monetários de 2017 ficam fora do total do IBGE
+            fora = (d.Tipo == "INSS") | d.Tipo.str.startswith("Deducao") | d.Tipo.str.startswith("Servico_Nao_Monetario")
             d.loc[fora, "g"] = None
         d = d[d.g.isin(cons_set)]
         codigos_micro = set(d.Codigo.str.lstrip("0"))
