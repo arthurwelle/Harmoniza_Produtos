@@ -71,6 +71,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2026-12-31_arthurwelle_fila-m-4 | global | 77 | 77 |  |
 | 2026-12-31_arthurwelle_titulo-quadro-54-1995 | global | 1 | 1 |  |
 | 2027-01-01_arthurwelle_renda-nao-monetaria | global | 2 | 2 |  |
+| 2027-01-01_arthurwelle_retirada-liquida-2008 | global | 1 | 1 |  |
 
 ## Regras ativas
 | id | tipo | enunciado | grupos | anos |
@@ -10009,7 +10010,7 @@ Células por ano: 1987: 4 · 1995: 3 · 2002: 3 · 2008: 3 · 2017: 3 · 2024: 3
 
 #### 47003 — Aplicacoes de capital
 Outros_rendimentos · status **ativo** · criado em base
-Células por ano: 1987: 8 · 1995: 10 · 2002: 10 · 2008: 10 · 2017: 10 · 2024: 17 (padrão 111111)
+Células por ano: 1987: 8 · 1995: 10 · 2002: 10 · 2008: 11 · 2017: 10 · 2024: 17 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_nao-consumo#p06 MOVER **aceita** (47004 → 47003). IA: Outlier pontual: os mesmos produtos estão em 47003 em todas as outras edições em que aparecem (pelo menos 3); só em 2008 a célula está em 47004, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 47003) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_nao-consumo#p23 REVISAR **aceita**. IA: Os mesmos nomes de produto estão em 47003 nas outras edições, mas a célula está em 41001, de outro domínio (consumo, outras despesas, rendimentos ou inventário). Mesmo nome não garante mesma despesa (ex.: item de inventário de bens duráveis × compra; 'empregado' como rendimento × serviço doméstico). Sem confirmação do IBGE, a decisão é humana. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v4_nao-consumo-e-alugueis#p07 MOVER **aceita** (41001 → 47003). IA: As outras edições põem os mesmos produtos em 47003, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte. Humano (claude-ia (ADR 0007)): —
@@ -10034,6 +10035,7 @@ Células por ano: 1987: 8 · 1995: 10 · 2002: 10 · 2008: 10 · 2017: 10 · 202
 - Decisão 2026-12-30_arthurwelle_fila-m-rendas#p13 MOVER **aceita** (47003 → 47002). IA: Grupo cujo nome descreve o rendimento. Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Mover p/ nativo.
 - Decisão 2026-12-30_arthurwelle_fila-m-rendas#p16 MOVER **aceita** (47003 → 47002). IA: Grupo cujo nome descreve o rendimento. Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Mover p/ nativo. Nota: Queria ter certeza que não temos a mesma conta em 2024
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p32 MOVER **aceita** (47003 → 47004). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_retirada-liquida-2008#p01 ATRIBUIR **aceita** ( → 47003). IA: Mesmo grupo das linhas de origem; o Tipo separa a linha líquida das brutas. Humano (arthur): Arthur, conversa de 2027-01-01: 'Pode fazer a versão completa nos quatro anos'.
 
 #### 47004 — Outros renda
 Outros_rendimentos · status **ativo** · criado em base

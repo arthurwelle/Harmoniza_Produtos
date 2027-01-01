@@ -2030,7 +2030,7 @@ g:47002,g,47002 Emprestimos,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:47003,g,47003 Aplicacoes de capital,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:47003,g,47003 Aplicacoes de capital,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:47003,g,47003 Aplicacoes de capital,2002,0.0,20.83,0.0,0.0,0.0,20.83,0.0,100.0,1,vermelho
-g:47003,g,47003 Aplicacoes de capital,2008,0.0,20.83,0.0,0.0,0.0,20.83,0.0,100.0,1,vermelho
+g:47003,g,47003 Aplicacoes de capital,2008,0.0,20.0,0.0,0.0,0.0,20.0,0.0,96.0,1,vermelho
 g:47003,g,47003 Aplicacoes de capital,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:47003,g,47003 Aplicacoes de capital,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:47004,g,47004 Outros renda,1987,0.0,15.38,0.0,0.0,13.33,15.38,0.0,100.0,1,vermelho
@@ -2057,6 +2057,18 @@ g:48002,g,48002 Serviços para animais,2002,0.0705,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
 g:48002,g,48002 Serviços para animais,2008,0.1538,0.0,0.0,0.1,0.0,0.0,5.56,0.0,0,azul
 g:48002,g,48002 Serviços para animais,2017,0.3625,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:48002,g,48002 Serviços para animais,2024,0.5934,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:49001,g,49001 Rendimento nao monetario: aquisicoes,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
+g:49001,g,49001 Rendimento nao monetario: aquisicoes,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
+g:49001,g,49001 Rendimento nao monetario: aquisicoes,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+g:49001,g,49001 Rendimento nao monetario: aquisicoes,2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+g:49001,g,49001 Rendimento nao monetario: aquisicoes,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+g:49001,g,49001 Rendimento nao monetario: aquisicoes,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+g:49002,g,49002 Rendimento nao monetario: aluguel estimado liquido,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
+g:49002,g,49002 Rendimento nao monetario: aluguel estimado liquido,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
+g:49002,g,49002 Rendimento nao monetario: aluguel estimado liquido,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+g:49002,g,49002 Rendimento nao monetario: aluguel estimado liquido,2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+g:49002,g,49002 Rendimento nao monetario: aluguel estimado liquido,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+g:49002,g,49002 Rendimento nao monetario: aluguel estimado liquido,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
 g:88888,g,88888 Inventário,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
 g:88888,g,88888 Inventário,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
 g:88888,g,88888 Inventário,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
@@ -2234,9 +2246,15 @@ n1:46. Rendimento_de_aluguel,n1,46. Rendimento_de_aluguel,2024,0.0,0.0,0.0,0.0,0
 n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,1987,0.0,6.67,0.0,0.0,6.25,6.67,0.0,100.0,1,vermelho
 n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,1995,0.0,0.0,0.0,0.0,2.33,0.0,0.0,100.0,1,azul
 n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,2002,0.0,4.1,4.69,0.0,0.0,4.1,0.0,100.0,1,amarelo
-n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,2008,0.0,3.79,0.0,0.0,0.75,3.79,0.0,100.0,1,amarelo
+n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,2008,0.0,3.76,0.0,0.0,0.75,3.76,0.0,99.2,1,amarelo
 n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,2017,0.0,7.92,0.0,0.0,0.0,7.92,0.0,100.0,1,vermelho
 n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
+n1:49. Rendimento_nao_monetario,n1,49. Rendimento_nao_monetario,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
+n1:49. Rendimento_nao_monetario,n1,49. Rendimento_nao_monetario,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
+n1:49. Rendimento_nao_monetario,n1,49. Rendimento_nao_monetario,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+n1:49. Rendimento_nao_monetario,n1,49. Rendimento_nao_monetario,2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+n1:49. Rendimento_nao_monetario,n1,49. Rendimento_nao_monetario,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+n1:49. Rendimento_nao_monetario,n1,49. Rendimento_nao_monetario,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
 "n1:5. Farinhas, féculas e massas",n1,"5. Farinhas, féculas e massas",1987,0.6416,4.5,0.0,0.0,0.0,7.41,0.62,0.0,0,amarelo
 "n1:5. Farinhas, féculas e massas",n1,"5. Farinhas, féculas e massas",1995,0.4944,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 "n1:5. Farinhas, féculas e massas",n1,"5. Farinhas, féculas e massas",2002,0.6269,3.62,0.08,0.0,0.0,8.53,0.0,0.0,0,amarelo
@@ -2522,9 +2540,15 @@ n2:46. Rendimento_de_aluguel|Rendimento_de_aluguel,n2,Rendimento_de_aluguel,2024
 n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,1987,0.0,6.67,0.0,0.0,6.25,6.67,0.0,100.0,1,vermelho
 n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,1995,0.0,0.0,0.0,0.0,2.33,0.0,0.0,100.0,1,azul
 n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,2002,0.0,4.1,4.69,0.0,0.0,4.1,0.0,100.0,1,amarelo
-n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,2008,0.0,3.79,0.0,0.0,0.75,3.79,0.0,100.0,1,amarelo
+n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,2008,0.0,3.76,0.0,0.0,0.75,3.76,0.0,99.2,1,amarelo
 n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,2017,0.0,7.92,0.0,0.0,0.0,7.92,0.0,100.0,1,vermelho
 n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
+n2:49. Rendimento_nao_monetario|Rendimento_nao_monetario,n2,Rendimento_nao_monetario,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
+n2:49. Rendimento_nao_monetario|Rendimento_nao_monetario,n2,Rendimento_nao_monetario,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
+n2:49. Rendimento_nao_monetario|Rendimento_nao_monetario,n2,Rendimento_nao_monetario,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+n2:49. Rendimento_nao_monetario|Rendimento_nao_monetario,n2,Rendimento_nao_monetario,2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+n2:49. Rendimento_nao_monetario|Rendimento_nao_monetario,n2,Rendimento_nao_monetario,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
+n2:49. Rendimento_nao_monetario|Rendimento_nao_monetario,n2,Rendimento_nao_monetario,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
 "n2:5. Farinhas, féculas e massas|5.1 Farinhas",n2,5.1 Farinhas,1987,0.2078,13.89,9.89,0.0,0.0,22.22,0.0,0.0,0,vermelho
 "n2:5. Farinhas, féculas e massas|5.1 Farinhas",n2,5.1 Farinhas,1995,0.1765,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 "n2:5. Farinhas, féculas e massas|5.1 Farinhas",n2,5.1 Farinhas,2002,0.1882,19.79,0.27,0.0,0.0,37.31,0.0,0.0,0,vermelho

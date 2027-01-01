@@ -15197,6 +15197,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,55,55013,VENDA DE ACOES,47003,47,venda_bens,44_rendas:60,,
 2002,55,55014,"OUTROS (OURO,MOEDAS ESTRANGEIRAS,ETC.)(RESGATE)",47003,47,ouro_moeda,44_rendas:66,,
 2002,55,55014,OUTROS (RETIRADA/RESGATE),47003,47,aplicacao_financeira,44_rendas:67,,
+2002,59,59001,RENDIMENTO NAO MONETARIO: AQUISICOES,49001,49,,,,~aquisicao monetario nao rendimento
+2002,59,59002,RENDIMENTO NAO MONETARIO: ALUGUEL ESTIMADO LIQUIDO,49002,49,,,,~aluguel estimado liquido monetario nao rendimento
 2002,63,63001,ARROZ,01101,01,,,,~arroz
 2002,63,63001,ARROZ AGULHA,01101,01,,,,~agulha arroz
 2002,63,63001,ARROZ AGULHINHA,01101,01,,,,~agulhinha arroz
@@ -26420,6 +26422,9 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,57,57003,VENDA DE ACOES,47003,47,venda_bens,44_rendas:60,,
 2008,57,57004,"OUTROS (OURO, MOEDAS ESTRANGEIRAS, ETC.) (RESGATE)",47003,47,ouro_moeda,44_rendas:66,,
 2008,57,57004,OUTROS (RETIRADA/RESGATE),47003,47,aplicacao_financeira,44_rendas:67,,
+2008,59,59001,RENDIMENTO NAO MONETARIO: AQUISICOES,49001,49,,,,~aquisicao monetario nao rendimento
+2008,59,59002,RENDIMENTO NAO MONETARIO: ALUGUEL ESTIMADO LIQUIDO,49002,49,,,,~aluguel estimado liquido monetario nao rendimento
+2008,59,59004,RETIRADA LIQUIDA DE APLICACOES (QUADRO 57 MENOS 56),47003,47,,,,~aplicacao liquida meno quadro retirada
 2008,63,63001,ARROZ AGULHA,01101,01,,,,~agulha arroz
 2008,63,63001,ARROZ AGULHINHA,01101,01,,,,~agulhinha arroz
 2008,63,63001,ARROZ AMARELO,01101,01,,,,~amarelo arroz
@@ -39621,6 +39626,9 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,57,57002,"FUNDO DE APLICACAO FINANCEIRA (CDB, RDB, COMMODITIES, ETC.) (RETIRADA/RESGATE)",47003,47,aplicacao_financeira,44_rendas:67,,
 2017,57,57003,ACOES (VENDA/RESGATE),47003,47,acoes,44_rendas:64,,
 2017,57,57004,"OUTRAS RETIRADAS E RESGATES (TITULOS PUBLICOS, OURO, MOEDAS ESTRANGEIRAS, ETC.)",47003,47,ouro_moeda,44_rendas:66,,
+2017,59,59001,RENDIMENTO NAO MONETARIO: AQUISICOES,49001,49,,,,~aquisicao monetario nao rendimento
+2017,59,59002,RENDIMENTO NAO MONETARIO: ALUGUEL ESTIMADO LIQUIDO,49002,49,,,,~aluguel estimado liquido monetario nao rendimento
+2017,59,59003,"RENDIMENTO NAO MONETARIO: SERVICOS (REGISTROS SERVICO_NAO_MONETARIO, FORA DO TOTAL DO IBGE)",49001,49,,,,~fora ibge monetario nao registro rendimento servico total
 2017,63,63001,ARROZ AGULHA,01101,01,,,,~agulha arroz
 2017,63,63001,ARROZ AGULHINHA,01101,01,,,,~agulhinha arroz
 2017,63,63001,ARROZ AMARELO,01101,01,,,,~amarelo arroz
@@ -53958,3 +53966,5 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,511,511006,RETIRADA DE MOEDAS ESTRANGEIRAS OU DIGITAIS,47003,47,ouro_moeda,44_rendas:66,,
 2024,511,511007,RETIRADA TITULO DE CAPITALIZACAO (RESGATE),47003,47,titulo_capitalizacao,44_rendas:65,,
 2024,511,511008,"RETIRADA EM OUTROS INVESTIMENTOS FINANCEIROS ( COMMODITIES, ETC.)",47003,47,aplicacao_financeira,44_rendas:67,,
+2024,590,590001,RENDIMENTO NAO MONETARIO: AQUISICOES,49001,49,,,,~aquisicao monetario nao rendimento
+2024,590,590002,RENDIMENTO NAO MONETARIO: ALUGUEL ESTIMADO LIQUIDO,49002,49,,,,~aluguel estimado liquido monetario nao rendimento

@@ -34,6 +34,7 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 45. Transferencia | am 0/5/0 | az 0/0/0 | ve 11/6/0 | am 0/2/0 | am 0/3/0 | az 0/0/0 | 100 |
 | 46. Rendimento_de_aluguel | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 47. Outros_rendimentos | ve 7/0/6 | az 0/0/2 | am 4/5/0 | am 4/0/1 | ve 8/0/0 | az 0/0/0 | 100 |
+| 49. Rendimento_nao_monetario | — 0/0/0 | — 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 5. Farinhas, féculas e massas | am 4/0/0 | az 0/0/0 | am 4/0/0 | az 0/0/0 | az 0/1/0 | az 0/0/0 | 0 |
 | 6. Panificados | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 7. Carnes | az 0/0/0 | az 0/0/0 | az 1/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -87,6 +88,7 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | Transferencia | am 0/5/0 | az 0/0/0 | ve 11/6/0 | am 0/2/0 | am 0/3/0 | az 0/0/0 | 100 |
 | Rendimento_de_aluguel | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | Outros_rendimentos | ve 7/0/6 | az 0/0/2 | am 4/5/0 | am 4/0/1 | ve 8/0/0 | az 0/0/0 | 100 |
+| Rendimento_nao_monetario | — 0/0/0 | — 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 5.1 Farinhas | ve 14/10/0 | az 0/0/0 | ve 20/0/0 | az 1/0/0 | am 1/0/0 | az 0/0/0 | 0 |
 | 5.2 Féculas | ve 56/8/0 | az 0/0/0 | ve 0/9/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 5.3 Massas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | am 0/1/0 | az 0/0/0 | 0 |
@@ -445,11 +447,13 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 46002 Aluguel de bens moveis | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 47001 Vendas esporadicas | az 0/0/0 | az 0/0/0 | am 0/2/0 | am 0/2/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 47002 Emprestimos | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 47003 Aplicacoes de capital | az 0/0/0 | az 0/0/0 | ve 21/0/0 | ve 21/0/0 | az 0/0/0 | az 0/0/0 | 100 |
+| 47003 Aplicacoes de capital | az 0/0/0 | az 0/0/0 | ve 21/0/0 | ve 20/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 47004 Outros renda | ve 15/0/13 | az 0/0/6 | ve 14/10/3 | ve 12/0/2 | ve 22/0/0 | az 0/0/3 | 100 |
 | 47005 PIS/PASEP, abono, FGTS, rescisão e inde | az 0/0/0 | az 0/0/0 | ve 0/27/11 | az 0/0/0 | az 0/0/0 | az 0/0/11 | 100 |
 | 48001 Bens para animais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 48002 Serviços para animais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 49001 Rendimento nao monetario: aquisicoes | — 0/0/0 | — 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 49002 Rendimento nao monetario: aluguel estim | — 0/0/0 | — 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 88888 Inventário | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | — 0/0/0 | 0 |
 | 89001 Valor declarado do imovel adquirido (na | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | — 0/0/0 | — 0/0/0 | 0 |
 

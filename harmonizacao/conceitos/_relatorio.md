@@ -1,6 +1,6 @@
 # Conceitos — aplicação do dicionário (ADR 0017)
 
-352 regras em 10 arquivos · 53959 linhas · 9851 com conceito · 326 conceitos
+352 regras em 10 arquivos · 53969 linhas · 9851 com conceito · 326 conceitos
 
 ## Cobertura por família (grupo atual da linha)
 
@@ -23,7 +23,7 @@
 | 44 | 175 | 175 | 100.0 | 0 | sim |
 | 45 | 247 | 247 | 100.0 | 0 | — |
 | 46 | 21 | 21 | 100.0 | 0 | — |
-| 47 | 504 | 504 | 100.0 | 0 | — |
+| 47 | 505 | 504 | 99.8 | 0 | — |
 | 88 | 194 | 1 | 0.5 | 0 | — |
 
 ## Linhas rotuladas por regra de outra família (1493)

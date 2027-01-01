@@ -16,7 +16,9 @@ dispensada pelo dono em 2026-12-31
 - As formas não monetárias são 5 a 9 em 2002, 7 a 11 em 2008 e 2017 e 7 a 12 em 2024. Em 1987 e 1995 não há aquisição
   não monetária nos microdados.
 - O que o `RENDA_TOTAL` do IBGE soma muda entre edições: em 2008 é renda monetária + não monetária; em 2002, 2017 e
-  2024 soma também a variação patrimonial.
+  2024 soma também a variação patrimonial. Em 2008 a renda monetária do IBGE inclui a retirada líquida de aplicações
+  (quadro 57 menos quadro 56, por pessoa e item, quando positiva); nas outras edições essa retirada é variação
+  patrimonial, fora do rendimento.
 - Em 2017 os serviços recebidos sem pagamento (escola pública, SUS, doações; registros `SERVICO_NAO_MONETARIO_POF2` e
   `POF4`) ficam fora da despesa e do rendimento publicados. Em 2024 o IBGE os coleta nas despesas (forma 7, "doado ou
   fornecido pelo governo", e 8 em diante) e os soma aos dois. O governo não tem regra própria em 2024: entra pela
@@ -35,7 +37,9 @@ dispensada pelo dono em 2026-12-31
 - As linhas existentes ganham `Tipo`: `Renda_Monetaria` (rendimento monetário do IBGE) ou `Fora_Rendimento` (variação
   patrimonial e outros recebimentos que o IBGE não conta como rendimento). A regra de cada ano:
   - 2002: quadros 53 e 54 monetários, 55 fora;
-  - 2008: quadros 53 a 55 monetários, 56 e 57 (depósitos e retiradas de aplicações) fora;
+  - 2008: quadros 53 a 55 monetários, 56 e 57 (depósitos e retiradas de aplicações) fora; a retirada líquida entra
+    como linha própria, `Tipo` `Variacao_Patrimonial_Liquida`, código 59004, grupo 47003, `in_total_IBGE = TRUE`
+    (onda `2027-01-01_arthurwelle_retirada-liquida-2008`);
   - 2017: códigos dos níveis 11 a 14 do tradutor de rendimento do IBGE monetários, os demais fora;
   - 2024: `in_renda_monetaria_IBGE` do próprio script.
 - Colunas novas no arquivo de rendas dos quatro anos: `Tipo`, `id_uc`, `Codigo_origem`, `in_total_IBGE` (`TRUE` em
@@ -45,8 +49,8 @@ dispensada pelo dono em 2026-12-31
   microdados, com os mesmos tipos de item (pequenos reparos, IPTU e adicionais, seguros e taxas do imóvel).
 - Grupos novos, nível `49. Rendimento_nao_monetario`: 49001 aquisições (inclui 2017:59003) e 49002 aluguel estimado
   líquido.
-- Os scripts que leem o arquivo de rendas mantêm o resultado anterior por padrão: excluem `Tipo`
-  `Renda_Nao_Monetaria_*`.
+- Os scripts que leem o arquivo de rendas mantêm o resultado anterior por padrão: ficam só com as linhas antigas,
+  `Tipo %in% c("Renda_Monetaria", "Fora_Rendimento")`.
 
 ## Validação
 
@@ -60,8 +64,13 @@ Diferença menor que R$ 0,05 por UC entre a regra e o IBGE:
 | 2024 | `RENDA_TOTAL` − monetária, UCs sem variação patrimonial | 100% |
 
 Nas UCs com variação patrimonial de 2002 e 2024 a diferença é a própria variação patrimonial, que o IBGE calcula em
-termos líquidos (retiradas menos depósitos, por pessoa). Em 2008, 95% das UCs têm a renda monetária igual à soma dos
-quadros 53 a 55; nas demais o IBGE conta parte dos quadros 56 e 57.
+termos líquidos (retiradas menos depósitos, por pessoa). Em 2008 a renda monetária (quadros 53 a 55 + retirada líquida)
+bate com `RENDA_MONETARIA` em 100% das UCs.
+
+Rendimento total médio por UC (linhas com `in_total_IBGE`): 2002 R$ 1.789,20; 2008 R$ 2.766,14 (IBGE 2.763,53; a
+diferença vem da lista inferida do aluguel líquido); 2017 R$ 5.088,70 (igual ao IBGE); 2024 R$ 8.699,46 (`RENDA_TOTAL`
+menos variação patrimonial). Renda não monetária: 2002 R$ 260,96; 2008 R$ 355,46; 2017 R$ 786,90 (mais R$ 353,90 dos
+serviços fora do total); 2024 R$ 1.663,38.
 
 ## Motivos (IA)
 
