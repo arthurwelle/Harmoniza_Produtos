@@ -1,6 +1,6 @@
 {
   "gerado_em": "2027-01-01",
-  "commit": "8d65b8f 2027-01-01 Onda 2027-01-01 renda-nao-monetaria: grupos da renda nao monetaria (ADR 0025)",
+  "commit": "bbe3716 2027-01-01 Merge onda fecha-pendencias-q8-q9",
   "folhas": 350,
   "produtos": 53969,
   "celulas": 25894,
@@ -324,6 +324,11 @@
     {
       "onda": "2026-12-31_arthurwelle_titulo-quadro-54-1995",
       "tipo": "global",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2027-01-01_arthurwelle_fecha-pendencias-q8-q9",
+      "tipo": "pendencia",
       "autor": "arthurwelle"
     },
     {
