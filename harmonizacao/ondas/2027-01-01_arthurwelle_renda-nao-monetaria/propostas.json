@@ -1,0 +1,80 @@
+{
+ "onda": "2027-01-01_arthurwelle_renda-nao-monetaria",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Grupos para a renda não monetária gravada no arquivo de rendas (aquisições e aluguel estimado líquido).",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "CRIAR",
+   "titulo": "Rendimento não monetário: aquisições",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:59001",
+      "2008:59001",
+      "2017:59001",
+      "2017:59003",
+      "2024:590001"
+     ],
+     "para": "NOVO:rnm_aq"
+    }
+   ],
+   "novos_grupos": {
+    "rnm_aq": {
+     "nome": "Rendimento nao monetario: aquisicoes",
+     "nivel1": "49. Rendimento_nao_monetario",
+     "nivel2": "Rendimento_nao_monetario",
+     "codigo_sugerido": "49001"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Regra do IBGE (memórias de cálculo de 2017 e 2024): rendimento não monetário = aquisições com forma de aquisição não monetária, fora o aluguel estimado, + aluguel estimado líquido. Reproduz o IBGE em 99,9% a 100% das UCs (2002: UCs sem variação patrimonial; 2008: RENDA_NAO_MONETARIA; 2017 e 2024: RENDA_TOTAL menos monetária e variação patrimonial).",
+   "motivo_ia": "Grupo próprio separa a renda não monetária da monetária em qualquer tabela por grupo. 2017:59003 (serviços dos registros SERVICO_NAO_MONETARIO, fora do total do IBGE) vai ao mesmo grupo porque em 2024 os mesmos serviços estão dentro de 590001; Tipo e in_total_IBGE os separam.",
+   "impacto": "5 células para NOVO:rnm_aq."
+  },
+  {
+   "id": "p02",
+   "tipo": "CRIAR",
+   "titulo": "Rendimento não monetário: aluguel estimado líquido",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:59002",
+      "2008:59002",
+      "2017:59002",
+      "2024:590002"
+     ],
+     "para": "NOVO:rnm_al"
+    }
+   ],
+   "novos_grupos": {
+    "rnm_al": {
+     "nome": "Rendimento nao monetario: aluguel estimado liquido",
+     "nivel1": "49. Rendimento_nao_monetario",
+     "nivel2": "Rendimento_nao_monetario",
+     "codigo_sugerido": "49002"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2",
+    "R6"
+   ],
+   "evidencia": "Aluguel estimado menos gastos monetários com pequenos reparos, IPTU, taxas e seguros do imóvel, por UC, quando positivo (memórias de cálculo de 2017 e 2024; listas de 2002 e 2008 inferidas dos microdados).",
+   "motivo_ia": "O aluguel estimado líquido é a maior parte da renda não monetária e tem regra própria; grupo separado permite ver a renda não monetária sem ele, como nas séries de despesa sem aluguel estimado.",
+   "impacto": "4 células para NOVO:rnm_al."
+  }
+ ]
+}

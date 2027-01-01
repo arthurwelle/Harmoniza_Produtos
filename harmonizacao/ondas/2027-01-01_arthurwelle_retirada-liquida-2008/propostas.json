@@ -1,0 +1,32 @@
+{
+ "onda": "2027-01-01_arthurwelle_retirada-liquida-2008",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Grupo da retirada líquida de aplicações de 2008 (linha nova do arquivo de rendas).",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "ATRIBUIR",
+   "titulo": "2008:59004 retirada líquida de aplicações → 47003",
+   "movimentos": [
+    {
+     "celulas": [
+      "2008:59004"
+     ],
+     "para": "47003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3"
+   ],
+   "evidencia": "Linhas de origem (2008:56001-56004 e 57001-57004) estão em 47003. Com a retirada líquida, a soma das rendas com in_total_IBGE reproduz RENDA_MONETARIA do IBGE em 100% das UCs.",
+   "motivo_ia": "Mesmo grupo das linhas de origem; o Tipo separa a linha líquida das brutas.",
+   "impacto": "1 célula para 47003."
+  }
+ ]
+}

@@ -70,6 +70,8 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2026-12-31_arthurwelle_fila-m-3 | global | 38 | 38 |  |
 | 2026-12-31_arthurwelle_fila-m-4 | global | 77 | 77 |  |
 | 2026-12-31_arthurwelle_titulo-quadro-54-1995 | global | 1 | 1 |  |
+| 2027-01-01_arthurwelle_renda-nao-monetaria | global | 2 | 2 |  |
+| 2027-01-01_arthurwelle_retirada-liquida-2008 | global | 1 | 1 |  |
 
 ## Regras ativas
 | id | tipo | enunciado | grupos | anos |
@@ -92,7 +94,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2026-12-29_arthurwelle_cursos-e-esporte#r1 | excecao_r1 | 1987:4302 reúne cursos livres (auto-escola, datilografia, música, supletivo, motorista) e aulas de ginástica, balé e ioga. Fica em 37003 pelo conceito dominante (curso) e não propaga a R1 entre curso e esporte; as aulas de esporte de 1987 são contaminação documentada de 37003 e 37007 fica vazio em 1987. | 37003;37007 | 1987 |
 | 2026-12-29_arthurwelle_cursos-e-esporte#r2 | excecao_r1 | 2002:49040 reúne cursos livres, técnicos e profissionalizantes e escolinhas de esporte (futebol, vôlei, basquete, handebol, tênis, lutas) e curso de dança. Fica em 37003 pelo conceito dominante (curso) e não propaga a R1 entre curso e esporte; 37007 fica subestimado em 2002. | 37003;37007 | 2002 |
 
-## Grupos (345 ativos, 3 extintos)
+## Grupos (347 ativos, 3 extintos)
 
 ### 1. Cereais e leguminosas
 
@@ -10008,7 +10010,7 @@ Células por ano: 1987: 4 · 1995: 3 · 2002: 3 · 2008: 3 · 2017: 3 · 2024: 3
 
 #### 47003 — Aplicacoes de capital
 Outros_rendimentos · status **ativo** · criado em base
-Células por ano: 1987: 8 · 1995: 10 · 2002: 10 · 2008: 10 · 2017: 10 · 2024: 17 (padrão 111111)
+Células por ano: 1987: 8 · 1995: 10 · 2002: 10 · 2008: 11 · 2017: 10 · 2024: 17 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_nao-consumo#p06 MOVER **aceita** (47004 → 47003). IA: Outlier pontual: os mesmos produtos estão em 47003 em todas as outras edições em que aparecem (pelo menos 3); só em 2008 a célula está em 47004, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 47003) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_nao-consumo#p23 REVISAR **aceita**. IA: Os mesmos nomes de produto estão em 47003 nas outras edições, mas a célula está em 41001, de outro domínio (consumo, outras despesas, rendimentos ou inventário). Mesmo nome não garante mesma despesa (ex.: item de inventário de bens duráveis × compra; 'empregado' como rendimento × serviço doméstico). Sem confirmação do IBGE, a decisão é humana. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v4_nao-consumo-e-alugueis#p07 MOVER **aceita** (41001 → 47003). IA: As outras edições põem os mesmos produtos em 47003, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte. Humano (claude-ia (ADR 0007)): —
@@ -10033,6 +10035,7 @@ Células por ano: 1987: 8 · 1995: 10 · 2002: 10 · 2008: 10 · 2017: 10 · 202
 - Decisão 2026-12-30_arthurwelle_fila-m-rendas#p13 MOVER **aceita** (47003 → 47002). IA: Grupo cujo nome descreve o rendimento. Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Mover p/ nativo.
 - Decisão 2026-12-30_arthurwelle_fila-m-rendas#p16 MOVER **aceita** (47003 → 47002). IA: Grupo cujo nome descreve o rendimento. Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Mover p/ nativo. Nota: Queria ter certeza que não temos a mesma conta em 2024
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p32 MOVER **aceita** (47003 → 47004). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_retirada-liquida-2008#p01 ATRIBUIR **aceita** ( → 47003). IA: Mesmo grupo das linhas de origem; o Tipo separa a linha líquida das brutas. Humano (arthur): Arthur, conversa de 2027-01-01: 'Pode fazer a versão completa nos quatro anos'.
 
 #### 47004 — Outros renda
 Outros_rendimentos · status **ativo** · criado em base
@@ -10192,6 +10195,18 @@ Células por ano: 1987: 2 · 1995: 3 · 2002: 3 · 2008: 7 · 2017: 7 · 2024: 9
 - Decisão 2026-12-24_cinthya-beneducci_despesas#p01 MOVER **aceita** (45005;47004 → 44001). IA: Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001. Humano (cinthya beneducci): —
 - Decisão 2026-12-30_arthurwelle_fila-m-rendas#p01 CRIAR **aceita** (44001;45005;47004 → 47005). IA: Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros. Humano (arthur): Arthur, Fila M (artefato) e conversa de 2026-12-30 (famílias: PIS/FGTS em 47, auxílios em 44, benefícios em 45 com nota).
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p72 MOVER **aceita** (44001 → 47005). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
+
+### 49. Rendimento_nao_monetario
+
+#### 49001 — Rendimento nao monetario: aquisicoes
+Rendimento_nao_monetario · status **ativo** · criado em 2027-01-01_arthurwelle_renda-nao-monetaria
+Células por ano: 1987: 0 · 1995: 0 · 2002: 1 · 2008: 1 · 2017: 2 · 2024: 1 (padrão 001111)
+- Decisão 2027-01-01_arthurwelle_renda-nao-monetaria#p01 CRIAR **aceita** ( → 49001). IA: Grupo próprio separa a renda não monetária da monetária em qualquer tabela por grupo. 2017:59003 (serviços dos registros SERVICO_NAO_MONETARIO, fora do total do IBGE) vai ao mesmo grupo porque em 2024 os mesmos serviços estão dentro de 590001; Tipo e in_total_IBGE os separam. Humano (arthur): Arthur, conversa de 2027-01-01: 'Pode fazer a versão completa nos quatro anos'.
+
+#### 49002 — Rendimento nao monetario: aluguel estimado liquido
+Rendimento_nao_monetario · status **ativo** · criado em 2027-01-01_arthurwelle_renda-nao-monetaria
+Células por ano: 1987: 0 · 1995: 0 · 2002: 1 · 2008: 1 · 2017: 1 · 2024: 1 (padrão 001111)
+- Decisão 2027-01-01_arthurwelle_renda-nao-monetaria#p02 CRIAR **aceita** ( → 49002). IA: O aluguel estimado líquido é a maior parte da renda não monetária e tem regra própria; grupo separado permite ver a renda não monetária sem ele, como nas séries de despesa sem aluguel estimado. Humano (arthur): Arthur, conversa de 2027-01-01: 'Pode fazer a versão completa nos quatro anos'.
 
 ### 88. Inventário
 
