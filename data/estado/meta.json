@@ -1,10 +1,10 @@
 {
   "gerado_em": "2027-01-01",
-  "commit": "e696a33 2027-01-01 onda 2027-01-01_arthurwelle_domicilio-2024-fora: compras para casa de 2024",
+  "commit": "3e5a48c 2027-01-01 Merge branch 'onda/2027-01-01_arthurwelle_domicilio-2024-fora'",
   "folhas": 357,
   "produtos": 53969,
   "celulas": 25894,
-  "decisoes_aplicadas": 8995,
+  "decisoes_aplicadas": 9030,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -358,6 +358,11 @@
     },
     {
       "onda": "2027-01-01_arthurwelle_outros-imoveis",
+      "tipo": "pendencia",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2027-01-01_arthurwelle_pendencias-finais",
       "tipo": "pendencia",
       "autor": "arthurwelle"
     },
