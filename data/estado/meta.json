@@ -1,6 +1,6 @@
 {
   "gerado_em": "2027-01-01",
-  "commit": "8e6a5e2 2027-01-01 onda 2027-01-01_arthurwelle_limpa-outras-recreacoes: fotografia, filmagem e óptica em grupo próprio",
+  "commit": "5ee864d 2027-01-01 valores: propagação da onda limpa-outras-recreacoes",
   "folhas": 351,
   "produtos": 53969,
   "celulas": 25894,
@@ -333,6 +333,11 @@
     },
     {
       "onda": "2027-01-01_arthurwelle_fecha-pendencias-q8-q9",
+      "tipo": "pendencia",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2027-01-01_arthurwelle_fecha-sugestoes-form",
       "tipo": "pendencia",
       "autor": "arthurwelle"
     },

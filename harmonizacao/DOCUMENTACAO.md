@@ -72,6 +72,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2026-12-31_arthurwelle_titulo-quadro-54-1995 | global | 1 | 1 |  |
 | 2027-01-01_arthurwelle_agregado-por-quadro | pendencia | 11 | 11 |  |
 | 2027-01-01_arthurwelle_fecha-pendencias-q8-q9 | pendencia | 2 | 2 |  |
+| 2027-01-01_arthurwelle_fecha-sugestoes-form | pendencia | 7 | 7 |  |
 | 2027-01-01_arthurwelle_limpa-outras-recreacoes | familia | 8 | 8 |  |
 | 2027-01-01_arthurwelle_renda-nao-monetaria | global | 2 | 2 |  |
 | 2027-01-01_arthurwelle_retirada-liquida-2008 | global | 1 | 1 |  |
@@ -4585,6 +4586,7 @@ Células por ano: 1987: 27 · 1995: 21 · 2002: 28 · 2008: 34 · 2017: 42 · 20
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p246 MOVER **aceita** (16103 → 16104). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
 - Decisão 2026-12-31_arthurwelle_fila-m-3#p06 MOVER **aceita** (05105 → 16103). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'rode em nova onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p33 MOVER **aceita** (16103 → 16104). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 16104 — Refeição pronta
 16.1 Outros produtos · status **ativo** · criado em base
@@ -5062,6 +5064,7 @@ Células por ano: 1987: 2 · 1995: 8 · 2002: 6 · 2008: 12 · 2017: 18 · 2024:
 - Decisão 2026-12-28_arthurwelle_fila-revisao#p09 MANTER **aceita**. IA: Decisão do revisor registrada na fila de revisão. Humano (arthur): Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_pendencias-formulario#p09: 'Vamos usar todos em eletrodomésticos e marcar/avisar o leitos usuários disso' O comentário trata da linha telefônica e foi aplicado na proposta seguinte.
 - Decisão 2026-12-28_arthurwelle_fila-revisao#p16 MOVER **aceita** (31007;40006 → 31003). IA: Regra única: conta, acesso e instalação de internet do domicílio em Telefonia. Ficam fora: lan-house e uso fora de casa (40002), outros imóveis (40005), aparelhos (32004) e jogos (38004). Humano (arthur): Arthur, fila de revisão (artefato), item 2026-11-21_arthurwelle#q9: 'Siga regra única sua sugestão'
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p057 MOVER **aceita** (31003 → 31007). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Mover p/ nativo.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 31005 — Gas domestico
 Servicos_e_taxas · status **ativo** · criado em base
@@ -5158,6 +5161,7 @@ Células por ano: 1987: 12 · 1995: 25 · 2002: 27 · 2008: 29 · 2017: 32 · 20
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p057 MOVER **aceita** (31003 → 31007). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Mover p/ nativo.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p26 MOVER **aceita** (31007 → 41001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2027-01-01_arthurwelle_agregado-por-quadro#p09 MOVER **aceita** (31002 → 31007). IA: Opções: 31007 Outros serviços (r2: não forçar num produto), 31006 (linha oficial) ou manter. Recomendação: 31007, que não força a junção de energia e água nem escolhe um dos dois. Apresentado ao dono como escolha; movimento = a recomendação, aceita por ele. Humano (arthur): Arthur: 'p09 Outros serviços'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 ### 32. Habitacao
 
@@ -5416,6 +5420,8 @@ Células por ano: 1987: 104 · 1995: 117 · 2002: 186 · 2008: 203 · 2017: 201 
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p44 MOVER **aceita** (32002 → 32001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p45 MOVER **aceita** (32003 → 32001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p53 MOVER **aceita** (32001 → 32002). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p04 MANTER **aceita**. IA: O pedido (sair de despesas diversas, ir para reforma) está atendido; o grupo mudou por decisão posterior (R7). Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p06 MANTER **aceita**. IA: Decisões posteriores mantidas (R7). Humano (arthur): —
 
 #### 32002 — Artigos de limpeza
 Habitacao · status **ativo** · criado em base
@@ -5533,6 +5539,8 @@ Células por ano: 1987: 46 · 1995: 48 · 2002: 57 · 2008: 54 · 2017: 58 · 20
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p25 MOVER **aceita** (32003 → 32002). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p44 MOVER **aceita** (32002 → 32001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p53 MOVER **aceita** (32001 → 32002). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p06 MANTER **aceita**. IA: Decisões posteriores mantidas (R7). Humano (arthur): —
 
 #### 32003 — Mobiliarios e artigos do lar
 Habitacao · status **ativo** · criado em base
@@ -6127,6 +6135,8 @@ Células por ano: 1987: 262 · 1995: 269 · 2002: 347 · 2008: 351 · 2017: 447 
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p56 MOVER **aceita** (33006 → 32003). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p58 MOVER **aceita** (32004 → 32003). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p59 MOVER **aceita** (32004 → 32003). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p05 MANTER **aceita**. IA: Decisões posteriores mantidas (R7). Humano (arthur): —
 
 #### 32004 — Eletrodomesticos
 Habitacao · status **ativo** · criado em base
@@ -6353,6 +6363,7 @@ Células por ano: 1987: 100 · 1995: 125 · 2002: 151 · 2008: 155 · 2017: 138 
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p59 MOVER **aceita** (32004 → 32003). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p64 MOVER **aceita** (32004 → 34004). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2027-01-01_arthurwelle_limpa-outras-recreacoes#p01 CRIAR **aceita** (32004;38005 → 38013). IA: Fotografia é a maior parte de 38005 (de 26% a 71% do grupo conforme a edição) e tem série própria nas seis edições. Separá-la dá granularidade sem quebrar a R1 e deixa 38005 como resto de fato. Filmadora sai de Eletrodomésticos para a Recreação, como no IBGE; óptica entra junto porque é a mesma classe na COICOP e é pequena demais para grupo próprio. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 32005 — Consertos de artigos do lar
 Habitacao · status **ativo** · criado em base
@@ -6612,6 +6623,7 @@ Células por ano: 1987: 24 · 1995: 83 · 2002: 94 · 2008: 178 · 2017: 226 · 
 - Decisão 2026-12-24_cinthya-beneducci_despesas-diversas#p03 MOVER **aceita** (40006 → 32005). IA: Consertos de artigos do lar: aluguel de botijão de gás e de cortador de grama é aluguel de aparelho de uso doméstico, o grupo em que os demais aluguéis de aparelhos (ar-condicionado, máquina de costura, geladeira, vídeo-cassete) já estão. Por analogia: esses itens não têm sucessor em 2017. As 3 células ainda estavam em 40006. Humano (cinthya beneducci): —
 - Decisão 2026-12-28_arthurwelle_fila-revisao#p02 MANTER **aceita**. IA: Conserto e manutenção de móveis em Consertos de artigos do lar e máquina de costura em Eletrodomésticos. Humano (arthur): Arthur, fila de revisão (artefato), item 2026-10-16_claude-v3_1995-copia-de-1987#p02
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p059 MOVER **aceita** (32005 → 38001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 ### 33. Vestuario
 
@@ -6851,6 +6863,7 @@ Células por ano: 1987: 50 · 1995: 45 · 2002: 56 · 2008: 76 · 2017: 54 · 20
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p126 MOVER **aceita** (40006 → 33004). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p154 MOVER **aceita** (33004 → 39001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p08 MOVER **aceita** (32002 → 33004). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 33005 — Joias e bijuterias
 Vestuario · status **ativo** · criado em base
@@ -7721,6 +7734,7 @@ Células por ano: 1987: 4 · 1995: 7 · 2002: 7 · 2008: 5 · 2017: 8 · 2024: 9
 - Decisão 2026-12-28_arthurwelle_incorpora-pr2-pr3#p07 MOVER **aceita** (34007;37005 → 37006;37001;37002). IA: Vem do p12 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada). A creche em domicílio particular (4323, 4923) já estava em 37001. Humano (arthur): Arthur aprovou a incorporação do que restava dos PRs #2 e #3 (conversa de 2026-12-28).
 - Decisão 2026-12-28_arthurwelle_incorpora-pr2-pr3#p09 REVISAR **aceita**. IA: Vem da pergunta q1 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada). Merenda e lanche na escola (2002-2017) estão em 16201; 'alimentação escolar' está em 37001 (1987), 37005 (1995-2008) e 37006 (2017-2024). O revisor tende a alimentação fora; falta decidir o destino de 2024:430065, único item de 2024. Humano (arthur): Arthur aprovou a incorporação do que restava dos PRs #2 e #3 (conversa de 2026-12-28).
 - Decisão 2026-12-29_arthurwelle_alimentacao-escolar#p01 CRIAR **aceita** (16201;37001;37005;37006 → 16202). IA: O valor é quase todo não monetário (merenda recebida de graça) e mudou de quadro em 2017; por isso a série de 16201 perde cerca de R$ 5 a partir de 2017 e a de educação ganha o mesmo. Um grupo próprio dentro de Alimentação fora torna as duas séries coerentes (R6) e deixa a distinção observável em todas as edições (R2). 1987 e 1995 só registram o pago. Humano (arthur): Arthur escolheu a opção C (grupo próprio dentro de Alimentação fora) na conversa de 2026-12-29, depois de ver os valores por edição.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 37002 — Curso superior
 Educacao · status **ativo** · criado em base
@@ -7740,6 +7754,7 @@ Células por ano: 1987: 1 · 1995: 3 · 2002: 4 · 2008: 5 · 2017: 9 · 2024: 8
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5258 ATRIBUIR **aceita** ( → 37002). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 37002 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5283 ATRIBUIR **aceita** ( → 37002). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 37002 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-12-28_arthurwelle_incorpora-pr2-pr3#p07 MOVER **aceita** (34007;37005 → 37006;37001;37002). IA: Vem do p12 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada). A creche em domicílio particular (4323, 4923) já estava em 37001. Humano (arthur): Arthur aprovou a incorporação do que restava dos PRs #2 e #3 (conversa de 2026-12-28).
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 37003 — Outros cursos
 Educacao · status **ativo** · criado em base
@@ -7843,6 +7858,7 @@ Células por ano: 1987: 3 · 1995: 11 · 2002: 13 · 2008: 40 · 2017: 70 · 202
 - Decisão 2026-12-06_arthurwelle_auditoria-2024#p04 MANTER **aceita**. IA: Mudar o grupo só em 2024 quebraria a série de 37003; mudar em todos os anos é decisão de taxonomia, fora desta onda. Humano (arthur): Arthur (2026-12-06), via conversa: aceitou as duas mudanças e os três MANTER como propostos.
 - Decisão 2026-12-29_arthurwelle_cursos-e-esporte#p01 MOVER **aceita** (37006 → 37003). IA: A série de Outros cursos perde e a de Outras educação ganha valor conforme a edição por efeito de classificação herdada da base. Pôr o mesmo curso no mesmo grupo em todas as edições torna as duas séries comparáveis (R6). Cada célula tem um só item ou itens do mesmo curso; sem R1 envolvida. Humano (arthur): Arthur pediu na conversa de 2026-12-29 a onda das células de curso fora do lugar (a lista de 12 incluía capoeira 2002:49058 e canoagem 2024:429021, que vão para 37007 em p02).
 - Decisão 2026-12-29_arthurwelle_cursos-e-esporte#p02 CRIAR **aceita** (37003;37006 → 37007). IA: As aulas de esporte crescem num ritmo diferente dos cursos e, em 2024, passaram a ser perguntadas no quadro da academia; dentro de 37003 essa mudança de quadro contamina a série de cursos. Separadas, a quebra fica isolada num grupo identificável e o usuário pode somá-las à academia (38004) e ao personal (39005) numa leitura de atividade física. Distinção observável de 1995 a 2024 (R2); 1987 e parte de 2002 ficam fora pelas exceções R1. Humano (arthur): Arthur pediu separar as aulas de esporte agora (conversa de 2026-12-29), com a fronteira do quadro 29 de 2024 (inclui dança, balé, ioga, pilates e xadrez) e o grupo dentro de Educação (37).
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 37004 — Livros e revistas tecnicas
 Educacao · status **ativo** · criado em base
@@ -7866,6 +7882,7 @@ Células por ano: 1987: 3 · 1995: 5 · 2002: 5 · 2008: 5 · 2017: 5 · 2024: 5
 - Decisão 2026-12-28_arthurwelle_incorpora-pr2-pr3#p05 MOVER **aceita** (37006 → 37004). IA: Vem do p10 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada), que só tratava 2017; 2024 tinha o mesmo erro. Humano (arthur): Arthur aprovou a incorporação do que restava dos PRs #2 e #3 (conversa de 2026-12-28).
 - Decisão 2026-12-28_arthurwelle_incorpora-pr2-pr3#p06 MOVER **aceita** (37004 → 38003). IA: Vem do p11 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada); 2024:412001 encontrado na conferência. Humano (arthur): Arthur aprovou a incorporação do que restava dos PRs #2 e #3 (conversa de 2026-12-28).
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p037 MOVER **aceita** (37006 → 37004). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 37005 — Artigos escolares
 Educacao · status **ativo** · criado em base
@@ -7987,6 +8004,8 @@ Células por ano: 1987: 15 · 1995: 17 · 2002: 25 · 2008: 12 · 2017: 76 · 20
 - Decisão 2027-01-01_arthurwelle_agregado-por-quadro#p07 MANTER **aceita**. IA: Mover essas células para um residual de outro tema ou para um grupo novo não aumenta a comparabilidade (R8). Humano (arthur): —
 - Decisão 2027-01-01_arthurwelle_limpa-outras-recreacoes#p02 MOVER **aceita** (38005 → 37005). IA: Hoje a série do álbum viola a R1: está em 38005 em cinco edições e em 37005 em 2008. Humano (arthur): —
 - Decisão 2027-01-01_arthurwelle_limpa-outras-recreacoes#p03 MOVER **aceita** (38005 → 37005). IA: Mesma violação da R1 do álbum. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p03 MANTER **aceita**. IA: Decisão posterior e estrutural substitui a sugestão (R7). Humano (arthur): —
 
 #### 37006 — Outras educacao
 Educacao · status **ativo** · criado em base
@@ -8057,6 +8076,8 @@ Células por ano: 1987: 15 · 1995: 18 · 2002: 20 · 2008: 21 · 2017: 19 · 20
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p055 MOVER **aceita** (37005 → 37006). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p65 MOVER **aceita** (41004 → 37006). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p69 MOVER **aceita** (41006 → 37006). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p07 MANTER **aceita**. IA: Sem pedido a aplicar ou já tratado por decisão posterior (R7). Humano (arthur): —
 
 #### 37007 — Aulas de esporte e atividade fisica
 Educacao · status **ativo** · criado em 2026-12-29_arthurwelle_cursos-e-esporte
@@ -8190,6 +8211,7 @@ Células por ano: 1987: 6 · 1995: 8 · 2002: 7 · 2008: 7 · 2017: 12 · 2024: 
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p058 MOVER **aceita** (32004 → 38001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p059 MOVER **aceita** (32005 → 38001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
 - Decisão 2027-01-01_arthurwelle_agregado-por-quadro#p05 MOVER **aceita** (38001 → 38005). IA: O AGREGADO de um quadro com quatro temas não é brinquedo; vai para o residual do mesmo nível 1, como o IBGE faz em 2017. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 38002 — Celular e acessorios
 Recreacao_e_cultura · status **ativo** · criado em base
@@ -8205,6 +8227,7 @@ Células por ano: 1987: 0 · 1995: 2 · 2002: 4 · 2008: 4 · 2017: 4 · 2024: 6
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5088 ATRIBUIR **aceita** ( → 38002). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 38002 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5089 ATRIBUIR **aceita** ( → 38002). IA: descrição quase igual a 'SEGURO PARA TELEFONE CELULAR' (2017:44008, score 0.96), mesmo quadro e mesmo nível 3 IBGE e nível 4 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5091 ATRIBUIR **aceita** ( → 38002). IA: [regra frete] FRETE (item novo de 2024): grupo dominante do quadro 425 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 38003 — Periodicos livros e revistas
 Recreacao_e_cultura · status **ativo** · criado em base
@@ -8254,6 +8277,7 @@ Células por ano: 1987: 7 · 1995: 7 · 2002: 7 · 2008: 22 · 2017: 29 · 2024:
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p052 MOVER **aceita** (38005 → 38003). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Inverter.
 - Decisão 2027-01-01_arthurwelle_agregado-por-quadro#p08 MOVER **aceita** (38003 → 38005). IA: As duas linhas oficiais discordam. Opções: seguir cada tradutor (2008 → 38005, 2017 fica), pôr tudo em 38005 (r2) ou tudo em 38003 (tema do quadro). Apresentado ao dono como escolha entre as opções; o movimento é o escolhido por ele (tudo em 38005, como em 1987-2002 e na linha de 2008). Humano (arthur): Arthur: 'p08 tudo em Outras recreações'.
 - Decisão 2027-01-01_arthurwelle_limpa-outras-recreacoes#p06 MOVER **aceita** (38005 → 38003). IA: Oficial decisivo nas duas edições com tradutor; revista de passatempo é periódico. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 38004 — Diversoes e esportes
 Recreacao_e_cultura · status **extinto** · criado em base · extinto em 2026-12-30_arthurwelle_recreacao-assistir-praticar → 38005
@@ -8854,6 +8878,7 @@ Células por ano: 1987: 16 · 1995: 17 · 2002: 20 · 2008: 23 · 2017: 27 · 20
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p016 MOVER **aceita** (40003 → 38008). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Mover p/ nativo.
 - Decisão 2026-12-31_arthurwelle_fila-m-3#p33 MOVER **aceita** (38008 → 38005). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'rode em nova onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p68 MOVER **aceita** (38009 → 38008). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p05 MANTER **aceita**. IA: Decisões posteriores mantidas (R7). Humano (arthur): —
 
 #### 38009 — Esporte e lazer ativo
 Recreacao_e_cultura · status **ativo** · criado em 2026-12-30_arthurwelle_recreacao-assistir-praticar
@@ -8923,6 +8948,7 @@ Células por ano: 1987: 15 · 1995: 22 · 2002: 30 · 2008: 27 · 2017: 31 · 20
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p014 MOVER **aceita** (33004 → 38009). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Mover p/ nativo.
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p035 MOVER **aceita** (38001 → 38009). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Mover p/ nativo.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p68 MOVER **aceita** (38009 → 38008). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p05 MANTER **aceita**. IA: Decisões posteriores mantidas (R7). Humano (arthur): —
 
 #### 38010 — Mídia, streaming e jogos eletrônicos
 Recreacao_e_cultura · status **ativo** · criado em 2026-12-30_arthurwelle_recreacao-assistir-praticar
@@ -8972,6 +8998,7 @@ Células por ano: 1987: 3 · 1995: 14 · 2002: 16 · 2008: 16 · 2017: 20 · 202
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p036 MOVER **aceita** (38001 → 38010). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p039 MOVER **aceita** (32004 → 38010). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
 - Decisão 2027-01-01_arthurwelle_limpa-outras-recreacoes#p05 MOVER **aceita** (38005 → 38010). IA: Mídia de gravação vai com as outras mídias. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p03 MANTER **aceita**. IA: Decisão posterior e estrutural substitui a sugestão (R7). Humano (arthur): —
 
 #### 38011 — Academia
 Recreacao_e_cultura · status **ativo** · criado em 2026-12-30_arthurwelle_recreacao-assistir-praticar
@@ -9027,6 +9054,7 @@ Células por ano: 1987: 11 · 1995: 10 · 2002: 10 · 2008: 11 · 2017: 7 · 202
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p045 MOVER **aceita** (38001 → 38005). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Mover p/ nativo.
 - Decisão 2026-12-31_arthurwelle_fila-m-3#p29 MOVER **aceita** (37005 → 38005). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'rode em nova onda'.
 - Decisão 2027-01-01_arthurwelle_limpa-outras-recreacoes#p01 CRIAR **aceita** (32004;38005 → 38013). IA: Fotografia é a maior parte de 38005 (de 26% a 71% do grupo conforme a edição) e tem série própria nas seis edições. Separá-la dá granularidade sem quebrar a R1 e deixa 38005 como resto de fato. Filmadora sai de Eletrodomésticos para a Recreação, como no IBGE; óptica entra junto porque é a mesma classe na COICOP e é pequena demais para grupo próprio. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p03 MANTER **aceita**. IA: Decisão posterior e estrutural substitui a sugestão (R7). Humano (arthur): —
 
 ### 39. Servicos_pessoais
 
@@ -9073,6 +9101,7 @@ Células por ano: 1987: 23 · 1995: 24 · 2002: 25 · 2008: 25 · 2017: 28 · 20
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a4459 ATRIBUIR **aceita** ( → 33004). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 33004 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p108 MOVER **aceita** (33004 → 39001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p154 MOVER **aceita** (33004 → 39001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 39002 — Cabeleireiro
 Servicos_pessoais · status **ativo** · criado em base
@@ -9165,6 +9194,7 @@ Células por ano: 1987: 14 · 1995: 20 · 2002: 26 · 2008: 27 · 2017: 30 · 20
 - Decisão 2026-12-30_arthurwelle_recreacao-assistir-praticar#p06 REVISAR **rejeitada**. IA: Ficam em Outras recreações nesta onda para não abrir outras famílias; corrigir numa onda própria. Humano (arthur): Acho q vale um grupo para arma, porte e etc relacionado a armas de fogo
 - Decisão 2026-12-31_arthurwelle_fila-m-3#p31 MOVER **aceita** (39005 → 37005). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'rode em nova onda'.
 - Decisão 2027-01-01_arthurwelle_limpa-outras-recreacoes#p04 MOVER **aceita** (38005 → 39005). IA: Serviço pessoal, não recreação; segue o tradutor de 2017 e põe as seis edições no mesmo grupo (R6). Confiança média porque 2008 diz o contrário. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 ### 40. Despesas_diversas
 
@@ -9263,6 +9293,7 @@ Células por ano: 1987: 15 · 1995: 19 · 2002: 21 · 2008: 21 · 2017: 31 · 20
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p032 MOVER **aceita** (40003 → 32001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Mover p/ nativo.
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p166 MOVER **aceita** (32001 → 40003). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p41 MOVER **aceita** (40004 → 40003). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 40004 — Servicos profissionais
 Despesas_diversas · status **ativo** · criado em base
@@ -9294,6 +9325,7 @@ Células por ano: 1987: 16 · 1995: 19 · 2002: 19 · 2008: 20 · 2017: 17 · 20
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a4781 ATRIBUIR **aceita** ( → 40004). IA: [sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.45); sugestão pelo nivel4 IBGE) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a4782 ATRIBUIR **aceita** ( → 40004). IA: [sugestão aceita] aceita a sugestão do passo 2 (sem descrição correspondente em 2017; sugestão = grupo mais pesado com o mesmo nivel4 IBGE; possível produto novo (CRIAR) ou ausência estrutural (R5)) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p41 MOVER **aceita** (40004 → 40003). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 40005 — Imoveis de uso ocasional
 Despesas_diversas · status **ativo** · criado em base
@@ -9509,6 +9541,7 @@ Células por ano: 1987: 5 · 1995: 4 · 2002: 5 · 2008: 15 · 2017: 20 · 2024:
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a3494 ATRIBUIR **aceita** ( → 48001). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 48001 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a3536 ATRIBUIR **aceita** ( → 48001). IA: [sugestão aceita] aceita a sugestão do passo 2 (melhor correspondência fraca (score 0.60)) Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-12-28_arthurwelle_fila-revisao#p18 MOVER **aceita** (48001 → 48002). IA: Como a compra não se separa em três edições, fica junto do serviço em todas, como pediu o revisor. Humano (arthur): Arthur, fila de revisão (artefato), item 2026-11-22_tales-claude_inspecao-geral#q2: 'Eu não entendi. Não é possivel separar compra de serviço? se não é, deixe junto em serviço' (Pendência do PR #2 do Tales, ainda não mergeado.)
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p02 MANTER **aceita**. IA: Decisões posteriores, com veredito humano, já trataram o pedido (R7). Humano (arthur): —
 
 #### 48002 — Serviços para animais
 Despesas_diversas · status **ativo** · criado em 2026-11-19_claude-v4_animais-drive-cynthia
@@ -9524,6 +9557,8 @@ Células por ano: 1987: 1 · 1995: 1 · 2002: 1 · 2008: 6 · 2017: 7 · 2024: 6
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a0029 ATRIBUIR **aceita** ( → 48002). IA: [regra frete] FRETE (item novo de 2024): grupo dominante do quadro 203 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-12-24_cinthya-beneducci_despesas-diversas#p01 MOVER **aceita** (40006 → 48002). IA: Serviços para animais: transporte e funeral de animal doméstico são serviços para animais, como veterinário, banho e tosa, adestramento e hospedagem, que já estão em 48002. TRANSPORTE DE ANIMAIS de 2008 é o precursor genérico de 'transporte de animal doméstico' (2017, cód. 13004). As duas células ainda estavam em 40006. Humano (cinthya beneducci): —
 - Decisão 2026-12-28_arthurwelle_fila-revisao#p18 MOVER **aceita** (48001 → 48002). IA: Como a compra não se separa em três edições, fica junto do serviço em todas, como pediu o revisor. Humano (arthur): Arthur, fila de revisão (artefato), item 2026-11-22_tales-claude_inspecao-geral#q2: 'Eu não entendi. Não é possivel separar compra de serviço? se não é, deixe junto em serviço' (Pendência do PR #2 do Tales, ainda não mergeado.)
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p02 MANTER **aceita**. IA: Decisões posteriores, com veredito humano, já trataram o pedido (R7). Humano (arthur): —
 
 ### 41. Outras_despesas_correntes
 
@@ -9663,6 +9698,7 @@ Células por ano: 1987: 8 · 1995: 10 · 2002: 10 · 2008: 11 · 2017: 12 · 202
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p28 MOVER **aceita** (41006 → 41004). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p29 MOVER **aceita** (41004 → 41006). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: palpite da IA conferido e não contestado; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p65 MOVER **aceita** (41004 → 37006). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 41005 — Previdencia privada
 Outras_despesas_correntes · status **ativo** · criado em base
@@ -9716,6 +9752,7 @@ Células por ano: 1987: 9 · 1995: 14 · 2002: 15 · 2008: 19 · 2017: 13 · 202
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p67 MOVER **aceita** (41006 → 43001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p69 MOVER **aceita** (41006 → 37006). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p75 MOVER **aceita** (41006 → 41003). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 ### 42. Aumento_do_ativo
 
@@ -9772,6 +9809,7 @@ Células por ano: 1987: 6 · 1995: 5 · 2002: 4 · 2008: 4 · 2017: 2 · 2024: 2
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a0126 ATRIBUIR **aceita** ( → 42002). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 42002 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a0181 ATRIBUIR **aceita** ( → 42002). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 42002 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p033 MOVER **aceita** (42002 → 32001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
+- Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
 
 #### 42003 — Outros investimentos
 Aumento_do_ativo · status **ativo** · criado em base
