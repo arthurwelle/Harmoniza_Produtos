@@ -1,0 +1,58 @@
+{
+ "onda": "2027-01-01_arthurwelle_fecha-pendencias-q8-q9",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Fecha duas pendências já resolvidas por trabalho na main (serviços do governo 2017×2024; deduções de 1995).",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MANTER",
+   "titulo": "Serviços do governo: tratamento já definido",
+   "movimentos": [],
+   "celulas_analisadas": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R7"
+   ],
+   "evidencia": "Em 2024 os serviços públicos gratuitos entram pela forma 7 na despesa e, pela regra do IBGE, na renda não monetária. Em 2017 os mesmos serviços estão no arquivo único de despesas com Tipo Servico_Nao_Monetario_* e in_total_IBGE falso, e no de rendas como Renda_Nao_Monetaria_Servico. A aba Valores exclui os serviços de 2017 (gerar_valores.py) e o relatório explica a diferença de coleta (seções 2.5, 5.3, 5.5).",
+   "motivo_ia": "A pergunta de como tratar esses grupos foi respondida pelas ADRs 0024 e 0025; não há célula a mover.",
+   "conflito": null,
+   "pendencias": [
+    "2026-12-28_arthurwelle_incorpora-pr2-pr3#q8"
+   ],
+   "impacto": "nenhuma mudança."
+  },
+  {
+   "id": "p02",
+   "tipo": "MANTER",
+   "titulo": "Deduções de 1995 (quadros 56 a 58) já coerentes",
+   "movimentos": [],
+   "celulas_analisadas": [
+    "1995:5601",
+    "1995:5614",
+    "1995:5621",
+    "1995:5701",
+    "1995:5714",
+    "1995:5801",
+    "1995:5811",
+    "1995:5814"
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R7"
+   ],
+   "evidencia": "Depois da ADR 0024, o quadro 56 (IR) e o 58 (outras deduções) de 1995 estão em 41001 e o 57 (INSS) em 41002, inclusive a dedução sobre aluguel (5621), que saiu de 46001. As 45 células dos três quadros estão nesses dois grupos.",
+   "motivo_ia": "A incoerência apontada na pendência não existe mais.",
+   "conflito": null,
+   "pendencias": [
+    "2026-12-28_arthurwelle_incorpora-pr2-pr3#q9"
+   ],
+   "impacto": "nenhuma mudança."
+  }
+ ]
+}

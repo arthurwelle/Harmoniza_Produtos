@@ -1,0 +1,20 @@
+{
+ "onda": "2027-01-01_arthurwelle_fecha-pendencias-q8-q9",
+ "modo": "conversa",
+ "decisoes": {
+  "p01": {
+   "veredito": "aceita",
+   "motivo": "Arthur, conversa de 2027-01-01: \"pode fechar q8 e q9\". Aprovação de outro membro dispensada pelo dono em 2026-12-31.",
+   "revisor": "arthur",
+   "ts": "2027-01-01T12:00:00Z",
+   "movimentos": null
+  },
+  "p02": {
+   "veredito": "aceita",
+   "motivo": "Arthur, conversa de 2027-01-01: \"pode fechar q8 e q9\". Aprovação de outro membro dispensada pelo dono em 2026-12-31.",
+   "revisor": "arthur",
+   "ts": "2027-01-01T12:00:00Z",
+   "movimentos": null
+  }
+ }
+}

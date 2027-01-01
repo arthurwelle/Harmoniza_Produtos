@@ -1,0 +1,22 @@
+{
+  "onda": "2027-01-01_arthurwelle_fecha-pendencias-q8-q9",
+  "autor": "arthurwelle",
+  "tipo": "pendencia",
+  "grupos": [],
+  "celulas": [
+    "1995:5601",
+    "1995:5614",
+    "1995:5621",
+    "1995:5701",
+    "1995:5714",
+    "1995:5801",
+    "1995:5811",
+    "1995:5814"
+  ],
+  "pendencias": [
+    "2026-12-28_arthurwelle_incorpora-pr2-pr3#q8",
+    "2026-12-28_arthurwelle_incorpora-pr2-pr3#q9"
+  ],
+  "aberta_em": "2027-01-01",
+  "fechada_em": "2027-01-01T09:44:55Z"
+}
