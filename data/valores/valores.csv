@@ -291,8 +291,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;1987;Regiões metropolitanas;mon;16112;ok;0.3748;0.5465;0.00334;0.00345;
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;1987;Regiões metropolitanas;mon;16113;ok;0.1719;0.1774;0.00108;0.00112;
 Despesas de consumo > Alimentação > Fora do domicílio;1987;Regiões metropolitanas;mon;;ok;78.6019;24.4942;5.50394;5.68957;
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;1987;Regiões metropolitanas;mon;16201;ok;78.5967;99.9871;5.50322;5.68884;
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;1987;Regiões metropolitanas;mon;16202;ok;0.1608;0.0129;0.00071;0.00074;
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);1987;Regiões metropolitanas;mon;16203;ok;29.8282;33.166;1.82544;1.887;
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;1987;Regiões metropolitanas;mon;16204;ok;24.2347;2.9265;0.16107;0.16651;
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;1987;Regiões metropolitanas;mon;16205;ok;44.3318;13.1384;0.72313;0.74752;
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;1987;Regiões metropolitanas;mon;16206;ok;49.7157;7.4306;0.40898;0.42277;
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;1987;Regiões metropolitanas;mon;16207;ok;26.8517;13.6951;0.75377;0.77919;
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);1987;Regiões metropolitanas;mon;16208;ok;54.715;29.6305;1.63084;1.68585;
 Despesas de consumo > Habitação;1987;Regiões metropolitanas;mon;;ok;99.6303;24.4232;24.4232;21.87414;
 Despesas de consumo > Habitação > Aluguel;1987;Regiões metropolitanas;mon;31001;ok;30.5222;13.3593;3.26277;;
 Despesas de consumo > Habitação > Energia eletrica;1987;Regiões metropolitanas;mon;31002;ok;93.1431;6.8548;1.67416;1.73063;
@@ -671,8 +676,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;1987;Regiões metropolitanas;tot;16112;ok;0.3748;0.5465;0.00242;0.00345;
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;1987;Regiões metropolitanas;tot;16113;ok;0.1719;0.1774;0.00078;0.00112;
 Despesas de consumo > Alimentação > Fora do domicílio;1987;Regiões metropolitanas;tot;;ok;78.6019;24.4942;3.98267;5.68957;
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;1987;Regiões metropolitanas;tot;16201;ok;78.5967;99.9871;3.98216;5.68884;
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;1987;Regiões metropolitanas;tot;16202;ok;0.1608;0.0129;0.00052;0.00074;
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);1987;Regiões metropolitanas;tot;16203;ok;29.8282;33.166;1.32089;1.887;
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;1987;Regiões metropolitanas;tot;16204;ok;24.2347;2.9265;0.11655;0.16651;
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;1987;Regiões metropolitanas;tot;16205;ok;44.3318;13.1384;0.52326;0.74752;
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;1987;Regiões metropolitanas;tot;16206;ok;49.7157;7.4306;0.29594;0.42277;
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;1987;Regiões metropolitanas;tot;16207;ok;26.8517;13.6951;0.54543;0.77919;
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);1987;Regiões metropolitanas;tot;16208;ok;54.715;29.6305;1.18008;1.68585;
 Despesas de consumo > Habitação;1987;Regiões metropolitanas;tot;;ok;100.0;45.3123;45.3123;21.87414;
 Despesas de consumo > Habitação > Aluguel;1987;Regiões metropolitanas;tot;31001;ok;99.6364;66.2083;30.00052;;
 Despesas de consumo > Habitação > Energia eletrica;1987;Regiões metropolitanas;tot;31002;ok;93.1431;2.6735;1.21143;1.73063;
@@ -1051,8 +1061,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;1995;Regiões metropolitanas;mon;16112;ok;0.1923;0.2225;0.0036;0.0038;0.1529
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;1995;Regiões metropolitanas;mon;16113;ok;0.0343;0.008;0.00013;0.00014;0.0055
 Despesas de consumo > Alimentação > Fora do domicílio;1995;Regiões metropolitanas;mon;;ok;60.9415;25.2854;5.03786;5.32323;214.2186
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;1995;Regiões metropolitanas;mon;16201;ok;60.9415;99.9916;5.03743;5.32278;214.2006
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;1995;Regiões metropolitanas;mon;16202;ok;0.0153;0.0084;0.00042;0.00045;0.0181
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);1995;Regiões metropolitanas;mon;16203;ok;26.0639;50.7284;2.55562;2.70039;108.6696
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;1995;Regiões metropolitanas;mon;16204;ok;10.1599;1.9234;0.0969;0.10239;4.1202
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;1995;Regiões metropolitanas;mon;16205;ok;34.8074;17.8571;0.89962;0.95058;38.2533
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;1995;Regiões metropolitanas;mon;16206;ok;31.5809;7.7925;0.39257;0.41481;16.6929
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;1995;Regiões metropolitanas;mon;16207;ok;16.8927;13.1757;0.66378;0.70138;28.2249
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);1995;Regiões metropolitanas;mon;16208;ok;27.1212;8.5145;0.42895;0.45325;18.2397
 Despesas de consumo > Habitação;1995;Regiões metropolitanas;mon;;ok;99.5735;30.1117;30.11166;26.15276;1280.4007
 Despesas de consumo > Habitação > Aluguel;1995;Regiões metropolitanas;mon;31001;ok;19.3032;17.8035;5.36093;;227.9563
 Despesas de consumo > Habitação > Energia eletrica;1995;Regiões metropolitanas;mon;31002;ok;91.1314;8.4153;2.534;2.67754;107.7501
@@ -1431,8 +1446,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;1995;Regiões metropolitanas;tot;16112;ok;0.1923;0.2225;0.0036;0.0038;0.1529
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;1995;Regiões metropolitanas;tot;16113;ok;0.0343;0.008;0.00013;0.00014;0.0055
 Despesas de consumo > Alimentação > Fora do domicílio;1995;Regiões metropolitanas;tot;;ok;60.9415;25.2854;5.03786;5.32323;214.2186
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;1995;Regiões metropolitanas;tot;16201;ok;60.9415;99.9916;5.03743;5.32278;214.2006
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;1995;Regiões metropolitanas;tot;16202;ok;0.0153;0.0084;0.00042;0.00045;0.0181
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);1995;Regiões metropolitanas;tot;16203;ok;26.0639;50.7284;2.55562;2.70039;108.6696
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;1995;Regiões metropolitanas;tot;16204;ok;10.1599;1.9234;0.0969;0.10239;4.1202
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;1995;Regiões metropolitanas;tot;16205;ok;34.8074;17.8571;0.89962;0.95058;38.2533
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;1995;Regiões metropolitanas;tot;16206;ok;31.5809;7.7925;0.39257;0.41481;16.6929
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;1995;Regiões metropolitanas;tot;16207;ok;16.8927;13.1757;0.66378;0.70138;28.2249
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);1995;Regiões metropolitanas;tot;16208;ok;27.1212;8.5145;0.42895;0.45325;18.2397
 Despesas de consumo > Habitação;1995;Regiões metropolitanas;tot;;ok;99.5735;30.1117;30.11166;26.15276;1280.4007
 Despesas de consumo > Habitação > Aluguel;1995;Regiões metropolitanas;tot;31001;ok;19.3032;17.8035;5.36093;;227.9563
 Despesas de consumo > Habitação > Energia eletrica;1995;Regiões metropolitanas;tot;31002;ok;91.1314;8.4153;2.534;2.67754;107.7501
@@ -1811,8 +1831,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2002;Brasil;mon;16112;ok;0.1479;0.2597;0.00278;0.00285;0.0813
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2002;Brasil;mon;16113;ok;0.0835;0.0836;0.0009;0.00092;0.0262
 Despesas de consumo > Alimentação > Fora do domicílio;2002;Brasil;mon;;ok;58.0995;21.7336;4.77495;4.88237;139.5342
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2002;Brasil;mon;16201;ok;57.9083;99.5793;4.75486;4.86183;138.9472
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2002;Brasil;mon;16202;ok;0.871;0.4207;0.02009;0.02054;0.587
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2002;Brasil;mon;16203;ok;21.5204;45.3156;2.1638;2.21248;63.2308
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2002;Brasil;mon;16204;ok;8.2081;2.0332;0.09708;0.09927;2.837
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2002;Brasil;mon;16205;ok;32.3243;16.209;0.77397;0.79138;22.6171
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2002;Brasil;mon;16206;ok;32.307;11.2417;0.53678;0.54886;15.686
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2002;Brasil;mon;16207;ok;15.8438;16.6444;0.79476;0.81264;23.2247
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2002;Brasil;mon;16208;ok;26.232;8.1354;0.38846;0.3972;11.3517
 Despesas de consumo > Habitação;2002;Brasil;mon;;ok;99.4127;27.2267;27.22674;25.58955;795.6234
 Despesas de consumo > Habitação > Aluguel;2002;Brasil;mon;31001;ok;15.6742;8.0811;2.20021;;64.2949
 Despesas de consumo > Habitação > Energia eletrica;2002;Brasil;mon;31002;ok;87.5933;11.6683;3.17691;3.24838;92.836
@@ -2191,8 +2216,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2002;Regiões metropolitanas;mon;16112;ok;0.3287;0.4526;0.00486;0.00499;0.1907
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2002;Regiões metropolitanas;mon;16113;ok;0.0547;0.0448;0.00048;0.00049;0.0189
 Despesas de consumo > Alimentação > Fora do domicílio;2002;Regiões metropolitanas;mon;;ok;66.8354;27.7379;5.45345;5.60107;214.1099
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2002;Regiões metropolitanas;mon;16201;ok;66.6892;99.7261;5.43851;5.58573;213.5235
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2002;Regiões metropolitanas;mon;16202;ok;0.7811;0.2739;0.01494;0.01534;0.5864
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2002;Regiões metropolitanas;mon;16203;ok;32.8289;53.9342;2.94127;3.02089;115.4784
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2002;Regiões metropolitanas;mon;16204;ok;12.1642;2.3238;0.12673;0.13016;4.9755
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2002;Regiões metropolitanas;mon;16205;ok;38.8629;14.7208;0.80279;0.82452;31.5187
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2002;Regiões metropolitanas;mon;16206;ok;37.6915;9.9589;0.5431;0.5578;21.323
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2002;Regiões metropolitanas;mon;16207;ok;14.7857;11.5189;0.62818;0.64518;24.6631
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2002;Regiões metropolitanas;mon;16208;ok;29.3575;7.2695;0.39644;0.40717;15.5646
 Despesas de consumo > Habitação;2002;Regiões metropolitanas;mon;;ok;99.7946;28.0189;28.01889;26.07032;1100.0606
 Despesas de consumo > Habitação > Aluguel;2002;Regiões metropolitanas;mon;31001;ok;18.6592;9.4069;2.6357;;103.4814
 Despesas de consumo > Habitação > Energia eletrica;2002;Regiões metropolitanas;mon;31002;ok;91.1912;11.1757;3.13131;3.21608;122.9396
@@ -2571,8 +2601,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2002;Brasil;tot;16112;ok;0.1541;0.2375;0.00229;0.00273;0.0818
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2002;Brasil;tot;16113;ok;0.0835;0.076;0.00073;0.00087;0.0262
 Despesas de consumo > Alimentação > Fora do domicílio;2002;Brasil;tot;;ok;61.9057;22.3844;4.41129;5.24888;157.5101
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2002;Brasil;tot;16201;ok;60.0546;95.5209;4.2137;5.01378;150.4551
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2002;Brasil;tot;16202;ok;5.5541;4.4791;0.19758;0.2351;7.055
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2002;Brasil;tot;16203;ok;24.3289;45.2739;1.99716;2.37637;71.3109
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2002;Brasil;tot;16204;ok;8.878;1.9615;0.08653;0.10296;3.0895
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2002;Brasil;tot;16205;ok;33.1363;14.9399;0.65904;0.78418;23.5318
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2002;Brasil;tot;16206;ok;33.2158;10.3547;0.45677;0.5435;16.3096
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2002;Brasil;tot;16207;ok;16.3618;15.2273;0.67172;0.79926;23.9845
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2002;Brasil;tot;16208;ok;27.1588;7.7638;0.34248;0.40751;12.2288
 Despesas de consumo > Habitação;2002;Brasil;tot;;ok;99.8853;37.1464;37.14644;25.21213;1326.3561
 Despesas de consumo > Habitação > Aluguel;2002;Brasil;tot;31001;ok;99.527;42.9585;15.95755;;569.7825
 Despesas de consumo > Habitação > Energia eletrica;2002;Brasil;tot;31002;ok;87.5933;6.9993;2.6;3.09368;92.836
@@ -2951,8 +2986,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2002;Regiões metropolitanas;tot;16112;ok;0.3481;0.4293;0.00402;0.00487;0.1922
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2002;Regiões metropolitanas;tot;16113;ok;0.0547;0.0421;0.00039;0.00048;0.0189
 Despesas de consumo > Alimentação > Fora do domicílio;2002;Regiões metropolitanas;tot;;ok;68.9593;28.2952;4.74017;5.75348;226.8731
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2002;Regiões metropolitanas;tot;16201;ok;68.225;98.6562;4.67647;5.67616;223.8243
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2002;Regiões metropolitanas;tot;16202;ok;2.6004;1.3438;0.0637;0.07732;3.0488
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2002;Regiões metropolitanas;tot;16203;ok;35.0007;54.0789;2.56343;3.11142;122.6904
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2002;Regiões metropolitanas;tot;16204;ok;12.4724;2.2529;0.10679;0.12962;5.1113
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2002;Regiões metropolitanas;tot;16205;ok;39.6469;14.5222;0.68838;0.83553;32.947
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2002;Regiões metropolitanas;tot;16206;ok;38.3438;9.6302;0.45649;0.55407;21.8482
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2002;Regiões metropolitanas;tot;16207;ok;15.2032;11.1371;0.52792;0.64077;25.267
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2002;Regiões metropolitanas;tot;16208;ok;29.9298;7.0349;0.33347;0.40475;15.9603
 Despesas de consumo > Habitação;2002;Regiões metropolitanas;tot;;ok;99.966;38.969;38.96903;25.92242;1865.1282
 Despesas de consumo > Habitação > Aluguel;2002;Regiões metropolitanas;tot;31001;ok;99.6101;45.1951;17.61209;;842.9464
 Despesas de consumo > Habitação > Energia eletrica;2002;Regiões metropolitanas;tot;31002;ok;91.1912;6.5915;2.56864;3.11773;122.9396
@@ -3331,8 +3371,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2008;Brasil;mon;16112;ok;0.2455;0.3212;0.00397;0.00407;0.1204
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2008;Brasil;mon;16113;ok;0.3183;0.3939;0.00486;0.005;0.1477
 Despesas de consumo > Alimentação > Fora do domicílio;2008;Brasil;mon;;ok;60.316;26.4447;5.5145;5.66505;167.4503
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2008;Brasil;mon;16201;ok;60.3134;99.9943;5.51419;5.66472;167.4407
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2008;Brasil;mon;16202;ok;0.0091;0.0057;0.00032;0.00033;0.0096
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2008;Brasil;mon;16203;ok;27.5533;57.09;3.14823;3.23418;95.5974
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2008;Brasil;mon;16204;ok;7.0617;1.2419;0.06848;0.07035;2.0795
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2008;Brasil;mon;16205;ok;36.217;20.3144;1.12024;1.15082;34.0166
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2008;Brasil;mon;16206;ok;24.8537;6.5871;0.36324;0.37316;11.0301
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2008;Brasil;mon;16207;ok;11.2491;9.0008;0.49635;0.5099;15.0719
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2008;Brasil;mon;16208;ok;23.3741;5.7601;0.31764;0.32631;9.6453
 Despesas de consumo > Habitação;2008;Brasil;mon;;ok;99.5245;28.6062;28.60623;26.65721;868.6403
 Despesas de consumo > Habitação > Aluguel;2008;Brasil;mon;31001;ok;16.9419;9.2896;2.65741;;80.6934
 Despesas de consumo > Habitação > Energia eletrica;2008;Brasil;mon;31002;ok;90.976;11.7691;3.36669;3.4586;102.2309
@@ -3711,8 +3756,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2008;Regiões metropolitanas;mon;16112;ok;0.3597;0.2755;0.00369;0.00381;0.1419
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2008;Regiões metropolitanas;mon;16113;ok;0.3102;0.2556;0.00342;0.00354;0.1317
 Despesas de consumo > Alimentação > Fora do domicílio;2008;Regiões metropolitanas;mon;;ok;67.3694;33.8404;6.55936;6.78037;252.606
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2008;Regiões metropolitanas;mon;16201;ok;67.3694;100.0;6.55936;6.78037;252.606
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2008;Regiões metropolitanas;mon;16202;sem_compra;0.0;0.0;0.0;0.0;0.0
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2008;Regiões metropolitanas;mon;16203;ok;40.1797;67.9076;4.4543;4.60439;171.5386
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2008;Regiões metropolitanas;mon;16204;ok;9.6549;1.404;0.0921;0.0952;3.5467
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2008;Regiões metropolitanas;mon;16205;ok;37.6744;15.8813;1.04171;1.07681;40.1172
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2008;Regiões metropolitanas;mon;16206;ok;24.8213;4.802;0.31498;0.32559;12.1301
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2008;Regiões metropolitanas;mon;16207;ok;9.632;5.7425;0.37667;0.38936;14.5058
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2008;Regiões metropolitanas;mon;16208;ok;22.6459;4.2626;0.2796;0.28902;10.7675
 Despesas de consumo > Habitação;2008;Regiões metropolitanas;mon;;ok;99.5339;29.8825;29.8825;27.51996;1150.7981
 Despesas de consumo > Habitação > Aluguel;2008;Regiões metropolitanas;mon;31001;ok;20.296;10.9079;3.25957;;125.5285
 Despesas de consumo > Habitação > Energia eletrica;2008;Regiões metropolitanas;mon;31002;ok;91.9962;10.9574;3.27433;3.38466;126.0971
@@ -4091,8 +4141,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2008;Brasil;tot;16112;ok;0.2462;0.3007;0.00326;0.00385;0.1207
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2008;Brasil;tot;16113;ok;0.3246;0.3741;0.00405;0.00479;0.1502
 Despesas de consumo > Alimentação > Fora do domicílio;2008;Brasil;tot;;ok;65.1204;29.2335;5.49322;6.48855;203.4858
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2008;Brasil;tot;16201;ok;64.4488;97.6301;5.36303;6.33478;198.6635
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2008;Brasil;tot;16202;ok;3.6712;2.3699;0.13018;0.15377;4.8224
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2008;Brasil;tot;16203;ok;34.9153;59.1731;3.25051;3.83948;120.4089
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2008;Brasil;tot;16204;ok;9.5178;1.4892;0.0818;0.09663;3.0303
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2008;Brasil;tot;16205;ok;37.8736;18.2017;0.99986;1.18103;37.038
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2008;Brasil;tot;16206;ok;26.3174;5.8669;0.32228;0.38068;11.9383
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2008;Brasil;tot;16207;ok;11.6048;7.7071;0.42337;0.50008;15.6829
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2008;Brasil;tot;16208;ok;24.9134;5.1921;0.28521;0.33689;10.5651
 Despesas de consumo > Habitação;2008;Brasil;tot;;ok;99.9758;37.2521;37.25207;25.88257;1379.9325
 Despesas de consumo > Habitação > Aluguel;2008;Brasil;tot;31001;ok;99.3376;41.1785;15.33985;;568.2356
 Despesas de consumo > Habitação > Energia eletrica;2008;Brasil;tot;31002;ok;90.976;7.4084;2.75978;3.25984;102.2309
@@ -4471,8 +4526,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2008;Regiões metropolitanas;tot;16112;ok;0.3597;0.2576;0.00305;0.00365;0.1419
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2008;Regiões metropolitanas;tot;16113;ok;0.3102;0.2391;0.00283;0.00339;0.1317
 Despesas de consumo > Alimentação > Fora do domicílio;2008;Regiões metropolitanas;tot;;ok;71.3463;36.0397;6.0984;7.30944;283.9386
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2008;Regiões metropolitanas;tot;16201;ok;71.0684;99.0357;6.03959;7.23896;281.2005
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2008;Regiões metropolitanas;tot;16202;ok;2.0585;0.9643;0.05881;0.07049;2.7381
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2008;Regiões metropolitanas;tot;16203;ok;46.2906;69.1282;4.21571;5.05289;196.2816
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2008;Regiões metropolitanas;tot;16204;ok;10.6052;1.4796;0.09023;0.10815;4.2013
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2008;Regiões metropolitanas;tot;16205;ok;38.5402;14.7943;0.90222;1.08138;42.0068
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2008;Regiões metropolitanas;tot;16206;ok;25.58;4.4921;0.27395;0.32835;12.7549
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2008;Regiões metropolitanas;tot;16207;ok;9.7925;5.2074;0.31757;0.38063;14.7859
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2008;Regiões metropolitanas;tot;16208;ok;23.5455;3.934;0.23991;0.28755;11.1702
 Despesas de consumo > Habitação;2008;Regiões metropolitanas;tot;;ok;99.9617;39.0983;39.09828;27.00416;1820.3978
 Despesas de consumo > Habitação > Aluguel;2008;Regiões metropolitanas;tot;31001;ok;99.1312;42.3759;16.56823;;771.4092
 Despesas de consumo > Habitação > Energia eletrica;2008;Regiões metropolitanas;tot;31002;ok;91.9962;6.9269;2.7083;3.24612;126.0971
@@ -4851,8 +4911,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2017;Brasil;mon;16112;ok;0.3258;0.2654;0.00464;0.00479;0.1395
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2017;Brasil;mon;16113;ok;0.1219;0.0625;0.00109;0.00113;0.0329
 Despesas de consumo > Alimentação > Fora do domicílio;2017;Brasil;mon;;ok;44.9933;23.1583;4.23562;4.3733;127.2259
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2017;Brasil;mon;16201;ok;44.8757;99.6793;4.22204;4.35928;126.8179
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2017;Brasil;mon;16202;ok;0.3188;0.3207;0.01358;0.01402;0.408
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2017;Brasil;mon;16203;ok;24.7435;62.2891;2.63833;2.72409;79.2478
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2017;Brasil;mon;16204;ok;5.3536;1.2484;0.05288;0.0546;1.5883
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2017;Brasil;mon;16205;ok;24.3505;19.2656;0.81602;0.84254;24.5109
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2017;Brasil;mon;16206;ok;14.9886;3.8413;0.1627;0.16799;4.8871
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2017;Brasil;mon;16207;ok;5.8369;7.1356;0.30224;0.31206;9.0784
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2017;Brasil;mon;16208;ok;13.5393;5.8994;0.24987;0.258;7.5055
 Despesas de consumo > Habitação;2017;Brasil;mon;;ok;99.7441;26.766;26.76596;24.38544;803.9732
 Despesas de consumo > Habitação > Aluguel;2017;Brasil;mon;31001;ok;17.0418;11.762;3.14822;;94.5637
 Despesas de consumo > Habitação > Energia eletrica;2017;Brasil;mon;31002;ok;92.3832;14.3484;3.8405;3.96533;115.3576
@@ -5231,8 +5296,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2017;Regiões metropolitanas;mon;16112;ok;0.5207;0.3546;0.006;0.00623;0.2362
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2017;Regiões metropolitanas;mon;16113;ok;0.0859;0.0366;0.00062;0.00064;0.0244
 Despesas de consumo > Alimentação > Fora do domicílio;2017;Regiões metropolitanas;mon;;ok;53.2046;29.5216;4.9895;5.17711;196.3279
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2017;Regiões metropolitanas;mon;16201;ok;53.1423;99.8295;4.98099;5.16828;195.9933
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2017;Regiões metropolitanas;mon;16202;ok;0.2382;0.1705;0.00851;0.00882;0.3347
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2017;Regiões metropolitanas;mon;16203;ok;34.0799;69.3454;3.45999;3.59009;136.1444
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2017;Regiões metropolitanas;mon;16204;ok;7.808;1.4386;0.07178;0.07448;2.8244
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2017;Regiões metropolitanas;mon;16205;ok;27.363;15.951;0.79587;0.8258;31.3162
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2017;Regiões metropolitanas;mon;16206;ok;16.6956;2.9451;0.14694;0.15247;5.782
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2017;Regiões metropolitanas;mon;16207;ok;6.1973;4.8887;0.24392;0.25309;9.5979
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2017;Regiões metropolitanas;mon;16208;ok;16.0025;5.2608;0.26249;0.27236;10.3284
 Despesas de consumo > Habitação;2017;Regiões metropolitanas;mon;;ok;99.8477;27.5064;27.50644;24.78057;1082.3299
 Despesas de consumo > Habitação > Aluguel;2017;Regiões metropolitanas;mon;31001;ok;20.3836;13.1747;3.62389;;142.5935
 Despesas de consumo > Habitação > Energia eletrica;2017;Regiões metropolitanas;mon;31002;ok;91.9987;12.0109;3.30377;3.42799;129.9974
@@ -5611,8 +5681,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2017;Brasil;tot;16112;ok;0.3258;0.2482;0.00364;0.00446;0.1395
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2017;Brasil;tot;16113;ok;0.1232;0.0588;0.00086;0.00106;0.033
 Despesas de consumo > Alimentação > Fora do domicílio;2017;Brasil;tot;;ok;54.8066;30.1557;4.98658;6.10342;190.9516
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2017;Brasil;tot;16201;ok;53.8079;96.5015;4.81212;5.88989;184.2712
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2017;Brasil;tot;16202;ok;3.1983;3.4985;0.17446;0.21353;6.6805
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2017;Brasil;tot;16203;ok;35.3325;63.3442;3.15871;3.86616;120.9567
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2017;Brasil;tot;16204;ok;8.5404;1.3073;0.06519;0.07979;2.4964
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2017;Brasil;tot;16205;ok;29.1764;17.8626;0.89073;1.09023;34.109
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2017;Brasil;tot;16206;ok;18.0416;3.4995;0.17451;0.21359;6.6824
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2017;Brasil;tot;16207;ok;6.4963;5.2502;0.2618;0.32044;10.0253
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2017;Brasil;tot;16208;ok;17.0162;5.2377;0.26118;0.31968;10.0014
 Despesas de consumo > Habitação;2017;Brasil;tot;;ok;99.9942;37.4304;37.43044;23.41681;1433.3283
 Despesas de consumo > Habitação > Aluguel;2017;Brasil;tot;31001;ok;98.4838;48.8869;18.29857;;700.7094
 Despesas de consumo > Habitação > Energia eletrica;2017;Brasil;tot;31002;ok;92.3832;8.0482;3.01249;3.68719;115.3576
@@ -5991,8 +6066,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2017;Regiões metropolitanas;tot;16112;ok;0.5207;0.3384;0.00474;0.00593;0.2362
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2017;Regiões metropolitanas;tot;16113;ok;0.0878;0.0353;0.00049;0.00062;0.0246
 Despesas de consumo > Alimentação > Fora do domicílio;2017;Regiões metropolitanas;tot;;ok;59.3734;34.2888;5.00688;6.26173;249.5423
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2017;Regiões metropolitanas;tot;16201;ok;58.7402;98.3305;4.92329;6.15719;245.3762
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2017;Regiões metropolitanas;tot;16202;ok;1.9804;1.6695;0.08359;0.10454;4.1661
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2017;Regiões metropolitanas;tot;16203;ok;41.4729;69.5113;3.48035;4.35261;173.4601
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2017;Regiões metropolitanas;tot;16204;ok;9.8605;1.5016;0.07518;0.09402;3.7471
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2017;Regiões metropolitanas;tot;16205;ok;30.5256;15.4727;0.7747;0.96886;38.611
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2017;Regiões metropolitanas;tot;16206;ok;18.2186;2.6912;0.13474;0.16852;6.7157
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2017;Regiões metropolitanas;tot;16207;ok;6.635;4.1006;0.20531;0.25677;10.2327
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2017;Regiões metropolitanas;tot;16208;ok;18.2324;5.0531;0.253;0.31641;12.6096
 Despesas de consumo > Habitação;2017;Regiões metropolitanas;tot;;ok;100.0;39.3337;39.33374;24.12922;1960.3888
 Despesas de consumo > Habitação > Aluguel;2017;Regiões metropolitanas;tot;31001;ok;98.491;50.9487;20.04001;;998.7919
 Despesas de consumo > Habitação > Energia eletrica;2017;Regiões metropolitanas;tot;31002;ok;91.9987;6.6312;2.6083;3.26201;129.9974
@@ -6371,8 +6451,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2024;Brasil;mon;16112;ok;0.2732;0.3404;0.00343;0.00358;0.1079
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2024;Brasil;mon;16113;ok;0.1577;0.3736;0.00376;0.00393;0.1184
 Despesas de consumo > Alimentação > Fora do domicílio;2024;Brasil;mon;;ok;46.3138;25.9427;5.49631;5.74184;172.9477
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2024;Brasil;mon;16201;ok;46.2406;99.8163;5.48621;5.73129;172.63
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2024;Brasil;mon;16202;ok;0.1906;0.1837;0.0101;0.01055;0.3177
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2024;Brasil;mon;16203;ok;27.8904;60.5321;3.32703;3.47566;104.6889
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2024;Brasil;mon;16204;ok;5.8225;1.3424;0.07378;0.07708;2.3216
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2024;Brasil;mon;16205;ok;24.0668;22.2366;1.22219;1.27679;38.4577
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2024;Brasil;mon;16206;ok;14.8821;3.9453;0.21685;0.22653;6.8233
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2024;Brasil;mon;16207;ok;4.4581;5.0141;0.27559;0.2879;8.6718
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2024;Brasil;mon;16208;ok;14.0653;6.7458;0.37077;0.38733;11.6666
 Despesas de consumo > Habitação;2024;Brasil;mon;;ok;99.7866;24.3837;24.38374;21.00575;767.2631
 Despesas de consumo > Habitação > Aluguel;2024;Brasil;mon;31001;ok;23.9477;17.5373;4.27624;;134.5571
 Despesas de consumo > Habitação > Energia eletrica;2024;Brasil;mon;31002;ok;94.4169;16.0552;3.91487;4.08976;123.186
@@ -6751,8 +6836,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2024;Regiões metropolitanas;mon;16112;ok;0.3842;0.4557;0.00441;0.00464;0.1689
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2024;Regiões metropolitanas;mon;16113;ok;0.1766;0.3993;0.00387;0.00407;0.148
 Despesas de consumo > Alimentação > Fora do domicílio;2024;Regiões metropolitanas;mon;;ok;53.0651;31.0504;6.26598;6.59356;239.8888
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2024;Regiões metropolitanas;mon;16201;ok;53.0206;99.7501;6.25032;6.57708;239.2892
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2024;Regiões metropolitanas;mon;16202;ok;0.2262;0.2499;0.01566;0.01648;0.5996
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2024;Regiões metropolitanas;mon;16203;ok;36.2168;66.7337;4.18153;4.40013;160.0868
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2024;Regiões metropolitanas;mon;16204;ok;7.4304;1.3148;0.08239;0.0867;3.1542
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2024;Regiões metropolitanas;mon;16205;ok;25.6248;18.1041;1.1344;1.19371;43.4298
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2024;Regiões metropolitanas;mon;16206;ok;16.5728;3.4151;0.21399;0.22517;8.1924
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2024;Regiões metropolitanas;mon;16207;ok;4.6895;4.0406;0.25319;0.26642;9.6931
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2024;Regiões metropolitanas;mon;16208;ok;16.9034;6.1416;0.38483;0.40495;14.733
 Despesas de consumo > Habitação;2024;Regiões metropolitanas;mon;;ok;99.7879;25.4264;25.42641;21.52777;973.4324
 Despesas de consumo > Habitação > Aluguel;2024;Regiões metropolitanas;mon;31001;ok;26.9043;19.5394;4.96817;;190.2031
 Despesas de consumo > Habitação > Energia eletrica;2024;Regiões metropolitanas;mon;31002;ok;93.6954;13.5752;3.4517;3.63215;132.1458
@@ -7131,8 +7221,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2024;Brasil;tot;16112;ok;0.2732;0.3295;0.00251;0.00299;0.1079
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2024;Brasil;tot;16113;ok;0.1648;0.3774;0.00287;0.00343;0.1236
 Despesas de consumo > Alimentação > Fora do domicílio;2024;Brasil;tot;;ok;53.6947;30.2123;5.13154;6.12322;220.7085
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2024;Brasil;tot;16201;ok;52.929;98.0226;5.03007;6.00214;216.3442
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2024;Brasil;tot;16202;ok;1.8856;1.9774;0.10147;0.12108;4.3643
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2024;Brasil;tot;16203;ok;35.6742;62.0802;3.18567;3.80131;137.0164
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2024;Brasil;tot;16204;ok;8.2875;1.566;0.08036;0.09589;3.4563
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2024;Brasil;tot;16205;ok;26.5952;20.0816;1.0305;1.22964;44.3219
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2024;Brasil;tot;16206;ok;16.9616;3.7138;0.19058;0.22741;8.1967
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2024;Brasil;tot;16207;ok;4.7349;4.2212;0.21661;0.25847;9.3165
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2024;Brasil;tot;16208;ok;16.643;6.3598;0.32635;0.38942;14.0365
 Despesas de consumo > Habitação;2024;Brasil;tot;;ok;100.0;31.7525;31.75253;18.56358;1365.6813
 Despesas de consumo > Habitação > Aluguel;2024;Brasil;tot;31001;ok;99.8956;51.005;16.19539;;696.5663
 Despesas de consumo > Habitação > Energia eletrica;2024;Brasil;tot;31002;ok;98.8739;9.3989;2.98437;3.56111;128.3584
@@ -7511,8 +7606,13 @@ Despesas de consumo > Alimentação > No domicílio > Outros produtos > Palmito 
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Cogumelo em conserva;2024;Regiões metropolitanas;tot;16112;ok;0.3842;0.4485;0.0033;0.00401;0.1689
 Despesas de consumo > Alimentação > No domicílio > Outros produtos > Carne vegetal e proteína de soja;2024;Regiões metropolitanas;tot;16113;ok;0.1912;0.3936;0.0029;0.00352;0.1482
 Despesas de consumo > Alimentação > Fora do domicílio;2024;Regiões metropolitanas;tot;;ok;58.3916;33.8979;5.43033;6.59585;277.7996
-Despesas de consumo > Alimentação > Fora do domicílio > Alimentação fora do domicílio;2024;Regiões metropolitanas;tot;16201;ok;57.6969;98.3479;5.34061;6.48688;273.2101
 Despesas de consumo > Alimentação > Fora do domicílio > Alimentação escolar;2024;Regiões metropolitanas;tot;16202;ok;1.6389;1.6521;0.08971;0.10897;4.5895
+Despesas de consumo > Alimentação > Fora do domicílio > Refeições (almoço e jantar, caldos e sopas);2024;Regiões metropolitanas;tot;16203;ok;42.0953;67.1281;3.64528;4.42767;186.4816
+Despesas de consumo > Alimentação > Fora do domicílio > Café, leite e chocolate;2024;Regiões metropolitanas;tot;16204;ok;9.2875;1.5146;0.08225;0.0999;4.2074
+Despesas de consumo > Alimentação > Fora do domicílio > Sanduíches, salgados e lanches;2024;Regiões metropolitanas;tot;16205;ok;27.0139;16.7096;0.90739;1.10214;46.4193
+Despesas de consumo > Alimentação > Fora do domicílio > Refrigerantes, sucos e outras bebidas não alcoólicas;2024;Regiões metropolitanas;tot;16206;ok;18.0304;3.3081;0.17964;0.2182;9.1899
+Despesas de consumo > Alimentação > Fora do domicílio > Cervejas, chopes e outras bebidas alcoólicas;2024;Regiões metropolitanas;tot;16207;ok;4.9363;3.7913;0.20588;0.25007;10.5322
+Despesas de consumo > Alimentação > Fora do domicílio > Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos);2024;Regiões metropolitanas;tot;16208;ok;18.4078;5.8962;0.32018;0.3889;16.3796
 Despesas de consumo > Habitação;2024;Regiões metropolitanas;tot;;ok;100.0;33.681;33.681;19.44686;1723.0204
 Despesas de consumo > Habitação > Aluguel;2024;Regiões metropolitanas;tot;31001;ok;99.9348;52.4643;17.67049;;903.9701
 Despesas de consumo > Habitação > Energia eletrica;2024;Regiões metropolitanas;tot;31002;ok;98.6953;7.9649;2.68266;3.25844;137.2367

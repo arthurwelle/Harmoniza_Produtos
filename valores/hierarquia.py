@@ -8,7 +8,7 @@ data/valores/hierarquia.csv). Níveis:
   h2  Alimentação: No domicílio / Fora do domicílio
   h3  Alimentação no domicílio: grupo de alimentos (nível 1 do repositório)
   h4  subgrupo de alimentos (nível 2), só quando o grupo tem mais de um
-  h5  produto harmonizado ("<Cod_harmo> <nome>"); em Fora do domicílio: 16201 refeições e 16202 alimentação escolar
+  h5  produto harmonizado ("<Cod_harmo> <nome>"); em Fora do domicílio: 16202 a 16208
 Ficam fora: inventário (88888), valor declarado de imóvel (89001) e rendimentos (44-47).
 
 Uso: python valores/hierarquia.py   (grava data/valores/hierarquia.csv)
