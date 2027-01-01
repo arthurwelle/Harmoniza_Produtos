@@ -1872,7 +1872,7 @@ g:40007,g,40007 Apostas on-line (bets e jogos de azar on-line),2008,0.0,0.0,0.0,
 g:40007,g,40007 Apostas on-line (bets e jogos de azar on-line),2017,0.001,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:40007,g,40007 Apostas on-line (bets e jogos de azar on-line),2024,0.1212,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:41001,g,41001 Impostos,1987,0.0,0.0,0.0,13.33,6.25,0.0,13.33,93.3,1,azul
-g:41001,g,41001 Impostos,1995,0.0,0.0,0.0,2.27,2.22,0.0,2.27,90.9,1,azul
+g:41001,g,41001 Impostos,1995,0.0,0.0,0.0,2.22,0.0,0.0,2.22,91.1,1,azul
 g:41001,g,41001 Impostos,2002,0.0,0.0,1.89,11.54,0.0,0.0,11.54,86.5,1,amarelo
 g:41001,g,41001 Impostos,2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,96.8,1,azul
 g:41001,g,41001 Impostos,2017,0.0,0.0,0.0,6.38,0.0,0.0,6.38,91.5,1,azul
@@ -2034,7 +2034,7 @@ g:47003,g,47003 Aplicacoes de capital,2008,0.0,20.83,0.0,0.0,0.0,20.83,0.0,100.0
 g:47003,g,47003 Aplicacoes de capital,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:47003,g,47003 Aplicacoes de capital,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:47004,g,47004 Outros renda,1987,0.0,15.38,0.0,0.0,13.33,15.38,0.0,100.0,1,vermelho
-g:47004,g,47004 Outros renda,1995,0.0,0.0,0.0,5.88,5.56,0.0,5.88,100.0,1,azul
+g:47004,g,47004 Outros renda,1995,0.0,0.0,0.0,0.0,5.88,0.0,0.0,100.0,1,azul
 g:47004,g,47004 Outros renda,2002,0.0,13.51,9.76,2.7,0.0,13.51,2.7,100.0,1,vermelho
 g:47004,g,47004 Outros renda,2008,0.0,12.2,0.0,0.0,2.38,12.2,0.0,100.0,1,vermelho
 g:47004,g,47004 Outros renda,2017,0.0,21.62,0.0,0.0,0.0,21.62,0.0,100.0,1,vermelho
@@ -2196,7 +2196,7 @@ n1:40. Despesas_diversas,n1,40. Despesas_diversas,2008,2.7176,0.0,0.0,0.01,0.0,0
 n1:40. Despesas_diversas,n1,40. Despesas_diversas,2017,3.6101,1.46,0.0,0.01,0.0,4.86,2.08,2.8,0,amarelo
 n1:40. Despesas_diversas,n1,40. Despesas_diversas,2024,3.7765,0.0,0.0,0.1,0.0,0.0,4.41,5.9,0,azul
 n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,1987,0.0,0.0,0.0,2.94,0.0,0.0,2.94,57.4,1,azul
-n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,1995,0.0,0.0,0.0,0.79,0.78,0.0,0.79,79.5,1,azul
+n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,1995,0.0,0.0,0.0,0.78,0.0,0.0,0.78,79.7,1,azul
 n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,2002,0.0,0.0,3.06,6.32,0.0,0.0,6.32,71.1,1,amarelo
 n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,2008,0.0,0.94,0.23,0.0,0.0,0.94,0.0,85.7,1,azul
 n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,2017,0.0,0.0,0.56,6.82,0.0,0.0,6.82,76.7,1,azul
@@ -2232,7 +2232,7 @@ n1:46. Rendimento_de_aluguel,n1,46. Rendimento_de_aluguel,2008,0.0,0.0,0.0,0.0,0
 n1:46. Rendimento_de_aluguel,n1,46. Rendimento_de_aluguel,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n1:46. Rendimento_de_aluguel,n1,46. Rendimento_de_aluguel,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,1987,0.0,6.67,0.0,0.0,6.25,6.67,0.0,100.0,1,vermelho
-n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,1995,0.0,0.0,0.0,2.33,2.27,0.0,2.33,100.0,1,azul
+n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,1995,0.0,0.0,0.0,0.0,2.33,0.0,0.0,100.0,1,azul
 n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,2002,0.0,4.1,4.69,0.0,0.0,4.1,0.0,100.0,1,amarelo
 n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,2008,0.0,3.79,0.0,0.0,0.75,3.79,0.0,100.0,1,amarelo
 n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,2017,0.0,7.92,0.0,0.0,0.0,7.92,0.0,100.0,1,vermelho
@@ -2484,7 +2484,7 @@ n2:40. Despesas_diversas|Despesas_diversas,n2,Despesas_diversas,2008,2.7176,0.0,
 n2:40. Despesas_diversas|Despesas_diversas,n2,Despesas_diversas,2017,3.6101,1.46,0.0,0.01,0.0,4.86,2.08,2.8,0,amarelo
 n2:40. Despesas_diversas|Despesas_diversas,n2,Despesas_diversas,2024,3.7765,0.0,0.0,0.1,0.0,0.0,4.41,5.9,0,azul
 n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,1987,0.0,0.0,0.0,2.94,0.0,0.0,2.94,57.4,1,azul
-n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,1995,0.0,0.0,0.0,0.79,0.78,0.0,0.79,79.5,1,azul
+n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,1995,0.0,0.0,0.0,0.78,0.0,0.0,0.78,79.7,1,azul
 n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,2002,0.0,0.0,3.06,6.32,0.0,0.0,6.32,71.1,1,amarelo
 n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,2008,0.0,0.94,0.23,0.0,0.0,0.94,0.0,85.7,1,azul
 n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,2017,0.0,0.0,0.56,6.82,0.0,0.0,6.82,76.7,1,azul
@@ -2520,7 +2520,7 @@ n2:46. Rendimento_de_aluguel|Rendimento_de_aluguel,n2,Rendimento_de_aluguel,2008
 n2:46. Rendimento_de_aluguel|Rendimento_de_aluguel,n2,Rendimento_de_aluguel,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n2:46. Rendimento_de_aluguel|Rendimento_de_aluguel,n2,Rendimento_de_aluguel,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,1987,0.0,6.67,0.0,0.0,6.25,6.67,0.0,100.0,1,vermelho
-n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,1995,0.0,0.0,0.0,2.33,2.27,0.0,2.33,100.0,1,azul
+n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,1995,0.0,0.0,0.0,0.0,2.33,0.0,0.0,100.0,1,azul
 n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,2002,0.0,4.1,4.69,0.0,0.0,4.1,0.0,100.0,1,amarelo
 n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,2008,0.0,3.79,0.0,0.0,0.75,3.79,0.0,100.0,1,amarelo
 n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,2017,0.0,7.92,0.0,0.0,0.0,7.92,0.0,100.0,1,vermelho

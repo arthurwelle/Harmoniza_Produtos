@@ -8830,7 +8830,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,53,5331,AUXÍLIO-ALIMENTAÇÃO,44005,44,beneficio_empregador,44_rendas:38,,
 1995,53,5332,AUXÍLIO-TRANSPORTE,44005,44,beneficio_empregador,44_rendas:38,,
 1995,53,5333,AUXÍLIO-COMBUSTÍVEL,44005,44,beneficio_empregador,44_rendas:38,,
-1995,54,5400,"OUTROS RECEBIMENTOS, RECEITAS, EMPRESTIMOS E DEDUÇÃO",47004,47,deducao_outra,44_rendas:9,,
+1995,54,5400,"OUTROS RECEBIMENTOS, RECEITAS, EMPRESTIMOS E DEDUÇÃO",41001,41,deducao_outra,44_rendas:9,,
 1995,54,5401,RENDIMENTO E ABONO PIS-PASEP,47005,47,pis_pasep,44_rendas:30,,
 1995,54,5402,"SAQUE DO PIS-PASEP, FGTS E INDENIZAÇÃO TRABALHISTA",47005,47,fgts_rescisao,44_rendas:29,,
 1995,54,5403,LUCRO DE NEGÓCIOS,44002,44,empregador,44_rendas:32,,

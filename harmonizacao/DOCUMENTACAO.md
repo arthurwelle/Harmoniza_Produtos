@@ -69,6 +69,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2026-12-31_arthurwelle_deducoes | global | 6 | 6 |  |
 | 2026-12-31_arthurwelle_fila-m-3 | global | 38 | 38 |  |
 | 2026-12-31_arthurwelle_fila-m-4 | global | 77 | 77 |  |
+| 2026-12-31_arthurwelle_titulo-quadro-54-1995 | global | 1 | 1 |  |
 
 ## Regras ativas
 | id | tipo | enunciado | grupos | anos |
@@ -9451,7 +9452,7 @@ Células por ano: 1987: 1 · 1995: 1 · 2002: 1 · 2008: 6 · 2017: 7 · 2024: 6
 
 #### 41001 — Impostos
 Outras_despesas_correntes · status **ativo** · criado em base
-Células por ano: 1987: 14 · 1995: 44 · 2002: 41 · 2008: 133 · 2017: 88 · 2024: 102 (padrão 111111)
+Células por ano: 1987: 14 · 1995: 45 · 2002: 41 · 2008: 133 · 2017: 88 · 2024: 102 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_1995-copia-de-1987#p02 REVISAR **aceita**. IA: O padrão confirma a suspeita da pendência q3. O histórico dessas células vem de palavra-chave (descrições diferem), o que não basta para mover pela ADR 0005. Recomendação da IA: revisar a lista com o questionário de 1995 aberto; os casos evidentes acima podem ir para o grupo das edições seguintes. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_2017-quadros-deslocados#p08 REVISAR **aceita**. IA: Aluguel não é aquisição (deslocamento típico de 2017). Recomendação da IA: aluguel e garagem para 40005; impostos de outros imóveis para 41001 (como o IPTU do domicílio); clube conforme o IBGE. Só 2008 tem par, por isso fica para decisão humana. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_habitacao-servicos#p35 MOVER **aceita** (31007;32001 → 41001). IA: Três edições unânimes e o IBGE concordam: imposto é outra despesa corrente, não manutenção do lar nem serviço. Os dois anos antigos estão cada um num grupo diferente, sinal de deslize e não de critério. Humano (claude-ia (ADR 0005)): —
@@ -9508,6 +9509,7 @@ Células por ano: 1987: 14 · 1995: 44 · 2002: 41 · 2008: 133 · 2017: 88 · 2
 - Decisão 2026-12-31_arthurwelle_deducoes#p04 MOVER **aceita** (47004 → 41001). IA: Imposto pago, não renda. Humano (arthur): Arthur, conversa de 2026-12-31: desenho das deduções com código próprio aceito ('Aceito as sugestões, outras deduções e aluguel'; 'Faça seu plano'; 'seguir com a onda').
 - Decisão 2026-12-31_arthurwelle_deducoes#p05 MOVER **aceita** (46001 → 41001;41002). IA: Dedução do aluguel é imposto ou contribuição pagos, não rendimento de aluguel. Decisão do Arthur em 2026-12-31. Humano (arthur): Arthur, conversa de 2026-12-31: desenho das deduções com código próprio aceito ('Aceito as sugestões, outras deduções e aluguel'; 'Faça seu plano'; 'seguir com a onda').
 - Decisão 2026-12-31_arthurwelle_deducoes#p06 MOVER **aceita** (41002 → 41001). IA: Contribuição sindical e ISS são mais tributo do que previdência. Decisão do Arthur em 2026-12-31: todas as outras deduções em 41001. Humano (arthur): Arthur, conversa de 2026-12-31: desenho das deduções com código próprio aceito ('Aceito as sugestões, outras deduções e aluguel'; 'Faça seu plano'; 'seguir com a onda').
+- Decisão 2026-12-31_arthurwelle_titulo-quadro-54-1995#p01 MOVER **aceita** (47004 → 41001). IA: Sem valor, a escolha só afeta cor e documentação; seguir o título do quadro 53 de 1995 mantém os títulos de quadro de rendimento e dedução juntos. Humano (arthur): Arthur, conversa de 2026-12-31: 'faça todas as pendências listadas acima' (inclui 1995:5400).
 
 #### 41002 — Contribuicoes trabalhistas
 Outras_despesas_correntes · status **ativo** · criado em base
@@ -10034,7 +10036,7 @@ Células por ano: 1987: 8 · 1995: 10 · 2002: 10 · 2008: 10 · 2017: 10 · 202
 
 #### 47004 — Outros renda
 Outros_rendimentos · status **ativo** · criado em base
-Células por ano: 1987: 12 · 1995: 18 · 2002: 16 · 2008: 19 · 2017: 23 · 2024: 36 (padrão 111111)
+Células por ano: 1987: 12 · 1995: 17 · 2002: 16 · 2008: 19 · 2017: 23 · 2024: 36 (padrão 111111)
 - Decisão 2026-10-16_claude-v3_1995-copia-de-1987#p01 MANTER **aceita**. IA: A coincidência de grupo com 1987 não é erro quando as edições seguintes confirmam. Nada a mudar. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_1995-copia-de-1987#p02 REVISAR **aceita**. IA: O padrão confirma a suspeita da pendência q3. O histórico dessas células vem de palavra-chave (descrições diferem), o que não basta para mover pela ADR 0005. Recomendação da IA: revisar a lista com o questionário de 1995 aberto; os casos evidentes acima podem ir para o grupo das edições seguintes. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_nao-consumo#p01 MOVER **aceita** (47004 → 45005). IA: Outlier pontual: os mesmos produtos estão em 45005 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 47004, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 45005) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005. Humano (claude-ia (ADR 0005)): —
@@ -10171,6 +10173,7 @@ Células por ano: 1987: 12 · 1995: 18 · 2002: 16 · 2008: 19 · 2017: 23 · 20
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p73 MOVER **aceita** (45005 → 47004). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_deducoes#p03 MOVER **aceita** (47004 → 41001). IA: IR retido na fonte, carnê-leão e complementação do IR são imposto pago, não renda recebida. Humano (arthur): Arthur, conversa de 2026-12-31: desenho das deduções com código próprio aceito ('Aceito as sugestões, outras deduções e aluguel'; 'Faça seu plano'; 'seguir com a onda').
 - Decisão 2026-12-31_arthurwelle_deducoes#p04 MOVER **aceita** (47004 → 41001). IA: Imposto pago, não renda. Humano (arthur): Arthur, conversa de 2026-12-31: desenho das deduções com código próprio aceito ('Aceito as sugestões, outras deduções e aluguel'; 'Faça seu plano'; 'seguir com a onda').
+- Decisão 2026-12-31_arthurwelle_titulo-quadro-54-1995#p01 MOVER **aceita** (47004 → 41001). IA: Sem valor, a escolha só afeta cor e documentação; seguir o título do quadro 53 de 1995 mantém os títulos de quadro de rendimento e dedução juntos. Humano (arthur): Arthur, conversa de 2026-12-31: 'faça todas as pendências listadas acima' (inclui 1995:5400).
 
 #### 47005 — PIS/PASEP, abono, FGTS, rescisão e indenização
 Outros_rendimentos · status **ativo** · criado em 2026-12-30_arthurwelle_fila-m-rendas

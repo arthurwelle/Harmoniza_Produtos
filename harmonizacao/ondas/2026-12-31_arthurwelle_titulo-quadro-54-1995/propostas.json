@@ -1,0 +1,33 @@
+{
+ "onda": "2026-12-31_arthurwelle_titulo-quadro-54-1995",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Título do quadro 54 de 1995 (sem dados) vai para Impostos, como o título do quadro 53.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "1995:5400 título do quadro 54: Outros renda → Impostos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:5400"
+     ],
+     "para": "41001"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R3",
+    "R6"
+   ],
+   "evidencia": "Código de título, sem linhas nos microdados de 1995. Títulos equivalentes (1995:5300, 1987:5400, 1987:5600) estão em 41001. Caso da Fila M (ADR 0017) em espera desde a onda fila-m-4.",
+   "motivo_ia": "Sem valor, a escolha só afeta cor e documentação; seguir o título do quadro 53 de 1995 mantém os títulos de quadro de rendimento e dedução juntos.",
+   "impacto": "1 célula para 41001."
+  }
+ ]
+}

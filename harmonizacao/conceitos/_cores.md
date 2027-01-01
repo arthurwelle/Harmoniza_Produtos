@@ -27,13 +27,13 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 39. Servicos_pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 0/8/0 | az 0/0/0 | az 0/0/0 | 4 |
 | 4. Cocos, castanhas e nozes | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 40. Despesas_diversas | az 0/0/0 | az 0/0/0 | ve 9/0/0 | az 0/0/0 | am 1/0/0 | az 0/0/0 | 6 |
-| 41. Outras_despesas_correntes | az 0/0/3 | az 0/0/2 | am 0/3/6 | az 1/0/0 | az 0/1/7 | az 0/0/8 | 86 |
+| 41. Outras_despesas_correntes | az 0/0/3 | az 0/0/1 | am 0/3/6 | az 1/0/0 | az 0/1/7 | az 0/0/8 | 86 |
 | 42. Aumento_do_ativo | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 43. Diminuicao_do_passivo | ve 40/0/0 | az 0/0/0 | ve 40/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 44. Rendimento_do_trabalho | az 0/0/0 | az 0/0/0 | ve 35/0/23 | az 0/0/2 | az 0/0/26 | az 0/0/26 | 100 |
 | 45. Transferencia | am 0/5/0 | az 0/0/0 | ve 11/6/0 | am 0/2/0 | am 0/3/0 | az 0/0/0 | 100 |
 | 46. Rendimento_de_aluguel | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 47. Outros_rendimentos | ve 7/0/6 | az 0/0/5 | am 4/5/0 | am 4/0/1 | ve 8/0/0 | az 0/0/0 | 100 |
+| 47. Outros_rendimentos | ve 7/0/6 | az 0/0/2 | am 4/5/0 | am 4/0/1 | ve 8/0/0 | az 0/0/0 | 100 |
 | 5. Farinhas, féculas e massas | am 4/0/0 | az 0/0/0 | am 4/0/0 | az 0/0/0 | az 0/1/0 | az 0/0/0 | 0 |
 | 6. Panificados | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 7. Carnes | az 0/0/0 | az 0/0/0 | az 1/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -80,13 +80,13 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | Servicos_pessoais | az 0/0/0 | az 0/0/0 | az 0/0/0 | ve 0/8/0 | az 0/0/0 | az 0/0/0 | 4 |
 | 4.1 Cocos | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | Despesas_diversas | az 0/0/0 | az 0/0/0 | ve 9/0/0 | az 0/0/0 | am 1/0/0 | az 0/0/0 | 6 |
-| Outras_despesas_correntes | az 0/0/3 | az 0/0/2 | am 0/3/6 | az 1/0/0 | az 0/1/7 | az 0/0/8 | 86 |
+| Outras_despesas_correntes | az 0/0/3 | az 0/0/1 | am 0/3/6 | az 1/0/0 | az 0/1/7 | az 0/0/8 | 86 |
 | Aumento_do_ativo | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | Diminuicao_do_passivo | ve 40/0/0 | az 0/0/0 | ve 40/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | Rendimento_do_trabalho | az 0/0/0 | az 0/0/0 | ve 35/0/23 | az 0/0/2 | az 0/0/26 | az 0/0/26 | 100 |
 | Transferencia | am 0/5/0 | az 0/0/0 | ve 11/6/0 | am 0/2/0 | am 0/3/0 | az 0/0/0 | 100 |
 | Rendimento_de_aluguel | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| Outros_rendimentos | ve 7/0/6 | az 0/0/5 | am 4/5/0 | am 4/0/1 | ve 8/0/0 | az 0/0/0 | 100 |
+| Outros_rendimentos | ve 7/0/6 | az 0/0/2 | am 4/5/0 | am 4/0/1 | ve 8/0/0 | az 0/0/0 | 100 |
 | 5.1 Farinhas | ve 14/10/0 | az 0/0/0 | ve 20/0/0 | az 1/0/0 | am 1/0/0 | az 0/0/0 | 0 |
 | 5.2 Féculas | ve 56/8/0 | az 0/0/0 | ve 0/9/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 5.3 Massas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | am 0/1/0 | az 0/0/0 | 0 |
@@ -419,7 +419,7 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 40005 Imoveis de uso ocasional | az 0/0/0 | az 0/0/0 | ve 39/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/1 | 12 |
 | 40006 Outras despesas diversas | az 0/0/0 | az 0/0/0 | ve 99/7/0 | az 0/0/0 | az 0/0/1 | az 0/0/2 | 100 |
 | 40007 Apostas on-line (bets e jogos de azar o | — 0/0/0 | — 0/0/0 | — 0/0/0 | — 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 41001 Impostos | az 0/0/20 | az 0/0/4 | am 0/2/12 | az 0/0/0 | az 0/0/6 | az 0/0/6 | 97 |
+| 41001 Impostos | az 0/0/20 | az 0/0/2 | am 0/2/12 | az 0/0/0 | az 0/0/6 | az 0/0/6 | 97 |
 | 41002 Contribuicoes trabalhistas | az 0/0/24 | az 0/0/2 | az 0/0/16 | az 0/0/4 | az 0/0/46 | az 0/0/67 | 94 |
 | 41003 Servicos bancarios | az 0/0/0 | az 0/0/0 | am 0/4/0 | am 0/3/0 | am 0/4/0 | az 0/0/0 | 100 |
 | 41004 Pensoes mesadas e doacoes | az 0/0/0 | az 0/0/0 | az 0/0/0 | am 0/3/0 | am 0/4/4 | az 0/0/0 | 33 |
@@ -446,7 +446,7 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 47001 Vendas esporadicas | az 0/0/0 | az 0/0/0 | am 0/2/0 | am 0/2/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 47002 Emprestimos | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 47003 Aplicacoes de capital | az 0/0/0 | az 0/0/0 | ve 21/0/0 | ve 21/0/0 | az 0/0/0 | az 0/0/0 | 100 |
-| 47004 Outros renda | ve 15/0/13 | az 0/0/11 | ve 14/10/3 | ve 12/0/2 | ve 22/0/0 | az 0/0/3 | 100 |
+| 47004 Outros renda | ve 15/0/13 | az 0/0/6 | ve 14/10/3 | ve 12/0/2 | ve 22/0/0 | az 0/0/3 | 100 |
 | 47005 PIS/PASEP, abono, FGTS, rescisão e inde | az 0/0/0 | az 0/0/0 | ve 0/27/11 | az 0/0/0 | az 0/0/0 | az 0/0/11 | 100 |
 | 48001 Bens para animais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 48002 Serviços para animais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |

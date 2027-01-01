@@ -1,10 +1,10 @@
 {
   "gerado_em": "2026-12-31",
-  "commit": "0268cfe 2026-12-31 docs: regenerate group documentation and composition tab after fila-m-4",
+  "commit": "fd43bcb 2026-12-31 Onda 2026-12-31 deducoes: deduções da renda com código próprio (ADR 0024)",
   "folhas": 348,
   "produtos": 53959,
   "celulas": 25884,
-  "decisoes_aplicadas": 8941,
+  "decisoes_aplicadas": 8942,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -318,6 +318,11 @@
     },
     {
       "onda": "2026-12-31_arthurwelle_fila-m-4",
+      "tipo": "global",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-31_arthurwelle_titulo-quadro-54-1995",
       "tipo": "global",
       "autor": "arthurwelle"
     }
