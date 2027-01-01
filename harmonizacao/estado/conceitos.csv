@@ -7924,7 +7924,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,24,2408,"BALA, CHICLETE, DOCE, SORVETE, CHOCOLATE EM BARRA, PICOLE, ETC.",16208,16,,,,~fora:bala barra chiclete chocolate doce picole sorvete
 1995,24,2409,AGUARDENTE,16207,16,,,,~fora:aguardente
 1995,24,2410,CERVEJA,16207,16,,,,~fora:cerveja
-1995,24,2411,OUTRAS BEBIDAS ALCOÓLICAS,16207,16,,,,~16208:alcoolica bebida outra
+1995,24,2411,OUTRAS BEBIDAS ALCOÓLICAS,16207,16,,,,~fora:alcoolica bebida outra
 1995,24,2412,CHOPP,16207,16,,,,~fora:chopp
 1995,24,2413,IOGURTE,16208,16,,,,~fora:iogurte
 1995,24,2414,FRUTA,16208,16,,,,~fora:fruta
@@ -12171,7 +12171,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,24,24011,CACHACA,16207,16,,,,~fora:cachaca
 2002,24,24011,CAIPIRINHA,16207,16,,,,~fora:caipirinha
 2002,24,24011,CONHAQUE,16207,16,,,,~fora:conhaque
-2002,24,24011,OUTRAS BEBIDAS ALCOOLICAS,16207,16,,,,~16205:alcoolica bebida outra
+2002,24,24011,OUTRAS BEBIDAS ALCOOLICAS,16207,16,,,,~fora:alcoolica bebida outra
 2002,24,24011,VINHO,16207,16,,,,~fora:vinho
 2002,24,24011,VODICA,16207,16,,,,~fora:vodica
 2002,24,24011,WHISKY,16207,16,,,,~fora:whisky
@@ -22782,7 +22782,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,24,24010,CERVEJA PRETA,16207,16,,,,~fora:cerveja preta
 2008,24,24010,CERVEJA SEM ALCOOL,16207,16,,,,~fora:alcool cerveja
 2008,24,24011,CAIPIRINHA,16207,16,,,,~fora:caipirinha
-2008,24,24011,OUTRAS BEBIDAS ALCOOLICAS,16207,16,,,,~16208:alcoolica bebida outra
+2008,24,24011,OUTRAS BEBIDAS ALCOOLICAS,16207,16,,,,~fora:alcoolica bebida outra
 2008,24,24012,CHOPE CLARO OU ESCURO,16207,16,,,,~fora:chope claro escuro
 2008,24,24012,CHOPP CLARO OU ESCURO,16207,16,,,,~fora:chopp claro escuro
 2008,24,24013,IOGURTE,16208,16,,,,~fora:iogurte
@@ -51630,7 +51630,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,385,385005,VITAMINA PARA VIAGEM / DELIVERY,16104,16,,,,~delivery viagem vitamina
 2024,385,385006,REFRESCO PARA VIAGEM / DELIVERY,16104,16,,,,~delivery refresco viagem
 2024,385,385007,ALIMENTO PRONTO CONGELADO PARA VIAGEM / DELIVERY,16104,16,,,,~alimento congelado delivery pronto viagem
-2024,385,385008,"SALADA OU VERDURA COZIDA, EXCETO DE FRUTA PARA VIAGEM / DELIVERY",16208,16,,,,~cozida delivery exceto fruta salada verdura viagem
+2024,385,385008,"SALADA OU VERDURA COZIDA, EXCETO DE FRUTA PARA VIAGEM / DELIVERY",16104,16,,,,~cozida delivery exceto fruta salada verdura viagem
 2024,385,385009,MASSA PRONTA PARA VIAGEM / DELIVERY,16102,16,,,,~delivery massa pronta viagem
 2024,385,385010,FRANGO ASSADO OU DEFUMADO PARA VIAGEM / DELIVERY,16101,16,,,,~assado defumado delivery frango viagem
 2024,385,385011,CARNE ASSADA OU BIFE PREPARADO PARA VIAGEM / DELIVERY,16104,16,,,,~assada bife carne delivery preparado viagem
@@ -51699,7 +51699,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,385,385075,ANGU A BAIANA PARA VIAGEM / DELIVERY,16104,16,,,,~angu baiana delivery viagem
 2024,385,385076,CHOCOLATE PARA VIAGEM / DELIVERY,16104,16,,,,~chocolate delivery viagem
 2024,385,385077,GEMADA PARA VIAGEM / DELIVERY,16104,16,,,,~delivery gemada viagem
-2024,385,385078,ACAI COM GRANOLA PARA VIAGEM / DELIVERY,16208,16,,,,~acai delivery granola viagem
+2024,385,385078,ACAI COM GRANOLA PARA VIAGEM / DELIVERY,16104,16,,,,~acai delivery granola viagem
 2024,385,385079,SUCO ORGANICO PARA VIAGEM / DELIVERY,16104,16,,,,~delivery organico suco viagem
 2024,385,385080,MASSA PRONTA LIGHT PARA VIAGEM / DELIVERY,16102,16,,,,~delivery light massa pronta viagem
 2024,385,385081,FAROFA PRONTA LIGHT EM PACOTE PARA VIAGEM / DELIVERY,16104,16,,,,~delivery farofa light pacote pronta viagem
@@ -51717,7 +51717,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,385,385095,DOBRADINHA PARA VIAGEM / DELIVERY,16104,16,,,,~delivery dobradinha viagem
 2024,385,385096,BATATA PALHA LIGHT PARA VIAGEM / DELIVERY,16104,16,,,,~batata delivery light palha viagem
 2024,385,385097,CHA PREPARADO PARA VIAGEM / DELIVERY,16104,16,,,,~cha delivery preparado viagem
-2024,385,385098,CAFE DA MANHA PARA VIAGEM / DELIVERY,16205,16,,,,~cafe delivery manha viagem
+2024,385,385098,CAFE DA MANHA PARA VIAGEM / DELIVERY,16104,16,,,,~cafe delivery manha viagem
 2024,385,385099,BANANA SALGADA PARA VIAGEM / DELIVERY,16104,16,,,,~banana delivery salgada viagem
 2024,385,385100,AMARRADINHO PARA VIAGEM / DELIVERY,16104,16,,,,~amarradinho delivery viagem
 2024,385,385101,CALDO DE BUCHO PARA VIAGEM / DELIVERY,16104,16,,,,~bucho caldo delivery viagem
@@ -51833,46 +51833,46 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,387,387021,RACAO PARA AVE,48001,40,,,,~ave racao
 2024,388,388001,FLOR DO CAMPO,32003,32,,,,~campo flor
 2024,388,388002,MUDAS EM GERAL,32003,32,,,,~geral muda
-2024,389,389001,OUTRO CEREAL,16208,16,,,,~fora:cereal outro
-2024,389,389002,OUTRA LEGUMINOSA,16208,16,,,,~fora:leguminosa outra
-2024,389,389003,OUTRA OLEAGINOSA,16208,16,,,,~fora:oleaginosa outra
-2024,389,389004,OUTRO ARROZ,16208,16,,,,~fora:arroz outro
-2024,389,389005,OUTRO FEIJAO,16208,16,,,,~fora:feijao outro
-2024,389,389006,OUTRA FARINHA OU FECULA,16208,16,,,,~fora:farinha fecula outra
-2024,389,389007,OUTRA MASSA,16208,16,,,,~fora:massa outra
-2024,389,389008,OUTRO TUBERCULO,16205,16,,,,~fora:outro tuberculo
-2024,389,389009,OUTRA RAIZ,16208,16,,,,~fora:outra raiz
-2024,389,389010,OUTRO ACUCAR,16208,16,,,,~fora:acucar outro
-2024,389,389011,OUTRO LEGUME,16208,16,,,,~fora:legume outro
-2024,389,389012,OUTRA VERDURA,16208,16,,,,~fora:outra verdura
-2024,389,389013,OUTRA FRUTA,16208,16,,,,~fora:fruta outra
-2024,389,389014,OUTRA CARNE,16205,16,,,,~fora:carne outra
-2024,389,389015,OUTRA VISCERA,16208,16,,,,~fora:outra viscera
-2024,389,389016,OUTRO PESCADO,16208,16,,,,~fora:outro pescado
-2024,389,389017,OUTRO PEIXE,16205,16,,,,~fora:outro peixe
-2024,389,389018,OUTRA AVE,10107,10,,,,~fora:ave outra
-2024,389,389019,OUTRO OVO,16208,16,,,,~fora:outro ovo
-2024,389,389020,OUTRO LEITE,16204,16,,,,~fora:leite outro
-2024,389,389021,OUTRO DERIVADO DE LEITE,16208,16,,,,~fora:derivado leite outro
-2024,389,389022,OUTRO PANIFICADO,16208,16,,,,~fora:outro panificado
-2024,389,389023,OUTRO PAO,16208,16,,,,~fora:outro pao
-2024,389,389024,OUTRO BISCOITO,16208,16,,,,~fora:biscoito outro
-2024,389,389025,OUTRO OLEO,16208,16,,,,~fora:oleo outro
-2024,389,389026,OUTRO CAFE,16204,16,,,,~fora:cafe outro
-2024,389,389027,OUTRA BEBIDA,16206,16,,,,~fora:bebida outra
-2024,389,389028,OUTRO REFRIGERANTE,16206,16,,,,~fora:outro refrigerante
-2024,389,389029,OUTRO SUCO,16206,16,,,,~fora:outro suco
-2024,389,389030,OUTRA BEBIDA NAO ALCOOLICA,15209,15,,,,~16208:alcoolica bebida nao outra
-2024,389,389031,OUTRA BEBIDA ALCOOLICA,15104,15,,,,~16208:alcoolica bebida outra
-2024,389,389032,OUTRO ENLATADO,16208,16,,,,~fora:enlatado outro
-2024,389,389033,OUTRA CONSERVA,16208,16,,,,~fora:conserva outra
-2024,389,389034,OUTRO SAL,16208,16,,,,~fora:outro sal
-2024,389,389035,OUTRO CONDIMENTO,16208,16,,,,~fora:condimento outro
-2024,389,389036,OUTRO TEMPERO,16208,16,,,,~fora:outro tempero
-2024,389,389037,OUTRA ESPECIARIA,16208,16,,,,~fora:especiaria outra
-2024,389,389038,OUTRO ALIMENTO PREPARADO PARA VIAGEM / DELIVERY,16104,16,,,,~fora:alimento delivery outro preparado viagem
-2024,389,389039,OUTRO PRODUTO DE LIMPEZA DOMESTICA,32002,32,,,,~fora:domestica limpeza outro produto
-2024,389,389040,ALIMENTO PARA OUTRO ANIMAL,48001,40,,,,~fora:alimento animal outro
+2024,389,389001,OUTRO CEREAL,01199,01,,,,~cereal outro
+2024,389,389002,OUTRA LEGUMINOSA,01299,01,,,,~leguminosa outra
+2024,389,389003,OUTRA OLEAGINOSA,04104,04,,,,~oleaginosa outra
+2024,389,389004,OUTRO ARROZ,01101,01,,,,~arroz outro
+2024,389,389005,OUTRO FEIJAO,01208,01,,,,~feijao outro
+2024,389,389006,OUTRA FARINHA OU FECULA,05105,05,,,,~farinha fecula outra
+2024,389,389007,OUTRA MASSA,05303,05,,,,~massa outra
+2024,389,389008,OUTRO TUBERCULO,02309,02,,,,~outro tuberculo
+2024,389,389009,OUTRA RAIZ,02309,02,,,,~outra raiz
+2024,389,389010,OUTRO ACUCAR,12103,12,,,,~acucar outro
+2024,389,389011,OUTRO LEGUME,02212,02,,,,~legume outro
+2024,389,389012,OUTRA VERDURA,02107,02,,,,~outra verdura
+2024,389,389013,OUTRA FRUTA,03118,03,,,,~fruta outra
+2024,389,389014,OUTRA CARNE,07103,07,,,,~carne outra
+2024,389,389015,OUTRA VISCERA,08104,07,,,,~outra viscera
+2024,389,389016,OUTRO PESCADO,09109,09,,,,~outro pescado
+2024,389,389017,OUTRO PEIXE,09109,09,,,,~outro peixe
+2024,389,389018,OUTRA AVE,10107,10,,,,~ave outra
+2024,389,389019,OUTRO OVO,10202,10,,,,~outro ovo
+2024,389,389020,OUTRO LEITE,11106,11,,,,~leite outro
+2024,389,389021,OUTRO DERIVADO DE LEITE,11304,11,,,,~derivado leite outro
+2024,389,389022,OUTRO PANIFICADO,06104,06,,,,~outro panificado
+2024,389,389023,OUTRO PAO,06104,06,,,,~outro pao
+2024,389,389024,OUTRO BISCOITO,06303,06,,,,~biscoito outro
+2024,389,389025,OUTRO OLEO,14104,14,,,,~oleo outro
+2024,389,389026,OUTRO CAFE,15301,15,,,,~cafe outro
+2024,389,389027,OUTRA BEBIDA,15209,15,,,,~bebida outra
+2024,389,389028,OUTRO REFRIGERANTE,15206,15,,,,~outro refrigerante
+2024,389,389029,OUTRO SUCO,15209,15,,,,~outro suco
+2024,389,389030,OUTRA BEBIDA NAO ALCOOLICA,15209,15,,,,~alcoolica bebida nao outra
+2024,389,389031,OUTRA BEBIDA ALCOOLICA,15104,15,,,,~alcoolica bebida outra
+2024,389,389032,OUTRO ENLATADO,16103,16,,,,~enlatado outro
+2024,389,389033,OUTRA CONSERVA,16103,16,,,,~conserva outra
+2024,389,389034,OUTRO SAL,13103,13,,,,~outro sal
+2024,389,389035,OUTRO CONDIMENTO,13210,13,,,,~condimento outro
+2024,389,389036,OUTRO TEMPERO,13210,13,,,,~outro tempero
+2024,389,389037,OUTRA ESPECIARIA,13210,13,,,,~especiaria outra
+2024,389,389038,OUTRO ALIMENTO PREPARADO PARA VIAGEM / DELIVERY,16104,16,,,,~alimento delivery outro preparado viagem
+2024,389,389039,OUTRO PRODUTO DE LIMPEZA DOMESTICA,32002,32,,,,~domestica limpeza outro produto
+2024,389,389040,ALIMENTO PARA OUTRO ANIMAL,48001,40,,,,~alimento animal outro
 2024,390,390001,CESTA DE PASCOA,16103,16,,,,~cesta pascoa
 2024,390,390002,CESTA DE NATAL,16103,16,,,,~cesta natal
 2024,390,390003,CESTA DE CAFE DA MANHA,16103,16,,,,~cafe cesta manha
@@ -51882,7 +51882,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,390,390007,FEIRINHA,16103,16,,,,~feirinha
 2024,390,390008,SACOLAO,16103,16,,,,~sacolao
 2024,390,390009,AGREGADO,16103,16,agregado,00_geral:3,,
-2024,391,391001,TAXA DE ENTREGA,16208,16,,,,~fora:entrega taxa
+2024,391,391001,TAXA DE ENTREGA,16103,16,,,,~entrega taxa
 2024,401,401001,ONIBUS URBANO,34001,34,,,,~onibu urbano
 2024,401,401002,ONIBUS INTERMUNICIPAL,34001,34,,,,~intermunicipal onibu
 2024,401,401003,ONIBUS INTERESTADUAL,34001,34,,,,~interestadual onibu
@@ -51947,7 +51947,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,402,402028,REFRIGERANTE DE COLA,16206,16,,,,~fora:cola refrigerante
 2024,402,402029,REFRIGERANTE DE COLA ZERO,16206,16,,,,~fora:cola refrigerante zero
 2024,402,402030,REFRIGERANTE DE GUARANA,16206,16,,,,~fora:guarana refrigerante
-2024,402,402031,REFRIGERANTE DE GUARANA ZERO,15203,15,,,,~fora:guarana refrigerante zero
+2024,402,402031,REFRIGERANTE DE GUARANA ZERO,16206,16,,,,~fora:guarana refrigerante zero
 2024,402,402032,REFRIGERANTE DE LARANJA,16206,16,,,,~fora:laranja refrigerante
 2024,402,402033,CERVEJA,16207,16,,,,~fora:cerveja
 2024,402,402034,CHOPP,16207,16,,,,~fora:chopp
@@ -52052,15 +52052,15 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,402,402133,BUFFET LIBERADO SEM PESO (ALMOCO OU JANTAR),16203,16,,,,~fora:almoco buffet jantar liberado peso
 2024,402,402134,ICE TEA,16206,16,,,,~fora:ice tea
 2024,402,402135,GIN TONICA,16207,16,,,,~fora:gin tonica
-2024,402,402136,REFRIGERANTE DE LARANJA DIET,15206,15,,,,~fora:diet laranja refrigerante
+2024,402,402136,REFRIGERANTE DE LARANJA DIET,16206,16,,,,~fora:diet laranja refrigerante
 2024,402,402137,REFRIGERANTE DE LARANJA ZERO,16206,16,,,,~fora:laranja refrigerante zero
-2024,402,402138,REFRIGERANTE DE LIMAO ZERO,15205,15,,,,~fora:limao refrigerante zero
+2024,402,402138,REFRIGERANTE DE LIMAO ZERO,16206,16,,,,~fora:limao refrigerante zero
 2024,402,402139,OUTRO REFRIGERANTE,16206,16,,,,~fora:outro refrigerante
 2024,402,402140,OUTRO REFRIGERANTE LIGHT,16206,16,,,,~fora:light outro refrigerante
 2024,402,402141,OUTRO REFRIGERANTE DIET,16206,16,,,,~fora:diet outro refrigerante
 2024,402,402142,OUTRO REFRIGERANTE ZERO,16206,16,,,,~fora:outro refrigerante zero
-2024,402,402143,OUTRA BEBIDA ALCOOLICA,16207,16,,,,~16206:alcoolica bebida outra
-2024,402,402144,OUTRA BEBIDA NAO ALCOOLICA,16207,16,,,,~16206:alcoolica bebida nao outra
+2024,402,402143,OUTRA BEBIDA ALCOOLICA,16207,16,,,,~fora:alcoolica bebida outra
+2024,402,402144,OUTRA BEBIDA NAO ALCOOLICA,16207,16,,,,~fora:alcoolica bebida nao outra
 2024,402,402145,OUTRO ALIMENTO,16208,16,,,,~fora:alimento outro
 2024,402,402146,OUTRO ALIMENTO LIGHT,16208,16,,,,~fora:alimento light outro
 2024,402,402147,OUTRO ALIMENTO DIET,16208,16,,,,~fora:alimento diet outro
