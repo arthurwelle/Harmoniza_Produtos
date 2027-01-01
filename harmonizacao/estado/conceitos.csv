@@ -2004,18 +2004,18 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,47,4704,CONDOMINIO (OUTROS IMOVEIS),40005,40,,,,~condominio imovel outro
 1987,47,4705,IMPOSTO PREDIAL (OUTROS IMOVEIS),41001,41,iptu,41_outras_correntes:3,,
 1987,47,4706,SEGURO CONTRA ROUBO E INCENDIO (OUTROS IMOVEIS),40005,40,,,,~contra imovel incendio outro roubo seguro
-1987,47,4707,AGUA E ESGOTO (OUTROS IMOVEIS),40005,40,,,,~agua esgoto imovel outro
+1987,47,4707,AGUA E ESGOTO (OUTROS IMOVEIS),40005,40,,,,~40005:agua esgoto imovel outro
 1987,47,4707,"ENERGIA ELETRICA, GAS ENCANADO, GAS DE BUJÃO, LENHA, ETC. (OUTROS IMOVEIS)",40005,40,energia_outros_imoveis,31_servicos:2,,
-1987,47,4707,GAS DE BUJÃO (OUTROS IMOVEIS),40005,40,,,,~bujao gas imovel outro
-1987,47,4707,GAS ENCANADO (OUTROS IMOVEIS),40005,40,,,,~encanado gas imovel outro
-1987,47,4707,LENHA (OUTROS IMOVEIS),40005,40,,,,~imovel lenha outro
-1987,47,4707,LUZ (OUTROS IMOVEIS),40005,40,,,,~imovel luz outro
-1987,47,4707,TELEFONE RESIDENCIAL (OUTROS IMOVEIS),40005,40,,,,~imovel outro residencial telefone
-1987,47,4708,COLETA DE LIXO (OUTROS IMOVEIS),40005,40,,,,~coleta imovel lixo outro
-1987,47,4708,PREVENÇÃO E EXTINÇÃO DE INCENDIO (OUTROS IMOVEIS),40005,40,,,,~extincao imovel incendio outro prevencao
-1987,47,4708,TAXA DE LIXO (OUTROS IMOVEIS),40005,40,,,,~imovel lixo outro taxa
-1987,47,4708,TAXA DE MELHORAMENTOS (OUTROS IMOVEIS),40005,40,,,,~imovel melhoramento outro taxa
-1987,47,4708,TAXA DE SEGURANÇA (OUTROS IMOVEIS),40005,40,,,,~imovel outro seguranca taxa
+1987,47,4707,GAS DE BUJÃO (OUTROS IMOVEIS),40005,40,,,,~40005:bujao gas imovel outro
+1987,47,4707,GAS ENCANADO (OUTROS IMOVEIS),40005,40,,,,~40005:encanado gas imovel outro
+1987,47,4707,LENHA (OUTROS IMOVEIS),40005,40,,,,~40005:imovel lenha outro
+1987,47,4707,LUZ (OUTROS IMOVEIS),40005,40,,,,~40005:imovel luz outro
+1987,47,4707,TELEFONE RESIDENCIAL (OUTROS IMOVEIS),40005,40,,,,~40005:imovel outro residencial telefone
+1987,47,4708,COLETA DE LIXO (OUTROS IMOVEIS),40005,40,,,,~40005:coleta imovel lixo outro
+1987,47,4708,PREVENÇÃO E EXTINÇÃO DE INCENDIO (OUTROS IMOVEIS),40005,40,,,,~40005:extincao imovel incendio outro prevencao
+1987,47,4708,TAXA DE LIXO (OUTROS IMOVEIS),40005,40,,,,~40005:imovel lixo outro taxa
+1987,47,4708,TAXA DE MELHORAMENTOS (OUTROS IMOVEIS),40005,40,,,,~40005:imovel melhoramento outro taxa
+1987,47,4708,TAXA DE SEGURANÇA (OUTROS IMOVEIS),40005,40,,,,~40005:imovel outro seguranca taxa
 1987,47,4708,"TAXAS (INCENDIO, LIXO, SEGURANÇA, ETC.) (OUTROS IMOVEIS)",40005,40,,,,~imovel incendio lixo outro seguranca taxa
 1987,47,4709,AQUISIÇÃO DE TERRENO PARA SEPULTURA,42002,42,jazigo,42_ativo_passivo:6,,
 1987,47,4710,AQUISIÇÃO DE TITULO DE CLUBE,42003,42,titulo_clube,42_ativo_passivo:8,,
@@ -14532,29 +14532,29 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,47,47006,SEGURO CONTRA ROUBO E INCENDIO,40005,40,,,,~contra incendio roubo seguro
 2002,47,47006,SEGURO CONTRA ROUBO E INCENDIO (OUTROS IMOVEIS),40005,40,,,,~contra imovel incendio outro roubo seguro
 2002,47,47007,AGUA (CARRO PIPA),40005,40,,,,~agua carro pipa
-2002,47,47007,AGUA E ESGOTO (OUTROS IMOVEIS),40005,40,,,,~agua esgoto imovel outro
+2002,47,47007,AGUA E ESGOTO (OUTROS IMOVEIS),40005,40,,,,~40005:agua esgoto imovel outro
 2002,47,47007,"ENERGIA ELETRICA, GAS, ETC.",40005,40,energia_outros_imoveis,31_servicos:2,,
 2002,47,47007,"ENERGIA ELETRICA,GAS ENCANADO,GAS DE BUJAO,LENHA,ETC. (OUTROS IMOVEIS)",40005,40,energia_outros_imoveis,31_servicos:2,,
-2002,47,47007,GAS DE BUJAO (OUTROS IMOVEIS),40005,40,,,,~bujao gas imovel outro
-2002,47,47007,GAS ENCANADO (OUTROS IMOVEIS),40005,40,,,,~encanado gas imovel outro
+2002,47,47007,GAS DE BUJAO (OUTROS IMOVEIS),40005,40,,,,~40005:bujao gas imovel outro
+2002,47,47007,GAS ENCANADO (OUTROS IMOVEIS),40005,40,,,,~40005:encanado gas imovel outro
 2002,47,47007,GASOLINA PARA O GERADOR,40005,40,,,,~gasolina gerador
 2002,47,47007,INTERNET(OUTROS IMOVEIS),40005,40,,,,~imovel internet outro
-2002,47,47007,LENHA (OUTROS IMOVEIS),40005,40,,,,~imovel lenha outro
-2002,47,47007,LUZ (OUTROS IMOVEIS),40005,40,,,,~imovel luz outro
+2002,47,47007,LENHA (OUTROS IMOVEIS),40005,40,,,,~40005:imovel lenha outro
+2002,47,47007,LUZ (OUTROS IMOVEIS),40005,40,,,,~40005:imovel luz outro
 2002,47,47007,OLEO DIESEL,40005,40,,,,~40005:diesel oleo
 2002,47,47007,TAXA DE TELEVISAO POR ASSINATURA,40005,40,,,,~assinatura taxa televisao
-2002,47,47007,TELEFONE RESIDENCIAL (OUTROS IMOVEIS),40005,40,,,,~imovel outro residencial telefone
+2002,47,47007,TELEFONE RESIDENCIAL (OUTROS IMOVEIS),40005,40,,,,~40005:imovel outro residencial telefone
 2002,47,47008,ASSOCIACAO DE MORADORES,40005,40,,,,~associacao morador
-2002,47,47008,COLETA DE LIXO (OUTROS IMOVEIS),40005,40,,,,~coleta imovel lixo outro
+2002,47,47008,COLETA DE LIXO (OUTROS IMOVEIS),40005,40,,,,~40005:coleta imovel lixo outro
 2002,47,47008,MULTA,40005,40,,,,~40005:multa
-2002,47,47008,PREVENCAO E EXTINCAO DE INCENDIO (OUTROS IMOVEIS),40005,40,,,,~extincao imovel incendio outro prevencao
-2002,47,47008,"TAXA (INCENDIO, LIXO, ETC.)",40005,40,,,,~incendio lixo taxa
+2002,47,47008,PREVENCAO E EXTINCAO DE INCENDIO (OUTROS IMOVEIS),40005,40,,,,~40005:extincao imovel incendio outro prevencao
+2002,47,47008,"TAXA (INCENDIO, LIXO, ETC.)",40005,40,,,,~40005:incendio lixo taxa
 2002,47,47008,"TAXA (INCENDIO,LIXO,SEGURANCA,ETC.) (OUTROS IMOVEIS)",40005,40,,,,~imovel incendio lixo outro seguranca taxa
-2002,47,47008,TAXA DE INSTALACAO DE HIDROMETRO (OUTROS IMOVEIS),40005,40,,,,~hidrometro imovel instalacao outro taxa
-2002,47,47008,TAXA DE INSTALACAO DE RELOGIO DE AGUA (OUTROS IMOVEIS),40005,40,,,,~agua imovel instalacao outro relogio taxa
-2002,47,47008,TAXA DE LIXO (OUTROS IMOVEIS),40005,40,,,,~imovel lixo outro taxa
-2002,47,47008,TAXA DE MELHORAMENTOS (OUTROS IMOVEIS),40005,40,,,,~imovel melhoramento outro taxa
-2002,47,47008,TAXA DE SEGURANCA (OUTROS IMOVEIS),40005,40,,,,~imovel outro seguranca taxa
+2002,47,47008,TAXA DE INSTALACAO DE HIDROMETRO (OUTROS IMOVEIS),40005,40,,,,~40005:hidrometro imovel instalacao outro taxa
+2002,47,47008,TAXA DE INSTALACAO DE RELOGIO DE AGUA (OUTROS IMOVEIS),40005,40,,,,~40005:agua imovel instalacao outro relogio taxa
+2002,47,47008,TAXA DE LIXO (OUTROS IMOVEIS),40005,40,,,,~40005:imovel lixo outro taxa
+2002,47,47008,TAXA DE MELHORAMENTOS (OUTROS IMOVEIS),40005,40,,,,~40005:imovel melhoramento outro taxa
+2002,47,47008,TAXA DE SEGURANCA (OUTROS IMOVEIS),40005,40,,,,~40005:imovel outro seguranca taxa
 2002,47,47010,AQUISICAO DE TITULO DE CLUBE,42003,42,titulo_clube,42_ativo_passivo:8,,
 2002,47,47010,AQUISICAO DE TITULO DE CLUBE (OUTROS IMOVEIS),42003,42,titulo_clube,42_ativo_passivo:8,,
 2002,47,47010,CADEIRA CATIVA (VALOR UNICO OU PARCELAS) (OUTROS IMOVEIS),42003,42,titulo_clube,42_ativo_passivo:8,,
@@ -14592,23 +14592,23 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,48,48006,PREVIDENCIA PRIVADA ABERTA E FECHADA,41005,41,previdencia_privada_contribuicao,41_outras_correntes:7,,
 2002,48,48006,PREVIDENCIA PRIVADA ABERTA OU FECHADA,41005,41,previdencia_privada_contribuicao,41_outras_correntes:7,,
 2002,48,48006,TAXA DE INGRESSO (JOIA) DE PREVIDENCIA PRIVADA,41005,41,previdencia_privada_contribuicao,41_outras_correntes:7,,
-2002,48,48007,AGUA E ESGOTO (OUTROS IMOVEIS),40005,40,,,,~agua esgoto imovel outro
-2002,48,48007,"ENERGIA ELETRICA, GAS, ETC.",40005,40,energia_outros_imoveis,31_servicos:2,,
-2002,48,48007,GAS DE BUJAO (OUTROS IMOVEIS),40005,40,,,,~bujao gas imovel outro
-2002,48,48007,GAS ENCANADO (OUTROS IMOVEIS),40005,40,,,,~encanado gas imovel outro
-2002,48,48007,LENHA (OUTROS IMOVEIS),40005,40,,,,~imovel lenha outro
-2002,48,48007,LUZ (OUTROS IMOVEIS),40005,40,,,,~imovel luz outro
-2002,48,48007,SEGURO DE ACIDENTES PESSOAIS,40005,40,seguro_outro,41_outras_correntes:15,,
-2002,48,48007,TELEFONE RESIDENCIAL (OUTROS IMOVEIS),40005,40,,,,~imovel outro residencial telefone
-2002,48,48008,COLETA DE LIXO (OUTROS IMOVEIS),40005,40,,,,~coleta imovel lixo outro
-2002,48,48008,PREVENCAO E EXTINCAO DE INCENDIO (OUTROS IMOVEIS),40005,40,,,,~extincao imovel incendio outro prevencao
-2002,48,48008,SEGURO DE VIDA,40005,40,seguro_outro,41_outras_correntes:15,,
-2002,48,48008,"TAXA (INCENDIO, LIXO, ETC.)",40005,40,,,,~incendio lixo taxa
-2002,48,48008,TAXA DE INSTALACAO DE HIDROMETRO (OUTROS IMOVEIS),40005,40,,,,~hidrometro imovel instalacao outro taxa
-2002,48,48008,TAXA DE INSTALACAO DE RELOGIO DE AGUA (OUTROS IMOVEIS),40005,40,,,,~agua imovel instalacao outro relogio taxa
-2002,48,48008,TAXA DE LIXO (OUTROS IMOVEIS),40005,40,,,,~imovel lixo outro taxa
-2002,48,48008,TAXA DE MELHORAMENTOS (OUTROS IMOVEIS),40005,40,,,,~imovel melhoramento outro taxa
-2002,48,48008,TAXA DE SEGURANCA (OUTROS IMOVEIS),40005,40,,,,~imovel outro seguranca taxa
+2002,48,48007,AGUA E ESGOTO (OUTROS IMOVEIS),41006,41,,,,~41006:agua esgoto imovel outro
+2002,48,48007,"ENERGIA ELETRICA, GAS, ETC.",41006,41,energia_outros_imoveis,31_servicos:2,,
+2002,48,48007,GAS DE BUJAO (OUTROS IMOVEIS),41006,41,,,,~41006:bujao gas imovel outro
+2002,48,48007,GAS ENCANADO (OUTROS IMOVEIS),41006,41,,,,~41006:encanado gas imovel outro
+2002,48,48007,LENHA (OUTROS IMOVEIS),41006,41,,,,~41006:imovel lenha outro
+2002,48,48007,LUZ (OUTROS IMOVEIS),41006,41,,,,~41006:imovel luz outro
+2002,48,48007,SEGURO DE ACIDENTES PESSOAIS,41006,41,seguro_outro,41_outras_correntes:15,,
+2002,48,48007,TELEFONE RESIDENCIAL (OUTROS IMOVEIS),41006,41,,,,~41006:imovel outro residencial telefone
+2002,48,48008,COLETA DE LIXO (OUTROS IMOVEIS),41006,41,,,,~41006:coleta imovel lixo outro
+2002,48,48008,PREVENCAO E EXTINCAO DE INCENDIO (OUTROS IMOVEIS),41006,41,,,,~41006:extincao imovel incendio outro prevencao
+2002,48,48008,SEGURO DE VIDA,41006,41,seguro_outro,41_outras_correntes:15,,
+2002,48,48008,"TAXA (INCENDIO, LIXO, ETC.)",41006,41,,,,~41006:incendio lixo taxa
+2002,48,48008,TAXA DE INSTALACAO DE HIDROMETRO (OUTROS IMOVEIS),41006,41,,,,~41006:hidrometro imovel instalacao outro taxa
+2002,48,48008,TAXA DE INSTALACAO DE RELOGIO DE AGUA (OUTROS IMOVEIS),41006,41,,,,~41006:agua imovel instalacao outro relogio taxa
+2002,48,48008,TAXA DE LIXO (OUTROS IMOVEIS),41006,41,,,,~41006:imovel lixo outro taxa
+2002,48,48008,TAXA DE MELHORAMENTOS (OUTROS IMOVEIS),41006,41,,,,~41006:imovel melhoramento outro taxa
+2002,48,48008,TAXA DE SEGURANCA (OUTROS IMOVEIS),41006,41,,,,~41006:imovel outro seguranca taxa
 2002,48,48010,AQUISICAO DE TITULO DE CLUBE,42003,42,titulo_clube,42_ativo_passivo:8,,
 2002,48,48010,AQUISICAO DE TITULO DE CLUBE (OUTROS IMOVEIS),42003,42,titulo_clube,42_ativo_passivo:8,,
 2002,48,48010,CADEIRA CATIVA (VALOR UNICO OU PARCELAS) (OUTROS IMOVEIS),42003,42,titulo_clube,42_ativo_passivo:8,,
@@ -14637,7 +14637,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,48,48018,"PREVIDENCIA PUBLICA (FEDERAL-IAPAS,ESTADUAL,MUNICIPAL,MILITAR)",41002,41,previdencia_publica_contribuicao,41_outras_correntes:8,,
 2002,48,48018,SEGURO COLETIVO DE TRABALHO (PREVIDENCIA PUBLICA),41002,41,previdencia_publica_contribuicao,41_outras_correntes:8,,
 2002,48,48019,AVISO PREVIO A EMPREGADOR,41006,41,,,,~aviso empregador previo
-2002,48,48019,INDENIZACAO A TERCEIROS,41006,41,,,,~41004:indenizacao terceiro
+2002,48,48019,INDENIZACAO A TERCEIROS,41006,41,,,,~41006:indenizacao terceiro
 2002,48,48019,PARTICIPACAO EM PREJUIZO DE EMPREZA,41006,41,,,,~empreza participacao prejuizo
 2002,48,48020,PECULIO,42003,42,peculio_compra,42_ativo_passivo:9,,
 2002,48,48020,PECULIO DOMICILIAR,42003,42,peculio_compra,42_ativo_passivo:9,,
@@ -14654,7 +14654,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,48,48023,MACONARIA,41004,41,,,,~maconaria
 2002,48,48024,CAIXA BENEFICENTE,41004,41,,,,~beneficente caixa
 2002,48,48024,"CAIXINHA ENTRE ASSOCIADOS (FUNCIONARIOS,AMIGOS,ETC.)",41004,41,,,,~amigo associado caixinha entre funcionario
-2002,48,48024,CONSORCIO DE DINHEIRO,41004,41,,,,~41004:consorcio dinheiro
+2002,48,48024,CONSORCIO DE DINHEIRO,41004,41,,,,~41006:consorcio dinheiro
 2002,48,48024,"CONTRIBUICAO DE GRUPO (FUNCIONARIOS,AMIGOS,CASAIS,ETC.)",41004,41,,,,~amigo casal contribuicao funcionario grupo
 2002,48,48024,CONTRIBUICAO PARA GREMIO (FUNCIONARIOS DE EMPRESA),41004,41,,,,~contribuicao empresa funcionario gremio
 2002,48,48024,GREMIO (FUNCIONARIOS DE EMPRESA),41004,41,,,,~empresa funcionario gremio
@@ -14678,7 +14678,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,48,48039,CONTRIBUICAO SINDICAL (ANUAL),41002,41,,,,~anual contribuicao sindical
 2002,48,48039,IMPOSTO SINDICAL (ANUAL),41002,41,,,,~anual imposto sindical
 2002,48,48040,CAIXINHA (GORJETA),41004,41,,,,~caixinha gorjeta
-2002,48,48040,GORJETA,41004,41,,,,~41004:gorjeta
+2002,48,48040,GORJETA,41004,41,,,,~41006:gorjeta
 2002,48,48041,TAXA DE INSCRICAO PARA CONCURSO (EMPREGO),41006,41,,,,~concurso emprego inscricao taxa
 2002,48,48041,TAXA DE INSCRICAO PARA CONGRESSO (NAO EDUCACAO),41006,41,,,,~congresso educacao inscricao nao taxa
 2002,48,48042,AQUISICAO DE TITULO DE CAPITALIZACAO,42003,42,titulo_capitalizacao_compra,42_ativo_passivo:7,,
@@ -25525,7 +25525,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,47,47009,SEGURO CONTRA ROUBO E ACIDENTES DE OUTROS IMOVEIS,40005,40,,,,~acidente contra imovel outro roubo seguro
 2008,47,47009,SEGURO CONTRA ROUBO E INCENDIO DE OUTROS IMOVEIS,40005,40,,,,~contra imovel incendio outro roubo seguro
 2008,47,47010,ENERGIA ELETRICA DE OUTROS IMOVEIS (KWH),40005,40,energia_outros_imoveis,31_servicos:2,,
-2008,47,47011,TELEFONE RESIDENCIAL DE OUTROS IMOVEIS,40005,40,,,,~imovel outro residencial telefone
+2008,47,47011,TELEFONE RESIDENCIAL DE OUTROS IMOVEIS,40005,40,,,,~40005:imovel outro residencial telefone
 2008,47,47012,GAS ENCANADO DE OUTROS IMOVEIS (M3),40005,40,,,,~encanado gas imovel m3 outro
 2008,47,47013,AGUA E ESGOTO DE OUTROS IMOVEIS (M3),40005,40,,,,~agua esgoto imovel m3 outro
 2008,47,47014,GAS DE BUTIJAO DE OUTROS IMOVEIS (KG),40005,40,,,,~butijao gas imovel outro
@@ -25535,16 +25535,16 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,47,47018,ACESSO A INTERNET DE OUTROS IMOVEIS,40005,40,,,,~acesso imovel internet outro
 2008,47,47019,ACESSO A TV A CABO DE OUTROS IMOVEIS,40005,40,,,,~acesso cabo imovel outro tv
 2008,47,47019,TAXA DE TELEVISAO POR ASSINATURA DE OUTROS IMOVEIS,40005,40,,,,~assinatura imovel outro taxa televisao
-2008,47,47020,COLETA DE LIXO DE OUTROS IMOVEIS,40005,40,,,,~coleta imovel lixo outro
+2008,47,47020,COLETA DE LIXO DE OUTROS IMOVEIS,40005,40,,,,~40005:coleta imovel lixo outro
 2008,47,47020,MULTAS DIVERSAS DE OUTROS IMOVEIS,40005,40,,,,~diversa imovel multa outro
 2008,47,47020,"TAXA (INCENDIO, LIXO, SEGURANCA, ETC.) DE OUTROS IMOVEIS",40005,40,,,,~imovel incendio lixo outro seguranca taxa
 2008,47,47020,TAXA DE HABITE,40005,40,,,,~habite taxa
 2008,47,47020,TAXA DE INCENDIO DE OUTROS IMOVEIS,40005,40,,,,~imovel incendio outro taxa
-2008,47,47020,TAXA DE INSTALACAO DE HIDROMETRO DE OUTROS IMOVEIS,40005,40,,,,~hidrometro imovel instalacao outro taxa
-2008,47,47020,TAXA DE INSTALACAO DE RELOGIO DE AGUA DE OUTROS IMOVEIS,40005,40,,,,~agua imovel instalacao outro relogio taxa
-2008,47,47020,TAXA DE LIXO DE OUTROS IMOVEIS,40005,40,,,,~imovel lixo outro taxa
-2008,47,47020,TAXA DE MELHORAMENTOS DE OUTROS IMOVEIS,40005,40,,,,~imovel melhoramento outro taxa
-2008,47,47020,TAXA DE SEGURANCA DE OUTROS IMOVEIS,40005,40,,,,~imovel outro seguranca taxa
+2008,47,47020,TAXA DE INSTALACAO DE HIDROMETRO DE OUTROS IMOVEIS,40005,40,,,,~40005:hidrometro imovel instalacao outro taxa
+2008,47,47020,TAXA DE INSTALACAO DE RELOGIO DE AGUA DE OUTROS IMOVEIS,40005,40,,,,~40005:agua imovel instalacao outro relogio taxa
+2008,47,47020,TAXA DE LIXO DE OUTROS IMOVEIS,40005,40,,,,~40005:imovel lixo outro taxa
+2008,47,47020,TAXA DE MELHORAMENTOS DE OUTROS IMOVEIS,40005,40,,,,~40005:imovel melhoramento outro taxa
+2008,47,47020,TAXA DE SEGURANCA DE OUTROS IMOVEIS,40005,40,,,,~40005:imovel outro seguranca taxa
 2008,47,47021,AQUISICAO DE TITULO DE CLUBE,42003,42,titulo_clube,42_ativo_passivo:8,,
 2008,47,47021,TITULO DE CLUBE (AQUISICAO),42003,42,titulo_clube,42_ativo_passivo:8,,
 2008,47,47022,IMPOSTO SOBRE PROPRIEDADE TERRITORIAL RURAL (IPTR) DE OUTROS IMOVEIS,41001,41,itr,41_outras_correntes:4,,
@@ -38986,7 +38986,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,47,47006,IMPOSTO PREDIAL E TERRITORIAL URBANO (IPTU) DE OUTROS IMOVEIS,41001,41,iptu,41_outras_correntes:3,,
 2017,47,47007,IMPOSTO SOBRE PROPRIEDADE TERRITORIAL RURAL (IPTR) DE OUTROS IMOVEIS,41001,41,itr,41_outras_correntes:4,,
 2017,47,47008,ENERGIA ELETRICA DE OUTROS IMOVEIS,40005,40,energia_outros_imoveis,31_servicos:2,,
-2017,47,47009,AGUA E ESGOTO DE OUTROS IMOVEIS,40005,40,,,,~agua esgoto imovel outro
+2017,47,47009,AGUA E ESGOTO DE OUTROS IMOVEIS,40005,40,,,,~40005:agua esgoto imovel outro
 2017,47,47010,TELEFONE FIXO DE OUTROS IMOVEIS,40005,40,,,,~fixo imovel outro telefone
 2017,47,47011,ACESSO A INTERNET DE OUTROS IMOVEIS,40005,40,,,,~acesso imovel internet outro
 2017,47,47012,TV POR ASSINATURA DE OUTROS IMOVEIS,40005,40,,,,~assinatura imovel outro tv
@@ -38996,11 +38996,11 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,47,47016,MUDANCA DE OUTROS IMOVEIS,40005,40,,,,~imovel mudanca outro
 2017,47,47017,"TAXA (LIXO, INCENDIO, SEGURANCA, ETC.) DE OUTROS IMOVEIS",40005,40,,,,~imovel incendio lixo outro seguranca taxa
 2017,47,47017,TAXA DE COLETA DE LIXO DE OUTROS IMOVEIS,40005,40,,,,~coleta imovel lixo outro taxa
-2017,47,47017,TAXA DE INSTALACAO DE RELOGIO DE AGUA DE OUTROS IMOVEIS,40005,40,,,,~agua imovel instalacao outro relogio taxa
+2017,47,47017,TAXA DE INSTALACAO DE RELOGIO DE AGUA DE OUTROS IMOVEIS,40005,40,,,,~40005:agua imovel instalacao outro relogio taxa
 2017,47,47017,TAXA DE INSTALACAO OU RELIGACAO DE HIDROMETRO DE OUTROS IMOVEIS,40005,40,,,,~hidrometro imovel instalacao outro religacao taxa
-2017,47,47017,TAXA DE LIXO DE OUTROS IMOVEIS,40005,40,,,,~imovel lixo outro taxa
+2017,47,47017,TAXA DE LIXO DE OUTROS IMOVEIS,40005,40,,,,~40005:imovel lixo outro taxa
 2017,47,47017,TAXA DE PREVENCAO E EXTINCAO DE INCENDIO DE OUTROS IMOVEIS,40005,40,,,,~extincao imovel incendio outro prevencao taxa
-2017,47,47017,TAXA DE SEGURANCA DE OUTROS IMOVEIS,40005,40,,,,~imovel outro seguranca taxa
+2017,47,47017,TAXA DE SEGURANCA DE OUTROS IMOVEIS,40005,40,,,,~40005:imovel outro seguranca taxa
 2017,47,47018,"SEGURO DE OUTROS IMOVEIS (INCENDIO, ROUBO, ETC.)",40005,40,,,,~imovel incendio outro roubo seguro
 2017,47,47019,"LOCACAO DE OUTROS IMOVEIS (CONTRATO, DEPOSITOS DE LOCACAO E CONSERVACAO, SEGURO FIANCA, ETC.)",40005,40,,,,~conservacao contrato deposito fianca imovel locacao outro seguro
 2017,47,47020,AQUISICAO DE TITULO DE CLUBE,42003,42,titulo_clube,42_ativo_passivo:8,,
@@ -39008,7 +39008,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,47,47022,GASOLINA (COMBUSTIVEL DOMESTICO) DE OUTROS IMOVEIS,40005,40,,,,~combustivel domestico gasolina imovel outro
 2017,47,47023,ALCOOL (COMBUSTIVEL DOMESTICO) DE OUTROS IMOVEIS,40005,40,,,,~alcool combustivel domestico imovel outro
 2017,47,47024,OLEO DIESEL (COMBUSTIVEL DOMESTICO) DE OUTROS IMOVEIS,40005,40,,,,~combustivel diesel domestico imovel oleo outro
-2017,47,47025,GAS ENCANADO DE OUTROS IMOVEIS,40005,40,,,,~encanado gas imovel outro
+2017,47,47025,GAS ENCANADO DE OUTROS IMOVEIS,40005,40,,,,~40005:encanado gas imovel outro
 2017,47,47026,INCRA DE OUTROS IMOVEIS (IMPOSTO),41001,41,itr,41_outras_correntes:4,,
 2017,47,47027,CONSORCIO DE OUTROS IMOVEIS (PRESTACAO),42001,42,aquisicao_imovel,42_ativo_passivo:4,,
 2017,47,47028,ARRENDAMENTO (OUTROS IMOVEIS),40005,40,,,,~arrendamento imovel outro
@@ -53488,7 +53488,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,428,428008,IMPOSTO SOBRE PROPRIEDADE TERRITORIAL RURAL (ITR) DE OUTROS IMOVEIS,41001,41,itr,41_outras_correntes:4,,
 2024,428,428009,"ENERGIA ELETRICA DE OUTROS IMOVEIS (EXCETO TAXAS DE ILUMINACAO, RELIGACAO, ETC.)",40005,40,energia_outros_imoveis,31_servicos:2,,
 2024,428,428010,TAXA DE ILUMINACAO PUBLICA DE OUTROS IMOVEIS,40005,40,,,,~iluminacao imovel outro publica taxa
-2024,428,428011,AGUA E ESGOTO DE OUTROS IMOVEIS,40005,40,,,,~agua esgoto imovel outro
+2024,428,428011,AGUA E ESGOTO DE OUTROS IMOVEIS,40005,40,,,,~40005:agua esgoto imovel outro
 2024,428,428012,TELEFONE FIXO DE OUTROS IMOVEIS,40005,40,,,,~fixo imovel outro telefone
 2024,428,428013,"ACESSO A INTERNET DE OUTROS IMOVEIS (DISCADA, BANDA LARGA, VIA SATELITE, VIA RADIO, ETC.)",40005,40,,,,~acesso banda discada imovel internet larga outro radio satelite via
 2024,428,428014,TV POR ASSINATURA DE OUTROS IMOVEIS (MENSALIDADE E/OU RECARGA E/OU PAY-PER-VIEW),40005,40,,,,~assinatura imovel mensalidade outro pay per recarga tv view
@@ -53505,7 +53505,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,428,428025,ALCOOL (COMBUSTIVEL DOMESTICO) DE OUTROS IMOVEIS,40005,40,,,,~alcool combustivel domestico imovel outro
 2024,428,428026,OLEO DIESEL (COMBUSTIVEL DOMESTICO) DE OUTROS IMOVEIS,40005,40,,,,~combustivel diesel domestico imovel oleo outro
 2024,428,428027,"OUTROS COMBUSTIVEIS DOMESTICOS (GASOLINA, PO DE SERRA, ETC.) DE OUTROS IMOVEIS",40005,40,,,,~combustivel domestico gasolina imovel outro po serra
-2024,428,428028,GAS ENCANADO DE OUTROS IMOVEIS,40005,40,,,,~encanado gas imovel outro
+2024,428,428028,GAS ENCANADO DE OUTROS IMOVEIS,40005,40,,,,~40005:encanado gas imovel outro
 2024,428,428029,INCRA (CCIR) DE OUTROS IMOVEIS,41001,41,itr,41_outras_correntes:4,,
 2024,428,428030,OUTROS IMPOSTOS DE OUTROS IMOVEIS,42001,42,aquisicao_imovel,42_ativo_passivo:4,,
 2024,428,428031,"OUTROS ADICIONAIS (JUROS, MULTAS, ETC.) DE OUTROS IMOVEIS",40005,40,,,,~adicional imovel juro multa outro
