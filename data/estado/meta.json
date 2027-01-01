@@ -1,10 +1,10 @@
 {
   "gerado_em": "2027-01-01",
-  "commit": "2f67f8e 2027-01-01 onda 2027-01-01_arthurwelle_agregado-por-quadro: AGREGADO pelo tema do quadro",
-  "folhas": 350,
+  "commit": "055fd62 2027-01-01 valores: propagação da onda agregado-por-quadro",
+  "folhas": 351,
   "produtos": 53969,
   "celulas": 25894,
-  "decisoes_aplicadas": 8965,
+  "decisoes_aplicadas": 8993,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -334,6 +334,11 @@
     {
       "onda": "2027-01-01_arthurwelle_fecha-pendencias-q8-q9",
       "tipo": "pendencia",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2027-01-01_arthurwelle_limpa-outras-recreacoes",
+      "tipo": "familia",
       "autor": "arthurwelle"
     },
     {

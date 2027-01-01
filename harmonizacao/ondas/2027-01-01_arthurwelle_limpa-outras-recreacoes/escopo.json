@@ -1,0 +1,17 @@
+{
+  "onda": "2027-01-01_arthurwelle_limpa-outras-recreacoes",
+  "autor": "arthurwelle",
+  "tipo": "familia",
+  "grupos": [
+    "38005",
+    "38010",
+    "39005",
+    "38006"
+  ],
+  "celulas": [],
+  "pendencias": [
+    "2026-12-30_arthurwelle#q2"
+  ],
+  "aberta_em": "2027-01-01",
+  "fechada_em": "2027-01-01T13:33:17Z"
+}

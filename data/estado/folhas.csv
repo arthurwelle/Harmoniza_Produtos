@@ -247,7 +247,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 32001,32. Habitacao,Habitacao,"Manutencao do lar, reparos e reforma",ativo,1837,1010,6,,,outros
 32002,32. Habitacao,Habitacao,Artigos de limpeza,ativo,785,321,6,,,outros
 32003,32. Habitacao,Habitacao,Mobiliarios e artigos do lar,ativo,3462,2138,6,,,outros
-32004,32. Habitacao,Habitacao,Eletrodomesticos,ativo,1117,835,6,,2026-12-28_arthurwelle_fila-revisao#r1 (convencao),outros
+32004,32. Habitacao,Habitacao,Eletrodomesticos,ativo,1107,825,6,,2026-12-28_arthurwelle_fila-revisao#r1 (convencao),outros
 32005,32. Habitacao,Habitacao,Consertos de artigos do lar,ativo,897,839,6,,,outros
 33001,33. Vestuario,Vestuario,Roupa de homem,ativo,321,209,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r2 (excecao_r1),outros
 33002,33. Vestuario,Vestuario,Roupa de mulher,ativo,480,319,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r2 (excecao_r1),outros
@@ -287,26 +287,27 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 37002,37. Educacao,Educacao,Curso superior,ativo,63,30,6,,,outros
 37003,37. Educacao,Educacao,Outros cursos,ativo,261,176,6,,2026-12-29_arthurwelle_cursos-e-esporte#r1 (excecao_r1);2026-12-29_arthurwelle_cursos-e-esporte#r2 (excecao_r1),outros
 37004,37. Educacao,Educacao,Livros e revistas tecnicas,ativo,76,28,6,,,outros
-37005,37. Educacao,Educacao,Artigos escolares,ativo,416,214,6,,,outros
+37005,37. Educacao,Educacao,Artigos escolares,ativo,429,221,6,,,outros
 37006,37. Educacao,Educacao,Outras educacao,ativo,214,114,6,,,outros
 37007,37. Educacao,Educacao,Aulas de esporte e atividade fisica,ativo,83,72,5,1987,2026-12-29_arthurwelle_cursos-e-esporte#r1 (excecao_r1);2026-12-29_arthurwelle_cursos-e-esporte#r2 (excecao_r1),outros
 38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,232,55,6,,,outros
 38002,38. Recreacao_e_cultura,Recreacao_e_cultura,Celular e acessorios,ativo,50,20,5,1987,2026-10-16_claude-v4_recreacao-e-telefonia#r1 (ausencia_estrutural),outros
-38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,145,100,6,,,outros
+38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,154,104,6,,,outros
 38004,38. Recreacao_e_cultura,Recreacao_e_cultura,Diversoes e esportes,extinto,0,0,0,1987;1995;2002;2008;2017;2024,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
-38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreações,ativo,248,185,6,,,outros
+38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreações,ativo,138,116,6,,,outros
 38006,38. Recreacao_e_cultura,Recreacao_e_cultura,Gastos com viagens,ativo,399,300,6,,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
 38007,38. Recreacao_e_cultura,Recreacao_e_cultura,Instrumentos musicais,ativo,136,111,6,,,outros
 38008,38. Recreacao_e_cultura,Recreacao_e_cultura,"Espetáculos, eventos e passeios",ativo,194,136,6,,,outros
 38009,38. Recreacao_e_cultura,Recreacao_e_cultura,Esporte e lazer ativo,ativo,399,164,6,,,outros
-38010,38. Recreacao_e_cultura,Recreacao_e_cultura,"Mídia, streaming e jogos eletrônicos",ativo,153,94,6,,,outros
+38010,38. Recreacao_e_cultura,Recreacao_e_cultura,"Mídia, streaming e jogos eletrônicos",ativo,158,99,6,,,outros
 38011,38. Recreacao_e_cultura,Recreacao_e_cultura,Academia,ativo,13,6,4,1987;1995,,outros
 38012,38. Recreacao_e_cultura,Recreacao_e_cultura,"Armas de fogo, munição, porte e registro",ativo,39,14,6,,,outros
+38013,38. Recreacao_e_cultura,Recreacao_e_cultura,"Fotografia, filmagem e óptica",ativo,87,57,6,,,outros
 39001,39. Servicos_pessoais,Servicos_pessoais,Fumo,ativo,170,155,6,,,outros
 39002,39. Servicos_pessoais,Servicos_pessoais,Cabeleireiro,ativo,75,28,6,,,outros
 39003,39. Servicos_pessoais,Servicos_pessoais,Manicuro e pedicuro,ativo,17,8,6,,,outros
 39004,39. Servicos_pessoais,Servicos_pessoais,Consertos de artigos pessoais,ativo,144,102,6,,,outros
-39005,39. Servicos_pessoais,Servicos_pessoais,Outras servicos pessoais,ativo,177,143,6,,,outros
+39005,39. Servicos_pessoais,Servicos_pessoais,Outras servicos pessoais,ativo,183,149,6,,,outros
 40001,40. Despesas_diversas,Despesas_diversas,Jogos e apostas,ativo,146,130,6,,,outros
 40002,40. Despesas_diversas,Despesas_diversas,Comunicacao,ativo,85,30,6,,,outros
 40003,40. Despesas_diversas,Despesas_diversas,Cerimonias e festas,ativo,262,141,6,,,outros

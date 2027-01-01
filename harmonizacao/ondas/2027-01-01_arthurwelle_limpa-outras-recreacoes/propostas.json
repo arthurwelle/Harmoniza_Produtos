@@ -1,0 +1,304 @@
+{
+ "onda": "2027-01-01_arthurwelle_limpa-outras-recreacoes",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Tira de 38005 fotografia, filmagem e óptica (grupo novo 38013), álbum e confete (R1, para 37005), prostituta (39005), disquete (38010) e passatempos (38003); motel, hotel e cartucho ficam.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "CRIAR",
+   "titulo": "Fotografia, filmagem e óptica",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:1610",
+      "1987:1611",
+      "1987:1684",
+      "1987:3207",
+      "1987:3208",
+      "1987:4055",
+      "1995:1610",
+      "1995:1611",
+      "1995:1684",
+      "1995:2807",
+      "1995:2808",
+      "2002:16011",
+      "2002:16105",
+      "2002:16106",
+      "2002:28007",
+      "2002:28008",
+      "2008:15127",
+      "2008:15178",
+      "2008:15179",
+      "2008:15207",
+      "2008:28007",
+      "2008:28008",
+      "2017:28023",
+      "2017:28024",
+      "2017:28061",
+      "2017:43004",
+      "2024:412019",
+      "2024:412020",
+      "2024:412098",
+      "2024:412100",
+      "2024:424005",
+      "1987:1608",
+      "1987:1651",
+      "1987:1678",
+      "1987:4038",
+      "1995:1608",
+      "1995:1651",
+      "1995:1678",
+      "1995:4038",
+      "2002:16008",
+      "2002:16078",
+      "2002:40038",
+      "2008:15125",
+      "2008:15167",
+      "2008:40016",
+      "2017:43044",
+      "2024:424043",
+      "1987:1609",
+      "1995:1609",
+      "2002:16009",
+      "2002:16116",
+      "2008:15126",
+      "2008:15184",
+      "2017:39035",
+      "2017:43005",
+      "2024:419035",
+      "2024:424006"
+     ],
+     "para": "NOVO:foto"
+    }
+   ],
+   "novos_grupos": {
+    "foto": {
+     "nome": "Fotografia, filmagem e óptica",
+     "nivel1": "38. Recreacao_e_cultura",
+     "nivel2": "Recreacao_e_cultura",
+     "codigo_sugerido": "38013"
+    }
+   },
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1",
+    "R2",
+    "R6",
+    "ADR 0013"
+   ],
+   "evidencia": "Com conceitos_regras.csv desta onda, hp_particao.py sobre 38005, 32004 e 37005 dá três componentes isolados, sem ligação com outro conceito: fotografia (31 células, nas 6 edições: máquina, filme e flash, revelação e cópia, acessórios, fotômetro, cartão de memória), óptica (16: binóculo, luneta, telescópio, lupa, microscópio, monóculo) e filmagem (10: filmadora e bateria de filmadora, hoje em 32004 Eletrodomésticos). 2017:43044 junta binóculo, lupa, monóculo e telescópio. O tradutor do IBGE põe câmera, binóculo, microscópio, filmadora e bateria de filmadora em Recreação e cultura, Outras (2008 8.5: 15125, 15126, 15127, 15167, 15184; 2017 110805: 43004, 43005, 43044, 39035). A COICOP junta os três em 09.1.2, equipamento fotográfico, cinematográfico e instrumentos ópticos.",
+   "motivo_ia": "Fotografia é a maior parte de 38005 (de 26% a 71% do grupo conforme a edição) e tem série própria nas seis edições. Separá-la dá granularidade sem quebrar a R1 e deixa 38005 como resto de fato. Filmadora sai de Eletrodomésticos para a Recreação, como no IBGE; óptica entra junto porque é a mesma classe na COICOP e é pequena demais para grupo próprio.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "57 células: 47 de 38005 e 10 de 32004. Grupo com dado nas 6 edições. Projetor de filmes e de slides (1987, 1995) e papel fotográfico (2017, 2024) ficam onde estão."
+  },
+  {
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "Álbum de fotografias para Artigos escolares (R1 via 2008:32002)",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:2807",
+      "1995:3207",
+      "2002:32007",
+      "2017:32016",
+      "2024:412018"
+     ],
+     "para": "37005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1",
+    "R7"
+   ],
+   "evidencia": "2008:32002 (37005, 53 itens) junta ALBUM DE FOTOGRAFIA com agenda, caneta, papel e o resto da papelaria. Nas outras edições o álbum tem célula própria em 38005 (1987:2807, 1995:3207, 2002:32007, 2017:32016, 2024:412018), e 2017 e 2024 o descrevem como ARTIGO DE PAPELARIA. A R1 manda o álbum para o grupo da célula de 2008. 1987:4055 (ALBUM COM FOTOGRAFIAS, quadro 40) é compra de álbum já com fotos e fica em fotografia.",
+   "motivo_ia": "Hoje a série do álbum viola a R1: está em 38005 em cinco edições e em 37005 em 2008.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "5 células de 38005 para 37005."
+  },
+  {
+   "id": "p03",
+   "tipo": "MOVER",
+   "titulo": "Confete e serpentina para Artigos escolares (R1 via 2008:32002)",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:32047",
+      "2024:412047"
+     ],
+     "para": "37005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1"
+   ],
+   "evidencia": "2008:32002 (37005) contém CONFETE PARA CARNAVAL. 2017:32047 (confete, serpentina, bigode, gliter, lantejoula, quadro de papelaria) e 2024:412047 (confete ou serpentina) estão em 38005. Kit carnavalesco (1995:3317, 2002:33017, 2008:33013) é fantasia e não tem ligação com a papelaria: fica em 38005.",
+   "motivo_ia": "Mesma violação da R1 do álbum.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "2 células de 38005 para 37005."
+  },
+  {
+   "id": "p04",
+   "tipo": "MOVER",
+   "titulo": "Prostituta para Outros serviços pessoais",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:3229",
+      "1995:2829",
+      "2002:28029",
+      "2008:28029",
+      "2017:28060",
+      "2024:407040"
+     ],
+     "para": "39005"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "R6",
+    "ADR 0013"
+   ],
+   "evidencia": "Célula própria nas 6 edições, em 38005. Tradutor do IBGE: 2017:28060 em Serviços pessoais, Outras (111004); 2008:28029 em Recreação e cultura, Outras (8.5). As duas edições do IBGE divergem; a mais recente põe o item em serviços pessoais, onde 39005 já reúne massagem, sauna, estética e tatuagem.",
+   "motivo_ia": "Serviço pessoal, não recreação; segue o tradutor de 2017 e põe as seis edições no mesmo grupo (R6). Confiança média porque 2008 diz o contrário.",
+   "conflito": null,
+   "pendencias": [
+    "2026-12-30_arthurwelle#q2"
+   ],
+   "impacto": "6 células de 38005 para 39005."
+  },
+  {
+   "id": "p05",
+   "tipo": "MOVER",
+   "titulo": "Disquete para Mídia, streaming e jogos eletrônicos",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:2848",
+      "2002:28048",
+      "2008:28048",
+      "2017:28037",
+      "2024:412095"
+     ],
+     "para": "38010"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Disquete tem célula própria de 1995 a 2024 (1995:2848, 2002:28048, 2008:28048, 2017:28037, 2024:412095). As outras mídias de gravação estão em 38010: fita cassete e de videocassete virgem, CD, DVD ou Blu-ray virgem, pen drive. No IBGE disquete e pen drive estão na mesma linha (2008 8.5; 2017 110805).",
+   "motivo_ia": "Mídia de gravação vai com as outras mídias.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "5 células de 38005 para 38010."
+  },
+  {
+   "id": "p06",
+   "tipo": "MOVER",
+   "titulo": "Passatempos e gibi para Periódicos, livros e revistas",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:27006",
+      "2008:27019",
+      "2017:27012",
+      "2024:406017"
+     ],
+     "para": "38003"
+    }
+   ],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "ADR 0013",
+    "R6"
+   ],
+   "evidencia": "Cruzadinha, gibi e passatempos: 2002:27006, 2008:27019, 2017:27012, 2024:406017, todos no quadro de leitura e em 38005. Tradutor do IBGE: 2008:27019 em 8.3 e 2017:27012 em 110803, Periódicos, livros e revistas não didáticos. O AGREGADO do quadro de leitura fica em 38005, como decidido na ADR 0026.",
+   "motivo_ia": "Oficial decisivo nas duas edições com tradutor; revista de passatempo é periódico.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "4 células de 38005 para 38003."
+  },
+  {
+   "id": "p07",
+   "tipo": "MANTER",
+   "titulo": "Motel e hotel fora de viagem ficam em Outras recreações",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "ADR 0013",
+    "R8"
+   ],
+   "evidencia": "11 células (1987:3225, 1995:2825/2850, 2002:28025/28050, 2008:28025/28050, 2017:28019/28039, 2024:407027/407041). Tradutor do IBGE: Recreação e cultura, Outras, em 2008 (8.5) e 2017 (110805). 2017 e 2024 descrevem EXCETO VIAGEM ESPORÁDICA, o que as separa de 38006 Gastos com viagens.",
+   "motivo_ia": "O IBGE mantém na recreação nas duas edições; mover para serviços pessoais ou viagens contrariaria o oficial.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "nenhuma mudança.",
+   "celulas_analisadas": [
+    "1987:3225",
+    "1995:2825",
+    "1995:2850",
+    "2002:28025",
+    "2002:28050",
+    "2008:28025",
+    "2008:28050",
+    "2017:28019",
+    "2017:28039",
+    "2024:407027",
+    "2024:407041"
+   ]
+  },
+  {
+   "id": "p08",
+   "tipo": "MANTER",
+   "titulo": "Cartucho e acessórios de impressora ficam em Outras recreações",
+   "movimentos": [],
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "confianca": "MÉDIA",
+   "regras_ref": [
+    "ADR 0013",
+    "R8"
+   ],
+   "evidencia": "6 células (1995:2852, 2002:15081/28052, 2008:28052, 2017:28022, 2024:412022). Tradutor do IBGE: 8.5 (2008) e 110805 (2017), Recreação, Outras. O computador e a impressora estão em 32004; papel e material de escritório em 37005. Nenhum grupo de recreação é de informática.",
+   "motivo_ia": "Sem destino melhor que respeite o oficial; alternativa seria 32004, junto do computador, contra o IBGE.",
+   "conflito": null,
+   "pendencias": [],
+   "impacto": "nenhuma mudança.",
+   "celulas_analisadas": [
+    "1995:2852",
+    "2002:15081",
+    "2002:28052",
+    "2008:28052",
+    "2017:28022",
+    "2024:412022"
+   ]
+  }
+ ]
+}

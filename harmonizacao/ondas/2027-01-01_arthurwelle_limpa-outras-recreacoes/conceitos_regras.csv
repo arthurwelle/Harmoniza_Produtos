@@ -1,0 +1,29 @@
+padrao,conceito,nota
+fotocop|xerox|copiadora,fotocopia,cópia de documento
+camera de seguranca,seguranca,
+projetor,projetor,
+papel fotografico,papel_fotografico,
+album de fotografia,album_papelaria,álbum vendido como papelaria
+bateria de filmadora|filmadora$|^filmadora,filmagem,câmera de vídeo e acessório
+alugel de brinquedo,aluguel_brinquedo,grafia do 1995
+^agregado,agregado,AGREGADO de quadro (ADR 0026)
+^despesas? (com|de)|^despesa com,cabecalho,linha de título do quadro
+prostitut,prostituicao,serviço sexual
+motel|hotel,motel_hotel,hospedagem fora de viagem
+disquete,midia_virgem,mídia de gravação
+cartucho|fita de impressora|fita para impressora|tonner|toner|impressora,impressora,suprimento de impressora
+fotograf|fotometro|flash|filme|revela|copia|ampliac|camera|maquina fot|cartao de memoria|adaptador de cartao|equipamento fot|materiais para fotografia,fotografia,fotografia
+binocul|luneta|telescop|lupa|monocul|microscop,optica,óptica de hobby
+album e figurinhas|figurinhas|album de figurinhas,figurinhas,
+cruzad|gibi|passatempo|quebra,passatempos,
+fogos|juninos,fogos,
+carnava|confete|serpentina|bigode|gliter|lantejoula,carnaval,
+presente,presentes,
+erotic|boneca inflavel|vibrador|calcinha comestivel|algema|chicote,eroticos,
+artesanato|biscuit|eva|frisador|feltro,artesanato,
+trofeu|medalha|escudo de time,trofeus,
+radio amador,radioamador,
+aluguel de brinquedo|brinquedo \(ingresso|brinquedo ingresso,aluguel_brinquedo,
+titulo de turismo|retiro,turismo,
+gravacao|estudio,gravacao_musica,
+outra atividade|outro servico relacionado,outras_atividades,
