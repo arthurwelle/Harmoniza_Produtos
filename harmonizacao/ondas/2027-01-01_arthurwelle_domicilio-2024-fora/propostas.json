@@ -1,0 +1,314 @@
+{
+ "onda": "2027-01-01_arthurwelle_domicilio-2024-fora",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "38 células de 2024 dos quadros 385, 389 e 391 voltam para a alimentação no domicílio, como no tradutor do IBGE; 3 refrigerantes zero do quadro 402 vão para a alimentação fora.",
+ "propostas": [
+  {
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "Quadro 385 de 2024: salada, açaí e café da manhã para viagem/delivery em Refeição pronta",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:385008",
+      "2024:385078",
+      "2024:385098"
+     ],
+     "para": "16104"
+    }
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "No tradutor de alimentação do IBGE de 2024 (Tradutor_Alimentação.xls) essas células estão em Alimentação no domicílio > Alimentos preparados. Os outros 110 itens do quadro 385 estão em 16104 Refeição pronta (e alguns em 16101, 16102, 16105), entre eles 385084 SALADA OU VERDURA CRUA e 385044 SALADA DE FRUTAS.",
+   "motivo_ia": "Comida comprada pronta para levar para casa; as três eram as únicas do quadro fora de Alimentos preparados.",
+   "impacto": "3 células de 16208 e 16205 para 16104.",
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": []
+  },
+  {
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "Quadro 389 de 2024: itens genéricos ('outro X') no grupo 'outros' do tipo",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:389001"
+     ],
+     "para": "01199"
+    },
+    {
+     "celulas": [
+      "2024:389002"
+     ],
+     "para": "01299"
+    },
+    {
+     "celulas": [
+      "2024:389004"
+     ],
+     "para": "01101"
+    },
+    {
+     "celulas": [
+      "2024:389005"
+     ],
+     "para": "01208"
+    },
+    {
+     "celulas": [
+      "2024:389006"
+     ],
+     "para": "05105"
+    },
+    {
+     "celulas": [
+      "2024:389007"
+     ],
+     "para": "05303"
+    },
+    {
+     "celulas": [
+      "2024:389008",
+      "2024:389009"
+     ],
+     "para": "02309"
+    },
+    {
+     "celulas": [
+      "2024:389010"
+     ],
+     "para": "12103"
+    },
+    {
+     "celulas": [
+      "2024:389011"
+     ],
+     "para": "02212"
+    },
+    {
+     "celulas": [
+      "2024:389012"
+     ],
+     "para": "02107"
+    },
+    {
+     "celulas": [
+      "2024:389013"
+     ],
+     "para": "03118"
+    },
+    {
+     "celulas": [
+      "2024:389015"
+     ],
+     "para": "08104"
+    },
+    {
+     "celulas": [
+      "2024:389019"
+     ],
+     "para": "10202"
+    },
+    {
+     "celulas": [
+      "2024:389020"
+     ],
+     "para": "11106"
+    },
+    {
+     "celulas": [
+      "2024:389021"
+     ],
+     "para": "11304"
+    },
+    {
+     "celulas": [
+      "2024:389022",
+      "2024:389023"
+     ],
+     "para": "06104"
+    },
+    {
+     "celulas": [
+      "2024:389024"
+     ],
+     "para": "06303"
+    },
+    {
+     "celulas": [
+      "2024:389025"
+     ],
+     "para": "14104"
+    },
+    {
+     "celulas": [
+      "2024:389027",
+      "2024:389029"
+     ],
+     "para": "15209"
+    },
+    {
+     "celulas": [
+      "2024:389028"
+     ],
+     "para": "15206"
+    },
+    {
+     "celulas": [
+      "2024:389032",
+      "2024:389033"
+     ],
+     "para": "16103"
+    },
+    {
+     "celulas": [
+      "2024:389034"
+     ],
+     "para": "13103"
+    },
+    {
+     "celulas": [
+      "2024:389035",
+      "2024:389036",
+      "2024:389037"
+     ],
+     "para": "13210"
+    }
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "No tradutor de alimentação do IBGE de 2024 (Tradutor_Alimentação.xls) essas células estão em Alimentação no domicílio, cada uma na linha do tipo (Cereais, Legumes e verduras, Leites e derivados, Bebidas e infusões etc.). O mesmo quadro já tem 389018 OUTRA AVE em 10107, 389030 OUTRA BEBIDA NAO ALCOOLICA em 15209, 389031 OUTRA BEBIDA ALCOOLICA em 15104 e 389038 OUTRO ALIMENTO PREPARADO em 16104.",
+   "motivo_ia": "Os itens do quadro 389 são aquisições para casa; a entrada de 2024 os atribuiu à alimentação fora sem base.",
+   "impacto": "29 células de 16204, 16205, 16206 e 16208 para grupos de alimentação no domicílio.",
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": []
+  },
+  {
+   "id": "p03",
+   "tipo": "MOVER",
+   "titulo": "Quadro 389 de 2024: genéricos sem grupo 'outros' exato",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:389003"
+     ],
+     "para": "04104"
+    },
+    {
+     "celulas": [
+      "2024:389014"
+     ],
+     "para": "07602"
+    },
+    {
+     "celulas": [
+      "2024:389016",
+      "2024:389017"
+     ],
+     "para": "09109"
+    },
+    {
+     "celulas": [
+      "2024:389026"
+     ],
+     "para": "15301"
+    }
+   ],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "No tradutor de alimentação do IBGE de 2024 (Tradutor_Alimentação.xls) essas células estão em Alimentação no domicílio. Destino por aproximação: OUTRA OLEAGINOSA em 04104 Outros cocos, castanhas e nozes; OUTRA CARNE em 07602 Carnes de outros animais; OUTRO PESCADO e OUTRO PEIXE em 09109 Outros pescados de água salgada; OUTRO CAFE em 15301 Café moído. Alternativas: 01199 (amendoim), 07103 (carne não especificada), 09201 (água doce), 15304 (café em grão).",
+   "motivo_ia": "Nenhum grupo reúne exatamente o genérico; escolhi o 'outros' mais próximo do tipo.",
+   "impacto": "5 células para grupos de alimentação no domicílio.",
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": []
+  },
+  {
+   "id": "p04",
+   "tipo": "MOVER",
+   "titulo": "2024:391001 Taxa de entrega (compra para casa) em Outros produtos alimentícios",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:391001"
+     ],
+     "para": "16103"
+    }
+   ],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "No tradutor de alimentação do IBGE de 2024 (Tradutor_Alimentação.xls) essas células estão em Alimentação no domicílio > Outros. A taxa de entrega da alimentação fora tem código próprio (402150, IBGE Alimentação fora > Outras) e fica em 16208.",
+   "motivo_ia": "Taxa paga na compra de comida para casa; não há grupo de serviços de entrega no domicílio.",
+   "impacto": "1 célula de 16208 para 16103.",
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": []
+  },
+  {
+   "id": "p05",
+   "tipo": "MOVER",
+   "titulo": "Quadro 402 de 2024: refrigerantes zero e diet em bebidas não alcoólicas fora do domicílio",
+   "movimentos": [
+    {
+     "celulas": [
+      "2024:402031",
+      "2024:402136",
+      "2024:402138"
+     ],
+     "para": "16206"
+    }
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "No tradutor de 2024, 402031 REFRIGERANTE DE GUARANA ZERO, 402136 REFRIGERANTE DE LARANJA DIET e 402138 REFRIGERANTE DE LIMAO ZERO estão em Alimentação fora do domicílio > Alimentação light e diet; os outros refrigerantes zero e diet do quadro 402 estão em 16206. Hoje estão em 15203, 15206 e 15205 (domicílio).",
+   "motivo_ia": "Quadro 402 é alimentação fora; a entrada de 2024 casou pela descrição com o refrigerante do domicílio.",
+   "impacto": "3 células de 15203, 15205 e 15206 para 16206.",
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": []
+  },
+  {
+   "id": "p06",
+   "tipo": "MANTER",
+   "titulo": "Fica fora desta onda: 421001 e 433019",
+   "movimentos": [],
+   "celulas_analisadas": [],
+   "confianca": "MEDIA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "O tradutor de 2024 põe 421001 ALIMENTACAO (38006) e 433019 ALIMENTACAO SUBSIDIADA (41006) em Alimentação fora > Almoço e jantar. São despesas de outra natureza (alimentação em pacote de viagem ou desconto em folha) e seguem as decisões das outras edições.",
+   "motivo_ia": "Registro da divergência com o IBGE; mudar exigiria rever as seis edições.",
+   "impacto": "nenhuma mudança.",
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [
+    "2027-01-01_arthurwelle_alimentacao-fora-subgrupos#q1"
+   ]
+  }
+ ]
+}

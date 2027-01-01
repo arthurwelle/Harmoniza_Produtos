@@ -4,7 +4,7 @@ g:01101,g,01101 Arroz,1995,0.4801,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:01101,g,01101 Arroz,2002,0.5997,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:01101,g,01101 Arroz,2008,0.4493,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:01101,g,01101 Arroz,2017,0.2436,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:01101,g,01101 Arroz,2024,0.3495,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:01101,g,01101 Arroz,2024,0.3496,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:01102,g,01102 Milho,1987,0.0423,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:01102,g,01102 Milho,1995,0.0439,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:01102,g,01102 Milho,2002,0.0473,65.6,0.0,0.0,0.0,84.21,0.0,0.0,0,vermelho
@@ -34,7 +34,7 @@ g:01199,g,01199 Outros cereais e amendoim,1995,0.0074,0.0,0.0,0.0,0.0,0.0,0.0,0.
 g:01199,g,01199 Outros cereais e amendoim,2002,0.0048,0.0,42.52,0.0,0.0,0.0,0.0,0.0,0,vermelho
 g:01199,g,01199 Outros cereais e amendoim,2008,0.0085,39.44,0.0,0.0,0.0,42.86,0.0,0.0,0,vermelho
 g:01199,g,01199 Outros cereais e amendoim,2017,0.0192,51.85,0.0,0.0,0.0,40.0,0.0,0.0,0,vermelho
-g:01199,g,01199 Outros cereais e amendoim,2024,0.0216,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:01199,g,01199 Outros cereais e amendoim,2024,0.0228,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:01201,g,01201 Feijão-fradinho,1987,0.0221,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:01201,g,01201 Feijão-fradinho,1995,0.0172,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:01201,g,01201 Feijão-fradinho,2002,0.024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -160,7 +160,7 @@ g:02107,g,02107 Outras hortaliças folhosas e florais,1995,0.027,0.0,0.0,0.0,0.0
 g:02107,g,02107 Outras hortaliças folhosas e florais,2002,0.0211,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:02107,g,02107 Outras hortaliças folhosas e florais,2008,0.0229,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:02107,g,02107 Outras hortaliças folhosas e florais,2017,0.0269,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:02107,g,02107 Outras hortaliças folhosas e florais,2024,0.0305,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:02107,g,02107 Outras hortaliças folhosas e florais,2024,0.0322,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:02201,g,02201 Abóbora,1987,0.0225,2.2,0.0,0.0,0.0,10.34,0.0,0.0,0,amarelo
 g:02201,g,02201 Abóbora,1995,0.023,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:02201,g,02201 Abóbora,2002,0.0195,0.9,0.0,0.0,0.0,6.52,0.0,0.0,0,azul
@@ -232,7 +232,7 @@ g:02212,g,02212 Outras; Maxixe; Azeitona em conserva; Outros feijões,1995,0.047
 g:02212,g,02212 Outras; Maxixe; Azeitona em conserva; Outros feijões,2002,0.0371,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:02212,g,02212 Outras; Maxixe; Azeitona em conserva; Outros feijões,2008,0.0338,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:02212,g,02212 Outras; Maxixe; Azeitona em conserva; Outros feijões,2017,0.0364,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:02212,g,02212 Outras; Maxixe; Azeitona em conserva; Outros feijões,2024,0.0452,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:02212,g,02212 Outras; Maxixe; Azeitona em conserva; Outros feijões,2024,0.0471,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:02301,g,02301 Alho,1987,0.0891,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:02301,g,02301 Alho,1995,0.0451,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:02301,g,02301 Alho,2002,0.0505,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -286,7 +286,7 @@ g:02309,g,02309 Outras hortaliças tuberosas,1995,0.0041,0.0,0.0,0.0,0.0,0.0,0.0
 g:02309,g,02309 Outras hortaliças tuberosas,2002,0.0033,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:02309,g,02309 Outras hortaliças tuberosas,2008,0.0061,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:02309,g,02309 Outras hortaliças tuberosas,2017,0.0087,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:02309,g,02309 Outras hortaliças tuberosas,2024,0.008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:02309,g,02309 Outras hortaliças tuberosas,2024,0.0081,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:03101,g,03101 Abacate,1987,0.0199,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:03101,g,03101 Abacate,1995,0.0076,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:03101,g,03101 Abacate,2002,0.0073,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -394,7 +394,7 @@ g:03118,g,03118 Outras frutas tropicais,1995,0.0284,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
 g:03118,g,03118 Outras frutas tropicais,2002,0.0195,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:03118,g,03118 Outras frutas tropicais,2008,0.0203,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:03118,g,03118 Outras frutas tropicais,2017,0.0208,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:03118,g,03118 Outras frutas tropicais,2024,0.0234,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:03118,g,03118 Outras frutas tropicais,2024,0.0236,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:03119,g,03119 Outras laranjas,1987,0.0031,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:03119,g,03119 Outras laranjas,1995,0.0097,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:03119,g,03119 Outras laranjas,2002,0.037,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -478,7 +478,7 @@ g:05105,g,05105 Outras farinhas,1995,0.0027,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:05105,g,05105 Outras farinhas,2002,0.0015,26.2,0.0,0.0,0.0,23.81,0.0,0.0,0,vermelho
 g:05105,g,05105 Outras farinhas,2008,0.0061,23.38,0.0,0.0,0.0,16.67,0.0,0.0,0,vermelho
 g:05105,g,05105 Outras farinhas,2017,0.0032,1.2,0.0,0.0,0.0,12.5,0.0,0.0,0,amarelo
-g:05105,g,05105 Outras farinhas,2024,0.0045,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:05105,g,05105 Outras farinhas,2024,0.0052,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:05201,g,05201 Amido de milho,1987,0.0112,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:05201,g,05201 Amido de milho,1995,0.0105,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:05201,g,05201 Amido de milho,2002,0.0065,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -526,7 +526,7 @@ g:05303,g,05303 Outras massas,1995,0.0497,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:05303,g,05303 Outras massas,2002,0.0959,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:05303,g,05303 Outras massas,2008,0.0479,0.0,2.2,0.0,0.0,0.0,0.0,0.0,0,amarelo
 g:05303,g,05303 Outras massas,2017,0.0748,0.0,3.64,0.0,0.0,0.0,0.0,0.0,0,amarelo
-g:05303,g,05303 Outras massas,2024,0.1194,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:05303,g,05303 Outras massas,2024,0.1196,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:05304,g,05304 Cuscuz,1987,0.0004,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:05304,g,05304 Cuscuz,1995,0.0003,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:05304,g,05304 Cuscuz,2002,0.0013,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -556,7 +556,7 @@ g:06104,g,06104 Outros pães (exceto doces),1995,0.0691,0.0,0.0,0.0,0.0,0.0,11.1
 g:06104,g,06104 Outros pães (exceto doces),2002,0.0933,0.0,18.31,0.0,0.0,0.0,0.0,0.0,0,vermelho
 g:06104,g,06104 Outros pães (exceto doces),2008,0.1259,1.1,0.0,0.0,0.0,2.2,0.0,0.0,0,amarelo
 g:06104,g,06104 Outros pães (exceto doces),2017,0.1624,1.0,0.0,0.0,0.0,1.94,0.97,0.0,0,azul
-g:06104,g,06104 Outros pães (exceto doces),2024,0.162,0.0,0.0,0.1,0.0,0.0,2.0,0.0,0,azul
+g:06104,g,06104 Outros pães (exceto doces),2024,0.1621,0.0,0.0,0.1,0.0,0.0,1.92,0.0,0,azul
 g:06201,g,06201 Bolos,1987,0.0583,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:06201,g,06201 Bolos,1995,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:06201,g,06201 Bolos,2002,0.0932,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -586,7 +586,7 @@ g:06303,g,06303 Biscoitos e roscas,1995,0.006,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:06303,g,06303 Biscoitos e roscas,2002,0.025,24.82,0.0,0.0,0.0,57.69,0.0,0.0,0,vermelho
 g:06303,g,06303 Biscoitos e roscas,2008,0.0181,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:06303,g,06303 Biscoitos e roscas,2017,0.0256,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:06303,g,06303 Biscoitos e roscas,2024,0.0254,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:06303,g,06303 Biscoitos e roscas,2024,0.0255,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:07101,g,07101 Alcatra,1987,0.4568,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:07101,g,07101 Alcatra,1995,0.2765,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:07101,g,07101 Alcatra,2002,0.1837,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -838,7 +838,7 @@ g:09109,g,09109 Outros pescados de água salgada,1995,0.1166,0.0,0.0,0.0,0.0,0.0
 g:09109,g,09109 Outros pescados de água salgada,2002,0.1167,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:09109,g,09109 Outros pescados de água salgada,2008,0.1024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:09109,g,09109 Outros pescados de água salgada,2017,0.0946,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:09109,g,09109 Outros pescados de água salgada,2024,0.1182,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:09109,g,09109 Outros pescados de água salgada,2024,0.1195,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:09110,g,09110 Sardinha salgada,1987,0.0009,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:09110,g,09110 Sardinha salgada,1995,0.0004,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:09110,g,09110 Sardinha salgada,2002,0.0009,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -910,7 +910,7 @@ g:10202,g,10202 Outros ovos,1995,0.0042,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:10202,g,10202 Outros ovos,2002,0.0024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:10202,g,10202 Outros ovos,2008,0.0023,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:10202,g,10202 Outros ovos,2017,0.0034,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:10202,g,10202 Outros ovos,2024,0.0035,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:10202,g,10202 Outros ovos,2024,0.0038,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:11101,g,11101 Creme de leite,1987,0.0406,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:11101,g,11101 Creme de leite,1995,0.0331,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:11101,g,11101 Creme de leite,2002,0.0362,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -1006,7 +1006,7 @@ g:11304,g,11304 Outros laticínios,1995,0.004,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:11304,g,11304 Outros laticínios,2002,0.0037,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:11304,g,11304 Outros laticínios,2008,0.0054,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:11304,g,11304 Outros laticínios,2017,0.0053,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:11304,g,11304 Outros laticínios,2024,0.0119,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:11304,g,11304 Outros laticínios,2024,0.012,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:12101,g,12101 Açúcar cristal,1987,0.1399,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:12101,g,12101 Açúcar cristal,1995,0.0855,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:12101,g,12101 Açúcar cristal,2002,0.1449,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -1102,7 +1102,7 @@ g:13103,g,13103 Outros sais,1995,0.0011,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:13103,g,13103 Outros sais,2002,0.0016,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:13103,g,13103 Outros sais,2008,0.0021,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:13103,g,13103 Outros sais,2017,0.0035,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:13103,g,13103 Outros sais,2024,0.0038,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:13103,g,13103 Outros sais,2024,0.0039,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:13201,g,13201 Caldo de carne em tablete,1987,0.0077,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:13201,g,13201 Caldo de carne em tablete,1995,0.0055,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:13201,g,13201 Caldo de carne em tablete,2002,0.0092,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -1162,7 +1162,7 @@ g:13210,g,13210 Outros condimentos,1995,0.038,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:13210,g,13210 Outros condimentos,2002,0.0487,4.72,2.48,0.0,0.0,12.03,0.0,0.0,0,amarelo
 g:13210,g,13210 Outros condimentos,2008,0.0498,0.0,2.54,0.0,0.0,0.0,0.0,0.0,0,amarelo
 g:13210,g,13210 Outros condimentos,2017,0.0605,0.1,2.37,0.0,0.0,1.43,0.0,0.0,0,amarelo
-g:13210,g,13210 Outros condimentos,2024,0.0729,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:13210,g,13210 Outros condimentos,2024,0.0732,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:13211,g,13211 Outros vinagres,1987,0.0003,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:13211,g,13211 Outros vinagres,1995,0.0003,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:13211,g,13211 Outros vinagres,2002,0.0069,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -1192,7 +1192,7 @@ g:14104,g,14104 Outros óleos,1995,0.0155,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:14104,g,14104 Outros óleos,2002,0.0351,0.0,40.19,0.0,0.0,0.0,0.0,0.0,0,vermelho
 g:14104,g,14104 Outros óleos,2008,0.0217,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:14104,g,14104 Outros óleos,2017,0.0196,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:14104,g,14104 Outros óleos,2024,0.0182,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:14104,g,14104 Outros óleos,2024,0.0187,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:14201,g,14201 Margarina vegetal,1987,0.1247,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:14201,g,14201 Margarina vegetal,1995,0.1148,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:14201,g,14201 Margarina vegetal,2002,0.1549,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -1228,7 +1228,7 @@ g:15104,g,15104 Outras bebidas alcoólicas,1995,0.0532,0.0,0.0,0.0,0.0,0.0,0.0,0
 g:15104,g,15104 Outras bebidas alcoólicas,2002,0.0394,0.0,4.12,0.0,0.0,0.0,0.0,0.0,0,amarelo
 g:15104,g,15104 Outras bebidas alcoólicas,2008,0.0304,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15104,g,15104 Outras bebidas alcoólicas,2017,0.0577,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:15104,g,15104 Outras bebidas alcoólicas,2024,0.0466,0.0,0.0,3.3,0.0,0.0,3.45,0.0,0,azul
+g:15104,g,15104 Outras bebidas alcoólicas,2024,0.0466,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15201,g,15201 Água mineral,1987,0.0139,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15201,g,15201 Água mineral,1995,0.018,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15201,g,15201 Água mineral,2002,0.0609,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -1246,7 +1246,7 @@ g:15203,g,15203 Refrigerante de guaraná,1995,0.1158,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 g:15203,g,15203 Refrigerante de guaraná,2002,0.1018,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15203,g,15203 Refrigerante de guaraná,2008,0.0809,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15203,g,15203 Refrigerante de guaraná,2017,0.0618,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:15203,g,15203 Refrigerante de guaraná,2024,0.0605,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:15203,g,15203 Refrigerante de guaraná,2024,0.0594,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15204,g,15204 Refrigerante de laranja,1987,0.0194,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15204,g,15204 Refrigerante de laranja,1995,0.0322,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15204,g,15204 Refrigerante de laranja,2002,0.0227,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -1264,7 +1264,7 @@ g:15206,g,15206 Outros refrigerantes e bebidas energéticas,1995,0.0676,0.0,0.0,
 g:15206,g,15206 Outros refrigerantes e bebidas energéticas,2002,0.1054,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15206,g,15206 Outros refrigerantes e bebidas energéticas,2008,0.0697,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15206,g,15206 Outros refrigerantes e bebidas energéticas,2017,0.0513,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:15206,g,15206 Outros refrigerantes e bebidas energéticas,2024,0.0708,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:15206,g,15206 Outros refrigerantes e bebidas energéticas,2024,0.0726,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15207,g,15207 Suco de fruta em pó,1987,0.0291,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15207,g,15207 Suco de fruta em pó,1995,0.0316,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15207,g,15207 Suco de fruta em pó,2002,0.0528,100.0,0.0,0.0,0.0,100.0,0.0,0.0,0,vermelho
@@ -1282,7 +1282,7 @@ g:15209,g,15209 Outras bebidas não alcoólicas,1995,0.0028,0.0,0.0,0.0,0.0,0.0,
 g:15209,g,15209 Outras bebidas não alcoólicas,2002,0.0042,0.0,16.59,0.0,0.0,0.0,0.0,0.0,0,vermelho
 g:15209,g,15209 Outras bebidas não alcoólicas,2008,0.0355,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15209,g,15209 Outras bebidas não alcoólicas,2017,0.0192,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:15209,g,15209 Outras bebidas não alcoólicas,2024,0.0416,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:15209,g,15209 Outras bebidas não alcoólicas,2024,0.0426,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15210,g,15210 Agua de coco,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15210,g,15210 Agua de coco,1995,0.0006,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15210,g,15210 Agua de coco,2002,0.0036,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -1306,7 +1306,7 @@ g:15301,g,15301 Café moído,1995,0.3076,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15301,g,15301 Café moído,2002,0.211,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15301,g,15301 Café moído,2008,0.222,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15301,g,15301 Café moído,2017,0.2382,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:15301,g,15301 Café moído,2024,0.4929,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:15301,g,15301 Café moído,2024,0.494,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15302,g,15302 Café solúvel,1987,0.0257,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15302,g,15302 Café solúvel,1995,0.032,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:15302,g,15302 Café solúvel,2002,0.0325,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -1354,13 +1354,13 @@ g:16103,g,16103 Outros produtos alimentícios,1995,0.0621,0.0,0.0,0.0,0.0,0.0,0.
 g:16103,g,16103 Outros produtos alimentícios,2002,0.5932,0.6,0.29,0.0,0.0,14.29,0.0,0.0,0,azul
 g:16103,g,16103 Outros produtos alimentícios,2008,0.8251,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16103,g,16103 Outros produtos alimentícios,2017,1.1459,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:16103,g,16103 Outros produtos alimentícios,2024,0.0459,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16103,g,16103 Outros produtos alimentícios,2024,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16104,g,16104 Refeição pronta,1987,0.1399,76.78,0.17,0.0,0.0,9.52,0.0,0.0,0,vermelho
 g:16104,g,16104 Refeição pronta,1995,0.2006,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16104,g,16104 Refeição pronta,2002,0.2203,7.33,1.23,0.0,0.0,6.5,0.0,0.0,0,vermelho
 g:16104,g,16104 Refeição pronta,2008,0.2234,2.21,0.0,0.0,0.0,4.32,0.0,0.0,0,amarelo
 g:16104,g,16104 Refeição pronta,2017,0.2341,2.51,0.0,0.0,0.0,3.87,0.0,0.0,0,amarelo
-g:16104,g,16104 Refeição pronta,2024,0.4459,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16104,g,16104 Refeição pronta,2024,0.4503,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16105,g,16105 Salgadinho,1987,0.0386,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16105,g,16105 Salgadinho,1995,0.0561,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16105,g,16105 Salgadinho,2002,0.0422,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -1432,31 +1432,31 @@ g:16204,g,"16204 Café, leite e chocolate",1995,0.0969,0.0,0.0,0.0,0.0,0.0,0.0,0
 g:16204,g,"16204 Café, leite e chocolate",2002,0.1271,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16204,g,"16204 Café, leite e chocolate",2008,0.0921,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16204,g,"16204 Café, leite e chocolate",2017,0.0718,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:16204,g,"16204 Café, leite e chocolate",2024,0.0823,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16204,g,"16204 Café, leite e chocolate",2024,0.0813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16205,g,"16205 Sanduíches, salgados e lanches",1987,0.7231,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16205,g,"16205 Sanduíches, salgados e lanches",1995,0.8987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16205,g,"16205 Sanduíches, salgados e lanches",2002,0.8051,39.6,0.91,0.0,0.0,50.6,0.0,0.0,0,vermelho
 g:16205,g,"16205 Sanduíches, salgados e lanches",2008,1.0417,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16205,g,"16205 Sanduíches, salgados e lanches",2017,0.7959,0.0,0.0,0.0,0.0,7.53,0.0,0.0,0,azul
-g:16205,g,"16205 Sanduíches, salgados e lanches",2024,1.1321,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16205,g,"16205 Sanduíches, salgados e lanches",2024,1.1326,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",1987,0.4086,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",1995,0.3926,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",2002,0.5446,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",2008,0.314,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",2017,0.1464,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",2024,0.214,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",2024,0.2121,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",1987,0.7538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",1995,0.6631,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",2002,0.6306,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",2008,0.3763,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",2017,0.2437,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",2024,0.2527,0.0,0.0,0.0,0.6,0.0,0.0,0.0,0,azul
+g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",2024,0.2527,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",1987,0.4159,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",1995,0.2968,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",2002,0.3578,8.22,9.59,0.0,0.0,6.45,0.0,0.0,0,vermelho
 g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",2008,0.2539,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",2017,0.1898,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",2024,0.326,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",2024,0.3077,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:31001,g,31001 Aluguel,1987,3.2628,0.0,0.0,0.0,0.0,0.0,0.0,85.7,0,azul
 g:31001,g,31001 Aluguel,1995,5.3609,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:31001,g,31001 Aluguel,2002,2.6432,0.0,0.0,0.0,0.0,0.0,0.0,94.4,0,azul
@@ -2122,13 +2122,13 @@ n1:1. Cereais e leguminosas,n1,1. Cereais e leguminosas,1995,0.8242,0.0,0.0,0.0,
 n1:1. Cereais e leguminosas,n1,1. Cereais e leguminosas,2002,1.0203,0.0,0.16,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:1. Cereais e leguminosas,n1,1. Cereais e leguminosas,2008,0.7878,0.42,0.0,0.0,0.0,1.85,0.0,0.0,0,azul
 n1:1. Cereais e leguminosas,n1,1. Cereais e leguminosas,2017,0.4468,2.23,0.0,0.0,0.0,1.81,0.0,0.0,0,amarelo
-n1:1. Cereais e leguminosas,n1,1. Cereais e leguminosas,2024,0.6143,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n1:1. Cereais e leguminosas,n1,1. Cereais e leguminosas,2024,0.6157,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:10. Aves e ovos,n1,10. Aves e ovos,1987,1.2303,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:10. Aves e ovos,n1,10. Aves e ovos,1995,0.9693,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:10. Aves e ovos,n1,10. Aves e ovos,2002,1.0193,0.0,1.56,0.0,0.0,0.0,0.0,0.0,0,amarelo
 n1:10. Aves e ovos,n1,10. Aves e ovos,2008,0.8551,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:10. Aves e ovos,n1,10. Aves e ovos,2017,0.7992,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n1:10. Aves e ovos,n1,10. Aves e ovos,2024,1.2953,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n1:10. Aves e ovos,n1,10. Aves e ovos,2024,1.2956,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:11. Laticínios,n1,11. Laticínios,1987,2.5055,0.03,0.0,0.0,0.0,4.0,0.0,0.0,0,azul
 n1:11. Laticínios,n1,11. Laticínios,1995,2.0324,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:11. Laticínios,n1,11. Laticínios,2002,1.8259,2.94,0.02,0.0,0.0,2.94,0.0,0.0,0,amarelo
@@ -2146,37 +2146,37 @@ n1:13. Sais e condimentos,n1,13. Sais e condimentos,1995,0.2631,0.0,0.0,0.0,0.0,
 n1:13. Sais e condimentos,n1,13. Sais e condimentos,2002,0.3006,0.0,0.41,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:13. Sais e condimentos,n1,13. Sais e condimentos,2008,0.2403,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:13. Sais e condimentos,n1,13. Sais e condimentos,2017,0.2252,0.03,0.0,0.0,0.0,0.94,0.0,0.0,0,azul
-n1:13. Sais e condimentos,n1,13. Sais e condimentos,2024,0.2845,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n1:13. Sais e condimentos,n1,13. Sais e condimentos,2024,0.2849,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:14. Óleos e gorduras,n1,14. Óleos e gorduras,1987,0.4915,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:14. Óleos e gorduras,n1,14. Óleos e gorduras,1995,0.3592,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:14. Óleos e gorduras,n1,14. Óleos e gorduras,2002,0.5322,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:14. Óleos e gorduras,n1,14. Óleos e gorduras,2008,0.3705,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:14. Óleos e gorduras,n1,14. Óleos e gorduras,2017,0.2639,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n1:14. Óleos e gorduras,n1,14. Óleos e gorduras,2024,0.3576,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n1:14. Óleos e gorduras,n1,14. Óleos e gorduras,2024,0.3581,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:15. Bebidas e infusões,n1,15. Bebidas e infusões,1987,1.214,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:15. Bebidas e infusões,n1,15. Bebidas e infusões,1995,1.4839,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:15. Bebidas e infusões,n1,15. Bebidas e infusões,2002,1.331,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:15. Bebidas e infusões,n1,15. Bebidas e infusões,2008,1.2917,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:15. Bebidas e infusões,n1,15. Bebidas e infusões,2017,1.351,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n1:15. Bebidas e infusões,n1,15. Bebidas e infusões,2024,1.7496,0.0,0.0,0.09,0.0,0.0,0.4,0.0,0,azul
+n1:15. Bebidas e infusões,n1,15. Bebidas e infusões,2024,1.7523,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:16. Outros produtos,n1,16. Outros produtos,1987,4.9001,2.19,0.11,0.0,0.0,1.91,0.0,0.0,0,amarelo
 n1:16. Outros produtos,n1,16. Outros produtos,1995,5.4326,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:16. Outros produtos,n1,16. Outros produtos,2002,6.5015,0.3,0.12,0.0,0.0,3.33,0.0,0.0,0,azul
 n1:16. Outros produtos,n1,16. Outros produtos,2008,7.8775,0.08,0.0,0.0,0.0,1.44,0.0,0.0,0,azul
 n1:16. Outros produtos,n1,16. Outros produtos,2017,6.6057,0.09,0.0,0.0,0.0,1.56,0.0,0.0,0,azul
-n1:16. Outros produtos,n1,16. Outros produtos,2024,7.0179,0.0,0.0,0.0,0.02,0.0,0.0,0.0,0,azul
+n1:16. Outros produtos,n1,16. Outros produtos,2024,7.0057,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:2. Hortaliças,n1,2. Hortaliças,1987,1.0141,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:2. Hortaliças,n1,2. Hortaliças,1995,0.8535,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:2. Hortaliças,n1,2. Hortaliças,2002,0.7267,0.53,0.0,0.0,0.0,1.26,0.0,0.0,0,azul
 n1:2. Hortaliças,n1,2. Hortaliças,2008,0.6781,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:2. Hortaliças,n1,2. Hortaliças,2017,0.696,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n1:2. Hortaliças,n1,2. Hortaliças,2024,0.8932,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n1:2. Hortaliças,n1,2. Hortaliças,2024,0.8969,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:3. Frutas,n1,3. Frutas,1987,1.2007,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:3. Frutas,n1,3. Frutas,1995,0.9465,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:3. Frutas,n1,3. Frutas,2002,0.6983,2.68,0.0,0.0,0.0,6.72,0.0,0.0,0,amarelo
 n1:3. Frutas,n1,3. Frutas,2008,0.6542,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:3. Frutas,n1,3. Frutas,2017,0.6823,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n1:3. Frutas,n1,3. Frutas,2024,0.9501,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n1:3. Frutas,n1,3. Frutas,2024,0.9504,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:31. Servicos_e_taxas,n1,31. Servicos_e_taxas,1987,8.1378,0.0,0.0,0.0,0.0,0.0,0.0,69.0,0,azul
 n1:31. Servicos_e_taxas,n1,31. Servicos_e_taxas,1995,14.0364,0.0,0.0,0.0,0.0,0.0,0.0,70.7,0,azul
 n1:31. Servicos_e_taxas,n1,31. Servicos_e_taxas,2002,15.1447,0.0,0.12,0.0,0.0,0.0,2.48,82.6,0,azul
@@ -2296,13 +2296,13 @@ n1:49. Rendimento_nao_monetario,n1,49. Rendimento_nao_monetario,2024,0.0,0.0,0.0
 "n1:5. Farinhas, féculas e massas",n1,"5. Farinhas, féculas e massas",2002,0.6286,3.62,0.08,0.0,0.0,8.53,0.0,0.0,0,amarelo
 "n1:5. Farinhas, féculas e massas",n1,"5. Farinhas, féculas e massas",2008,0.4513,0.24,0.32,0.0,0.0,3.61,0.0,0.0,0,azul
 "n1:5. Farinhas, féculas e massas",n1,"5. Farinhas, féculas e massas",2017,0.3624,0.3,0.8,0.0,0.0,3.3,0.0,0.0,0,azul
-"n1:5. Farinhas, féculas e massas",n1,"5. Farinhas, féculas e massas",2024,0.4541,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+"n1:5. Farinhas, féculas e massas",n1,"5. Farinhas, féculas e massas",2024,0.455,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:6. Panificados,n1,6. Panificados,1987,1.543,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:6. Panificados,n1,6. Panificados,1995,1.7054,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:6. Panificados,n1,6. Panificados,2002,1.8326,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:6. Panificados,n1,6. Panificados,2008,1.5199,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:6. Panificados,n1,6. Panificados,2017,1.2716,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n1:6. Panificados,n1,6. Panificados,2024,1.3915,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n1:6. Panificados,n1,6. Panificados,2024,1.3918,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:7. Carnes,n1,7. Carnes,1987,3.4927,0.01,0.0,0.0,0.0,0.69,0.0,0.0,0,azul
 n1:7. Carnes,n1,7. Carnes,1995,2.356,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:7. Carnes,n1,7. Carnes,2002,2.1237,0.61,0.01,0.0,0.0,2.64,0.0,0.0,0,azul
@@ -2320,13 +2320,13 @@ n1:9. Pescados,n1,9. Pescados,1995,0.2795,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:9. Pescados,n1,9. Pescados,2002,0.3208,0.74,0.0,0.0,0.0,0.26,0.0,0.0,0,azul
 n1:9. Pescados,n1,9. Pescados,2008,0.2767,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:9. Pescados,n1,9. Pescados,2017,0.2385,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n1:9. Pescados,n1,9. Pescados,2024,0.268,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n1:9. Pescados,n1,9. Pescados,2024,0.2692,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:1. Cereais e leguminosas|1.1 Cereais,n2,1.1 Cereais,1987,0.7694,0.01,0.18,0.0,0.0,6.98,0.0,0.0,0,azul
 n2:1. Cereais e leguminosas|1.1 Cereais,n2,1.1 Cereais,1995,0.5328,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:1. Cereais e leguminosas|1.1 Cereais,n2,1.1 Cereais,2002,0.654,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:1. Cereais e leguminosas|1.1 Cereais,n2,1.1 Cereais,2008,0.4979,0.67,0.0,0.0,0.0,6.06,0.0,0.0,0,azul
 n2:1. Cereais e leguminosas|1.1 Cereais,n2,1.1 Cereais,2017,0.3049,3.27,0.0,0.0,0.0,5.77,0.0,0.0,0,amarelo
-n2:1. Cereais e leguminosas|1.1 Cereais,n2,1.1 Cereais,2024,0.4305,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:1. Cereais e leguminosas|1.1 Cereais,n2,1.1 Cereais,2024,0.4318,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:1. Cereais e leguminosas|1.2 Leguminosas,n2,1.2 Leguminosas,1987,0.4468,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:1. Cereais e leguminosas|1.2 Leguminosas,n2,1.2 Leguminosas,1995,0.2915,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:1. Cereais e leguminosas|1.2 Leguminosas,n2,1.2 Leguminosas,2002,0.3663,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -2344,7 +2344,7 @@ n2:10. Aves e ovos|10.2 Ovos,n2,10.2 Ovos,1995,0.1869,0.0,0.0,0.0,0.0,0.0,0.0,0.
 n2:10. Aves e ovos|10.2 Ovos,n2,10.2 Ovos,2002,0.1868,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:10. Aves e ovos|10.2 Ovos,n2,10.2 Ovos,2008,0.1418,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:10. Aves e ovos|10.2 Ovos,n2,10.2 Ovos,2017,0.1815,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:10. Aves e ovos|10.2 Ovos,n2,10.2 Ovos,2024,0.3742,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:10. Aves e ovos|10.2 Ovos,n2,10.2 Ovos,2024,0.3745,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:11. Laticínios|11.1 Leite e creme de leite,n2,11.1 Leite e creme de leite,1987,1.7889,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:11. Laticínios|11.1 Leite e creme de leite,n2,11.1 Leite e creme de leite,1995,1.3573,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:11. Laticínios|11.1 Leite e creme de leite,n2,11.1 Leite e creme de leite,2002,1.1572,4.64,0.0,0.0,0.0,6.78,0.0,0.0,0,amarelo
@@ -2386,19 +2386,19 @@ n2:13. Sais e condimentos|13.1 Sais,n2,13.1 Sais,1995,0.0219,0.0,0.0,0.0,0.0,0.0
 n2:13. Sais e condimentos|13.1 Sais,n2,13.1 Sais,2002,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:13. Sais e condimentos|13.1 Sais,n2,13.1 Sais,2008,0.0186,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:13. Sais e condimentos|13.1 Sais,n2,13.1 Sais,2017,0.0156,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:13. Sais e condimentos|13.1 Sais,n2,13.1 Sais,2024,0.0207,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:13. Sais e condimentos|13.1 Sais,n2,13.1 Sais,2024,0.0208,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:13. Sais e condimentos|13.2 Condimentos,n2,13.2 Condimentos,1987,0.3149,0.02,0.0,0.0,0.0,1.57,0.0,0.0,0,azul
 n2:13. Sais e condimentos|13.2 Condimentos,n2,13.2 Condimentos,1995,0.2412,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:13. Sais e condimentos|13.2 Condimentos,n2,13.2 Condimentos,2002,0.2805,0.0,0.44,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:13. Sais e condimentos|13.2 Condimentos,n2,13.2 Condimentos,2008,0.2217,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:13. Sais e condimentos|13.2 Condimentos,n2,13.2 Condimentos,2017,0.2096,0.03,0.0,0.0,0.0,1.01,0.0,0.0,0,azul
-n2:13. Sais e condimentos|13.2 Condimentos,n2,13.2 Condimentos,2024,0.2638,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:13. Sais e condimentos|13.2 Condimentos,n2,13.2 Condimentos,2024,0.2641,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:14. Óleos e gorduras|14.1 Óleos,n2,14.1 Óleos,1987,0.358,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:14. Óleos e gorduras|14.1 Óleos,n2,14.1 Óleos,1995,0.2431,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:14. Óleos e gorduras|14.1 Óleos,n2,14.1 Óleos,2002,0.376,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:14. Óleos e gorduras|14.1 Óleos,n2,14.1 Óleos,2008,0.2473,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:14. Óleos e gorduras|14.1 Óleos,n2,14.1 Óleos,2017,0.1879,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:14. Óleos e gorduras|14.1 Óleos,n2,14.1 Óleos,2024,0.2713,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:14. Óleos e gorduras|14.1 Óleos,n2,14.1 Óleos,2024,0.2718,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:14. Óleos e gorduras|14.2 Gorduras,n2,14.2 Gorduras,1987,0.1335,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:14. Óleos e gorduras|14.2 Gorduras,n2,14.2 Gorduras,1995,0.1162,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:14. Óleos e gorduras|14.2 Gorduras,n2,14.2 Gorduras,2002,0.1562,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -2410,19 +2410,19 @@ n2:15. Bebidas e infusões|15.1 Bebidas alcoólicas,n2,15.1 Bebidas alcoólicas,
 n2:15. Bebidas e infusões|15.1 Bebidas alcoólicas,n2,15.1 Bebidas alcoólicas,2002,0.3609,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.1 Bebidas alcoólicas,n2,15.1 Bebidas alcoólicas,2008,0.3482,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.1 Bebidas alcoólicas,n2,15.1 Bebidas alcoólicas,2017,0.4494,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:15. Bebidas e infusões|15.1 Bebidas alcoólicas,n2,15.1 Bebidas alcoólicas,2024,0.4139,0.0,0.0,0.37,0.0,0.0,1.85,0.0,0,azul
+n2:15. Bebidas e infusões|15.1 Bebidas alcoólicas,n2,15.1 Bebidas alcoólicas,2024,0.4139,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.2 Bebidas não alcoólicas,n2,15.2 Bebidas não alcoólicas,1987,0.422,0.0,1.53,0.0,0.0,0.0,0.0,0.0,0,amarelo
 n2:15. Bebidas e infusões|15.2 Bebidas não alcoólicas,n2,15.2 Bebidas não alcoólicas,1995,0.6944,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.2 Bebidas não alcoólicas,n2,15.2 Bebidas não alcoólicas,2002,0.6915,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.2 Bebidas não alcoólicas,n2,15.2 Bebidas não alcoólicas,2008,0.6703,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.2 Bebidas não alcoólicas,n2,15.2 Bebidas não alcoólicas,2017,0.5918,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:15. Bebidas e infusões|15.2 Bebidas não alcoólicas,n2,15.2 Bebidas não alcoólicas,2024,0.7465,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:15. Bebidas e infusões|15.2 Bebidas não alcoólicas,n2,15.2 Bebidas não alcoólicas,2024,0.7482,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.3 Cafés,n2,15.3 Cafés,1987,0.3812,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.3 Cafés,n2,15.3 Cafés,1995,0.3399,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.3 Cafés,n2,15.3 Cafés,2002,0.244,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.3 Cafés,n2,15.3 Cafés,2008,0.2492,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.3 Cafés,n2,15.3 Cafés,2017,0.2662,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:15. Bebidas e infusões|15.3 Cafés,n2,15.3 Cafés,2024,0.5481,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:15. Bebidas e infusões|15.3 Cafés,n2,15.3 Cafés,2024,0.5492,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.4 Chás,n2,15.4 Chás,1987,0.0298,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.4 Chás,n2,15.4 Chás,1995,0.0243,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:15. Bebidas e infusões|15.4 Chás,n2,15.4 Chás,2002,0.0346,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -2434,37 +2434,37 @@ n2:16. Outros produtos|16.1 Outros produtos,n2,16.1 Outros produtos,1995,0.5284,
 n2:16. Outros produtos|16.1 Outros produtos,n2,16.1 Outros produtos,2002,1.0747,1.83,0.74,0.0,0.0,6.72,0.0,0.0,0,amarelo
 n2:16. Outros produtos|16.1 Outros produtos,n2,16.1 Outros produtos,2008,1.3362,0.45,0.0,0.0,0.0,3.16,0.0,0.0,0,azul
 n2:16. Outros produtos|16.1 Outros produtos,n2,16.1 Outros produtos,2017,1.6897,0.37,0.0,0.0,0.0,2.84,0.0,0.0,0,azul
-n2:16. Outros produtos|16.1 Outros produtos,n2,16.1 Outros produtos,2024,0.8095,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:16. Outros produtos|16.1 Outros produtos,n2,16.1 Outros produtos,2024,0.8179,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,1987,4.2886,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,1995,4.9042,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2002,5.4268,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2008,6.5412,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2017,4.916,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2024,6.2084,0.0,0.0,0.0,0.02,0.0,0.0,0.0,0,azul
+n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2024,6.1878,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.1 Hortaliças folhosas e florais,n2,2.1 Hortaliças folhosas e florais,1987,0.1846,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.1 Hortaliças folhosas e florais,n2,2.1 Hortaliças folhosas e florais,1995,0.1608,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.1 Hortaliças folhosas e florais,n2,2.1 Hortaliças folhosas e florais,2002,0.1459,2.63,0.0,0.0,0.0,3.65,0.0,0.0,0,amarelo
 n2:2. Hortaliças|2.1 Hortaliças folhosas e florais,n2,2.1 Hortaliças folhosas e florais,2008,0.1404,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.1 Hortaliças folhosas e florais,n2,2.1 Hortaliças folhosas e florais,2017,0.1514,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:2. Hortaliças|2.1 Hortaliças folhosas e florais,n2,2.1 Hortaliças folhosas e florais,2024,0.1858,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:2. Hortaliças|2.1 Hortaliças folhosas e florais,n2,2.1 Hortaliças folhosas e florais,2024,0.1875,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.2 Hortaliças frutosas,n2,2.2 Hortaliças frutosas,1987,0.4484,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.2 Hortaliças frutosas,n2,2.2 Hortaliças frutosas,1995,0.3673,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.2 Hortaliças frutosas,n2,2.2 Hortaliças frutosas,2002,0.3045,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.2 Hortaliças frutosas,n2,2.2 Hortaliças frutosas,2008,0.3035,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.2 Hortaliças frutosas,n2,2.2 Hortaliças frutosas,2017,0.304,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:2. Hortaliças|2.2 Hortaliças frutosas,n2,2.2 Hortaliças frutosas,2024,0.3787,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:2. Hortaliças|2.2 Hortaliças frutosas,n2,2.2 Hortaliças frutosas,2024,0.3806,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.3 Hortaliças tuberosas e outras,n2,2.3 Hortaliças tuberosas e outras,1987,0.381,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.3 Hortaliças tuberosas e outras,n2,2.3 Hortaliças tuberosas e outras,1995,0.3254,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.3 Hortaliças tuberosas e outras,n2,2.3 Hortaliças tuberosas e outras,2002,0.2763,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.3 Hortaliças tuberosas e outras,n2,2.3 Hortaliças tuberosas e outras,2008,0.2342,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.3 Hortaliças tuberosas e outras,n2,2.3 Hortaliças tuberosas e outras,2017,0.2405,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:2. Hortaliças|2.3 Hortaliças tuberosas e outras,n2,2.3 Hortaliças tuberosas e outras,2024,0.3287,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:2. Hortaliças|2.3 Hortaliças tuberosas e outras,n2,2.3 Hortaliças tuberosas e outras,2024,0.3288,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:3. Frutas|3.1 Frutas de clima tropical,n2,3.1 Frutas de clima tropical,1987,0.8306,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:3. Frutas|3.1 Frutas de clima tropical,n2,3.1 Frutas de clima tropical,1995,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:3. Frutas|3.1 Frutas de clima tropical,n2,3.1 Frutas de clima tropical,2002,0.4821,2.48,0.0,0.0,0.0,6.53,0.0,0.0,0,amarelo
 n2:3. Frutas|3.1 Frutas de clima tropical,n2,3.1 Frutas de clima tropical,2008,0.4594,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:3. Frutas|3.1 Frutas de clima tropical,n2,3.1 Frutas de clima tropical,2017,0.4923,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:3. Frutas|3.1 Frutas de clima tropical,n2,3.1 Frutas de clima tropical,2024,0.6418,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:3. Frutas|3.1 Frutas de clima tropical,n2,3.1 Frutas de clima tropical,2024,0.642,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:3. Frutas|3.2 Frutas de clima temperado,n2,3.2 Frutas de clima temperado,1987,0.3701,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:3. Frutas|3.2 Frutas de clima temperado,n2,3.2 Frutas de clima temperado,1995,0.3464,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:3. Frutas|3.2 Frutas de clima temperado,n2,3.2 Frutas de clima temperado,2002,0.2163,3.11,0.0,0.0,0.0,7.79,0.0,0.0,0,amarelo
@@ -2590,7 +2590,7 @@ n2:49. Rendimento_nao_monetario|Rendimento_nao_monetario,n2,Rendimento_nao_monet
 "n2:5. Farinhas, féculas e massas|5.1 Farinhas",n2,5.1 Farinhas,2002,0.1887,19.79,0.27,0.0,0.0,37.31,0.0,0.0,0,vermelho
 "n2:5. Farinhas, féculas e massas|5.1 Farinhas",n2,5.1 Farinhas,2008,0.12,0.91,0.3,0.0,0.0,13.33,0.0,0.0,0,azul
 "n2:5. Farinhas, féculas e massas|5.1 Farinhas",n2,5.1 Farinhas,2017,0.0738,1.48,0.14,0.0,0.0,12.35,0.0,0.0,0,amarelo
-"n2:5. Farinhas, féculas e massas|5.1 Farinhas",n2,5.1 Farinhas,2024,0.0665,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+"n2:5. Farinhas, féculas e massas|5.1 Farinhas",n2,5.1 Farinhas,2024,0.0672,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 "n2:5. Farinhas, féculas e massas|5.2 Féculas",n2,5.2 Féculas,1987,0.1128,55.81,7.6,0.0,0.0,30.91,1.82,0.0,0,vermelho
 "n2:5. Farinhas, féculas e massas|5.2 Féculas",n2,5.2 Féculas,1995,0.0907,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 "n2:5. Farinhas, féculas e massas|5.2 Féculas",n2,5.2 Féculas,2002,0.0944,0.0,8.68,0.0,0.0,0.0,0.0,0.0,0,vermelho
@@ -2602,13 +2602,13 @@ n2:49. Rendimento_nao_monetario|Rendimento_nao_monetario,n2,Rendimento_nao_monet
 "n2:5. Farinhas, féculas e massas|5.3 Massas",n2,5.3 Massas,2002,0.3456,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 "n2:5. Farinhas, féculas e massas|5.3 Massas",n2,5.3 Massas,2008,0.2411,0.0,0.44,0.0,0.0,0.0,0.0,0.0,0,azul
 "n2:5. Farinhas, féculas e massas|5.3 Massas",n2,5.3 Massas,2017,0.1945,0.0,1.43,0.0,0.0,0.0,0.0,0.0,0,amarelo
-"n2:5. Farinhas, féculas e massas|5.3 Massas",n2,5.3 Massas,2024,0.2791,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+"n2:5. Farinhas, féculas e massas|5.3 Massas",n2,5.3 Massas,2024,0.2792,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:6. Panificados|6.1 Pães,n2,6.1 Pães,1987,1.133,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:6. Panificados|6.1 Pães,n2,6.1 Pães,1995,1.2811,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:6. Panificados|6.1 Pães,n2,6.1 Pães,2002,1.319,0.0,0.35,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:6. Panificados|6.1 Pães,n2,6.1 Pães,2008,1.0742,6.71,0.0,0.0,0.0,14.5,0.0,0.0,0,vermelho
 n2:6. Panificados|6.1 Pães,n2,6.1 Pães,2017,0.8464,8.18,0.0,0.0,0.0,14.16,0.0,0.0,0,vermelho
-n2:6. Panificados|6.1 Pães,n2,6.1 Pães,2024,0.8784,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:6. Panificados|6.1 Pães,n2,6.1 Pães,2024,0.8785,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:6. Panificados|6.2 Bolos,n2,6.2 Bolos,1987,0.0736,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:6. Panificados|6.2 Bolos,n2,6.2 Bolos,1995,0.0742,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:6. Panificados|6.2 Bolos,n2,6.2 Bolos,2002,0.1112,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
@@ -2620,7 +2620,7 @@ n2:6. Panificados|6.2 Bolos,n2,6.2 Bolos,2024,0.1504,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 "n2:6. Panificados|6.3 Biscoitos, roscas, etc.",n2,"6.3 Biscoitos, roscas, etc.",2002,0.4023,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 "n2:6. Panificados|6.3 Biscoitos, roscas, etc.",n2,"6.3 Biscoitos, roscas, etc.",2008,0.3388,0.0,0.44,0.0,0.0,0.0,0.0,0.0,0,azul
 "n2:6. Panificados|6.3 Biscoitos, roscas, etc.",n2,"6.3 Biscoitos, roscas, etc.",2017,0.3125,0.0,0.45,0.0,0.0,0.0,0.0,0.0,0,azul
-"n2:6. Panificados|6.3 Biscoitos, roscas, etc.",n2,"6.3 Biscoitos, roscas, etc.",2024,0.3628,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+"n2:6. Panificados|6.3 Biscoitos, roscas, etc.",n2,"6.3 Biscoitos, roscas, etc.",2024,0.3629,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:7. Carnes|7.1 Carnes bovinas de primeira,n2,7.1 Carnes bovinas de primeira,1987,1.6973,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:7. Carnes|7.1 Carnes bovinas de primeira,n2,7.1 Carnes bovinas de primeira,1995,1.0837,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:7. Carnes|7.1 Carnes bovinas de primeira,n2,7.1 Carnes bovinas de primeira,2002,0.8455,3.48,0.0,0.0,0.0,6.67,0.0,0.0,0,amarelo
@@ -2668,7 +2668,7 @@ n2:9. Pescados|9.1 Pescados de água salgada,n2,9.1 Pescados de água salgada,19
 n2:9. Pescados|9.1 Pescados de água salgada,n2,9.1 Pescados de água salgada,2002,0.2692,0.88,0.0,0.0,0.0,0.43,0.0,0.0,0,azul
 n2:9. Pescados|9.1 Pescados de água salgada,n2,9.1 Pescados de água salgada,2008,0.2214,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:9. Pescados|9.1 Pescados de água salgada,n2,9.1 Pescados de água salgada,2017,0.1824,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:9. Pescados|9.1 Pescados de água salgada,n2,9.1 Pescados de água salgada,2024,0.2059,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:9. Pescados|9.1 Pescados de água salgada,n2,9.1 Pescados de água salgada,2024,0.2071,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:9. Pescados|9.2 Pescados de água doce e congelados,n2,9.2 Pescados de água doce e congelados,1987,0.0287,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:9. Pescados|9.2 Pescados de água doce e congelados,n2,9.2 Pescados de água doce e congelados,1995,0.0209,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:9. Pescados|9.2 Pescados de água doce e congelados,n2,9.2 Pescados de água doce e congelados,2002,0.0516,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul

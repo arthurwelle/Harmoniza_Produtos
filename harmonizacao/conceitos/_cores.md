@@ -313,7 +313,7 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 15101 Aguardentes | az 0/0/0 | az 0/0/0 | ve 99/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 15102 Cerveja | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 15103 Vinho | ve 100/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 15104 Outras bebidas alcoólicas | az 0/0/0 | az 0/0/0 | am 0/4/0 | az 0/0/0 | az 0/0/0 | az 0/0/3 | 0 |
+| 15104 Outras bebidas alcoólicas | az 0/0/0 | az 0/0/0 | am 0/4/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 15201 Água mineral | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 15202 Refrigerante de cola | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 15203 Refrigerante de guaraná | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -350,7 +350,7 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 16204 Café, leite e chocolate | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 16205 Sanduíches, salgados e lanches | az 0/0/0 | az 0/0/0 | ve 40/1/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 16206 Refrigerantes, sucos e outras bebidas n | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 16207 Cervejas, chopes e outras bebidas alcoó | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/1 | 0 |
+| 16207 Cervejas, chopes e outras bebidas alcoó | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 16208 Outros alimentos fora do domicílio (doc | az 0/0/0 | az 0/0/0 | ve 8/10/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 31001 Aluguel | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
 | 31002 Energia eletrica | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 100 |
