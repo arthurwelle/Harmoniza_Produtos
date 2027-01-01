@@ -463,8 +463,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,16,1655,FORMAS DE BARQUETE,32003,32,,,,~barquete forma
 1987,16,1656,CONJUNTO DE PANELAS DE BARRO,32003,32,,,,~barro conjunto panela
 1987,16,1656,JOGO DE PANELAS DE BARRO,32003,32,,,,~barro jogo panela
-1987,16,1657,BALANÇA DE BANHEIRO,32004,32,,,,~balanca banheiro
-1987,16,1657,BALANÇA PARA PESSOAS,32004,32,,,,~balanca pessoa
+1987,16,1657,BALANÇA DE BANHEIRO,32003,32,,,,~balanca banheiro
+1987,16,1657,BALANÇA PARA PESSOAS,32003,32,,,,~balanca pessoa
 1987,16,1658,FOTOCOPIADORA,32004,32,,,,~fotocopiadora
 1987,16,1659,COLHER DE PEDREIRO,32003,32,,,,~colher pedreiro
 1987,16,1659,DESEMPENADEIRA,32003,32,,,,~desempenadeira
@@ -1677,7 +1677,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,40,4024,GORJETA OU CAIXINHA,41004,41,,,,~caixinha gorjeta
 1987,40,4025,ALBUM DE SELOS,38001,38,colecionismo,38_recreacao:74,,
 1987,40,4025,SELOS (HOBBY),38001,38,colecionismo,38_recreacao:74,,
-1987,40,4026,BATERIA PARA RELOGIO,40006,40,,,,~bateria relogio
+1987,40,4026,BATERIA PARA RELOGIO,32003,32,,,,~bateria relogio
 1987,40,4027,PORTA-JOIAS,32003,32,,,,~joia porta
 1987,40,4028,ENFEITE (LACINHO) DE CABELO PARA CRIANÇA,33006,33,,,,~cabelo crianca enfeite lacinho
 1987,40,4028,FITA (ARRANJO) DE CABELO PARA CRIANÇA,33006,33,,,,~arranjo cabelo crianca fita
@@ -2018,9 +2018,9 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,47,4708,TAXA DE SEGURANÇA (OUTROS IMOVEIS),40005,40,,,,~imovel outro seguranca taxa
 1987,47,4708,"TAXAS (INCENDIO, LIXO, SEGURANÇA, ETC.) (OUTROS IMOVEIS)",40005,40,,,,~imovel incendio lixo outro seguranca taxa
 1987,47,4709,AQUISIÇÃO DE TERRENO PARA SEPULTURA,42002,42,jazigo,42_ativo_passivo:6,,
-1987,47,4710,AQUISIÇÃO DE TITULO DE CLUBE,40005,40,titulo_clube,42_ativo_passivo:8,,
-1987,47,4710,CADEIRA CATIVA (VALOR UNICO OU PARCELAS),40005,40,titulo_clube,42_ativo_passivo:8,,
-1987,47,4710,TITULO DE CLUBE (AQUISIÇÃO),40005,40,titulo_clube,42_ativo_passivo:8,,
+1987,47,4710,AQUISIÇÃO DE TITULO DE CLUBE,42003,42,titulo_clube,42_ativo_passivo:8,,
+1987,47,4710,CADEIRA CATIVA (VALOR UNICO OU PARCELAS),42003,42,titulo_clube,42_ativo_passivo:8,,
+1987,47,4710,TITULO DE CLUBE (AQUISIÇÃO),42003,42,titulo_clube,42_ativo_passivo:8,,
 1987,47,4711,IMPOSTO TERRITORIAL (OUTROS IMOVEIS),41001,41,itr,41_outras_correntes:4,,
 1987,47,4712,ALUGUEL DE TERRENO PARA SEPULTURA,42002,42,jazigo,42_ativo_passivo:6,,
 1987,47,4713,MUDANÇA (OUTROS IMOVEIS),40005,40,,,,~imovel mudanca outro
@@ -2190,9 +2190,9 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,53,5331,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMOVEIS",46001,46,aluguel_imovel_recebido,44_rendas:43,,
 1987,53,5332,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS MOVEIS",46002,46,aluguel_movel_recebido,44_rendas:44,,
 1987,54,5400,DEDUÇÕES DOS RENDIMENTOS HABITUAIS RECEBIDOS,41001,41,deducao_outra,44_rendas:11,,
-1987,54,5401,IMPOSTO DE RENDA RETIDO NA FONTE,47004,47,deducao_imposto_renda,44_rendas:10,,
-1987,54,5402,IMPOSTO DE RENDA ANTECIPADO (CARNET-LEÃO),47004,47,deducao_imposto_renda,44_rendas:10,,
-1987,54,5403,COMPLEMENTAÇÃO DO IMPOSTO DE RENDA (ULTIMO EXERCICIO),47004,47,restituicao_ir,44_rendas:12,,
+1987,54,5401,IMPOSTO DE RENDA RETIDO NA FONTE,41001,41,deducao_imposto_renda,44_rendas:10,,
+1987,54,5402,IMPOSTO DE RENDA ANTECIPADO (CARNET-LEÃO),41001,41,deducao_imposto_renda,44_rendas:10,,
+1987,54,5403,COMPLEMENTAÇÃO DO IMPOSTO DE RENDA (ULTIMO EXERCICIO),41001,41,restituicao_ir,44_rendas:12,,
 1987,54,5404,"CONTRIBUIÇÃO PARA PREVIDENCIA PUBLICA (FEDERAL, IAPAS, ESTADUAL, MUNICIPAL E MILITAR)",41002,41,deducao_outra,44_rendas:11,,
 1987,54,5405,CONTRIBUIÇÃO SINDICAL,41001,41,deducao_outra,44_rendas:11,,
 1987,54,5406,IMPOSTO SOBRE SERVIÇOS (ISS),41001,41,deducao_outra,44_rendas:11,,
@@ -2207,8 +2207,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,55,5507,"PREMIOS OU GANHOS DE JOGOS (LOTO, LOTERIA ESPORTIVA, ETC)",47004,47,jogos_premio,44_rendas:47,,
 1987,55,5508,VENDAS DE AUTOMOVEIS,47001,47,venda_veiculo,44_rendas:58,,
 1987,55,5509,"VENDAS ESPORADICAS DE IMOVEIS, CONSORCIOS, CARNETS, ANIMAIS E OUTROS BENS",47001,47,venda_imovel,44_rendas:57,,
-1987,55,5510,GANHOS COM VIAGENS A TRABALHO,47004,47,diaria_viagem,44_rendas:37,,
-1987,55,5511,SALARIO-FAMILIA,47004,47,salario_familia,44_rendas:35,,
+1987,55,5510,GANHOS COM VIAGENS A TRABALHO,44001,44,diaria_viagem,44_rendas:37,,
+1987,55,5511,SALARIO-FAMILIA,45005,45,salario_familia,44_rendas:35,,
 1987,55,5512,AUXILIO-NATALIDADE,45005,45,auxilio_eventual,44_rendas:26,,
 1987,55,5513,AUXILIO-DOENÇA (PREVIDENCIA PUBLICA),45006,45,beneficio_previdencia_risco,44_rendas:18,,
 1987,55,5514,EMPRESTIMOS,47002,47,emprestimo_recebido,44_rendas:62,,
@@ -2224,7 +2224,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,55,5523,SALARIO-DESEMPREGO,45005,45,seguro_desemprego,44_rendas:24,,
 1987,55,5523,SEGURO-DESEMPREGO,45005,45,seguro_desemprego,44_rendas:24,,
 1987,55,5524,AUXILIO-MATERNIDADE,45005,45,salario_maternidade,44_rendas:19,,
-1987,55,5525,CREDITO-EDUCATIVO,45005,45,emprestimo_recebido,44_rendas:62,,
+1987,55,5525,CREDITO-EDUCATIVO,47002,47,emprestimo_recebido,44_rendas:62,,
 1987,55,5526,AUXILIO-DOENÇA (EMPREGADOR),45006,45,beneficio_previdencia_risco,44_rendas:18,,
 1987,55,5527,AUXILIO-DOENÇA (PREVIDENCIA PRIVADA),45006,45,beneficio_previdencia_risco,44_rendas:18,,
 1987,55,5528,ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA),45006,45,beneficio_previdencia_risco,44_rendas:18,,
@@ -2243,8 +2243,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,55,5539,DINHEIRO ACHADO,47004,47,dinheiro_achado,44_rendas:52,,
 1987,55,5598,AGREGADO,47004,47,agregado,00_geral:3,,
 1987,56,5600,DEDUÇÕES DE OUTROS RENDIMENTOS E RECEITAS,41001,41,deducao_outra,44_rendas:11,,
-1987,56,5601,IMPOSTO DE RENDA RETIDO NA FONTE E ANTECIPADO (CARNET-LEÃO),47004,47,deducao_imposto_renda,44_rendas:10,,
-1987,56,5602,COMPLEMENTAÇÃO DO IMPOSTO DE RENDA (ULTIMO EXERCICIO),47004,47,restituicao_ir,44_rendas:12,,
+1987,56,5601,IMPOSTO DE RENDA RETIDO NA FONTE E ANTECIPADO (CARNET-LEÃO),41001,41,deducao_imposto_renda,44_rendas:10,,
+1987,56,5602,COMPLEMENTAÇÃO DO IMPOSTO DE RENDA (ULTIMO EXERCICIO),41001,41,restituicao_ir,44_rendas:12,,
 1987,63,6300,CEREAIS E LEGUMINOSAS,01199,01,,,,~cereal leguminosa
 1987,63,6301,ARROZ BICA CORRIDA,01101,01,,,,~arroz bica corrida
 1987,63,6301,ARROZ HIBRIDO,01101,01,,,,~arroz hibrido
@@ -3222,14 +3222,14 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,66,6620,LIMÃO ROSA,03111,03,,,,~limao rosa
 1987,66,6620,LIMÃO SILVESTRE,03111,03,,,,~limao silvestre
 1987,66,6620,LIMÃO TAITI,03111,03,,,,~limao taiti
-1987,66,6621,LARANJA SANGUINEA (LIMÃO GALEGO),03118,03,,,,~galego laranja limao sanguinea
-1987,66,6621,LIMÃO BALÃO,03118,03,,,,~balao limao
-1987,66,6621,LIMÃO BERGAMOTA,03118,03,,,,~bergamota limao
-1987,66,6621,LIMÃO BOI,03118,03,,,,~boi limao
-1987,66,6621,LIMÃO GALEGO,03118,03,,,,~galego limao
-1987,66,6621,LIMÃO VERDADEIRO,03118,03,,,,~limao verdadeiro
-1987,66,6621,LIMÃO VERMELHO,03118,03,,,,~limao vermelho
-1987,66,6621,LIMÃO VINAGRE,03118,03,,,,~03118:limao vinagre
+1987,66,6621,LARANJA SANGUINEA (LIMÃO GALEGO),03111,03,,,,~galego laranja limao sanguinea
+1987,66,6621,LIMÃO BALÃO,03111,03,,,,~balao limao
+1987,66,6621,LIMÃO BERGAMOTA,03111,03,,,,~bergamota limao
+1987,66,6621,LIMÃO BOI,03111,03,,,,~boi limao
+1987,66,6621,LIMÃO GALEGO,03111,03,,,,~galego limao
+1987,66,6621,LIMÃO VERDADEIRO,03111,03,,,,~limao verdadeiro
+1987,66,6621,LIMÃO VERMELHO,03111,03,,,,~limao vermelho
+1987,66,6621,LIMÃO VINAGRE,03111,03,,,,~03118:limao vinagre
 1987,66,6622,BERGAMOTA,03117,03,,,,~bergamota
 1987,66,6622,LARANJA CRAVO,03117,03,,,,~cravo laranja
 1987,66,6622,LARANJA MONGORT,03117,03,,,,~laranja mongort
@@ -3627,10 +3627,10 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,67,6719,GLICOSE DE MILHO,12103,12,,,,~glicose milho
 1987,67,6719,GLUCOSE DE MILHO,12103,12,,,,~glucose milho
 1987,67,6719,KARO,12103,12,,,,~karo
-1987,67,6720,CREME DE AÇUCAR,12103,12,,,,~acucar creme
-1987,67,6720,GLACE,12103,12,,,,~glace
-1987,67,6720,GLAÇUCAR,12103,12,,,,~glacucar
-1987,67,6720,MERENGUE,12103,12,,,,~merengue
+1987,67,6720,CREME DE AÇUCAR,12204,12,,,,~acucar creme
+1987,67,6720,GLACE,12204,12,,,,~glace
+1987,67,6720,GLAÇUCAR,12204,12,,,,~glacucar
+1987,67,6720,MERENGUE,12204,12,,,,~merengue
 1987,67,6721,CORANTE PARACAFE,12302,12,,,,~corante paracafe
 1987,67,6721,MISTURA PARACAFE,12302,12,,,,~mistura paracafe
 1987,67,6722,CONFEITOS PARA BOLOS E DOCES,12302,12,,,,~bolo confeito doce
@@ -3660,14 +3660,14 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,67,6728,"MISTURAS INDUSTRIAIS PARA DOCES, SORVETES E PUDINS",12204,12,,,,~doce industrial mistura pudim sorvete
 1987,67,6728,"PO PARA DOCES,SORVETES E PUDINS",12204,12,,,,~doce po pudim sorvete
 1987,67,6728,PO PARA FLAN,12204,12,,,,~flan po
-1987,67,6729,CUSCUZ,12204,12,,,,~cuscuz
-1987,67,6729,CUSCUZ DE ARROZ,12204,12,,,,~arroz cuscuz
-1987,67,6729,CUSCUZ DE CARIMÃ,12204,12,,,,~carima cuscuz
-1987,67,6729,CUSCUZ DE FUBA,12204,12,,,,~cuscuz fuba
-1987,67,6729,CUSCUZ DE GOMA,12204,12,,,,~cuscuz goma
-1987,67,6729,CUSCUZ DE MANDIOCA,12204,12,,,,~cuscuz mandioca
-1987,67,6729,CUSCUZ DE MILHO,12204,12,,,,~cuscuz milho
-1987,67,6729,CUSCUZ DE TAPIOCA,12204,12,,,,~cuscuz tapioca
+1987,67,6729,CUSCUZ,05304,05,,,,~cuscuz
+1987,67,6729,CUSCUZ DE ARROZ,05304,05,,,,~arroz cuscuz
+1987,67,6729,CUSCUZ DE CARIMÃ,05304,05,,,,~carima cuscuz
+1987,67,6729,CUSCUZ DE FUBA,05304,05,,,,~cuscuz fuba
+1987,67,6729,CUSCUZ DE GOMA,05304,05,,,,~cuscuz goma
+1987,67,6729,CUSCUZ DE MANDIOCA,05304,05,,,,~cuscuz mandioca
+1987,67,6729,CUSCUZ DE MILHO,05304,05,,,,~cuscuz milho
+1987,67,6729,CUSCUZ DE TAPIOCA,05304,05,,,,~cuscuz tapioca
 1987,67,6730,BABA DE SAPO OU DE MOÇA,12204,12,,,,~baba moca sapo
 1987,67,6730,MARIA MOLE,12204,12,,,,~maria mole
 1987,67,6731,COCADA,12204,12,,,,~cocada
@@ -3704,13 +3704,13 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,67,6742,LEITE GELEIFICADO,12201,12,,,,~geleificado leite
 1987,67,6742,PAVE,12201,12,,,,~pave
 1987,67,6743,DOCE DE LEITE,12201,12,,,,~doce leite
-1987,67,6744,CANUDINHO RECHEADO,12201,12,,,,~canudinho recheado
+1987,67,6744,CANUDINHO RECHEADO,12204,12,,,,~canudinho recheado
 1987,67,6745,BEIJU,12204,12,,,,~beiju
 1987,67,6745,SAROLHO,12204,12,,,,~sarolho
 1987,67,6745,TAPIOCA (BEIJU),12204,12,,,,~beiju tapioca
 1987,67,6746,"SCHIMIER DE FRUTAS (QUALQUER, EXCETO DE CANA)",12202,12,,,,~cana exceto fruta qualquer schimier
-1987,67,6747,BEIJO AFRICANO,12201,12,,,,~africano beijo
-1987,67,6747,BEIJO DE MOÇA,12201,12,,,,~beijo moca
+1987,67,6747,BEIJO AFRICANO,12204,12,,,,~africano beijo
+1987,67,6747,BEIJO DE MOÇA,12204,12,,,,~beijo moca
 1987,67,6748,DINDIM (PICOLE ENSACADO),12203,12,,,,~dindim ensacado picole
 1987,67,6748,PICOLE ENSACADO,12203,12,,,,~ensacado picole
 1987,67,6748,SACOLE (PICOLE ENSACADO),12203,12,,,,~ensacado picole sacole
@@ -6262,7 +6262,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,91,9190,LEITE (PNL),11106,11,,,,~leite pnl
 1987,91,9191,LEITE (DESEMBOLSO:VALOR-PNL),11106,11,,,,~desembolso leite pnl valor
 1987,91,9192,QUEIJO DE TRANÇA,11204,11,,,,~queijo tranca
-1987,91,9193,SUPERLAC,11106,11,,,,~superlac
+1987,91,9193,SUPERLAC,11107,11,,,,~superlac
 1987,91,9194,QUEIJO CAVALO,11204,11,,,,~cavalo queijo
 1987,92,9200,PANIFICADOS,06103,06,,,,~panificado
 1987,92,9201,BENGALA,06103,06,,,,~06301:bengala
@@ -6537,8 +6537,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,92,9243,PÃO DE SOJA,06104,06,,,,~pao soja
 1987,92,9243,PÃO DE SOJA DE FORMA,06104,06,,,,~forma pao soja
 1987,92,9244,PÃO DE CENOURA,06104,06,,,,~cenoura pao
-1987,92,9245,BROA DE COCO,06104,06,,,,~broa coco
-1987,92,9245,BROINHA DE COCO,06104,06,,,,~broinha coco
+1987,92,9245,BROA DE COCO,06201,06,,,,~broa coco
+1987,92,9245,BROINHA DE COCO,06201,06,,,,~broinha coco
 1987,92,9250,CARNES INDUSTRIALIZADAS,07208,07,,,,~carne industrializada
 1987,92,9251,CARNE DE CHARQUE,07208,07,,,,~carne charque
 1987,92,9251,CARNE DE SAL PRESA,07208,07,,,,~carne presa sal
@@ -6588,16 +6588,16 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,92,9275,PAIO,07601,07,,,,~paio
 1987,92,9276,MORTADELA,07501,07,,,,~mortadela
 1987,92,9277,SALAME,07507,07,,,,~salame
-1987,92,9278,SALAMINHO,07601,07,,,,~salaminho
+1987,92,9278,SALAMINHO,07507,07,,,,~salaminho
 1987,92,9279,PRESUNTO DE QUALQUER TIPO,07502,07,,,,~presunto qualquer
 1987,92,9280,APRESUNTADO,07502,07,,,,~apresuntado
 1987,92,9281,MORCELA,07601,07,,,,~morcela
 1987,92,9281,MORCILHA,07601,07,,,,~morcilha
 1987,92,9281,QUEIJO DE PORCO (MORCELA),07601,07,,,,~morcela porco queijo
-1987,92,9282,PASTA DE PRESUNTO EMBUTIDA,07506,07,,,,~embutida pasta presunto
-1987,92,9282,PATE DE PRESUNTO EMBUTIDO,07506,07,,,,~embutido pate presunto
-1987,92,9283,PASTA DE CARNE EMBUTIDA,07208,07,,,,~carne embutida pasta
-1987,92,9283,PATE DE CARNE EMBUTIDO,07208,07,,,,~carne embutido pate
+1987,92,9282,PASTA DE PRESUNTO EMBUTIDA,07508,07,,,,~embutida pasta presunto
+1987,92,9282,PATE DE PRESUNTO EMBUTIDO,07508,07,,,,~embutido pate presunto
+1987,92,9283,PASTA DE CARNE EMBUTIDA,07506,07,,,,~carne embutida pasta
+1987,92,9283,PATE DE CARNE EMBUTIDO,07506,07,,,,~carne embutido pate
 1987,92,9284,PASTA DE FIGADO EMBUTIDA,08101,07,,,,~embutida figado pasta
 1987,92,9284,PATE DE FIGADO EMBUTIDO,08101,07,,,,~embutido figado pate
 1987,92,9285,PASTA DE GALINHA EMBUTIDA,10107,10,,,,~embutida galinha pasta
@@ -6978,7 +6978,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,95,9526,REPELENTE,32002,32,,,,~repelente
 1987,95,9527,RATICIDA,32002,32,,,,~raticida
 1987,95,9528,BOMBA PARA INSETICIDA,32003,32,,,,~bomba inseticida
-1987,95,9529,RATOEIRA,32003,32,,,,~32002:ratoeira
+1987,95,9529,RATOEIRA,32002,32,,,,~32002:ratoeira
 1987,95,9530,PALHA DE AÇO,32002,32,,,,~aco palha
 1987,95,9531,CERA PARA ASSOALHO,32002,32,,,,~assoalho cera
 1987,95,9532,LUSTRA MOVEIS,32002,32,,,,~lustra movel
@@ -6990,14 +6990,14 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,95,9533,PASTA PARA BRILHO,32002,32,,,,~brilho pasta
 1987,95,9533,POLIDOR DE METAIS,32002,32,,,,~metal polidor
 1987,95,9533,SILVO,32002,32,,,,~silvo
-1987,95,9534,CERA PARA SAPATO,32002,32,,,,~cera sapato
-1987,95,9534,GRAXA PARA SAPATO,32002,32,,,,~graxa sapato
-1987,95,9534,POMADA PARA CALÇADO,32002,32,,,,~calcado pomada
+1987,95,9534,CERA PARA SAPATO,33004,33,,,,~cera sapato
+1987,95,9534,GRAXA PARA SAPATO,33004,33,,,,~graxa sapato
+1987,95,9534,POMADA PARA CALÇADO,33004,33,,,,~calcado pomada
 1987,95,9535,ESCOVA PARA ENGRAXAR SAPATO,32003,32,,,,~engraxar escova sapato
 1987,95,9535,ESCOVA PARA LAVAR ROUPA,32003,32,,,,~escova lavar roupa
 1987,95,9535,ESCOVA PARA ROUPA,32003,32,,,,~escova roupa
 1987,95,9535,ESCOVA PARA SAPATO,32003,32,,,,~escova sapato
-1987,95,9536,OLEO PARA MAQUINA,32003,32,,,,~maquina oleo
+1987,95,9536,OLEO PARA MAQUINA,33006,33,,,,~maquina oleo
 1987,95,9537,PREGADOR DE ROUPA,32003,32,,,,~pregador roupa
 1987,95,9538,CORDA PARA ROUPA,32003,32,,,,~corda roupa
 1987,95,9538,CORDA PARA VARAL,32003,32,,,,~corda varal
@@ -7015,7 +7015,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,95,9548,CANUDINHO DE PAPEL OU PLASTICO,32003,32,,,,~canudinho papel plastico
 1987,95,9549,BANDEJA DE PAPELÃO,32003,32,,,,~bandeja papelao
 1987,95,9550,PAPEL ALUMINIO OU ALUMINIZADO,32003,32,,,,~aluminio aluminizado papel
-1987,95,9551,PAPEL ABSORVENTE PARA COPA E COZINHA,32003,32,,,,~absorvente copa cozinha papel
+1987,95,9551,PAPEL ABSORVENTE PARA COPA E COZINHA,32002,32,,,,~absorvente copa cozinha papel
 1987,95,9552,PAPEL CELOFANE,32003,32,,,,~celofane papel
 1987,95,9553,CAIXA DE FOSFOROS,32003,32,,,,~caixa fosforo
 1987,95,9553,FOSFOROS,32003,32,,,,~32002:fosforo
@@ -7412,7 +7412,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,10,1020,"ADICIONAIS DE IMPOSTO PREDIAL (JUROS, MULTA, ETC.) (DOMICÍLIO PRINCIPAL)",41001,41,iptu,41_outras_correntes:3,,
 1995,10,1021,TAXA EXTRA DE CONDOMÍNIO (REFORMA E MANUTENÇÃO DE PREDIO),31007,31,condominio,31_servicos:4,,
 1995,10,1022,IMPOSTO TERRITORIAL RURAL,41001,41,itr,41_outras_correntes:4,,
-1995,10,1023,SPU (SERVIÇO DE PATRIMONIO DA UNIÃO),31007,31,,,,~31001:patrimonio servico spu uniao
+1995,10,1023,SPU (SERVIÇO DE PATRIMONIO DA UNIÃO),41001,41,,,,~31001:patrimonio servico spu uniao
 1995,11,1100,"DESPESAS COM CONSTRUÇÃO, REFORMA E MANUTENÇÃO DE JAZIGO",42002,42,agregado,00_geral:3,,
 1995,11,1101,CONSTRUÇÃO DE JAZIGO,42002,42,jazigo,42_ativo_passivo:6,,
 1995,11,1102,REFORMA DE JAZIGO,42002,42,jazigo,42_ativo_passivo:6,,
@@ -7645,14 +7645,14 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,16,1647,TÁBUA DE PASSAR ROUPA,32003,32,,,,~passar roupa tabua
 1995,16,1648,INTERFONE,32004,32,,,,~interfone
 1995,16,1649,MÁQUINA AGRÍCOLA DE PEQUENO PORTE,32003,32,,,,~agricola maquina pequeno porte
-1995,16,1650,GELÁGUA (PARA GARRAFÃO D'ÁGUA),32003,32,,,,~agua d garrafao gelagua
+1995,16,1650,GELÁGUA (PARA GARRAFÃO D'ÁGUA),32004,32,,,,~agua d garrafao gelagua
 1995,16,1651,LUNETA,38005,38,optica,38_recreacao:67,,
 1995,16,1652,VIBRADOR,32004,32,,,,~vibrador
 1995,16,1653,CONJUNTO PARA SORVETE,32003,32,,,,~conjunto sorvete
 1995,16,1654,CONJUNTO DE SALADEIRAS,32003,32,,,,~conjunto saladeira
 1995,16,1655,CONJUNTO DE FORMAS DE BARQUETE,32003,32,,,,~barquete conjunto forma
 1995,16,1656,CONJUNTO DE PANELAS DE BARRO,32003,32,,,,~barro conjunto panela
-1995,16,1657,BALANÇA PARA PESSOA,32004,32,,,,~balanca pessoa
+1995,16,1657,BALANÇA PARA PESSOA,32003,32,,,,~balanca pessoa
 1995,16,1658,FOTOCOPIADORA,32004,32,,,,~fotocopiadora
 1995,16,1659,ANTENA DE RÁDIO (EXCETO DE VEÍCULO),32004,32,,,,~antena exceto radio veiculo
 1995,16,1660,AQUECEDOR DE MAMADEIRA (ELÉTRICO),32004,32,,,,~aquecedor eletrico mamadeira
@@ -7670,7 +7670,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,16,1672,TELEFONE CELULAR,38002,38,celular_aparelho,38_recreacao:30,,
 1995,16,1673,RAMAL TELEFÔNICO (LINHA COMUNITÁRIA),32004,32,,,,~comunitaria linha ramal telefonico
 1995,16,1674,CONJUNTO DE MARMITAS,32003,32,,,,~conjunto marmita
-1995,16,1675,LAVA A JATO,32004,32,,,,~jato lava
+1995,16,1675,LAVA A JATO,34004,34,,,,~jato lava
 1995,16,1676,TELÃO,32004,32,,,,~telao
 1995,16,1677,BATERIA DE TELEFONE CELULAR,38002,38,celular_acessorio,38_recreacao:28,,
 1995,16,1678,MICROSCÓPIO (HOBBY),38005,38,optica,38_recreacao:67,,
@@ -8110,9 +8110,9 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,29,2972,CREME DENTAL MEDICINAL,36009,36,higiene_medicinal,35_higiene:5,,
 1995,29,2973,PRESERVATIVO MASCULINO,36010,36,preservativo,36_saude:3,,
 1995,29,2974,COLÍRIO,36009,36,colirio,36_saude:16,,
-1995,29,2975,AMONEA,36009,36,amonia,36_saude:7,,
-1995,29,2976,"IODO, SALICILATO (PARA MASSAGEM)",36009,36,massagem_estetica,36_saude:14,,
-1995,29,2977,GEL REDUTOR DE GORDURA,36009,36,massagem_estetica,36_saude:14,,
+1995,29,2975,AMONEA,36001,36,amonia,36_saude:7,,
+1995,29,2976,"IODO, SALICILATO (PARA MASSAGEM)",36011,36,massagem_estetica,36_saude:14,,
+1995,29,2977,GEL REDUTOR DE GORDURA,36011,36,massagem_estetica,36_saude:14,,
 1995,29,2978,DUCHA DE BORRACHA (PRODUTO FARMACEUTICO),36009,36,apoio_terapeutico,36_saude:13,,
 1995,29,2979,NENE DENTE (MEDICAMENTO PARA GENGIVA),36001,36,gengiva_bebe,36_saude:4,,
 1995,29,2980,ÓLEO PARA ASSADURA,36001,36,remedio,36_saude:19,,
@@ -8629,7 +8629,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,44,4411,TOPÓGRAFO,40004,40,,,,~topografo
 1995,44,4412,IMOBILIARIA (COMISSÃO),40004,40,,,,~comissao imobiliaria
 1995,44,4413,FISCALIZAÇÃO DE OBRA (PREFEITURA),40004,40,,,,~fiscalizacao obra prefeitura
-1995,44,4414,BATISTERIO,40004,40,,,,~batisterio
+1995,44,4414,BATISTERIO,40003,40,,,,~batisterio
 1995,44,4415,ANUNCIO CLASSIFICADO,40004,40,,,,~anuncio classificado
 1995,44,4416,TRADUTOR JURAMENTADO,40004,40,,,,~juramentado tradutor
 1995,44,4417,DEFESA DO CONSUMIDOR,40004,40,,,,~consumidor defesa
@@ -8670,7 +8670,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,47,4707,"ENERGIA ELÉTRICA, GAS ENCANADO OU DE BUJÃO, ETC.",40005,40,energia_outros_imoveis,31_servicos:2,,
 1995,47,4708,"TAXAS (INCÊNDIO, LIXO, ETC.) (OUTROS IMOVEIS)",40005,40,,,,~imovel incendio lixo outro taxa
 1995,47,4709,AQUISIÇÃO DE SEPULTURA (OUTROS IMOVEIS),42002,42,jazigo,42_ativo_passivo:6,,
-1995,47,4710,AQUISIÇÃO DE TÍTULO DE CLUBE (OUTROS IMOVEIS),40005,40,titulo_clube,42_ativo_passivo:8,,
+1995,47,4710,AQUISIÇÃO DE TÍTULO DE CLUBE (OUTROS IMOVEIS),42003,42,titulo_clube,42_ativo_passivo:8,,
 1995,47,4711,IMPOSTO TERRITORIAL RURAL (OUTROS IMOVEIS),41001,41,itr,41_outras_correntes:4,,
 1995,47,4712,ALUGUEL DE TERRENO PARA SEPULTURA (OUTROS IMOVEIS),42002,42,jazigo,42_ativo_passivo:6,,
 1995,47,4713,MUDANÇA (OUTROS IMOVEIS),40005,40,,,,~imovel mudanca outro
@@ -8722,7 +8722,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,48,4841,TAXA DE INSCRIÇÃO PARA CONCURSO (EMPREGO),41006,41,,,,~concurso emprego inscricao taxa
 1995,48,4842,TÍTULO DE CAPITALIZAÇÃO (AQUISIÇÃO),42003,42,titulo_capitalizacao_compra,42_ativo_passivo:7,,
 1995,48,4843,CONTRIBUIÇÃO PARA PARTIDO POLÍTICO,41004,41,,,,~contribuicao partido politico
-1995,48,4844,ALIMENTAÇÃO SUBSIDIADA,41004,41,,,,~alimentacao subsidiada
+1995,48,4844,ALIMENTAÇÃO SUBSIDIADA,41006,41,,,,~alimentacao subsidiada
 1995,48,4845,TRANSPORTE SUBSIDIADO,34001,34,,,,~subsidiado transporte
 1995,48,4846,IMPOSTO SOBRE SERVIÇOS (ISS) (EVENTUAL),41001,41,,,,~eventual imposto iss servico sobre
 1995,48,4847,AUXÍLIO-EDUCAÇÃO (DESCONTO),37006,37,financiamento_educacao,37_educacao:36,,
@@ -8830,14 +8830,14 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,53,5331,AUXÍLIO-ALIMENTAÇÃO,44005,44,beneficio_empregador,44_rendas:38,,
 1995,53,5332,AUXÍLIO-TRANSPORTE,44005,44,beneficio_empregador,44_rendas:38,,
 1995,53,5333,AUXÍLIO-COMBUSTÍVEL,44005,44,beneficio_empregador,44_rendas:38,,
-1995,54,5400,"OUTROS RECEBIMENTOS, RECEITAS, EMPRESTIMOS E DEDUÇÃO",47004,47,deducao_outra,44_rendas:9,,
+1995,54,5400,"OUTROS RECEBIMENTOS, RECEITAS, EMPRESTIMOS E DEDUÇÃO",41001,41,deducao_outra,44_rendas:9,,
 1995,54,5401,RENDIMENTO E ABONO PIS-PASEP,47005,47,pis_pasep,44_rendas:30,,
 1995,54,5402,"SAQUE DO PIS-PASEP, FGTS E INDENIZAÇÃO TRABALHISTA",47005,47,fgts_rescisao,44_rendas:29,,
-1995,54,5403,LUCRO DE NEGÓCIOS,47004,47,empregador,44_rendas:32,,
+1995,54,5403,LUCRO DE NEGÓCIOS,44002,44,empregador,44_rendas:32,,
 1995,54,5404,RESTITUIÇÃO DO IMOSTO DE RENDA,47004,47,restituicao_ir,44_rendas:12,,
 1995,54,5405,HERANÇA E OUTRAS TRANSFERÊNCIAS PATRIMONIAIS,47004,47,heranca,44_rendas:48,,
 1995,54,5406,PRÊMIO RESTITUÍDO E INDENIZAÇÃO PAGA POR SEGURADORA,47004,47,seguro_indenizacao,44_rendas:46,,
-1995,54,5407,"GANHO EM JOGOS (LOTERIA, SENA, RASPADINHA, LOTO, ETC.) OU PREMIO",45005,45,jogos_premio,44_rendas:47,,
+1995,54,5407,"GANHO EM JOGOS (LOTERIA, SENA, RASPADINHA, LOTO, ETC.) OU PREMIO",47004,47,jogos_premio,44_rendas:47,,
 1995,54,5408,VENDA DE AUTOMÓVEL,47001,47,venda_veiculo,44_rendas:58,,
 1995,54,5409,VENDA DE IMÓVEL (EXCETO TERRENO),47001,47,venda_imovel,44_rendas:57,,
 1995,54,5410,GANHO COM VIAGEM A TRABALHO,44001,44,diaria_viagem,44_rendas:37,,
@@ -8857,7 +8857,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,54,5431,JUROS DE EMPRÉSTIMOS,47002,47,juros_emprestimo_recebido,44_rendas:61,,
 1995,54,5432,AUXÍLIO-EDUCAÇÃO,47004,47,auxilio_creche_educacao,44_rendas:36,,
 1995,54,5434,RESTITUIÇÃO JUDICIAL,47004,47,judicial,44_rendas:49,,
-1995,54,5435,CAIXINHA,47003,47,caixinha,44_rendas:55,,
+1995,54,5435,CAIXINHA,47004,47,caixinha,44_rendas:55,,
 1995,54,5436,AUXÍLIO-FUNERAL,45005,45,auxilio_eventual,44_rendas:26,,
 1995,54,5438,AUXÍLIO-VELHICE,45005,45,auxilio_eventual,44_rendas:26,,
 1995,54,5439,DINHEIRO ACHADO,47004,47,dinheiro_achado,44_rendas:52,,
@@ -8880,7 +8880,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,54,5457,RECEBIMENTO DE PECÚLIO,45002,45,previdencia_privada,44_rendas:20,,
 1995,54,5458,RESCISÃO CONTRATUAL,47005,47,fgts_rescisao,44_rendas:29,,
 1995,54,5459,RESTITUIÇÃO DE MATRÍCULA ESCOLAR,47004,47,restituicao_outra,44_rendas:51,,
-1995,54,5490,IMPOSTO DE RENDA RETIDO NA FONTE E ANTECIPADO (CARNE LEÃO),47004,47,deducao_imposto_renda,44_rendas:10,,
+1995,54,5490,IMPOSTO DE RENDA RETIDO NA FONTE E ANTECIPADO (CARNE LEÃO),41001,41,deducao_imposto_renda,44_rendas:10,,
 1995,54,5491,VENDA DE MOTOCICLETA,47001,47,venda_veiculo,44_rendas:58,,
 1995,54,5492,RESTIRUIÇÃO DE DINHEIRO NA COMPRA POR CARNE,47004,47,restituicao_outra,44_rendas:51,,
 1995,54,5497,AGREGADO 36,47004,47,agregado,00_geral:3,,
@@ -8903,7 +8903,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,56,5612,"APOSENTADORIA, SUPLEMENTAÇÃO E COMPLEMENTAÇÃO DE PREVIDENCIA",41001,41,deducao_ir,44_rendas:5,,
 1995,56,5613,BOLSA DE ESTUDO (IR),41001,41,deducao_ir,44_rendas:5,,
 1995,56,5614,PENSÃO ALIMENTÍCIA MESADA E DOAÇÃO,41001,41,deducao_ir,44_rendas:5,,
-1995,56,5621,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMOVEIS",46001,46,deducao_ir,44_rendas:5,,
+1995,56,5621,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMOVEIS",41001,41,deducao_ir,44_rendas:5,,
 1995,56,5622,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS MOVEIS",41001,41,deducao_ir,44_rendas:5,,
 1995,56,5631,AUXÍLIO-ALIMENTAÇÃO (IR),41001,41,deducao_ir,44_rendas:5,,
 1995,56,5632,AUXÍLIO-TRANSPORTE (IR),41001,41,deducao_ir,44_rendas:5,,
@@ -8918,22 +8918,22 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,57,5712,"APOSENTADORIA, SUPLEMENTAÇÃO E COMPLEMENTAÇÃO",41002,41,deducao_previdencia,44_rendas:6,,
 1995,57,5713,BOLSA DE ESTUDO (INSS),41002,41,deducao_previdencia,44_rendas:6,,
 1995,57,5714,"PENSÃO ALIMENTÍCIA, MESADA E DOAÇÃO",41002,41,deducao_previdencia,44_rendas:6,,
-1995,57,5721,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMÓVEIS",46001,46,deducao_previdencia,44_rendas:6,,
+1995,57,5721,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMÓVEIS",41002,41,deducao_previdencia,44_rendas:6,,
 1995,57,5722,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS MÓVEIS",41002,41,deducao_previdencia,44_rendas:6,,
 1995,57,5731,AUXÍLIO-ALIMENTAÇÃO (INSS),41002,41,deducao_previdencia,44_rendas:6,,
 1995,57,5732,AUXÍLIO-TRANSPORTE (INSS),41002,41,deducao_previdencia,44_rendas:6,,
 1995,57,5733,AUXÍLIO-COMBUSTÍVEL (INSS),41002,41,deducao_previdencia,44_rendas:6,,
-1995,58,5801,EMPREGADO PRIVADO (OUTRAS),41002,41,deducao_outra,44_rendas:7,,
-1995,58,5802,EMPREGADO PÚBLICO (OUTRAS),41002,41,deducao_outra,44_rendas:7,,
-1995,58,5803,EMPREGADO DOMÉSTICO (OUTRAS),41002,41,deducao_outra,44_rendas:7,,
-1995,58,5804,EMPREGADOR (OUTRAS),41002,41,deducao_outra,44_rendas:7,,
-1995,58,5805,CONTA PROPRIA PERMANENTE (OUTRAS),41002,41,deducao_outra,44_rendas:7,,
-1995,58,5806,CONTA PROPRIA EVENTUAL (OUTRAS),41002,41,deducao_outra,44_rendas:7,,
+1995,58,5801,EMPREGADO PRIVADO (OUTRAS),41001,41,deducao_outra,44_rendas:7,,
+1995,58,5802,EMPREGADO PÚBLICO (OUTRAS),41001,41,deducao_outra,44_rendas:7,,
+1995,58,5803,EMPREGADO DOMÉSTICO (OUTRAS),41001,41,deducao_outra,44_rendas:7,,
+1995,58,5804,EMPREGADOR (OUTRAS),41001,41,deducao_outra,44_rendas:7,,
+1995,58,5805,CONTA PROPRIA PERMANENTE (OUTRAS),41001,41,deducao_outra,44_rendas:7,,
+1995,58,5806,CONTA PROPRIA EVENTUAL (OUTRAS),41001,41,deducao_outra,44_rendas:7,,
 1995,58,5811,APOSENTADORIA E PENSÃO DO INSTITUTO,41001,41,deducao_outra,44_rendas:7,,
 1995,58,5812,"APOSENTADORIA, SUPLEMENTAÇÃO E COMPLEMENTAÇÃO",41001,41,deducao_outra,44_rendas:7,,
 1995,58,5813,BOLSA DE ESTUDO (OUTRAS),41001,41,deducao_outra,44_rendas:7,,
 1995,58,5814,"PENSÃO ALIMENTÍCIA, MESADA E DOAÇÃO",41001,41,deducao_outra,44_rendas:7,,
-1995,58,5821,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMÓVEIS",46001,46,deducao_outra,44_rendas:7,,
+1995,58,5821,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMÓVEIS",41001,41,deducao_outra,44_rendas:7,,
 1995,58,5822,"ALUGUEL, USO OU EXPLORAÇÃO DE BENS MÓVEIS",41001,41,deducao_outra,44_rendas:7,,
 1995,58,5831,AUXÍLIO ALIMENTAÇÃO (OUTRAS),41001,41,deducao_outra,44_rendas:7,,
 1995,58,5832,AUXÍLIO TRANSPORTE (OUTRAS),41001,41,deducao_outra,44_rendas:7,,
@@ -9220,7 +9220,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,67,6717,GELATINA,12305,12,,,,~gelatina
 1995,67,6718,ADOÇANTES ARTIFICIAIS,12103,12,,,,~adocante artificial
 1995,67,6719,GLICOSE DE MILHO,12103,12,,,,~glicose milho
-1995,67,6720,CREME DE AÇÚCAR,12103,12,,,,~acucar creme
+1995,67,6720,CREME DE AÇÚCAR,12204,12,,,,~acucar creme
 1995,67,6721,CORANTE DE CAFÉ,12302,12,,,,~cafe corante
 1995,67,6722,CONFEITOS DE BOLOS E DOCES,12302,12,,,,~bolo confeito doce
 1995,67,6723,SCHIMIER DE CANA,12103,12,,,,~cana schimier
@@ -9229,7 +9229,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,67,6726,PUDIM DE QUALQUER SABOR,12201,12,,,,~pudim qualquer sabor
 1995,67,6727,MANJAR,12201,12,,,,~manjar
 1995,67,6728,"MISTURAS INDUSTRIAIS, DOCES, SORVETE, PUDIM",12204,12,,,,~doce industrial mistura pudim sorvete
-1995,67,6729,CUSCUZ,01102,01,,,,~cuscuz
+1995,67,6729,CUSCUZ,05304,05,,,,~cuscuz
 1995,67,6730,MARIA MOLE,12204,12,,,,~maria mole
 1995,67,6731,COCADA,12204,12,,,,~cocada
 1995,67,6732,DOCE DE AMENDOIM,12204,12,,,,~amendoim doce
@@ -9244,7 +9244,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,67,6741,DOCE A BASE DE OVOS,12204,12,,,,~base doce ovo
 1995,67,6742,DOCE A BASE DE LEITE,12201,12,,,,~base doce leite
 1995,67,6743,DOCE DE LEITE,12201,12,,,,~doce leite
-1995,67,6744,CANUDINHO RECHEADO,12201,12,,,,~canudinho recheado
+1995,67,6744,CANUDINHO RECHEADO,12204,12,,,,~canudinho recheado
 1995,67,6745,SAROLHO,12204,12,,,,~sarolho
 1995,67,6746,SCHIMIER DE FRUTAS QUALQUER (MENOS DE CANA),12202,12,,,,~cana fruta meno qualquer schimier
 1995,67,6747,BEIJO DE MOÇA,12201,12,,,,~beijo moca
@@ -9407,7 +9407,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,69,6974,JOELHO DE PORCO,07506,07,,,,~joelho porco
 1995,69,6975,SUA DE PORCO,07506,07,,,,~porco sua
 1995,69,6976,CARNE DE OUTROS ANIMAIS,07602,07,,,,~animal carne outro
-1995,69,6979,KIT DE CARNE DE CHURRASCO,07208,07,,,,~carne churrasco kit
+1995,69,6979,KIT DE CARNE DE CHURRASCO,07103,07,,,,~carne churrasco kit
 1995,69,6981,VÍSCERAS DE CARNEIRO,08104,07,,,,~carneiro viscera
 1995,69,6982,NARIZ DE PORCO,08103,07,,,,~nariz porco
 1995,69,6983,PÉ DE PORCO FRESCO,08103,07,,,,~fresco pe porco
@@ -10084,7 +10084,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,90,9010,TOMATE SEM PELE EM CONSERVA,16110,16,,,,~conserva pele tomate
 1995,90,9011,LEGUMES (NÃO ESPECIFICADO) EM CONSERVA,16103,16,,,,~conserva especificado legume nao
 1995,90,9012,SOPA INFANTIL DE QUALQUER SABOR,16104,16,,,,~infantil qualquer sabor sopa
-1995,90,9013,SOPA DE LEGUMES EM CONSERVA,16103,16,,,,~conserva legume sopa
+1995,90,9013,SOPA DE LEGUMES EM CONSERVA,16104,16,,,,~conserva legume sopa
 1995,90,9014,SOPA DESIDRATADA DE QUALQUER SABOR,16104,16,,,,~desidratada qualquer sabor sopa
 1995,90,9016,PIMENTA MALAGUETA EM CONSERVA,16103,16,,,,~conserva malagueta pimenta
 1995,90,9017,PIMENTA DE CHEIRO EM CONSERVA,13210,13,,,,~cheiro conserva pimenta
@@ -10115,7 +10115,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,90,9042,LENTILHA EM CONSERVA,16103,16,,,,~conserva lentilha
 1995,90,9043,MORTADELA EM CONSERVA,07501,07,,,,~conserva mortadela
 1995,90,9044,ALGAS EM CONSERVA,16103,16,,,,~alga conserva
-1995,90,9045,PEIXES PESCADA EM CONSERVA,09109,09,,,,~conserva peixe pescada
+1995,90,9045,PEIXES PESCADA EM CONSERVA,09104,09,,,,~conserva peixe pescada
 1995,90,9046,CARNE DE FRANGO OU GALINHA EM CONSERVA,16103,16,,,,~carne conserva frango galinha
 1995,90,9047,PATÊ DE PERU EM CONSERVA,10107,10,,,,~conserva pate peru
 1995,90,9048,PATÊ DE LINGUA EM CONSERVA,08102,07,,,,~conserva lingua pate
@@ -10235,7 +10235,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,92,9239,PÃO BRIOCHE,06104,06,,,,~brioche pao
 1995,92,9243,PÃO DE SOJA,06104,06,,,,~pao soja
 1995,92,9244,"PÃO DE CENOURA, ALHO, CEBOLA, TORRESMO, ETC.",06104,06,,,,~alho cebola cenoura pao torresmo
-1995,92,9245,BRÔA DE COCO,06104,06,,,,~broa coco
+1995,92,9245,BRÔA DE COCO,06201,06,,,,~broa coco
 1995,92,9251,CARNE SECA,07208,07,,,,~carne seca
 1995,92,9252,CARNE DE SOL,07208,07,,,,~carne sol
 1995,92,9253,CARNE DE BOI DEFUMADA,07208,07,,,,~boi carne defumada
@@ -10264,8 +10264,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,92,9276,MORTADELA,07501,07,,,,~mortadela
 1995,92,9277,SALAME,07507,07,,,,~salame
 1995,92,9279,PRESUNTO DE QUALQUER TIPO,07502,07,,,,~presunto qualquer
-1995,92,9282,PATÊ DE PRESUNTO EMBUTIDO,07506,07,,,,~embutido pate presunto
-1995,92,9283,PATÊ DE CARNE EMBUTIDO,07208,07,,,,~carne embutido pate
+1995,92,9282,PATÊ DE PRESUNTO EMBUTIDO,07508,07,,,,~embutido pate presunto
+1995,92,9283,PATÊ DE CARNE EMBUTIDO,07506,07,,,,~carne embutido pate
 1995,92,9284,PATÊ DE FÍGADO EMBUTIDO,08101,07,,,,~embutido figado pate
 1995,92,9285,PATÊ DE GALINHA EMBUTIDO,10107,10,,,,~embutido galinha pate
 1995,92,9289,PURURUCA,07506,07,,,,~pururuca
@@ -10430,7 +10430,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,95,9526,INSETICIDA,32002,32,,,,~inseticida
 1995,95,9527,RATICIDA,32002,32,,,,~raticida
 1995,95,9528,BOMBA DE INSETICIDA,32003,32,,,,~bomba inseticida
-1995,95,9529,RATOEIRA,32003,32,,,,~32002:ratoeira
+1995,95,9529,RATOEIRA,32002,32,,,,~32002:ratoeira
 1995,95,9530,PALHA DE AÇO,32002,32,,,,~aco palha
 1995,95,9531,CÊRA DE ASSOALHO,32002,32,,,,~assoalho cera
 1995,95,9532,ÓLEO DE MÓVEIS,32002,32,,,,~movel oleo
@@ -11439,7 +11439,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,15,15077,TWEETHER,32004,32,,,,~tweether
 2002,15,15078,"CONTROLE REMOTO DE TV,SOM,VIDEOCASSETE,ETC.",32004,32,,,,~controle remoto som tv videocassete
 2002,15,15080,SAUNA RESIDENCIAL,32004,32,,,,~residencial sauna
-2002,15,15081,ACESSORIOS DE IMPRESSORA,32004,32,suprimento_informatica,38_recreacao:70,,
+2002,15,15081,ACESSORIOS DE IMPRESSORA,38005,38,suprimento_informatica,38_recreacao:70,,
 2002,15,15082,ACESSORIOS DE VIDEOCASSETE,32004,32,,,,~acessorio videocassete
 2002,15,15083,FORNO A LENHA,32003,32,,,,~forno lenha
 2002,15,15084,LAVADORA DE ALTA PRESSAO,32004,32,,,,~alta lavadora pressao
@@ -11630,8 +11630,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,16,16050,BEBEDOURO (AGUA GELADA),32004,32,,,,~agua bebedouro gelada
 2002,16,16050,GELAGUA (PARA GARRAFAO DE AGUA),32004,32,,,,~agua garrafao gelagua
 2002,16,16052,VIBRADOR,32004,32,,,,~vibrador
-2002,16,16057,BALANCA DE BANHEIRO,32004,32,,,,~balanca banheiro
-2002,16,16057,BALANCA PARA PESSOA,32004,32,,,,~balanca pessoa
+2002,16,16057,BALANCA DE BANHEIRO,32003,32,,,,~balanca banheiro
+2002,16,16057,BALANCA PARA PESSOA,32003,32,,,,~balanca pessoa
 2002,16,16060,AQUECEDOR DE MAMADEIRA (ELETRICO),32004,32,,,,~aquecedor eletrico mamadeira
 2002,16,16061,APARELHO PARA MACARRAO (CILINDROS),32004,32,,,,~aparelho cilindro macarrao
 2002,16,16061,APARELHO PARA MASSAS (CILINDROS),32004,32,,,,~aparelho cilindro massa
@@ -12794,16 +12794,16 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,29,29074,OFTALMOLOGICO,36009,36,colirio,36_saude:16,,
 2002,29,29074,OFTALMOLOGICOS,36009,36,colirio,36_saude:16,,
 2002,29,29074,SOLUCAO OFTALMICA (PARA A VISTA),36009,36,colirio,36_saude:16,,
-2002,29,29075,AMONEA,36009,36,amonia,36_saude:7,,
-2002,29,29076,"IODO,SALICILATO (PARA MASSAGEM)",36009,36,massagem_estetica,36_saude:14,,
-2002,29,29076,OLEO PARA MASSAGEM,36009,36,massagem_estetica,36_saude:14,,
-2002,29,29076,"SALICILATO,IODO (PARA MASSAGEM)",36009,36,massagem_estetica,36_saude:14,,
-2002,29,29077,GEL REDUTOR DE CELULITE,36009,36,massagem_estetica,36_saude:14,,
-2002,29,29077,GEL REDUTOR DE GORDURA,36009,36,massagem_estetica,36_saude:14,,
-2002,29,29077,MODELADOR DE CORPO (GEL),36009,36,massagem_estetica,36_saude:14,,
-2002,29,29077,REDUTOR DE CELULITE (GEL),36009,36,massagem_estetica,36_saude:14,,
-2002,29,29077,REDUTOR DE GORDURA (GEL),36009,36,massagem_estetica,36_saude:14,,
-2002,29,29077,REMEDIO MODELADOR DE CORPO (GEL),36009,36,massagem_estetica,36_saude:14,,
+2002,29,29075,AMONEA,36001,36,amonia,36_saude:7,,
+2002,29,29076,"IODO,SALICILATO (PARA MASSAGEM)",36011,36,massagem_estetica,36_saude:14,,
+2002,29,29076,OLEO PARA MASSAGEM,36011,36,massagem_estetica,36_saude:14,,
+2002,29,29076,"SALICILATO,IODO (PARA MASSAGEM)",36011,36,massagem_estetica,36_saude:14,,
+2002,29,29077,GEL REDUTOR DE CELULITE,36011,36,massagem_estetica,36_saude:14,,
+2002,29,29077,GEL REDUTOR DE GORDURA,36011,36,massagem_estetica,36_saude:14,,
+2002,29,29077,MODELADOR DE CORPO (GEL),36011,36,massagem_estetica,36_saude:14,,
+2002,29,29077,REDUTOR DE CELULITE (GEL),36011,36,massagem_estetica,36_saude:14,,
+2002,29,29077,REDUTOR DE GORDURA (GEL),36011,36,massagem_estetica,36_saude:14,,
+2002,29,29077,REMEDIO MODELADOR DE CORPO (GEL),36011,36,massagem_estetica,36_saude:14,,
 2002,29,29078,DUCHA DE BORRACHA (LAVAGEM DE CRIANCA),36009,36,apoio_terapeutico,36_saude:13,,
 2002,29,29078,DUCHA DE BORRACHA (PRODUTO FARMACEUTICO),36009,36,apoio_terapeutico,36_saude:13,,
 2002,29,29079,NENE DENTE (MEDICAMENTO PARA GENGIVA),36001,36,gengiva_bebe,36_saude:4,,
@@ -12852,7 +12852,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,29,29109,LOCAO DERMATOLOGICA,36001,36,remedio,36_saude:19,,
 2002,29,29110,PARA MENOPAUSA,36001,36,remedio,36_saude:19,,
 2002,29,29111,SEDATIVO (MORFINA),36001,36,remedio,36_saude:19,,
-2002,29,29112,OLEO INDETERMINADO,36001,36,massagem_estetica,36_saude:14,,
+2002,29,29112,OLEO INDETERMINADO,36011,36,massagem_estetica,36_saude:14,,
 2002,29,29113,PARA DOENCAS DOS OSSOS E ARTICULACOES,36001,36,remedio,36_saude:19,,
 2002,29,29114,ANTI OSTEOPENIA,36001,36,remedio,36_saude:19,,
 2002,29,29115,PARA VITILIGO,36001,36,remedio,36_saude:19,,
@@ -14392,7 +14392,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,44,44012,IMOBILIARIA (COMISSAO),40004,40,,,,~comissao imobiliaria
 2002,44,44013,FISCAL DE OBRA (PREFEITURA),40004,40,,,,~fiscal obra prefeitura
 2002,44,44013,FISCALIZACAO DE OBRA (PREFEITURA),40004,40,,,,~fiscalizacao obra prefeitura
-2002,44,44014,BATISTERIO,40004,40,,,,~batisterio
+2002,44,44014,BATISTERIO,40003,40,,,,~batisterio
 2002,44,44015,ANUNCIO CLASSIFICADO,40004,40,,,,~anuncio classificado
 2002,44,44015,PROMESSA EM JORNAL,40004,40,,,,~jornal promessa
 2002,44,44016,TRADUTOR JURAMENTADO,40004,40,,,,~juramentado tradutor
@@ -14609,10 +14609,10 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,48,48008,TAXA DE LIXO (OUTROS IMOVEIS),40005,40,,,,~imovel lixo outro taxa
 2002,48,48008,TAXA DE MELHORAMENTOS (OUTROS IMOVEIS),40005,40,,,,~imovel melhoramento outro taxa
 2002,48,48008,TAXA DE SEGURANCA (OUTROS IMOVEIS),40005,40,,,,~imovel outro seguranca taxa
-2002,48,48010,AQUISICAO DE TITULO DE CLUBE,40005,40,titulo_clube,42_ativo_passivo:8,,
-2002,48,48010,AQUISICAO DE TITULO DE CLUBE (OUTROS IMOVEIS),40005,40,titulo_clube,42_ativo_passivo:8,,
-2002,48,48010,CADEIRA CATIVA (VALOR UNICO OU PARCELAS) (OUTROS IMOVEIS),40005,40,titulo_clube,42_ativo_passivo:8,,
-2002,48,48010,TITULO DE CLUBE (AQUISICAO) (OUTROS IMOVEIS),40005,40,titulo_clube,42_ativo_passivo:8,,
+2002,48,48010,AQUISICAO DE TITULO DE CLUBE,42003,42,titulo_clube,42_ativo_passivo:8,,
+2002,48,48010,AQUISICAO DE TITULO DE CLUBE (OUTROS IMOVEIS),42003,42,titulo_clube,42_ativo_passivo:8,,
+2002,48,48010,CADEIRA CATIVA (VALOR UNICO OU PARCELAS) (OUTROS IMOVEIS),42003,42,titulo_clube,42_ativo_passivo:8,,
+2002,48,48010,TITULO DE CLUBE (AQUISICAO) (OUTROS IMOVEIS),42003,42,titulo_clube,42_ativo_passivo:8,,
 2002,48,48011,IMPOSTO TERRITORIAL,43001,43,itr,41_outras_correntes:4,,
 2002,48,48011,JUROS E SEGURO DE EMPRESTIMO,43001,43,emprestimo_pagamento,42_ativo_passivo:12,,
 2002,48,48012,CREDITO EDUCATIVO (PAGAMENTO),43001,43,financiamento_educacao,37_educacao:36,,
@@ -14699,7 +14699,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,48,48048,TAXA DE CADASTRAMENTO DO CPF,41006,41,documento_identidade,41_outras_correntes:14,,
 2002,48,48048,TAXA PARA DOCUMENTOS PESSOAIS,41006,41,,,,~documento pessoal taxa
 2002,48,48049,FIANCA (PRESO),41006,41,,,,~fianca preso
-2002,48,48050,TAXA DE TRANSFERENCIA DE TELEFONE CELULAR,41006,41,tarifa_bancaria,41_outras_correntes:10,,
+2002,48,48050,TAXA DE TRANSFERENCIA DE TELEFONE CELULAR,41003,41,tarifa_bancaria,41_outras_correntes:10,,
 2002,48,48094,VALOR DO IMOVEL ADQUIRIDO EM PRIMEIRA LOCACAO (OUTROS IMOVEIS),89001,42,,,,~adquirido imovel locacao outro primeira valor
 2002,48,48094,VALOR DO IMOVEL EM 1ª LOCACAO,89001,42,,,,~1a imovel locacao valor
 2002,48,48095,VALOR DO IMOVEL ADQUIRIDO USADO (OUTROS IMOVEIS),89001,42,,,,~adquirido imovel outro usado valor
@@ -14990,7 +14990,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,53,53039,AUXILIO-GAS,45005,45,programa_social,44_rendas:27,,
 2002,53,53040,AUXILIO A PORTADORES DE DEFICIENCIA FISICA,45006,45,beneficio_previdencia_risco,44_rendas:18,,
 2002,53,53041,AUXILIO ENERGIA ELETRICA,45005,45,programa_social,44_rendas:27,,
-2002,53,53042,SALARIO FAMILIA,44001,44,salario_familia,44_rendas:35,,
+2002,53,53042,SALARIO FAMILIA,45005,45,salario_familia,44_rendas:35,,
 2002,53,53044,AUXILIO - MEDICO,45006,45,beneficio_previdencia_risco,44_rendas:18,,
 2002,53,53044,AUXILIO-DOENCA,45006,45,beneficio_previdencia_risco,44_rendas:18,,
 2002,53,53045,ABONO DE FERIAS,44001,44,decimo_terceiro_ferias,44_rendas:39,,
@@ -15003,6 +15003,40 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,53,53060,GRATIFICACAO DE FUNCAO,44001,44,adicional_salarial,44_rendas:40,,
 2002,53,53060,HORA EXTRA,44001,44,adicional_salarial,44_rendas:40,,
 2002,53,53060,RENDA DE TRABALHO (NAO IDENTIFICADO),44001,44,trabalho_outro,44_rendas:42,,
+2002,53,53501,EMPREGADO PRIVADO (PREVIDENCIA PUBLICA),41002,41,salario_empregado,44_rendas:41,,
+2002,53,53502,EMPREGADO PUBLICO (PREVIDENCIA PUBLICA),41002,41,salario_empregado,44_rendas:41,,
+2002,53,53503,EMPREGADO DOMESTICO (PREVIDENCIA PUBLICA),41002,41,salario_empregado,44_rendas:41,,
+2002,53,53504,EMPREGADO TEMPORARIO NA AREA RURAL (PREVIDENCIA PUBLICA),41002,41,salario_empregado,44_rendas:41,,
+2002,53,53506,EMPREGADOR (PREVIDENCIA PUBLICA),41002,41,empregador,44_rendas:32,,
+2002,53,53507,CONTA-PROPRIA (PREVIDENCIA PUBLICA),41002,41,conta_propria,44_rendas:33,,
+2002,53,53511,APOSENTADORIA E PENSAO DO INSTITUTO DE PREVIDENCIA PUBLICA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2002,53,53512,"APOSENTADORIA, COMPLEMENT. DE PREVIDENCIA PRIVADA (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2002,53,53513,BOLSA DE ESTUDO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2002,53,53514,"PENSAO ALIMENTICIA, MESADA E DOACAO DE NAO-MORADOR (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2002,53,53521,"ALUGUEL,USO OU EXPLORACAO DE BENS IMOVEIS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2002,53,53522,"ALUGUEL,USO OU EXPLORACAO DE BENS MOVEIS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2002,53,53531,AUXILIO-ALIMENTACAO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2002,53,53532,AUXILIO-TRANSPORTE (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2002,53,53533,AUXILIO-COMBUSTIVEL (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2002,53,53535,AUXILIO-LEITE (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2002,53,53536,BOLSA ESCOLA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2002,53,53539,AUXILIO-GAS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2002,53,53540,AUXILIO A PORTADORES DE DEFICIENCIA FISICA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2002,53,53542,SALARIO FAMILIA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2002,53,53544,AUXILIO - MEDICO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2002,53,53560,COMISSAO DE VENDAS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2002,53,53601,EMPREGADO PRIVADO (IMPOSTO DE RENDA),41001,41,salario_empregado,44_rendas:41,,
+2002,53,53602,EMPREGADO PUBLICO (IMPOSTO DE RENDA),41001,41,salario_empregado,44_rendas:41,,
+2002,53,53603,EMPREGADO DOMESTICO (IMPOSTO DE RENDA),41001,41,salario_empregado,44_rendas:41,,
+2002,53,53604,EMPREGADO TEMPORARIO NA AREA RURAL (IMPOSTO DE RENDA),41001,41,salario_empregado,44_rendas:41,,
+2002,53,53606,EMPREGADOR (IMPOSTO DE RENDA),41001,41,empregador,44_rendas:32,,
+2002,53,53607,CONTA-PROPRIA (IMPOSTO DE RENDA),41001,41,conta_propria,44_rendas:33,,
+2002,53,53701,EMPREGADO PRIVADO (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
+2002,53,53702,EMPREGADO PUBLICO (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
+2002,53,53703,EMPREGADO DOMESTICO (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
+2002,53,53704,EMPREGADO TEMPORARIO NA AREA RURAL (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
+2002,53,53706,EMPREGADOR (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
+2002,53,53707,CONTA-PROPRIA (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
 2002,54,54001,ABONO DO PIS/PASEP,47005,47,pis_pasep,44_rendas:30,,
 2002,54,54001,PIS/PASEP (ABONO),47005,47,pis_pasep,44_rendas:30,,
 2002,54,54001,PIS/PASEP (RENDIMENTOS),47005,47,pis_pasep,44_rendas:30,,
@@ -15010,16 +15044,16 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,54,54001,RENDIMENTO E ABONO PIS/PASEP,47005,47,pis_pasep,44_rendas:30,,
 2002,54,54002,"SAQUE DO PIS/PASEP, FGTS E INDENIZACAO TRABALHISTA",47005,47,fgts_rescisao,44_rendas:29,,
 2002,54,54002,"SAQUE DO PIS/PASEP,FGTS E INDENIZACAO TRABALHISTA",47005,47,fgts_rescisao,44_rendas:29,,
-2002,54,54003,LUCRO DE NEGOCIOS,47004,47,empregador,44_rendas:32,,
+2002,54,54003,LUCRO DE NEGOCIOS,44002,44,empregador,44_rendas:32,,
 2002,54,54004,DEVOLUCAO DO IMPOSTO DE RENDA,47004,47,restituicao_ir,44_rendas:12,,
 2002,54,54004,RESTITUICAO DO IMPOSTO DE RENDA,47004,47,restituicao_ir,44_rendas:12,,
 2002,54,54004,RESTITUICAO IMPOSTO DE RENDA,47004,47,restituicao_ir,44_rendas:12,,
 2002,54,54005,HERANCA E OUTRAS TRANSFERENCIAS PATRIMONIAIS,47004,47,heranca,44_rendas:48,,
 2002,54,54005,HERANCA/TRANSFERENCIA PATRIMONIAL,47004,47,heranca,44_rendas:48,,
-2002,54,54006,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURADORA,45005,45,seguro_indenizacao,44_rendas:46,,
-2002,54,54007,"GANHO EM JOGOS (LOTERIA, SENA, RASPADINHA, LOTO, ETC.)",45005,45,jogos_premio,44_rendas:47,,
-2002,54,54007,"GANHO EM JOGOS (LOTERIA,SENA,RASPADINHA,LOTO,ETC.) OU PREMIO",45005,45,jogos_premio,44_rendas:47,,
-2002,54,54007,"PREMIO OU GANHO EM JOGOS (LOTERIA,SENA,RASPADINHA,LOTO,ETC.)",45005,45,jogos_premio,44_rendas:47,,
+2002,54,54006,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURADORA,47004,47,seguro_indenizacao,44_rendas:46,,
+2002,54,54007,"GANHO EM JOGOS (LOTERIA, SENA, RASPADINHA, LOTO, ETC.)",47004,47,jogos_premio,44_rendas:47,,
+2002,54,54007,"GANHO EM JOGOS (LOTERIA,SENA,RASPADINHA,LOTO,ETC.) OU PREMIO",47004,47,jogos_premio,44_rendas:47,,
+2002,54,54007,"PREMIO OU GANHO EM JOGOS (LOTERIA,SENA,RASPADINHA,LOTO,ETC.)",47004,47,jogos_premio,44_rendas:47,,
 2002,54,54008,VENDA DE AUTOMOVEL,47001,47,venda_veiculo,44_rendas:58,,
 2002,54,54009,VENDA DE IMOVEL (EXCETO TERRENO),47001,47,venda_imovel,44_rendas:57,,
 2002,54,54010,GANHO COM VIAGEM A TRABALHO,44001,44,diaria_viagem,44_rendas:37,,
@@ -15053,7 +15087,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,54,54034,DEVOLUCAO JUDICIAL,47004,47,judicial,44_rendas:49,,
 2002,54,54034,RESTITUICAO DE PENSAO ALIMENTICIA,47004,47,restituicao_pensao_alimenticia,44_rendas:14,,
 2002,54,54034,RESTITUICAO JUDICIAL,47004,47,judicial,44_rendas:49,,
-2002,54,54035,CAIXINHA,47003,47,caixinha,44_rendas:55,,
+2002,54,54035,CAIXINHA,47004,47,caixinha,44_rendas:55,,
 2002,54,54036,AUXILIO-FUNERAL,45005,45,auxilio_eventual,44_rendas:26,,
 2002,54,54038,AUXILIO-VELHICE,45005,45,auxilio_eventual,44_rendas:26,,
 2002,54,54039,DINHEIRO ACHADO,47004,47,dinheiro_achado,44_rendas:52,,
@@ -16786,15 +16820,15 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,67,67028,PO DE FLAN,12204,12,,,,~flan po
 2002,67,67028,PO DE MINGAU DE MILHO VERDE (DOCE),12204,12,,,,~doce milho mingau po verde
 2002,67,67028,PO PARA MINGAU (NAO ESPECIFICADO),12204,12,,,,~especificado mingau nao po
-2002,67,67029,CUSCUZ,12204,12,,,,~cuscuz
-2002,67,67029,CUSCUZ DE ARROZ,12204,12,,,,~arroz cuscuz
-2002,67,67029,CUSCUZ DE CARIMA,12204,12,,,,~carima cuscuz
-2002,67,67029,CUSCUZ DE FUBA,12204,12,,,,~cuscuz fuba
-2002,67,67029,CUSCUZ DE GOMA,12204,12,,,,~cuscuz goma
-2002,67,67029,CUSCUZ DE MANDIOCA,12204,12,,,,~cuscuz mandioca
-2002,67,67029,CUSCUZ DE MILHO,12204,12,,,,~cuscuz milho
-2002,67,67029,CUSCUZ DE TAPIOCA,12204,12,,,,~cuscuz tapioca
-2002,67,67029,MASSA DE CUSCUZ,12204,12,,,,~cuscuz massa
+2002,67,67029,CUSCUZ,05304,05,,,,~cuscuz
+2002,67,67029,CUSCUZ DE ARROZ,05304,05,,,,~arroz cuscuz
+2002,67,67029,CUSCUZ DE CARIMA,05304,05,,,,~carima cuscuz
+2002,67,67029,CUSCUZ DE FUBA,05304,05,,,,~cuscuz fuba
+2002,67,67029,CUSCUZ DE GOMA,05304,05,,,,~cuscuz goma
+2002,67,67029,CUSCUZ DE MANDIOCA,05304,05,,,,~cuscuz mandioca
+2002,67,67029,CUSCUZ DE MILHO,05304,05,,,,~cuscuz milho
+2002,67,67029,CUSCUZ DE TAPIOCA,05304,05,,,,~cuscuz tapioca
+2002,67,67029,MASSA DE CUSCUZ,05304,05,,,,~cuscuz massa
 2002,67,67030,BABA DE SAPO OU DE MOCA,12204,12,,,,~baba moca sapo
 2002,67,67030,MARIA MOLE,12204,12,,,,~maria mole
 2002,67,67031,COCADA,12204,12,,,,~cocada
@@ -16838,15 +16872,15 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,67,67042,PAVE,12201,12,,,,~pave
 2002,67,67043,DOCE DE LEITE,12201,12,,,,~doce leite
 2002,67,67043,MUMU (RS),12201,12,,,,~mumu rs
-2002,67,67044,CANUDINHO PARA RECHEAR,12201,12,,,,~canudinho rechear
-2002,67,67044,CANUDINHO RECHEADO,12201,12,,,,~canudinho recheado
+2002,67,67044,CANUDINHO PARA RECHEAR,12204,12,,,,~canudinho rechear
+2002,67,67044,CANUDINHO RECHEADO,12204,12,,,,~canudinho recheado
 2002,67,67045,BEIJU,12204,12,,,,~beiju
 2002,67,67045,MASSA DE BEIJU,12204,12,,,,~beiju massa
 2002,67,67045,SAROLHO,12204,12,,,,~sarolho
 2002,67,67045,TAPIOCA (BEIJU),12204,12,,,,~beiju tapioca
 2002,67,67046,SCHIMIER DE FRUTAS QUALQUER (EXCETO DE CANA),12202,12,,,,~cana exceto fruta qualquer schimier
-2002,67,67047,BEIJO AFRICANO,12204,12,,,,~africano beijo
-2002,67,67047,BEIJO DE MOCA,12204,12,,,,~beijo moca
+2002,67,67047,BEIJO AFRICANO,12201,12,,,,~africano beijo
+2002,67,67047,BEIJO DE MOCA,12201,12,,,,~beijo moca
 2002,67,67048,CHUP-CHUP (SACOLE ENSACADO),12203,12,,,,~chup ensacado sacole
 2002,67,67048,DINDIM (PICOLE ENSACADO),12203,12,,,,~dindim ensacado picole
 2002,67,67048,GELADINHO,12203,12,,,,~geladinho
@@ -16894,9 +16928,9 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,67,67070,ACUCAR LIGHT,12103,12,,,,~acucar light
 2002,67,67071,ADOCANTE DIETETICO,12103,12,,,,~adocante dietetico
 2002,67,67072,BARRA DE CEREAIS,12204,12,,,,~barra cereal
-2002,67,67073,CONFEITO DE AMENDOIM,12204,12,,,,~amendoim confeito
-2002,67,67074,CONFEITO NAO ESPECIFICADO,12204,12,,,,~confeito especificado nao
-2002,67,67075,CONFEITO DE MENTA,12204,12,,,,~confeito menta
+2002,67,67073,CONFEITO DE AMENDOIM,12302,12,,,,~amendoim confeito
+2002,67,67074,CONFEITO NAO ESPECIFICADO,12302,12,,,,~confeito especificado nao
+2002,67,67075,CONFEITO DE MENTA,12302,12,,,,~confeito menta
 2002,67,67076,SOBREMESA DE QUALQUER TIPO (EXCETO INFANTIL),12204,12,,,,~exceto infantil qualquer sobremesa
 2002,67,67077,RABANADA,12204,12,,,,~rabanada
 2002,67,67078,MILK SHAKE DE MORANGO,12201,12,,,,~milk morango shake
@@ -17357,8 +17391,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,69,69076,FIGADO DE CARNEIRO,07602,07,,,,~carneiro figado
 2002,69,69077,CARNE DE BUFALO,07602,07,,,,~bufalo carne
 2002,69,69078,LAGARTO RECHEADO,07107,07,,,,~lagarto recheado
-2002,69,69079,CARNE DE CHURRASCO (KIT),07208,07,,,,~carne churrasco kit
-2002,69,69079,KIT DE CARNE DE CHURRASCO,07208,07,,,,~carne churrasco kit
+2002,69,69079,CARNE DE CHURRASCO (KIT),07103,07,,,,~carne churrasco kit
+2002,69,69079,KIT DE CARNE DE CHURRASCO,07103,07,,,,~carne churrasco kit
 2002,69,69080,ESTOMAGO (NAO ESPECIFICADO),08104,07,,,,~especificado estomago nao
 2002,69,69081,FISSURA DE BODE,08104,07,,,,~bode fissura
 2002,69,69081,FISSURA DE CARNEIRO,08104,07,,,,~carneiro fissura
@@ -19319,7 +19353,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,90,90012,PATE (ALIMENTO INFANTIL) (EXCETO SOBREMESA),16104,16,,,,~alimento exceto infantil pate sobremesa
 2002,90,90012,SOPA INFANTIL COM LEGUMES OU VERDURAS,16104,16,,,,~infantil legume sopa verdura
 2002,90,90012,SOPA INFANTIL DE QUALQUER SABOR,16104,16,,,,~infantil qualquer sabor sopa
-2002,90,90013,SOPA DE LEGUMES EM CONSERVA,16103,16,,,,~conserva legume sopa
+2002,90,90013,SOPA DE LEGUMES EM CONSERVA,16104,16,,,,~conserva legume sopa
 2002,90,90014,CREME DE CEBOLA (SOPA DESIDRATADA),16104,16,,,,~cebola creme desidratada sopa
 2002,90,90014,CREME DE LEGUMES (SOPA DESIDRATADA),16104,16,,,,~creme desidratada legume sopa
 2002,90,90014,SOPA CONCENTRADA EM PACOTE DE QUALQUER SABOR,16104,16,,,,~concentrada pacote qualquer sabor sopa
@@ -19332,8 +19366,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,90,90016,PIMENTA CUMARI EM CONSERVA,16103,16,,,,~conserva cumari pimenta
 2002,90,90016,PIMENTA DE CUMARI EM CONSERVA,16103,16,,,,~conserva cumari pimenta
 2002,90,90016,PIMENTA MALAGUETA EM CONSERVA,16103,16,,,,~conserva malagueta pimenta
-2002,90,90017,PIMENTA BODE EM CONSERVA,02212,02,,,,~bode conserva pimenta
-2002,90,90017,PIMENTA DE CHEIRO EM CONSERVA,02212,02,,,,~cheiro conserva pimenta
+2002,90,90017,PIMENTA BODE EM CONSERVA,13210,13,,,,~bode conserva pimenta
+2002,90,90017,PIMENTA DE CHEIRO EM CONSERVA,13210,13,,,,~cheiro conserva pimenta
 2002,90,90018,MOLHO DE PIMENTA (NAO ESPECIFICADO),02212,02,,,,~especificado molho nao pimenta
 2002,90,90018,PIMENTA (NAO ESPECIFICADA) EM CONSERVA,02212,02,,,,~conserva especificada nao pimenta
 2002,90,90019,FEIJOADA COMPLETA EM CONSERVA,16104,16,,,,~completa conserva feijoada
@@ -19450,7 +19484,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,91,91007,DRUMETE (PARTE DA ASA DE GALINHA OU FRANGO),10101,10,,,,~asa drumete frango galinha parte
 2002,91,91008,PESCOCO DE GALINHA OU FRANGO,10102,10,,,,~frango galinha pescoco
 2002,91,91009,PE DE GALINHA OU FRANGO,10102,10,,,,~frango galinha pe
-2002,91,91010,MIUDOS DE GALINHA OU FRANGO (NAO ESPECIFICADOS),10102,10,,,,~especificado frango galinha miudo nao
+2002,91,91010,MIUDOS DE GALINHA OU FRANGO (NAO ESPECIFICADOS),10107,10,,,,~especificado frango galinha miudo nao
 2002,91,91011,MOELA DE GALINHA OU FRANGO,10107,10,,,,~frango galinha moela
 2002,91,91012,CORACAO DE GALINHA OU FRANGO,10107,10,,,,~coracao frango galinha
 2002,91,91013,FIGADO DE GALINHA OU FRANGO,10107,10,,,,~figado frango galinha
@@ -20090,8 +20124,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,92,92079,RETALHO DE APRESUNTADO,07502,07,,,,~apresuntado retalho
 2002,92,92080,BISCOITO NAO ESPECIFICADO,06303,06,,,,~biscoito especificado nao
 2002,92,92081,BISCOITO DE POLVILHO NAO ESPECIFICADO,06302,06,,,,~biscoito especificado nao polvilho
-2002,92,92082,PASTA DE PRESUNTO EMBUTIDA,07502,07,,,,~embutida pasta presunto
-2002,92,92082,PATE DE PRESUNTO EMBUTIDO,07502,07,,,,~embutido pate presunto
+2002,92,92082,PASTA DE PRESUNTO EMBUTIDA,07508,07,,,,~embutida pasta presunto
+2002,92,92082,PATE DE PRESUNTO EMBUTIDO,07508,07,,,,~embutido pate presunto
 2002,92,92083,PASTA DE CARNE EMBUTIDA,07506,07,,,,~carne embutida pasta
 2002,92,92083,PATE DE CARNE EMBUTIDO,07506,07,,,,~carne embutido pate
 2002,92,92084,PASTA DE FIGADO EMBUTIDA,08101,07,,,,~embutida figado pasta
@@ -21223,7 +21257,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,8,8066,RUFO PARA TELHADO,32001,32,,,,~rufo telhado
 2008,8,8067,FIXOTAC,32001,32,,,,~fixotac
 2008,8,8068,OXIDO DE FERRO (PARA PISO DE CERAMICA),32001,32,,,,~ceramica ferro oxido piso
-2008,8,8070,PAPEL DE PAREDE,32001,32,,,,~papel parede
+2008,8,8070,PAPEL DE PAREDE,32003,32,,,,~papel parede
 2008,8,8071,ALUGUEL DE LIXADEIRA ELETRICA,32001,32,,,,~aluguel eletrica lixadeira
 2008,8,8072,MOTOR ELETRICO PARA PORTAO,32001,32,,,,~eletrico motor portao
 2008,8,8073,MANUTENCAO DE JAZIGO,32001,32,jazigo_manutencao,42_ativo_passivo:5,,
@@ -21602,7 +21636,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,11,11053,CLORO PARA PISCINA,32001,32,,,,~cloro piscina
 2008,11,11053,PRODUTOS PARA PISCINA,32001,32,,,,~piscina produto
 2008,11,11053,SULFATO DE ALUMINIO PARA PISCINA,32001,32,,,,~aluminio piscina sulfato
-2008,11,11054,PAPEL DE PAREDE,32001,32,,,,~papel parede
+2008,11,11054,PAPEL DE PAREDE,32003,32,,,,~papel parede
 2008,11,11055,ESCADA CARACOL,32001,32,,,,~caracol escada
 2008,11,11056,IMPERMEABILIZANTE,32001,32,,,,~impermeabilizante
 2008,11,11056,MASSA DE VEDACAO DE TELHA,32001,32,,,,~massa telha vedacao
@@ -23778,18 +23812,18 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,29,29310,PRESERVATIVO E LUBRIFICANTE INTIMO,36010,36,preservativo,36_saude:3,,
 2008,29,29310,PRESERVATIVO FEMININO,36010,36,preservativo,36_saude:3,,
 2008,29,29310,PRESERVATIVO MASCULINO,36010,36,preservativo,36_saude:3,,
-2008,29,29311,GEL MASSAGEADOR,36009,36,massagem_estetica,36_saude:14,,
-2008,29,29311,GEL REDUTOR DE CELULITE,36009,36,massagem_estetica,36_saude:14,,
-2008,29,29311,GEL REDUTOR DE GORDURA,36009,36,massagem_estetica,36_saude:14,,
-2008,29,29311,"IODO, SALICILATO (PARA MASSAGEM)",36009,36,massagem_estetica,36_saude:14,,
-2008,29,29311,MODELADOR DE CORPO (GEL),36009,36,massagem_estetica,36_saude:14,,
-2008,29,29311,OLEO INDETERMINADO,36009,36,massagem_estetica,36_saude:14,,
-2008,29,29311,OLEO PARA MASSAGEM,36009,36,massagem_estetica,36_saude:14,,
-2008,29,29311,PRODUTOS PARA MASSAGEM E ESTETICA,36009,36,massagem_estetica,36_saude:14,,
-2008,29,29311,REDUTOR DE CELULITE (GEL),36009,36,massagem_estetica,36_saude:14,,
-2008,29,29311,REDUTOR DE GORDURA (GEL),36009,36,massagem_estetica,36_saude:14,,
-2008,29,29311,REMEDIO MODELADOR DE CORPO (GEL),36009,36,massagem_estetica,36_saude:14,,
-2008,29,29311,"SALICILATO, IODO (PARA MASSAGEM)",36009,36,massagem_estetica,36_saude:14,,
+2008,29,29311,GEL MASSAGEADOR,36011,36,massagem_estetica,36_saude:14,,
+2008,29,29311,GEL REDUTOR DE CELULITE,36011,36,massagem_estetica,36_saude:14,,
+2008,29,29311,GEL REDUTOR DE GORDURA,36011,36,massagem_estetica,36_saude:14,,
+2008,29,29311,"IODO, SALICILATO (PARA MASSAGEM)",36011,36,massagem_estetica,36_saude:14,,
+2008,29,29311,MODELADOR DE CORPO (GEL),36011,36,massagem_estetica,36_saude:14,,
+2008,29,29311,OLEO INDETERMINADO,36011,36,massagem_estetica,36_saude:14,,
+2008,29,29311,OLEO PARA MASSAGEM,36011,36,massagem_estetica,36_saude:14,,
+2008,29,29311,PRODUTOS PARA MASSAGEM E ESTETICA,36011,36,massagem_estetica,36_saude:14,,
+2008,29,29311,REDUTOR DE CELULITE (GEL),36011,36,massagem_estetica,36_saude:14,,
+2008,29,29311,REDUTOR DE GORDURA (GEL),36011,36,massagem_estetica,36_saude:14,,
+2008,29,29311,REMEDIO MODELADOR DE CORPO (GEL),36011,36,massagem_estetica,36_saude:14,,
+2008,29,29311,"SALICILATO, IODO (PARA MASSAGEM)",36011,36,massagem_estetica,36_saude:14,,
 2008,29,29312,ABSORVENTE GERIATRICO,36009,36,fralda_geriatrica,35_higiene:2,,
 2008,29,29312,FRALDA GERIATRICA,36009,36,fralda_geriatrica,35_higiene:2,,
 2008,29,29312,MATERIAIS PARA CUIDADOS COM IDOSOS,36009,36,fralda_geriatrica,35_higiene:2,,
@@ -25543,7 +25577,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,48,48007,SEGURO DE ACIDENTES PESSOAIS,41006,41,seguro_outro,41_outras_correntes:15,,
 2008,48,48008,SEGURO DE VIDA,41006,41,seguro_outro,41_outras_correntes:15,,
 2008,48,48009,FIANCA (PRESO),41006,41,,,,~fianca preso
-2008,48,48010,TAXA DE TRANSFERENCIA DE TELEFONE CELULAR,41006,41,tarifa_bancaria,41_outras_correntes:10,,
+2008,48,48010,TAXA DE TRANSFERENCIA DE TELEFONE CELULAR,41003,41,tarifa_bancaria,41_outras_correntes:10,,
 2008,48,48011,ENCARGOS FINANCEIROS DE FINANCIAMENTO,43001,43,emprestimo_pagamento,42_ativo_passivo:12,,
 2008,48,48011,JUROS E SEGURO DE EMPRESTIMO,43001,43,emprestimo_pagamento,42_ativo_passivo:12,,
 2008,48,48012,EMPRESTIMO (PAGAMENTO),43001,43,emprestimo_pagamento,42_ativo_passivo:12,,
@@ -25994,7 +26028,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,54,54025,AUXILIO-DOENCA DA PREVIDENCIA PUBLICA,45006,45,beneficio_previdencia_risco,44_rendas:18,,
 2008,54,54026,MESADA DE NAO MORADOR,45004,45,pensao_alimenticia,44_rendas:15,,
 2008,54,54026,MESADA DE NAO-MORADOR,45004,45,pensao_alimenticia,44_rendas:15,,
-2008,54,54027,CESTA BASICA,45004,45,programa_social,44_rendas:27,,
+2008,54,54027,CESTA BASICA,45005,45,programa_social,44_rendas:27,,
 2008,54,54028,CARTAO CIDADAO,45005,45,programa_social,44_rendas:27,,
 2008,54,54029,AUXILIO-LEITE,45005,45,programa_social,44_rendas:27,,
 2008,54,54030,BOLSA-RENDA,45005,45,programa_social,44_rendas:27,,
@@ -26201,14 +26235,14 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,55,55052,DEVOLUCAO DE MULTA DE TRANSITO,47004,47,restituicao_outra,44_rendas:51,,
 2008,55,55052,RESTITUICAO DE MULTA DE TRANSITO,47004,47,restituicao_outra,44_rendas:51,,
 2008,55,55054,PRESENTE EM DINHEIRO (ESPORADICO),47004,47,presente_dinheiro,44_rendas:53,,
-2008,55,55055,INDENIZACAO E RESTITUICAO DE SEGURO PESSOAL,45005,45,seguro_indenizacao,44_rendas:46,,
-2008,55,55055,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO PESSOAL,45005,45,seguro_indenizacao,44_rendas:46,,
-2008,55,55056,INDENIZACAO E RESTITUICAO DE SEGURO OBRIGATORIO DE AUTO/UTILITARIOS PESSOAL,45005,45,seguro_indenizacao,44_rendas:46,,
-2008,55,55056,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE AUTO/UTILITARIOS,45005,45,seguro_indenizacao,44_rendas:46,,
+2008,55,55055,INDENIZACAO E RESTITUICAO DE SEGURO PESSOAL,47004,47,seguro_indenizacao,44_rendas:46,,
+2008,55,55055,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO PESSOAL,47004,47,seguro_indenizacao,44_rendas:46,,
+2008,55,55056,INDENIZACAO E RESTITUICAO DE SEGURO OBRIGATORIO DE AUTO/UTILITARIOS PESSOAL,47004,47,seguro_indenizacao,44_rendas:46,,
+2008,55,55056,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE AUTO/UTILITARIOS,47004,47,seguro_indenizacao,44_rendas:46,,
 2008,55,55057,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE AUTO/UTILITARIOS PESSOAL,44004,44,trabalho_nao_remunerado,44_rendas:34,,
 2008,55,55057,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE AUTO/UTILITARIOS,44004,44,trabalho_nao_remunerado,44_rendas:34,,
-2008,55,55058,INDENIZACAO E RESTITUICAO DE SEGURO OBRIGATORIO DE MOTO,45005,45,seguro_indenizacao,44_rendas:46,,
-2008,55,55058,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE MOTO,45005,45,seguro_indenizacao,44_rendas:46,,
+2008,55,55058,INDENIZACAO E RESTITUICAO DE SEGURO OBRIGATORIO DE MOTO,47004,47,seguro_indenizacao,44_rendas:46,,
+2008,55,55058,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO OBRIGATORIO DE MOTO,47004,47,seguro_indenizacao,44_rendas:46,,
 2008,55,55059,INDENIZACAO E RESTITUICAO DE SEGURO VOLUNTARIO DE MOTO,44004,44,trabalho_nao_remunerado,44_rendas:34,,
 2008,55,55059,PREMIO RESTITUIDO E INDENIZACAO PAGOS POR SEGURO VOLUNTARIO DE MOTO,44004,44,trabalho_nao_remunerado,44_rendas:34,,
 2008,55,55062,SAQUE DO FGTS,47005,47,fgts_rescisao,44_rendas:29,,
@@ -26810,10 +26844,10 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,65,65001,MUCILON,05206,05,,,,~mucilon
 2008,65,65001,MUCILON DE ARROZ,05206,05,,,,~arroz mucilon
 2008,65,65001,NUTRILON DE ARROZ,05206,05,,,,~arroz nutrilon
-2008,65,65002,CEREAL MATINAL DE ARROZ EM FLOCOS,05105,05,,,,~arroz cereal floco matinal
-2008,65,65002,CROQUINHOS DE ARROZ,05105,05,,,,~arroz croquinho
-2008,65,65002,FLOCAO DE ARROZ,05105,05,,,,~arroz flocao
-2008,65,65002,FLOCOS DE ARROZ,05105,05,,,,~arroz floco
+2008,65,65002,CEREAL MATINAL DE ARROZ EM FLOCOS,05206,05,,,,~arroz cereal floco matinal
+2008,65,65002,CROQUINHOS DE ARROZ,05206,05,,,,~arroz croquinho
+2008,65,65002,FLOCAO DE ARROZ,05206,05,,,,~arroz flocao
+2008,65,65002,FLOCOS DE ARROZ,05206,05,,,,~arroz floco
 2008,65,65003,FARINHA DE AVEIA,05206,05,,,,~aveia farinha
 2008,65,65004,AVEIA EM FLOCOS,05206,05,,,,~aveia floco
 2008,65,65004,AVEIA INSTANTANEA,05206,05,,,,~aveia instantanea
@@ -26866,10 +26900,10 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,65,65012,FARINHA DE TRIGO DE QUIBE,05105,05,,,,~farinha quibe trigo
 2008,65,65012,TRIGO PARA QUIBE,05105,05,,,,~quibe trigo
 2008,65,65012,TRIGUILHO,05105,05,,,,~triguilho
-2008,65,65013,FIBRA DE CEREAL TRIGO,05103,05,,,,~cereal fibra trigo
-2008,65,65013,FIBRA DE TRIGO,05103,05,,,,~fibra trigo
-2008,65,65013,GERME DE TRIGO,05103,05,,,,~germe trigo
-2008,65,65013,GLUTEN,05103,05,,,,~gluten
+2008,65,65013,FIBRA DE CEREAL TRIGO,05105,05,,,,~cereal fibra trigo
+2008,65,65013,FIBRA DE TRIGO,05105,05,,,,~fibra trigo
+2008,65,65013,GERME DE TRIGO,05105,05,,,,~germe trigo
+2008,65,65013,GLUTEN,05105,05,,,,~gluten
 2008,65,65014,CRUERA,05101,05,,,,~cruera
 2008,65,65014,FARINHA DE AGUA,05101,05,,,,~agua farinha
 2008,65,65014,FARINHA DE CARIMA,05101,05,,,,~carima farinha
@@ -28415,15 +28449,15 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,69,69028,PO PARA MINGAU NAO-ESPECIFICADO,12204,12,,,,~especificado mingau nao po
 2008,69,69028,PO PARA PUDIM,12204,12,,,,~po pudim
 2008,69,69028,PO PARA SORVETE,12204,12,,,,~po sorvete
-2008,69,69029,CUSCUZ,01102,01,,,,~cuscuz
-2008,69,69029,CUSCUZ DE ARROZ,01102,01,,,,~arroz cuscuz
-2008,69,69029,CUSCUZ DE CARIMA,01102,01,,,,~carima cuscuz
-2008,69,69029,CUSCUZ DE FUBA,01102,01,,,,~cuscuz fuba
-2008,69,69029,CUSCUZ DE GOMA,01102,01,,,,~cuscuz goma
-2008,69,69029,CUSCUZ DE MANDIOCA,01102,01,,,,~cuscuz mandioca
-2008,69,69029,CUSCUZ DE MILHO,01102,01,,,,~cuscuz milho
-2008,69,69029,CUSCUZ DE TAPIOCA,01102,01,,,,~cuscuz tapioca
-2008,69,69029,MASSA DE CUSCUZ,01102,01,,,,~cuscuz massa
+2008,69,69029,CUSCUZ,05304,05,,,,~cuscuz
+2008,69,69029,CUSCUZ DE ARROZ,05304,05,,,,~arroz cuscuz
+2008,69,69029,CUSCUZ DE CARIMA,05304,05,,,,~carima cuscuz
+2008,69,69029,CUSCUZ DE FUBA,05304,05,,,,~cuscuz fuba
+2008,69,69029,CUSCUZ DE GOMA,05304,05,,,,~cuscuz goma
+2008,69,69029,CUSCUZ DE MANDIOCA,05304,05,,,,~cuscuz mandioca
+2008,69,69029,CUSCUZ DE MILHO,05304,05,,,,~cuscuz milho
+2008,69,69029,CUSCUZ DE TAPIOCA,05304,05,,,,~cuscuz tapioca
+2008,69,69029,MASSA DE CUSCUZ,05304,05,,,,~cuscuz massa
 2008,69,69030,BABA DE SAPO OU DE MOCA,12204,12,,,,~baba moca sapo
 2008,69,69030,MARIA MOLE,12204,12,,,,~maria mole
 2008,69,69031,COCADA,12204,12,,,,~cocada
@@ -28485,8 +28519,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,69,69045,TAPIOCA COM COCO,05101,05,,,,~coco tapioca
 2008,69,69045,TAPIOCA DE QUEIJO,05101,05,,,,~queijo tapioca
 2008,69,69046,SCHIMIER DE FRUTA (EXCETO DE CANA),12202,12,,,,~cana exceto fruta schimier
-2008,69,69047,BEIJO AFRICANO,12204,12,,,,~africano beijo
-2008,69,69047,BEIJO DE MOCA,12204,12,,,,~beijo moca
+2008,69,69047,BEIJO AFRICANO,12201,12,,,,~africano beijo
+2008,69,69047,BEIJO DE MOCA,12201,12,,,,~beijo moca
 2008,69,69048,CHUP-CHUP (PICOLE ENSACADO),12203,12,,,,~chup ensacado picole
 2008,69,69048,DINDIM (PICOLE ENSACADO),12203,12,,,,~dindim ensacado picole
 2008,69,69048,GELADINHO,12203,12,,,,~geladinho
@@ -29545,8 +29579,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,71,71078,CHULETA NAO-ESPECIFICADA,07103,07,,,,~chuleta especificada nao
 2008,71,71078,COXAO NAO-ESPECIFICADO,07103,07,,,,~coxao especificado nao
 2008,71,71078,FILE NAO-ESPECIFICADO,07103,07,,,,~especificado file nao
-2008,71,71079,CARNE DE CHURRASCO (KIT),07208,07,,,,~carne churrasco kit
-2008,71,71079,KIT DE CARNE DE CHURRASCO,07208,07,,,,~carne churrasco kit
+2008,71,71079,CARNE DE CHURRASCO (KIT),07103,07,,,,~carne churrasco kit
+2008,71,71079,KIT DE CARNE DE CHURRASCO,07103,07,,,,~carne churrasco kit
 2008,71,71080,ESTOMAGO NAO-ESPECIFICADO,08104,07,,,,~especificado estomago nao
 2008,71,71081,FISSURA DE BODE,08104,07,,,,~bode fissura
 2008,71,71081,FISSURA DE CARNEIRO,08104,07,,,,~carneiro fissura
@@ -31572,8 +31606,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,77,77015,MILHO VERDE E ERVILHA EM CONSERVA,01102,01,,,,~conserva ervilha milho verde
 2008,77,77016,MALAGUETA EM CONSERVA,16103,16,,,,~conserva malagueta
 2008,77,77016,PIMENTA MALAGUETA EM CONSERVA,16103,16,,,,~conserva malagueta pimenta
-2008,77,77017,PIMENTA BODE EM CONSERVA,02212,02,,,,~bode conserva pimenta
-2008,77,77017,PIMENTA DE CHEIRO EM CONSERVA,02212,02,,,,~cheiro conserva pimenta
+2008,77,77017,PIMENTA BODE EM CONSERVA,13210,13,,,,~bode conserva pimenta
+2008,77,77017,PIMENTA DE CHEIRO EM CONSERVA,13210,13,,,,~cheiro conserva pimenta
 2008,77,77018,MOLHO DE PIMENTA NAO-ESPECIFICADA,02212,02,,,,~especificada molho nao pimenta
 2008,77,77018,PIMENTA EM CONSERVA NAO-ESPECIFICADA,02212,02,,,,~conserva especificada nao pimenta
 2008,77,77018,PIMENTA NAO-ESPECIFICADA EM CONSERVA,02212,02,,,,~conserva especificada nao pimenta
@@ -33228,8 +33262,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,81,81030,HAMBURGUER DE PERU,10107,10,,,,~hamburguer peru
 2008,81,81031,CARNE NAO-ESPECIFICADA DE HAMBURGUER,16104,16,,,,~carne especificada hamburguer nao
 2008,81,81031,HAMBURGUER NAO-ESPECIFICADO,16104,16,,,,~especificado hamburguer nao
-2008,81,81032,PASTA DE PRESUNTO EMBUTIDA,07502,07,,,,~embutida pasta presunto
-2008,81,81032,PATE DE PRESUNTO EMBUTIDO,07502,07,,,,~embutido pate presunto
+2008,81,81032,PASTA DE PRESUNTO EMBUTIDA,07508,07,,,,~embutida pasta presunto
+2008,81,81032,PATE DE PRESUNTO EMBUTIDO,07508,07,,,,~embutido pate presunto
 2008,81,81033,PASTA DE CARNE EMBUTIDA,07506,07,,,,~carne embutida pasta
 2008,81,81033,PATE DE CARNE EMBUTIDO,07506,07,,,,~carne embutido pate
 2008,81,81034,PASTA DE FIGADO EMBUTIDA,08101,07,,,,~embutida figado pasta
@@ -34529,7 +34563,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,86,86079,FILTRO DE PAPEL DE EXAUSTOR,32003,32,,,,~exaustor filtro papel
 2008,86,86080,PAPEL MANTEIGA,32003,32,,,,~manteiga papel
 2008,86,86081,CHAMINHA,32002,32,,,,~chaminha
-2008,86,86082,BALDE,32001,32,,,,~32002:balde
+2008,86,86082,BALDE,32002,32,,,,~32002:balde
 2008,86,86083,CARVAO MINERAL,32002,32,,,,~carvao mineral
 2008,86,86084,ISQUEIRO DESCARTAVEL PARA FOGAO,32003,32,,,,~descartavel fogao isqueiro
 2008,86,86084,ISQUEIRO PARA ACENDER FOGAO,32003,32,,,,~acender fogao isqueiro
@@ -34547,13 +34581,13 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,86,86090,GALHO DE LENHA PARA COMBUSTIVEL DOMESTICO,32001,32,,,,~combustivel domestico galho lenha
 2008,86,86090,LENHA PARA COMBUSTIVEL DOMESTICO,32001,32,,,,~combustivel domestico lenha
 2008,86,86091,COADOR DE CAFE DE PANO,32003,32,,,,~cafe coador pano
-2008,86,86092,FUNGICIDA,32003,32,,,,~fungicida
+2008,86,86092,FUNGICIDA,32001,32,,,,~fungicida
 2008,86,86093,LIMPA ARDOSIA,32002,32,,,,~ardosia limpa
 2008,86,86093,LIMPA CERAMICA,32002,32,,,,~ceramica limpa
 2008,86,86093,LIMPA PISO,32002,32,,,,~limpa piso
 2008,86,86093,LIMPADOR DE CERAMICA,32002,32,,,,~ceramica limpador
 2008,86,86093,LIMPADOR DE PISO,32002,32,,,,~limpador piso
-2008,86,86094,BACTERICIDA,32002,32,,,,~bactericida
+2008,86,86094,BACTERICIDA,32001,32,,,,~bactericida
 2008,86,86095,PEDRA PARA POLIR FOGAO,32002,32,,,,~fogao pedra polir
 2008,87,87001,ALIMENTO DE CAO,48001,40,,,,~alimento cao
 2008,87,87001,ALIMENTO PARA CAO,48001,40,,,,~alimento cao
@@ -36785,7 +36819,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,28,28079,GRAVACAO DE MUSICAS,38005,38,servico_gravacao,38_recreacao:36,,
 2017,28,28079,GRAVACAO EM MIDIAS,38005,38,servico_gravacao,38_recreacao:36,,
 2017,28,28080,ALUGUEL DE ESTUDIO PARA ENSAIO E GRAVACAO,38005,38,servico_gravacao,38_recreacao:36,,
-2017,28,28081,CLUBE (INGRESSO),38009,38,festa_baile,38_recreacao:47,,
+2017,28,28081,CLUBE (INGRESSO),38008,38,festa_baile,38_recreacao:47,,
 2017,28,28082,PAINTBALL (INGRESSO),38009,38,pratica_esportiva_servico,38_recreacao:32,,
 2017,28,28083,RETIRO (INGRESSO),38005,38,retiro,38_recreacao:54,,
 2017,28,28999,AGREGADO,38005,38,agregado,00_geral:3,,
@@ -36989,14 +37023,14 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,29,29038,MATERIAL PARA HIGIENE DE LENTE DE CONTATO,36009,36,liquido_lente,36_saude:15,,
 2017,29,29038,SOLUCAO PARA LENTE DE CONTATO,36009,36,liquido_lente,36_saude:15,,
 2017,29,29038,SORO FISIOLOGICO PARA LENTE DE CONTATO,36009,36,liquido_lente,36_saude:15,,
-2017,29,29039,GEL MASSAGEADOR,36009,36,massagem_estetica,36_saude:14,,
-2017,29,29039,GEL REDUTOR DE CELULITE,36009,36,massagem_estetica,36_saude:14,,
-2017,29,29039,GEL REDUTOR DE GORDURA,36009,36,massagem_estetica,36_saude:14,,
-2017,29,29039,"IODO, SALICILATO (PARA MASSAGEM)",36009,36,massagem_estetica,36_saude:14,,
-2017,29,29039,OLEO PARA MASSAGEM,36009,36,massagem_estetica,36_saude:14,,
-2017,29,29039,PRODUTOS PARA MASSAGEM E ESTETICA,36009,36,massagem_estetica,36_saude:14,,
-2017,29,29039,REDUTOR DE CELULITE (GEL),36009,36,massagem_estetica,36_saude:14,,
-2017,29,29039,REDUTOR DE GORDURA (GEL),36009,36,massagem_estetica,36_saude:14,,
+2017,29,29039,GEL MASSAGEADOR,36011,36,massagem_estetica,36_saude:14,,
+2017,29,29039,GEL REDUTOR DE CELULITE,36011,36,massagem_estetica,36_saude:14,,
+2017,29,29039,GEL REDUTOR DE GORDURA,36011,36,massagem_estetica,36_saude:14,,
+2017,29,29039,"IODO, SALICILATO (PARA MASSAGEM)",36011,36,massagem_estetica,36_saude:14,,
+2017,29,29039,OLEO PARA MASSAGEM,36011,36,massagem_estetica,36_saude:14,,
+2017,29,29039,PRODUTOS PARA MASSAGEM E ESTETICA,36011,36,massagem_estetica,36_saude:14,,
+2017,29,29039,REDUTOR DE CELULITE (GEL),36011,36,massagem_estetica,36_saude:14,,
+2017,29,29039,REDUTOR DE GORDURA (GEL),36011,36,massagem_estetica,36_saude:14,,
 2017,29,29040,MANTEIGA DE CACAU,36009,36,labial,35_higiene:12,,
 2017,29,29041,BALA DE GENGIBRE,36009,36,bala_gengibre,35_higiene:11,,
 2017,29,29042,FIXADOR DE DENTADURA,35004,35,fixador_dentadura,35_higiene:9,,
@@ -37905,7 +37939,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,37,37012,TRILHO DE MESA,32003,32,,,,~mesa trilho
 2017,37,37013,LONA,33006,33,,,,~33006:lona
 2017,37,37014,PLASTICO PARA ARTIGOS DO LAR E CORTINADO,33006,33,,,,~artigo cortinado lar plastico
-2017,37,37015,"ESPUMA DE ENCHIMENTO DE ALMOFADA, DE TRAVESSEIRO, ETC.",33006,33,,,,~almofada enchimento espuma travesseiro
+2017,37,37015,"ESPUMA DE ENCHIMENTO DE ALMOFADA, DE TRAVESSEIRO, ETC.",32003,32,,,,~almofada enchimento espuma travesseiro
 2017,37,37016,TINTA DE CALCADO,33004,33,,,,~calcado tinta
 2017,37,37017,CUEIRO,33006,33,,,,~cueiro
 2017,37,37018,MASSA PARA BISCUIT,38005,38,artesanato,38_recreacao:73,,
@@ -38047,7 +38081,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,39,39019,"BATERIA DE RELOGIO, BRINQUEDO, APARELHO AUDITIVO, ETC.",32003,32,,,,~aparelho auditivo bateria brinquedo relogio
 2017,39,39020,RELOGIO DESPERTADOR,32003,32,,,,~despertador relogio
 2017,39,39021,CAMPAINHA,32004,32,,,,~campainha
-2017,39,39022,CADEADO,32003,32,,,,~cadeado
+2017,39,39022,CADEADO,32001,32,,,,~cadeado
 2017,39,39023,APARELHO DE CAFE,32003,32,,,,~aparelho cafe
 2017,39,39023,APARELHO DE CHA,32003,32,,,,~aparelho cha
 2017,39,39023,APARELHO DE CHA OU CAFE,32003,32,,,,~aparelho cafe cha
@@ -38964,7 +38998,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,47,47017,TAXA DE SEGURANCA DE OUTROS IMOVEIS,40005,40,,,,~imovel outro seguranca taxa
 2017,47,47018,"SEGURO DE OUTROS IMOVEIS (INCENDIO, ROUBO, ETC.)",40005,40,,,,~imovel incendio outro roubo seguro
 2017,47,47019,"LOCACAO DE OUTROS IMOVEIS (CONTRATO, DEPOSITOS DE LOCACAO E CONSERVACAO, SEGURO FIANCA, ETC.)",40005,40,,,,~conservacao contrato deposito fianca imovel locacao outro seguro
-2017,47,47020,AQUISICAO DE TITULO DE CLUBE,40005,40,titulo_clube,42_ativo_passivo:8,,
+2017,47,47020,AQUISICAO DE TITULO DE CLUBE,42003,42,titulo_clube,42_ativo_passivo:8,,
 2017,47,47021,JOIA (TAXA) PARA INGRESSO AO CLUBE,40005,40,,,,~clube ingresso joia taxa
 2017,47,47022,GASOLINA (COMBUSTIVEL DOMESTICO) DE OUTROS IMOVEIS,40005,40,,,,~combustivel domestico gasolina imovel outro
 2017,47,47023,ALCOOL (COMBUSTIVEL DOMESTICO) DE OUTROS IMOVEIS,40005,40,,,,~alcool combustivel domestico imovel outro
@@ -38996,18 +39030,18 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,48,48011,CONTRIBUICAO SINDICAL,41002,41,,,,~contribuicao sindical
 2017,48,48011,IMPOSTO SINDICAL (ANUAL),41002,41,,,,~anual imposto sindical
 2017,48,48012,DOACAO EM DINHEIRO PARA OUTRA UNIDADE DE CONSUMO,41004,41,doacao,41_outras_correntes:11,,
-2017,48,48013,CONTRIBUICAO EM DINHEIRO PARA CAIXA ESCOLAR,41004,41,associacao_escolar,37_educacao:28,,
-2017,48,48013,DOACAO EM DINHEIRO PARA CAIXA ESCOLAR,41004,41,associacao_escolar,37_educacao:28,41_outras_correntes:11=doacao,
+2017,48,48013,CONTRIBUICAO EM DINHEIRO PARA CAIXA ESCOLAR,37006,37,associacao_escolar,37_educacao:28,,
+2017,48,48013,DOACAO EM DINHEIRO PARA CAIXA ESCOLAR,37006,37,associacao_escolar,37_educacao:28,41_outras_correntes:11=doacao,
 2017,48,48014,DIZIMO PARA IGREJA,41004,41,doacao,41_outras_correntes:11,,
 2017,48,48014,DOACAO EM DINHEIRO PARA IGREJA,41004,41,doacao,41_outras_correntes:11,,
 2017,48,48014,"DOACAO EM DINHEIRO PARA IGREJA, ORFANATO, INSTITUICAO DE CARIDADE, MUSEU, ETC.",41004,41,doacao,41_outras_correntes:11,,
 2017,48,48014,DOACAO EM DINHEIRO PARA INSTITUICAO DE CARIDADE,41004,41,doacao,41_outras_correntes:11,,
 2017,48,48014,DOACAO EM DINHEIRO PARA MUSEU,41004,41,doacao,41_outras_correntes:11,,
 2017,48,48014,DOACAO EM DINHEIRO PARA ORFANATO,41004,41,doacao,41_outras_correntes:11,,
-2017,48,48015,TAXA DE TRANSFERENCIA DE TELEFONE CELULAR,41006,41,tarifa_bancaria,41_outras_correntes:10,,
-2017,48,48016,CREDITO EDUCATIVO (PAGAMENTO),41006,41,financiamento_educacao,37_educacao:36,,
-2017,48,48016,PAGAMENTO DE CREDITO EDUCATIVO,41006,41,financiamento_educacao,37_educacao:36,,
-2017,48,48016,SEGURO-EDUCACAO,41006,41,financiamento_educacao,37_educacao:36,41_outras_correntes:15=seguro_outro,
+2017,48,48015,TAXA DE TRANSFERENCIA DE TELEFONE CELULAR,41003,41,tarifa_bancaria,41_outras_correntes:10,,
+2017,48,48016,CREDITO EDUCATIVO (PAGAMENTO),37006,37,financiamento_educacao,37_educacao:36,,
+2017,48,48016,PAGAMENTO DE CREDITO EDUCATIVO,37006,37,financiamento_educacao,37_educacao:36,,
+2017,48,48016,SEGURO-EDUCACAO,37006,37,financiamento_educacao,37_educacao:36,41_outras_correntes:15=seguro_outro,
 2017,48,48017,"CAIXINHA ENTRE ASSOCIADOS (FUNCIONARIOS, AMIGOS, CASAIS, ETC.)",41004,41,,,,~amigo associado caixinha casal entre funcionario
 2017,48,48017,"CONTRIBUICAO DE GRUPO (FUNCIONARIOS, AMIGOS, CASAIS, ETC.)",41004,41,,,,~amigo casal contribuicao funcionario grupo
 2017,48,48017,CONTRIBUICAO PARA GREMIO (FUNCIONARIOS DE EMPRESA),41004,41,,,,~contribuicao empresa funcionario gremio
@@ -39019,8 +39053,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,48,48020,JUSTICA DO TRABALHO,41006,41,,,,~justica trabalho
 2017,48,48021,SEGURO DE BENS MOVEIS (EXCETO DE VEICULOS),41006,41,seguro_outro,41_outras_correntes:15,,
 2017,48,48022,PAGAMENTO DE TITULO PROTESTADO,43001,43,titulo_protestado,42_ativo_passivo:11,,
-2017,48,48023,INDENIZACAO A TERCEIROS,41006,41,,,,~41006:indenizacao terceiro
-2017,48,48024,EMPRESTIMO A TERCEIROS,41006,41,emprestimo_pagamento,42_ativo_passivo:12,,
+2017,48,48023,INDENIZACAO A TERCEIROS,41006,41,,,,~41004:indenizacao terceiro
+2017,48,48024,EMPRESTIMO A TERCEIROS,43001,43,emprestimo_pagamento,42_ativo_passivo:12,,
 2017,48,48025,PROPINA,41004,41,,,,~propina
 2017,48,48026,PECULIO,42003,42,peculio_compra,42_ativo_passivo:9,,
 2017,48,48026,PECULIO DOMICILIAR,42003,42,peculio_compra,42_ativo_passivo:9,,
@@ -39035,12 +39069,12 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,48,48030,ESMOLA,41004,41,,,,~esmola
 2017,48,48031,COMPLEMENTACAO DO IMPOSTO DE RENDA,41001,41,,,,~complementacao imposto renda
 2017,48,48031,IMPOSTO DE RENDA DO EXERCICIO ANTERIOR,41001,41,,,,~anterior exercicio imposto renda
-2017,48,48032,CAIXINHA (GORJETA),41006,41,,,,~caixinha gorjeta
-2017,48,48032,GORJETA,41006,41,,,,~41006:gorjeta
+2017,48,48032,CAIXINHA (GORJETA),41004,41,,,,~caixinha gorjeta
+2017,48,48032,GORJETA,41004,41,,,,~41004:gorjeta
 2017,48,48033,AQUISICAO DE TITULO DE CAPITALIZACAO,42003,42,titulo_capitalizacao_compra,42_ativo_passivo:7,,
 2017,48,48033,TITULO DE CAPITALIZACAO (AQUISICAO),42003,42,titulo_capitalizacao_compra,42_ativo_passivo:7,,
 2017,48,48034,CONTRIBUICAO PARA PARTIDO POLITICO,41004,41,,,,~contribuicao partido politico
-2017,48,48035,CONSORCIO DE DINHEIRO,41006,41,,,,~41006:consorcio dinheiro
+2017,48,48035,CONSORCIO DE DINHEIRO,41006,41,,,,~41004:consorcio dinheiro
 2017,48,48036,ASSOCIACAO FUNERARIA,41004,41,,,,~associacao funeraria
 2017,48,48036,AUXILIO FUNERAL (PAX DOMINNI),41004,41,,,,~auxilio dominni funeral pax
 2017,48,48036,CONSORCIO FUNERARIO,41004,41,,,,~consorcio funerario
@@ -39316,6 +39350,20 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,53,53005,EMPREGADOR,44002,44,empregador,44_rendas:32,,
 2017,53,53006,CONTA PROPRIA,44003,44,conta_propria,44_rendas:33,,
 2017,53,53007,TRABALHADOR NAO REMUNERADO EM AJUDA A MEMBRO DO DOMICILIO OU PARENTE,44004,44,trabalho_nao_remunerado,44_rendas:34,,
+2017,53,53501,TRABALHADOR DOMESTICO (PREVIDENCIA PUBLICA),41002,41,salario_empregado,44_rendas:41,,
+2017,53,53502,"MILITAR DO EXERCITO, DA MARINHA, DA AERONAUTICA, DA POLICIA MILITAR OU DO CORPO DE BOMBEIROS MILITAR (PREVIDENCIA PUBLICA)",41002,41,salario_empregado,44_rendas:41,,
+2017,53,53503,EMPREGADO DO SETOR PRIVADO (PREVIDENCIA PUBLICA),41002,41,salario_empregado,44_rendas:41,,
+2017,53,53504,EMPREGADO DO SETOR PUBLICO (INCLUSIVE EMPRESAS DE ECONOMIA MISTA) (PREVIDENCIA PUBLICA),41002,41,salario_empregado,44_rendas:41,,
+2017,53,53505,EMPREGADOR (PREVIDENCIA PUBLICA),41002,41,empregador,44_rendas:32,,
+2017,53,53506,CONTA PROPRIA (PREVIDENCIA PUBLICA),41002,41,conta_propria,44_rendas:33,,
+2017,53,53601,TRABALHADOR DOMESTICO (IMPOSTO DE RENDA),41001,41,salario_empregado,44_rendas:41,,
+2017,53,53602,"MILITAR DO EXERCITO, DA MARINHA, DA AERONAUTICA, DA POLICIA MILITAR OU DO CORPO DE BOMBEIROS MILITAR (IMPOSTO DE RENDA)",41001,41,salario_empregado,44_rendas:41,,
+2017,53,53603,EMPREGADO DO SETOR PRIVADO (IMPOSTO DE RENDA),41001,41,salario_empregado,44_rendas:41,,
+2017,53,53604,EMPREGADO DO SETOR PUBLICO (INCLUSIVE EMPRESAS DE ECONOMIA MISTA) (IMPOSTO DE RENDA),41001,41,salario_empregado,44_rendas:41,,
+2017,53,53605,EMPREGADOR (IMPOSTO DE RENDA),41001,41,empregador,44_rendas:32,,
+2017,53,53606,CONTA PROPRIA (IMPOSTO DE RENDA),41001,41,conta_propria,44_rendas:33,,
+2017,53,53705,EMPREGADOR (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
+2017,53,53706,CONTA PROPRIA (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
 2017,54,54001,AUXILIO-GAS,45005,45,programa_social,44_rendas:27,,
 2017,54,54001,BOLSA-ALIMENTACAO,45005,45,programa_social,44_rendas:27,,
 2017,54,54001,BOLSA-ESCOLA,45005,45,programa_social,44_rendas:27,,
@@ -39369,14 +39417,14 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,54,54020,SALARIO-EDUCACAO,47004,47,auxilio_creche_educacao,44_rendas:36,,
 2017,54,54021,AUXILIO PARA PLANO MEDICO,44005,44,beneficio_empregador,44_rendas:38,,
 2017,54,54022,AUXILIO-MORADIA,44005,44,beneficio_empregador,44_rendas:38,,
-2017,54,54023,CESTA BASICA (EM DINHEIRO),47004,47,programa_social,44_rendas:27,,
+2017,54,54023,CESTA BASICA (EM DINHEIRO),45005,45,programa_social,44_rendas:27,,
 2017,54,54024,AUXILIO A PORTADORES DE DEFICIENCIA FISICA,45006,45,beneficio_previdencia_risco,44_rendas:18,,
 2017,54,54025,AUXILIO-ATIVIDADE,44005,44,beneficio_empregador,44_rendas:38,,
 2017,54,54026,ADICIONAL DE INSALUBRIDADE,44001,44,adicional_salarial,44_rendas:40,,
 2017,54,54026,ADICIONAL DE PERICULOSIDADE,44001,44,adicional_salarial,44_rendas:40,,
 2017,54,54026,ADICIONAL NOTURNO,44001,44,adicional_salarial,44_rendas:40,,
 2017,54,54026,AUXILIO-FARDAMENTO,44001,44,beneficio_empregador,44_rendas:38,,
-2017,54,54027,AUXILIO-ESTIAGEM,47004,47,programa_social,44_rendas:27,,
+2017,54,54027,AUXILIO-ESTIAGEM,45005,45,programa_social,44_rendas:27,,
 2017,54,54028,AUXILIO-COMUNICACAO,44005,44,beneficio_empregador,44_rendas:38,,
 2017,54,54029,AUXILIO-DOENCA DA PREVIDENCIA PRIVADA,45006,45,beneficio_previdencia_risco,44_rendas:18,,
 2017,54,54030,AUXIILIO RECLUSAO,45006,45,beneficio_previdencia_risco,44_rendas:18,,
@@ -39385,6 +39433,30 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,54,54033,AGREGADO AUXILIO ALIMENTACAO E TRANSPORTE,44005,44,beneficio_empregador,44_rendas:38,,
 2017,54,54034,AUXILIO DE TRABALHO DE DIFICIL ACESSO,44005,44,beneficio_empregador,44_rendas:38,,
 2017,54,54035,OUTROS RENDIMENTOS MENSAIS,47004,47,rendimento_outro,44_rendas:68,,
+2017,54,54501,AUXILIO-GAS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54504,APOSENTADORIA DO INSS (INSTITUTO NACIONAL DE SEGURIDADE SOCIAL) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54505,PENSAO DO INSS (INSTITUTO NACIONAL DE SEGURIDADE SOCIAL) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54506,"APOSENTADORIA (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,54,54507,"PENSAO (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,54,54508,APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA (INCLUI COMPLEMENTOS E SUPLEMENTOS PRIVADOS) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54509,AUXILIO-DOENCA DA PREVIDENCIA PUBLICA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54510,BOLSA DE ESTUDO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54511,PENSAO ALIMENTICIA DE NAO MORADOR (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54512,MESADA DE NAO MORADOR (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54513,DOACAO DE NAO MORADOR (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54514,"ALUGUEL, ARRENDAMENTO, USO OU EXPLORACAO DE BENS IMOVEIS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,54,54515,"ALUGUEL, DIREITOS AUTORAIS OU PATENTES DE BENS MOVEIS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,54,54516,AUXILIO/TIQUETE/CARTAO ALIMENTACAO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54517,AUXILIO/VALE/CARTAO TRANSPORTE E COMBUSTIVEL (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54518,RENDIMENTO DE MORADOR AUSENTE (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54519,RENDIMENTO DE MENORES DE DEZ ANOS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54520,AUXILIO A QUALIFICACAO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54521,AUXILIO PARA PLANO MEDICO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54522,AUXILIO-MORADIA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54523,CESTA BASICA (EM DINHEIRO) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54525,AUXILIO-ATIVIDADE (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54526,ADICIONAL DE INSALUBRIDADE (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,54,54531,APOSENTADORIA PUBLICA DE OUTRO PAIS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
 2017,55,55001,ABONO PECUNIARIO DE FERIAS ( ' VENDA ' DE FERIAS),44001,44,decimo_terceiro_ferias,44_rendas:39,,
 2017,55,55001,AGREGADO FERIAS E DECIMO TERCEIRO,44001,44,decimo_terceiro_ferias,44_rendas:39,,
 2017,55,55001,FERIAS (INCLUI ABONO E ADIANTAMENTO DE FERIAS),44001,44,decimo_terceiro_ferias,44_rendas:39,,
@@ -39407,7 +39479,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,55,55016,PENHORA (EMPRESTIMO),47002,47,emprestimo_recebido,44_rendas:62,,
 2017,55,55017,AUXILIO-DESEMPREGO,45005,45,seguro_desemprego,44_rendas:24,,
 2017,55,55017,SEGURO-DESEMPREGO,45005,45,seguro_desemprego,44_rendas:24,,
-2017,55,55018,SEGURO DEFESO,47004,47,seguro_desemprego,44_rendas:24,,
+2017,55,55018,SEGURO DEFESO,45005,45,seguro_desemprego,44_rendas:24,,
 2017,55,55019,RESTITUICAO OU DEVOLUCAO DO IMPOSTO DE RENDA,47004,47,restituicao_ir,44_rendas:12,,
 2017,55,55020,HERANCA OU TRANSFERENCIAS PATRIMONIAIS,47004,47,heranca,44_rendas:48,,
 2017,55,55021,VENDA DE IMOVEL (EXCETO TERRENO),47001,47,venda_imovel,44_rendas:57,,
@@ -39464,9 +39536,9 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,55,55034,SEGURO-HABITACAO (RESTITUICAO),47004,47,restituicao_seguro_habitacao,44_rendas:45,,
 2017,55,55034,TAXA DE CONSERVACAO DE IMOVEL (RESTITUICAO),47004,47,restituicao_taxa_imovel,44_rendas:50,,
 2017,55,55035,"PREMIO OU GANHO EM JOGOS (LOTERIA, MEGA, ETC.)",47004,47,jogos_premio,44_rendas:47,,
-2017,55,55036,AUXILIO-NATALIDADE,47004,47,auxilio_eventual,44_rendas:26,,
-2017,55,55036,AUXILIO-NATALIDADE (BENEFICIO EVENTUAL - LOAS),47004,47,auxilio_eventual,44_rendas:26,,
-2017,55,55036,SALARIO-MATERNIDADE (AUXILIO-MATERNIDADE),47004,47,salario_maternidade,44_rendas:19,,
+2017,55,55036,AUXILIO-NATALIDADE,45005,45,auxilio_eventual,44_rendas:26,,
+2017,55,55036,AUXILIO-NATALIDADE (BENEFICIO EVENTUAL - LOAS),45005,45,auxilio_eventual,44_rendas:26,,
+2017,55,55036,SALARIO-MATERNIDADE (AUXILIO-MATERNIDADE),45005,45,salario_maternidade,44_rendas:19,,
 2017,55,55037,CREDITO-EDUCATIVO,47002,47,emprestimo_recebido,44_rendas:62,,
 2017,55,55038,ACAO JUDICIAL TRABALHISTA,47005,47,fgts_rescisao,44_rendas:29,,
 2017,55,55039,BONIFICACAO RECEBIDA DA EMPRESA,44001,44,adicional_salarial,44_rendas:40,,
@@ -39491,18 +39563,56 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,55,55054,PRESENTE EM DINHEIRO (ESPORADICO),47004,47,presente_dinheiro,44_rendas:53,,
 2017,55,55055,AUXILIO-FUNERAL,45005,45,auxilio_eventual,44_rendas:26,,
 2017,55,55056,AUXILIO-MORTE (BENEFICIO EVENTUAL - LOAS),45005,45,auxilio_eventual,44_rendas:26,,
-2017,55,55057,RESTITUICAO DE PENSAO ALIMENTICIA,45005,45,restituicao_pensao_alimenticia,44_rendas:14,,
+2017,55,55057,RESTITUICAO DE PENSAO ALIMENTICIA,45004,45,restituicao_pensao_alimenticia,44_rendas:14,,
 2017,55,55058,AJUDA DE CUSTO EM TRABALHO,44001,44,beneficio_empregador,44_rendas:38,,
 2017,55,55058,GANHO COM VIAGEM A TRABALHO,44001,44,diaria_viagem,44_rendas:37,,
-2017,55,55059,RESTITUICAO DE DINHEIRO NA COMPRA POR CARNE,45005,45,restituicao_outra,44_rendas:51,,
+2017,55,55059,RESTITUICAO DE DINHEIRO NA COMPRA POR CARNE,47004,47,restituicao_outra,44_rendas:51,,
 2017,55,55060,JUROS DE EMPRESTIMO,47002,47,juros_emprestimo_recebido,44_rendas:61,,
-2017,55,55061,CONSORCIO (RESGATE),47004,47,consorcio,44_rendas:56,,
+2017,55,55061,CONSORCIO (RESGATE),47001,47,consorcio,44_rendas:56,,
 2017,55,55062,"13°, 14°, ETC. DE AUXILIOS E OUTROS BENEFICIOS DA PREVIDENCIA SOCIAL",47004,47,rendimento_outro,44_rendas:68,,
 2017,55,55063,"13°, 14°, ETC. SALARIO DE PENSAO ALIMENTICIA",45004,45,pensao_alimenticia,44_rendas:15,,
 2017,55,55064,"13°, 14°, ETC. SALARIO DE APOSENTADORIA PUBLICA DE OUTRO PAIS",47004,47,aposentadoria_exterior,44_rendas:21,,
-2017,55,55065,AJUDA DE CUSTO AOS USUARIOS DO SUS,47004,47,programa_social,44_rendas:27,,
-2017,55,55066,ABONO NATALINO DO BOLSA FAMILIA,47004,47,programa_social,44_rendas:27,,
+2017,55,55065,AJUDA DE CUSTO AOS USUARIOS DO SUS,45005,45,programa_social,44_rendas:27,,
+2017,55,55066,ABONO NATALINO DO BOLSA FAMILIA,45005,45,programa_social,44_rendas:27,,
 2017,55,55067,OUTROS RENDIMENTOS ANUAIS,47004,47,rendimento_outro,44_rendas:68,,
+2017,55,55501,ABONO PECUNIARIO DE FERIAS ( ' VENDA ' DE FERIAS) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55502,"13°, 14°, ETC. SALARIO DE TRABALHO (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,55,55503,"13°, 14°, ETC. SALARIO DE APOSENTADORIA DO INSS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,55,55504,"13°, 14°, ETC. SALARIO DE PENSAO DO INSS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,55,55505,"13°, 14°, ETC. SALARIO DE APOSENTADORIA (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,55,55506,"13°, 14°, ETC. SALARIO DE PENSAO (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,55,55507,"13°, 14°, ETC. SALARIO DE APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,55,55508,SAQUE DO PIS/PASEP (TOTAL) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55509,RENDIMENTO E ABONO DO PIS/PASEP (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55510,SAQUE DO FGTS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55511,INDENIZACAO TRABALHISTA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55512,PARTICIPACAO NOS LUCROS DE NEGOCIOS (EMPREGADOR) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55513,PARTICIPACAO NOS LUCROS DE EMPRESA (EMPREGADO) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55514,COMISSAO DE VENDA (ESPORADICA) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55515,HORA EXTRA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55516,EMPRESTIMO (TOMADO/RECEBIDO) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55517,AUXILIO-DESEMPREGO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55518,SEGURO DEFESO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55519,RESTITUICAO OU DEVOLUCAO DO IMPOSTO DE RENDA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55520,HERANCA OU TRANSFERENCIAS PATRIMONIAIS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55521,VENDA DE IMOVEL (EXCETO TERRENO) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55522,VENDA DE TERRENO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55523,VENDA DE AUTOMOVEL (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55524,VENDA DE MOTOCICLETA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55525,VENDA DE ANIMAL (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55526,VENDA DE ANTENA PARABOLICA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55527,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO PESSOAL (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,55,55528,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO OBRIGATORIO DE AUTOMOVEIS/UTILITARIOS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,55,55530,"INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO OBRIGATORIO DE MOTO (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,55,55536,AUXILIO-NATALIDADE (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55538,ACAO JUDICIAL TRABALHISTA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55539,BONIFICACAO RECEBIDA DA EMPRESA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55540,AVISO PREVIO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55541,INDENIZACAO JUDICIAL (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55544,TITULO DE CAPITALIZACAO ( RESGATE ) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2017,55,55562,"13°, 14°, ETC. DE AUXILIOS E OUTROS BENEFICIOS DA PREVIDENCIA SOCIAL (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,55,55564,"13°, 14°, ETC. SALARIO DE APOSENTADORIA PUBLICA DE OUTRO PAIS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2017,55,55567,OUTROS RENDIMENTOS ANUAIS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
 2017,56,56001,POUPANCA (DEPOSITO/APLICACAO),47003,47,poupanca,44_rendas:63,,
 2017,56,56002,"FUNDO DE APLICACAO FINANCEIRA (CDB, RDB, COMMODITIES, ETC.) (DEPOSITO/APLICACAO)",47003,47,aplicacao_financeira,44_rendas:67,,
 2017,56,56003,ACOES (APLICACAO/COMPRA),47003,47,acoes,44_rendas:64,,
@@ -39949,10 +40059,10 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,65,65001,MUCILON,05206,05,,,,~mucilon
 2017,65,65001,MUCILON DE ARROZ,05206,05,,,,~arroz mucilon
 2017,65,65001,NUTRILON DE ARROZ,05206,05,,,,~arroz nutrilon
-2017,65,65002,CEREAL MATINAL DE ARROZ EM FLOCOS,05105,05,,,,~arroz cereal floco matinal
-2017,65,65002,CROQUINHOS DE ARROZ,05105,05,,,,~arroz croquinho
-2017,65,65002,FLOCAO DE ARROZ,05105,05,,,,~arroz flocao
-2017,65,65002,FLOCOS DE ARROZ,05105,05,,,,~arroz floco
+2017,65,65002,CEREAL MATINAL DE ARROZ EM FLOCOS,05206,05,,,,~arroz cereal floco matinal
+2017,65,65002,CROQUINHOS DE ARROZ,05206,05,,,,~arroz croquinho
+2017,65,65002,FLOCAO DE ARROZ,05206,05,,,,~arroz flocao
+2017,65,65002,FLOCOS DE ARROZ,05206,05,,,,~arroz floco
 2017,65,65003,FARINHA DE AVEIA,05206,05,,,,~aveia farinha
 2017,65,65004,AVEIA EM FLOCOS,05206,05,,,,~aveia floco
 2017,65,65004,AVEIA INSTANTANEA,05206,05,,,,~aveia instantanea
@@ -40005,10 +40115,10 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,65,65012,FARINHA DE TRIGO DE QUIBE,05105,05,,,,~farinha quibe trigo
 2017,65,65012,TRIGO PARA QUIBE,05105,05,,,,~quibe trigo
 2017,65,65012,TRIGUILHO,05105,05,,,,~triguilho
-2017,65,65013,FIBRA DE CEREAL TRIGO,05103,05,,,,~cereal fibra trigo
-2017,65,65013,FIBRA DE TRIGO,05103,05,,,,~fibra trigo
-2017,65,65013,GERME DE TRIGO,05103,05,,,,~germe trigo
-2017,65,65013,GLUTEN,05103,05,,,,~gluten
+2017,65,65013,FIBRA DE CEREAL TRIGO,05105,05,,,,~cereal fibra trigo
+2017,65,65013,FIBRA DE TRIGO,05105,05,,,,~fibra trigo
+2017,65,65013,GERME DE TRIGO,05105,05,,,,~germe trigo
+2017,65,65013,GLUTEN,05105,05,,,,~gluten
 2017,65,65014,CRUERA,05101,05,,,,~cruera
 2017,65,65014,FARINHA DE AGUA,05101,05,,,,~agua farinha
 2017,65,65014,FARINHA DE CARIMA,05101,05,,,,~carima farinha
@@ -41662,15 +41772,15 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,69,69028,PO PARA MINGAU NAO-ESPECIFICADO,12204,12,,,,~especificado mingau nao po
 2017,69,69028,PO PARA PUDIM,12204,12,,,,~po pudim
 2017,69,69028,PO PARA SORVETE,12204,12,,,,~po sorvete
-2017,69,69029,CUSCUZ,01102,01,,,,~cuscuz
-2017,69,69029,CUSCUZ DE ARROZ,01102,01,,,,~arroz cuscuz
-2017,69,69029,CUSCUZ DE CARIMA,01102,01,,,,~carima cuscuz
-2017,69,69029,CUSCUZ DE FUBA,01102,01,,,,~cuscuz fuba
-2017,69,69029,CUSCUZ DE GOMA,01102,01,,,,~cuscuz goma
-2017,69,69029,CUSCUZ DE MANDIOCA,01102,01,,,,~cuscuz mandioca
-2017,69,69029,CUSCUZ DE MILHO,01102,01,,,,~cuscuz milho
-2017,69,69029,CUSCUZ DE TAPIOCA,01102,01,,,,~cuscuz tapioca
-2017,69,69029,MASSA DE CUSCUZ,01102,01,,,,~cuscuz massa
+2017,69,69029,CUSCUZ,05304,05,,,,~cuscuz
+2017,69,69029,CUSCUZ DE ARROZ,05304,05,,,,~arroz cuscuz
+2017,69,69029,CUSCUZ DE CARIMA,05304,05,,,,~carima cuscuz
+2017,69,69029,CUSCUZ DE FUBA,05304,05,,,,~cuscuz fuba
+2017,69,69029,CUSCUZ DE GOMA,05304,05,,,,~cuscuz goma
+2017,69,69029,CUSCUZ DE MANDIOCA,05304,05,,,,~cuscuz mandioca
+2017,69,69029,CUSCUZ DE MILHO,05304,05,,,,~cuscuz milho
+2017,69,69029,CUSCUZ DE TAPIOCA,05304,05,,,,~cuscuz tapioca
+2017,69,69029,MASSA DE CUSCUZ,05304,05,,,,~cuscuz massa
 2017,69,69030,BABA DE SAPO OU DE MOCA,12204,12,,,,~baba moca sapo
 2017,69,69030,MARIA MOLE,12204,12,,,,~maria mole
 2017,69,69031,COCADA,12204,12,,,,~cocada
@@ -41737,8 +41847,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,69,69045,TAPIOCA COM COCO,05101,05,,,,~coco tapioca
 2017,69,69045,TAPIOCA DE QUEIJO,05101,05,,,,~queijo tapioca
 2017,69,69046,SCHIMIER DE FRUTA (EXCETO DE CANA),12202,12,,,,~cana exceto fruta schimier
-2017,69,69047,BEIJO AFRICANO,12204,12,,,,~africano beijo
-2017,69,69047,BEIJO DE MOCA,12204,12,,,,~beijo moca
+2017,69,69047,BEIJO AFRICANO,12201,12,,,,~africano beijo
+2017,69,69047,BEIJO DE MOCA,12201,12,,,,~beijo moca
 2017,69,69048,CHUP-CHUP (PICOLE ENSACADO),12203,12,,,,~chup ensacado picole
 2017,69,69048,DINDIM (PICOLE ENSACADO),12203,12,,,,~dindim ensacado picole
 2017,69,69048,GELADINHO,12203,12,,,,~geladinho
@@ -42871,8 +42981,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,71,71078,CHULETA NAO-ESPECIFICADA,07103,07,,,,~chuleta especificada nao
 2017,71,71078,COXAO NAO-ESPECIFICADO,07103,07,,,,~coxao especificado nao
 2017,71,71078,FILE NAO-ESPECIFICADO,07103,07,,,,~especificado file nao
-2017,71,71079,CARNE DE CHURRASCO (KIT),07208,07,,,,~carne churrasco kit
-2017,71,71079,KIT DE CARNE DE CHURRASCO,07208,07,,,,~carne churrasco kit
+2017,71,71079,CARNE DE CHURRASCO (KIT),07103,07,,,,~carne churrasco kit
+2017,71,71079,KIT DE CARNE DE CHURRASCO,07103,07,,,,~carne churrasco kit
 2017,71,71080,ESTOMAGO NAO-ESPECIFICADO,08104,07,,,,~especificado estomago nao
 2017,71,71081,FISSURA DE BODE,08104,07,,,,~bode fissura
 2017,71,71081,FISSURA DE CARNEIRO,08104,07,,,,~carneiro fissura
@@ -44933,8 +45043,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,77,77015,MILHO VERDE E ERVILHA EM CONSERVA,01102,01,,,,~conserva ervilha milho verde
 2017,77,77016,MALAGUETA EM CONSERVA,16103,16,,,,~conserva malagueta
 2017,77,77016,PIMENTA MALAGUETA EM CONSERVA,16103,16,,,,~conserva malagueta pimenta
-2017,77,77017,PIMENTA BODE EM CONSERVA,02212,02,,,,~bode conserva pimenta
-2017,77,77017,PIMENTA DE CHEIRO EM CONSERVA,02212,02,,,,~cheiro conserva pimenta
+2017,77,77017,PIMENTA BODE EM CONSERVA,13210,13,,,,~bode conserva pimenta
+2017,77,77017,PIMENTA DE CHEIRO EM CONSERVA,13210,13,,,,~cheiro conserva pimenta
 2017,77,77018,MOLHO DE PIMENTA NAO-ESPECIFICADA,02212,02,,,,~especificada molho nao pimenta
 2017,77,77018,PIMENTA EM CONSERVA NAO-ESPECIFICADA,02212,02,,,,~conserva especificada nao pimenta
 2017,77,77018,PIMENTA NAO-ESPECIFICADA EM CONSERVA,02212,02,,,,~conserva especificada nao pimenta
@@ -46695,8 +46805,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,81,81030,HAMBURGUER DE PERU,10107,10,,,,~hamburguer peru
 2017,81,81031,CARNE NAO-ESPECIFICADA DE HAMBURGUER,16104,16,,,,~carne especificada hamburguer nao
 2017,81,81031,HAMBURGUER NAO-ESPECIFICADO,16104,16,,,,~especificado hamburguer nao
-2017,81,81032,PASTA DE PRESUNTO EMBUTIDA,07502,07,,,,~embutida pasta presunto
-2017,81,81032,PATE DE PRESUNTO EMBUTIDO,07502,07,,,,~embutido pate presunto
+2017,81,81032,PASTA DE PRESUNTO EMBUTIDA,07508,07,,,,~embutida pasta presunto
+2017,81,81032,PATE DE PRESUNTO EMBUTIDO,07508,07,,,,~embutido pate presunto
 2017,81,81033,PASTA DE CARNE EMBUTIDA,07506,07,,,,~carne embutida pasta
 2017,81,81033,PATE DE CARNE EMBUTIDO,07506,07,,,,~carne embutido pate
 2017,81,81034,PASTA DE FIGADO EMBUTIDA,08101,07,,,,~embutida figado pasta
@@ -49157,7 +49267,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,364,364027,BATATA YACON,02309,02,,,,~batata yacon
 2024,364,364028,MANDIOQUINHA PALHA,16104,16,,,,~mandioquinha palha
 2024,365,365001,CREME DE ARROZ,05206,05,,,,~arroz creme
-2024,365,365002,FLOCOS DE ARROZ,05105,05,,,,~arroz floco
+2024,365,365002,FLOCOS DE ARROZ,05206,05,,,,~arroz floco
 2024,365,365003,FARINHA DE AVEIA,05206,05,,,,~aveia farinha
 2024,365,365004,AVEIA EM FLOCOS,05206,05,,,,~aveia floco
 2024,365,365005,FARINHA DE CENTEIO,05105,05,,,,~centeio farinha
@@ -49585,7 +49695,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,369,369026,PUDIM DE QUALQUER SABOR,12201,12,,,,~pudim qualquer sabor
 2024,369,369027,MANJAR,12201,12,,,,~manjar
 2024,369,369028,"MISTURA INDUSTRIAL DE DOCE, SORVETE E PUDIM",12204,12,,,,~doce industrial mistura pudim sorvete
-2024,369,369029,CUSCUZ,01102,01,,,,~cuscuz
+2024,369,369029,CUSCUZ,05304,05,,,,~cuscuz
 2024,369,369030,MARIA MOLE,12204,12,,,,~maria mole
 2024,369,369031,COCADA,12204,12,,,,~cocada
 2024,369,369032,DOCE DE AMENDOIM,12204,12,,,,~amendoim doce
@@ -49603,7 +49713,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,369,369044,CANUDINHO RECHEADO,12204,12,,,,~canudinho recheado
 2024,369,369045,SAROLHO,12204,12,,,,~sarolho
 2024,369,369046,SCHIMIER DE FRUTA (EXCETO DE CANA),12202,12,,,,~cana exceto fruta schimier
-2024,369,369047,BEIJO DE MOCA,12204,12,,,,~beijo moca
+2024,369,369047,BEIJO DE MOCA,12201,12,,,,~beijo moca
 2024,369,369048,PICOLE ENSACADO,12203,12,,,,~ensacado picole
 2024,369,369049,DOCE CONFEITADO DE QUALQUER TIPO,12204,12,,,,~confeitado doce qualquer
 2024,369,369050,CHURRO,12204,12,,,,~churro
@@ -49790,7 +49900,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,370,370054,CALDO DE LEGUMES,13210,13,,,,~caldo legume
 2024,370,370055,PEIXE EM PO,13210,13,,,,~peixe po
 2024,370,370056,TEMPERO DE MASSAS,13210,13,,,,~massa tempero
-2024,370,370057,SAL DIET,13102,13,,,,~diet sal
+2024,370,370057,SAL DIET,13103,13,,,,~diet sal
 2024,370,370058,TEMPERO DE FEIJAO,13207,13,,,,~feijao tempero
 2024,370,370059,AMACIANTE DE CARNE,13210,13,,,,~amaciante carne
 2024,370,370060,FONDOR,13207,13,,,,~fondor
@@ -49963,7 +50073,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,371,371076,CARNE DE OUTROS ANIMAIS,07602,07,,,,~animal carne outro
 2024,371,371077,CARNE DE BUFALO,07602,07,,,,~bufalo carne
 2024,371,371078,CARNE DE PRIMEIRA NAO-ESPECIFICADA,07103,07,,,,~carne especificada nao primeira
-2024,371,371079,KIT DE CARNE DE CHURRASCO,07208,07,,,,~carne churrasco kit
+2024,371,371079,KIT DE CARNE DE CHURRASCO,07103,07,,,,~carne churrasco kit
 2024,371,371080,ESTOMAGO NAO-ESPECIFICADO,08104,07,,,,~especificado estomago nao
 2024,371,371081,VISCERA DE CARNEIRO,08104,07,,,,~carneiro viscera
 2024,371,371082,NARIZ SUINO,08103,07,,,,~nariz suino
@@ -50708,7 +50818,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,377,377014,SOPA DESIDRATADA DE QUALQUER SABOR,16104,16,,,,~desidratada qualquer sabor sopa
 2024,377,377015,MILHO VERDE COM ERVILHA EM CONSERVA,01102,01,,,,~conserva ervilha milho verde
 2024,377,377016,PIMENTA MALAGUETA EM CONSERVA,16103,16,,,,~conserva malagueta pimenta
-2024,377,377017,PIMENTA DE CHEIRO EM CONSERVA,02212,02,,,,~cheiro conserva pimenta
+2024,377,377017,PIMENTA DE CHEIRO EM CONSERVA,13210,13,,,,~cheiro conserva pimenta
 2024,377,377018,PIMENTA NAO-ESPECIFICADA EM CONSERVA,02212,02,,,,~conserva especificada nao pimenta
 2024,377,377019,FEIJOADA EM CONSERVA,16104,16,,,,~conserva feijoada
 2024,377,377020,FEIJAO BRANCO COM DOBRADINHA EM CONSERVA,16104,16,,,,~branco conserva dobradinha feijao
@@ -51161,7 +51271,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,381,381029,PRESUNTO DE QUALQUER TIPO,07502,07,,,,~presunto qualquer
 2024,381,381030,HAMBURGUER DE PERU,10107,10,,,,~hamburguer peru
 2024,381,381031,HAMBURGUER NAO-ESPECIFICADO,16104,16,,,,~especificado hamburguer nao
-2024,381,381032,PATE DE PRESUNTO EMBUTIDO,07502,07,,,,~embutido pate presunto
+2024,381,381032,PATE DE PRESUNTO EMBUTIDO,07508,07,,,,~embutido pate presunto
 2024,381,381033,PATE DE CARNE EMBUTIDO,07506,07,,,,~carne embutido pate
 2024,381,381034,PATE DE FIGADO EMBUTIDO,08101,07,,,,~embutido figado pate
 2024,381,381035,PATE DE GALINHA EMBUTIDO,10107,10,,,,~embutido galinha pate
@@ -51628,7 +51738,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,386,386008,SACO DE LIMPEZA DE CHAO,32002,32,,,,~chao limpeza saco
 2024,386,386011,SACO DE LIXO DE QUALQUER MATERIAL,32002,32,,,,~lixo material qualquer saco
 2024,386,386012,SACOLA DE COMPRA,32003,32,,,,~compra sacola
-2024,386,386013,SACO PLASTICO PARA EMBALAGEM,32002,32,,,,~embalagem plastico saco
+2024,386,386013,SACO PLASTICO PARA EMBALAGEM,32003,32,,,,~embalagem plastico saco
 2024,386,386014,PINHO SOL (DESINFETANTE),32002,32,,,,~desinfetante pinho sol
 2024,386,386015,REMOVEDOR,32002,32,,,,~removedor
 2024,386,386016,SODA CAUSTICA,32002,32,,,,~caustica soda
@@ -51674,7 +51784,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,386,386065,LIMPA-VIDROS,32002,32,,,,~limpa vidro
 2024,386,386066,LIMPA-FORNO,32002,32,,,,~forno limpa
 2024,386,386067,VELA DE ANIVERSARIO,32003,32,,,,~aniversario vela
-2024,386,386068,REPELENTE ELETRICO DE INSETO,32002,32,,,,~eletrico inseto repelente
+2024,386,386068,REPELENTE ELETRICO DE INSETO,32003,32,,,,~eletrico inseto repelente
 2024,386,386069,ESTOPA DE LIMPEZA DA CASA,32002,32,,,,~casa estopa limpeza
 2024,386,386070,ALGODAO DE LIMPEZA,32002,32,,,,~algodao limpeza
 2024,386,386071,ANTIFERRUGEM,32002,32,,,,~antiferrugem
@@ -52125,7 +52235,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,407,407069,PATINACAO (INGRESSO),38009,38,pratica_esportiva_servico,38_recreacao:32,,
 2024,407,407070,RAPEL (INGRESSO),38009,38,pratica_esportiva_servico,38_recreacao:32,,
 2024,407,407071,VAQUEJADA (INGRESSO),38008,38,rodeio,38_recreacao:51,,
-2024,407,407072,CLUBE (INGRESSO),38009,38,festa_baile,38_recreacao:47,,
+2024,407,407072,CLUBE (INGRESSO),38008,38,festa_baile,38_recreacao:47,,
 2024,407,407073,PAINTBALL (INGRESSO),38009,38,pratica_esportiva_servico,38_recreacao:32,,
 2024,407,407074,RETIRO (INGRESSO),38005,38,retiro,38_recreacao:54,,
 2024,407,407075,HANDEBOL (INGRESSO),38008,38,evento_esportivo,38_recreacao:55,,
@@ -52204,7 +52314,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,408,408044,"PRODUTOS PARA BEBE (CHUPETA, MAMADEIRA, ETC.)",36010,36,bebe_artigo,36_saude:5,,
 2024,408,408045,UTENSILIO PARA COLETAR FEZES E URINA,36009,36,autodiagnostico,36_saude:12,,
 2024,408,408046,MATERIAL PARA HIGIENE DE LENTE DE CONTATO,36009,36,liquido_lente,36_saude:15,,
-2024,408,408047,PRODUTOS PARA MASSAGEM E ESTETICA,36001,36,massagem_estetica,36_saude:14,,
+2024,408,408047,PRODUTOS PARA MASSAGEM E ESTETICA,36011,36,massagem_estetica,36_saude:14,,
 2024,408,408048,MANTEIGA DE CACAU,36009,36,labial,35_higiene:12,,
 2024,408,408049,PARA GASES E COLICA,36001,36,remedio,36_saude:19,,
 2024,408,408050,FORTIFICANTE E ESTIMULANTE DO APETITE,36001,36,remedio,36_saude:19,,
@@ -52715,7 +52825,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,418,418012,"ROUPA DE MESA (TOALHA, PANO DE PRATO, ETC.)",32003,32,,,,~mesa pano prato roupa toalha
 2024,418,418013,LONA,33006,33,,,,~33006:lona
 2024,418,418014,PLASTICO PARA ARTIGOS DO LAR E CORTINADO,33006,33,,,,~artigo cortinado lar plastico
-2024,418,418015,"ESPUMA DE ENCHIMENTO DE ALMOFADA, DE TRAVESSEIRO, ETC.",33006,33,,,,~almofada enchimento espuma travesseiro
+2024,418,418015,"ESPUMA DE ENCHIMENTO DE ALMOFADA, DE TRAVESSEIRO, ETC.",32003,32,,,,~almofada enchimento espuma travesseiro
 2024,418,418016,TINTA DE CALCADO,33004,33,,,,~calcado tinta
 2024,418,418017,CUEIRO,33006,33,,,,~cueiro
 2024,418,418018,MASSA PARA BISCUIT,38005,38,artesanato,38_recreacao:73,,
@@ -52970,7 +53080,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,419,419242,CHAPA PARA FORNO,32003,32,,,,~chapa forno
 2024,419,419243,RELOGIO DESPERTADOR,32003,32,,,,~despertador relogio
 2024,419,419244,CAMPAINHA,32004,32,,,,~campainha
-2024,419,419245,CADEADO,32003,32,,,,~cadeado
+2024,419,419245,CADEADO,32001,32,,,,~cadeado
 2024,419,419246,APARELHO DE CHA OU CAFE,32003,32,,,,~aparelho cafe cha
 2024,419,419247,APARELHO DE JANTAR,32003,32,,,,~aparelho jantar
 2024,419,419248,ESCOVA SANITARIA,32002,32,,,,~escova sanitaria
@@ -53381,14 +53491,14 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,428,428019,"OUTRAS TAXAS DE OUTROS IMOVEIS (LIXO, INCENDIO, SEGURANCA, ETC.)",40005,40,,,,~imovel incendio lixo outra outro seguranca taxa
 2024,428,428020,"SEGURO DE OUTROS IMOVEIS (INCENDIO, ROUBO, ETC.)",40005,40,,,,~imovel incendio outro roubo seguro
 2024,428,428021,"LOCACAO DE OUTROS IMOVEIS (CONTRATO, DEPOSITO DE LOCACAO E CONSERVACAO, SEGURO FIANCA, ETC.)",40005,40,,,,~conservacao contrato deposito fianca imovel locacao outro seguro
-2024,428,428022,AQUISICAO DE TITULO DE CLUBE,40005,40,titulo_clube,42_ativo_passivo:8,,
+2024,428,428022,AQUISICAO DE TITULO DE CLUBE,42003,42,titulo_clube,42_ativo_passivo:8,,
 2024,428,428023,JOIA (TAXA) PARA INGRESSO AO CLUBE,40005,40,,,,~clube ingresso joia taxa
 2024,428,428024,QUEROSENE (COMBUSTIVEL DOMESTICO) DE OUTROS IMOVEIS,40005,40,,,,~combustivel domestico imovel outro querosene
 2024,428,428025,ALCOOL (COMBUSTIVEL DOMESTICO) DE OUTROS IMOVEIS,40005,40,,,,~alcool combustivel domestico imovel outro
 2024,428,428026,OLEO DIESEL (COMBUSTIVEL DOMESTICO) DE OUTROS IMOVEIS,40005,40,,,,~combustivel diesel domestico imovel oleo outro
 2024,428,428027,"OUTROS COMBUSTIVEIS DOMESTICOS (GASOLINA, PO DE SERRA, ETC.) DE OUTROS IMOVEIS",40005,40,,,,~combustivel domestico gasolina imovel outro po serra
 2024,428,428028,GAS ENCANADO DE OUTROS IMOVEIS,40005,40,,,,~encanado gas imovel outro
-2024,428,428029,INCRA (CCIR) DE OUTROS IMOVEIS,40005,40,itr,41_outras_correntes:4,,
+2024,428,428029,INCRA (CCIR) DE OUTROS IMOVEIS,41001,41,itr,41_outras_correntes:4,,
 2024,428,428030,OUTROS IMPOSTOS DE OUTROS IMOVEIS,42001,42,aquisicao_imovel,42_ativo_passivo:4,,
 2024,428,428031,"OUTROS ADICIONAIS (JUROS, MULTAS, ETC.) DE OUTROS IMOVEIS",40005,40,,,,~adicional imovel juro multa outro
 2024,428,428032,FRETE,42001,42,agregado,00_geral:4,,
@@ -53435,8 +53545,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,430,430007,CURSO PRE-VESTIBULAR,37003,37,curso_preparatorio,37_educacao:25,,
 2024,430,430008,CURSO DE GRADUACAO TECNOLOGICA,37002,37,superior_graduacao,37_educacao:15,,
 2024,430,430009,CURSO SUPERIOR-GRADUACAO OU TERCEIRO GRAU,37002,37,superior_graduacao,37_educacao:15,,
-2024,430,430010,FIES (FUNDO DE FINANCIAMENTO ESTUDANTIL),41006,41,financiamento_educacao,37_educacao:36,,
-2024,430,430011,CREDITO EDUCATIVO PRIVADO (PAGAMENTO),41006,41,financiamento_educacao,37_educacao:36,,
+2024,430,430010,FIES (FUNDO DE FINANCIAMENTO ESTUDANTIL),37006,37,financiamento_educacao,37_educacao:36,,
+2024,430,430011,CREDITO EDUCATIVO PRIVADO (PAGAMENTO),37006,37,financiamento_educacao,37_educacao:36,,
 2024,430,430012,CURSO DE ESPECIALIZACAO (POS GRADUACAO),37002,37,pos_graduacao,37_educacao:14,,
 2024,430,430013,CURSO DE MESTRADO (POS GRADUACAO),37002,37,pos_graduacao,37_educacao:14,,
 2024,430,430014,CURSO DE DOUTORADO (POS GRADUACAO),37002,37,pos_graduacao,37_educacao:14,,
@@ -53574,7 +53684,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,433,433012,CONSELHO E ASSOCIACAO DE CLASSE,41002,41,,,,~associacao classe conselho
 2024,433,433013,CONTRIBUICAO SINDICAL,41002,41,,,,~contribuicao sindical
 2024,433,433014,"DOACAO EM DINHEIRO PARA IGREJA, ORFANATO, INSTITUICAO DE CARIDADE, MUSEU, ETC.",41004,41,doacao,41_outras_correntes:11,,
-2024,433,433015,DOACAO EM DINHEIRO PARA CAIXA ESCOLAR,41004,41,associacao_escolar,37_educacao:28,41_outras_correntes:11=doacao,
+2024,433,433015,DOACAO EM DINHEIRO PARA CAIXA ESCOLAR,37006,37,associacao_escolar,37_educacao:28,41_outras_correntes:11=doacao,
 2024,433,433016,DOACAO EM DINHEIRO PARA OUTRA UNIDADE DE CONSUMO,41004,41,doacao,41_outras_correntes:11,,
 2024,433,433017,SEGURO-EDUCACAO,41006,41,seguro_outro,41_outras_correntes:15,,
 2024,433,433018,"CAIXINHA ENTRE ASSOCIADOS (FUNCIONARIOS, AMIGOS, CASAIS, ETC.)",41004,41,,,,~amigo associado caixinha casal entre funcionario
@@ -53590,12 +53700,12 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,433,433028,TRANSPORTE SUBSIDIADO,34001,34,,,,~subsidiado transporte
 2024,433,433029,TAXA PARA DOCUMENTOS PESSOAIS,41006,41,,,,~documento pessoal taxa
 2024,433,433030,ESMOLA,41004,41,,,,~esmola
-2024,433,433031,GORJETA,41006,41,,,,~41006:gorjeta
+2024,433,433031,GORJETA,41004,41,,,,~41006:gorjeta
 2024,433,433032,TITULO DE CAPITALIZACAO (AQUISICAO),42003,42,titulo_capitalizacao_compra,42_ativo_passivo:7,,
 2024,433,433033,CONTRIBUICAO PARA PARTIDO POLITICO,41004,41,,,,~contribuicao partido politico
 2024,433,433034,CONSORCIO DE DINHEIRO,41006,41,,,,~41006:consorcio dinheiro
 2024,433,433035,DAS MICROEMPREENDEDOR INDIVIDUAL (MEI),41006,41,,,,~individual mei microempreendedor
-2024,433,433036,"OUTROS ENCARGOS FINANCEIROS, SEGUROS, CONTRIBUICOES E TRANSFERENCIAS",43001,43,tarifa_bancaria,41_outras_correntes:10,42_ativo_passivo:12=emprestimo_pagamento,
+2024,433,433036,"OUTROS ENCARGOS FINANCEIROS, SEGUROS, CONTRIBUICOES E TRANSFERENCIAS",41003,41,tarifa_bancaria,41_outras_correntes:10,42_ativo_passivo:12=emprestimo_pagamento,
 2024,433,433999,AGREGADO,41006,41,agregado,00_geral:3,,
 2024,502,502001,TRABALHADOR DOMESTICO,44001,44,salario_empregado,44_rendas:41,,
 2024,502,502002,"MILITAR DO EXERCITO, DA MARINHA, DA AERONAUTICA, DA POLICIA MILITAR OU DO CORPO DE BOMBEIROS MILITAR",44001,44,salario_empregado,44_rendas:41,,
@@ -53604,6 +53714,24 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,502,502005,EMPREGADOR,44002,44,empregador,44_rendas:32,,
 2024,502,502006,CONTA PROPRIA,44003,44,conta_propria,44_rendas:33,,
 2024,502,502007,TRABALHADOR NAO REMUNERADO EM AJUDA A MEMBRO DO DOMICILIO OU PARENTE,44004,44,trabalho_nao_remunerado,44_rendas:34,,
+2024,502,502501,TRABALHADOR DOMESTICO (PREVIDENCIA PUBLICA),41002,41,salario_empregado,44_rendas:41,,
+2024,502,502502,"MILITAR DO EXERCITO, DA MARINHA, DA AERONAUTICA, DA POLICIA MILITAR OU DO CORPO DE BOMBEIROS MILITAR (PREVIDENCIA PUBLICA)",41002,41,salario_empregado,44_rendas:41,,
+2024,502,502503,EMPREGADO DO SETOR PRIVADO (PREVIDENCIA PUBLICA),41002,41,salario_empregado,44_rendas:41,,
+2024,502,502504,EMPREGADO DO SETOR PUBLICO (INCLUSIVE EMPRESAS DE ECONOMIA MISTA) (PREVIDENCIA PUBLICA),41002,41,salario_empregado,44_rendas:41,,
+2024,502,502505,EMPREGADOR (PREVIDENCIA PUBLICA),41002,41,empregador,44_rendas:32,,
+2024,502,502506,CONTA PROPRIA (PREVIDENCIA PUBLICA),41002,41,conta_propria,44_rendas:33,,
+2024,502,502601,TRABALHADOR DOMESTICO (IMPOSTO DE RENDA),41001,41,salario_empregado,44_rendas:41,,
+2024,502,502602,"MILITAR DO EXERCITO, DA MARINHA, DA AERONAUTICA, DA POLICIA MILITAR OU DO CORPO DE BOMBEIROS MILITAR (IMPOSTO DE RENDA)",41001,41,salario_empregado,44_rendas:41,,
+2024,502,502603,EMPREGADO DO SETOR PRIVADO (IMPOSTO DE RENDA),41001,41,salario_empregado,44_rendas:41,,
+2024,502,502604,EMPREGADO DO SETOR PUBLICO (INCLUSIVE EMPRESAS DE ECONOMIA MISTA) (IMPOSTO DE RENDA),41001,41,salario_empregado,44_rendas:41,,
+2024,502,502605,EMPREGADOR (IMPOSTO DE RENDA),41001,41,empregador,44_rendas:32,,
+2024,502,502606,CONTA PROPRIA (IMPOSTO DE RENDA),41001,41,conta_propria,44_rendas:33,,
+2024,502,502701,TRABALHADOR DOMESTICO (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
+2024,502,502702,"MILITAR DO EXERCITO, DA MARINHA, DA AERONAUTICA, DA POLICIA MILITAR OU DO CORPO DE BOMBEIROS MILITAR (OUTRAS DEDUCOES)",41001,41,deducao_outra,44_rendas:11,,
+2024,502,502703,EMPREGADO DO SETOR PRIVADO (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
+2024,502,502704,EMPREGADO DO SETOR PUBLICO (INCLUSIVE EMPRESAS DE ECONOMIA MISTA) (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
+2024,502,502705,EMPREGADOR (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
+2024,502,502706,CONTA PROPRIA (OUTRAS DEDUCOES),41001,41,deducao_outra,44_rendas:11,,
 2024,503,503001,AUXILIO/TIQUETE/CARTAO (ALIMENTACAO),44005,44,beneficio_empregador,44_rendas:38,,
 2024,503,503002,AUXILIO/VALE/CARTAO (TRANSPORTE E/OU COMBUSTIVEL),44005,44,beneficio_empregador,44_rendas:38,,
 2024,503,503003,ADICIONAL NOTURNO,44001,44,adicional_salarial,44_rendas:40,,
@@ -53612,15 +53740,25 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,503,503006,COMISSAO DE VENDA,44001,44,adicional_salarial,44_rendas:40,,
 2024,503,503007,HORA EXTRA,44001,44,adicional_salarial,44_rendas:40,,
 2024,503,503008,AUXILIO-CRECHE,47004,47,auxilio_creche_educacao,44_rendas:36,,
-2024,503,503009,AUXILIO PARA QUALIFICACAO,47004,47,programa_social,44_rendas:27,,
+2024,503,503009,AUXILIO PARA QUALIFICACAO,45005,45,programa_social,44_rendas:27,,
 2024,503,503010,AUXILIO PARA PLANO MEDICO,44005,44,beneficio_empregador,44_rendas:38,,
 2024,503,503011,AUXILIO-MORADIA,44005,44,beneficio_empregador,44_rendas:38,,
-2024,503,503012,CESTA BASICA (EM DINHEIRO),47004,47,programa_social,44_rendas:27,,
+2024,503,503012,CESTA BASICA (EM DINHEIRO),45005,45,programa_social,44_rendas:27,,
 2024,503,503013,AUXILIO/TIQUETE/CARTAO ROUPA E VESTIMENTA,44005,44,beneficio_empregador,44_rendas:38,,
 2024,503,503014,AGREGADO AUXILIO ALIMENTACAO E TRANSPORTE,44005,44,beneficio_empregador,44_rendas:38,,
 2024,503,503015,AUXILIO DE TRABALHO DE DIFICIL ACESSO,44005,44,beneficio_empregador,44_rendas:38,,
 2024,503,503016,RENDIMENTO DE TRABALHOS EVENTUAIS,47001,47,trabalho_eventual,44_rendas:28,,
 2024,503,503017,OUTROS RENDIMENTOS HABITUAIS DE TRABALHO,44001,44,trabalho_outro,44_rendas:42,,
+2024,503,503501,AUXILIO/TIQUETE/CARTAO (ALIMENTACAO) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,503,503502,AUXILIO/VALE/CARTAO (TRANSPORTE E/OU COMBUSTIVEL) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,503,503503,ADICIONAL NOTURNO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,503,503504,ADICIONAL DE INSALUBRIDADE (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,503,503505,SALARIO FAMILIA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,503,503506,COMISSAO DE VENDA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,503,503507,HORA EXTRA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,503,503508,AUXILIO-CRECHE (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,503,503510,AUXILIO PARA PLANO MEDICO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,503,503512,CESTA BASICA (EM DINHEIRO) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
 2024,504,504001,"13°, 14°, ETC. SALARIO DE TRABALHO",44001,44,decimo_terceiro_ferias,44_rendas:39,,
 2024,504,504002,FERIAS (INCLUI ABONO E ADIANTAMENTO DE FERIAS),44001,44,decimo_terceiro_ferias,44_rendas:39,,
 2024,504,504003,SAQUE DO PIS/PASEP (TOTAL),47005,47,pis_pasep,44_rendas:30,,
@@ -53641,14 +53779,30 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,504,504018,BONIFICACAO RECEBIDA DA EMPRESA,44001,44,adicional_salarial,44_rendas:40,,
 2024,504,504019,RESCISAO CONTRATUAL,47005,47,fgts_rescisao,44_rendas:29,,
 2024,504,504020,AJUDA DE CUSTO EM TRABALHO,44005,44,beneficio_empregador,44_rendas:38,,
-2024,504,504021,ABONO SALARIAL,44001,44,rendimento_outro,44_rendas:68,,
+2024,504,504021,ABONO SALARIAL,47005,47,rendimento_outro,44_rendas:68,,
 2024,504,504022,OUTROS RENDIMENTOS ESPORADICOS OU IRREGULARES DE TRABALHO,47001,47,trabalho_eventual,44_rendas:28,,
+2024,504,504501,"13°, 14°, ETC. SALARIO DE TRABALHO (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,504,504502,FERIAS (INCLUI ABONO E ADIANTAMENTO DE FERIAS) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504503,SAQUE DO PIS/PASEP (TOTAL) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504504,SAQUE DO FGTS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504505,PARTICIPACAO NOS LUCROS DE NEGOCIOS (EMPREGADOR) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504506,PARTICIPACAO NOS LUCROS DE EMPRESA (EMPREGADO) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504507,AVISO PREVIO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504508,ACAO JUDICIAL TRABALHISTA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504509,INDENIZACAO TRABALHISTA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504510,DIFERENCA SALARIAL (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504511,AUXILIO FARDAMENTO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504513,GANHO COM VIAGEM A TRABALHO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504514,REVISAO CONTRATUAL (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504515,RENDIMENTO E ABONO DO PIS/PASEP (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504518,BONIFICACAO RECEBIDA DA EMPRESA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,504,504522,OUTROS RENDIMENTOS ESPORADICOS OU IRREGULARES DE TRABALHO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
 2024,505,505001,BOLSA FAMILIA,45005,45,programa_social,44_rendas:27,,
 2024,505,505002,BENEFICIO DE PRESTACAO CONTINUADA (BPC - LOAS),45005,45,bpc,44_rendas:23,,
 2024,505,505003,AUXILIO-GAS,45005,45,programa_social,44_rendas:27,,
 2024,505,505004,OUTROS PROGRAMAS DE TRANSFERENCIA DE RENDA,45005,45,programa_social,44_rendas:27,,
 2024,505,505005,AUXILIO MATERIAL ESCOLAR,47004,47,auxilio_creche_educacao,44_rendas:36,,
-2024,505,505006,AUXILIO RECONSTRUCAO,47004,47,programa_social,44_rendas:27,,
+2024,505,505006,AUXILIO RECONSTRUCAO,45005,45,programa_social,44_rendas:27,,
 2024,505,505007,VOLTA POR CIMA RS,45005,45,programa_social,44_rendas:27,,
 2024,505,505008,PE-DE-MEIA,45005,45,programa_social,44_rendas:27,,
 2024,506,506001,APOSENTADORIA DO INSS (INSTITUTO NACIONAL DE SEGURIDADE SOCIAL),45001,45,previdencia_publica,44_rendas:22,,
@@ -53657,19 +53811,32 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,506,506004,"PENSAO DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL)",45001,45,previdencia_publica,44_rendas:22,,
 2024,506,506005,APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA (INCLUI COMPLEMENTOS E SUPLEMENTOS PRIVADOS),45002,45,previdencia_privada,44_rendas:20,,
 2024,506,506006,SEGURO-DESEMPREGO,45005,45,seguro_desemprego,44_rendas:24,,
-2024,506,506007,AUXILIO-ESTIAGEM,47004,47,programa_social,44_rendas:27,,
-2024,506,506008,SEGURO DEFESO,47004,47,seguro_desemprego,44_rendas:24,,
+2024,506,506007,AUXILIO-ESTIAGEM,45005,45,programa_social,44_rendas:27,,
+2024,506,506008,SEGURO DEFESO,45005,45,seguro_desemprego,44_rendas:24,,
 2024,506,506009,AUXILIO-DOENCA DA PREVIDENCIA PUBLICA,45006,45,beneficio_previdencia_risco,44_rendas:18,,
-2024,506,506010,SALARIO-MATERNIDADE,47004,47,salario_maternidade,44_rendas:19,,
+2024,506,506010,SALARIO-MATERNIDADE,45005,45,salario_maternidade,44_rendas:19,,
 2024,506,506011,ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA),45006,45,beneficio_previdencia_risco,44_rendas:18,,
 2024,506,506012,AUXILIO RECLUSAO,45006,45,beneficio_previdencia_risco,44_rendas:18,,
 2024,506,506013,GARANTIA-SAFRA,45005,45,programa_social,44_rendas:27,,
 2024,506,506014,BOLSA FLORESTA,45005,45,programa_social,44_rendas:27,,
-2024,506,506015,AUXILIO-MAE GUARDIA,47004,47,programa_social,44_rendas:27,,
+2024,506,506015,AUXILIO-MAE GUARDIA,45005,45,programa_social,44_rendas:27,,
 2024,506,506016,AUXILIO-DOENCA DA PREVIDENCIA PRIVADA,45006,45,beneficio_previdencia_risco,44_rendas:18,,
 2024,506,506017,APOSENTADORIA PUBLICA DE OUTRO PAIS,47004,47,aposentadoria_exterior,44_rendas:21,,
-2024,506,506018,OUTROS BENEFICIOS SOCIAIS MENSAIS,47004,47,programa_social,44_rendas:27,,
+2024,506,506018,OUTROS BENEFICIOS SOCIAIS MENSAIS,45005,45,programa_social,44_rendas:27,,
 2024,506,506019,MEI RS CALAMIDADES,45005,45,programa_social,44_rendas:27,,
+2024,506,506501,APOSENTADORIA DO INSS (INSTITUTO NACIONAL DE SEGURIDADE SOCIAL) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,506,506502,PENSAO DO INSS (INSTITUTO NACIONAL DE SEGURIDADE SOCIAL) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,506,506503,"APOSENTADORIA DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL) (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,506,506504,"PENSAO DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL) (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,506,506505,APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA (INCLUI COMPLEMENTOS E SUPLEMENTOS PRIVADOS) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,506,506506,SEGURO-DESEMPREGO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,506,506507,AUXILIO-ESTIAGEM (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,506,506508,SEGURO DEFESO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,506,506509,AUXILIO-DOENCA DA PREVIDENCIA PUBLICA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,506,506510,SALARIO-MATERNIDADE (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,506,506511,ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,506,506513,GARANTIA-SAFRA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,506,506517,APOSENTADORIA PUBLICA DE OUTRO PAIS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
 2024,507,507001,PENSAO ALIMENTICIA DE NAO MORADOR,45004,45,pensao_alimenticia,44_rendas:15,,
 2024,507,507002,MESADA DE NAO MORADOR,45004,45,pensao_alimenticia,44_rendas:15,,
 2024,507,507003,DOACAO DE NAO MORADOR,45004,45,pensao_alimenticia,44_rendas:15,,
@@ -53680,6 +53847,15 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,507,507008,BOLSA DE ESTUDO,45003,45,bolsa_estudo,44_rendas:25,,
 2024,507,507009,"ALUGUEL, USO OU EXPLORACAO DE BENS MOVEIS",46002,46,aluguel_movel_recebido,44_rendas:44,,
 2024,507,507010,OUTROS RENDIMENTOS HABITUAIS MENSAIS,47004,47,rendimento_outro,44_rendas:68,,
+2024,507,507501,PENSAO ALIMENTICIA DE NAO MORADOR (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,507,507502,MESADA DE NAO MORADOR (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,507,507503,DOACAO DE NAO MORADOR (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,507,507504,"ALUGUEL, ARRENDAMENTO, USO OU EXPLORACAO DE BENS IMOVEIS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,507,507505,"ALUGUEL, DIREITOS AUTORAIS OU PATENTES DE BENS MOVEIS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,507,507506,RENDIMENTO DE MORADOR AUSENTE (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,507,507507,RENDIMENTO DE MENORES DE DEZ ANOS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,507,507508,BOLSA DE ESTUDO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,507,507510,OUTROS RENDIMENTOS HABITUAIS MENSAIS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
 2024,508,508001,"13°, 14°, ETC. SALARIO DE APOSENTADORIA DO INSS",45001,45,previdencia_publica,44_rendas:22,,
 2024,508,508002,"13°, 14°, ETC. SALARIO DE PENSAO DO INSS",45001,45,previdencia_publica,44_rendas:22,,
 2024,508,508003,"13°, 14°, ETC. SALARIO DE APOSENTADORIA DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL)",45001,45,previdencia_publica,44_rendas:22,,
@@ -53687,9 +53863,18 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,508,508005,"13°, 14°, ETC. SALARIO DE APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA",45002,45,previdencia_privada,44_rendas:20,,
 2024,508,508006,"13°, 14°, ETC. SALARIO DE PENSAO ALIMENTICIA",45004,45,pensao_alimenticia,44_rendas:15,,
 2024,508,508007,"13°, 14°, ETC. SALARIO DE APOSENTADORIA PUBLICA DE OUTRO PAIS",47004,47,aposentadoria_exterior,44_rendas:21,,
-2024,508,508008,ABONO NATALINO DO BOLSA FAMILIA,47004,47,programa_social,44_rendas:27,,
-2024,508,508009,ABONO NATALINO DO BPC-LOAS,47004,47,bpc,44_rendas:23,,
+2024,508,508008,ABONO NATALINO DO BOLSA FAMILIA,45005,45,programa_social,44_rendas:27,,
+2024,508,508009,ABONO NATALINO DO BPC-LOAS,45005,45,bpc,44_rendas:23,,
 2024,508,508010,"13°, 14°, ETC. DE AUXILIOS E OUTROS BENEFICIOS DA PREVIDENCIA SOCIAL",47004,47,rendimento_outro,44_rendas:68,,
+2024,508,508501,"13°, 14°, ETC. SALARIO DE APOSENTADORIA DO INSS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,508,508502,"13°, 14°, ETC. SALARIO DE PENSAO DO INSS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,508,508503,"13°, 14°, ETC. SALARIO DE APOSENTADORIA DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL) (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,508,508504,"13°, 14°, ETC. SALARIO DE PENSAO DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL) (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,508,508505,"13°, 14°, ETC. SALARIO DE APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,508,508506,"13°, 14°, ETC. SALARIO DE PENSAO ALIMENTICIA (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,508,508507,"13°, 14°, ETC. SALARIO DE APOSENTADORIA PUBLICA DE OUTRO PAIS (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,508,508508,ABONO NATALINO DO BOLSA FAMILIA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,508,508510,"13°, 14°, ETC. DE AUXILIOS E OUTROS BENEFICIOS DA PREVIDENCIA SOCIAL (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
 2024,509,509001,EMPRESTIMO (TOMADO),47002,47,emprestimo_recebido,44_rendas:62,,
 2024,509,509002,EMPRESTIMO (RECEBIDO),47002,47,emprestimo_recebido,44_rendas:62,,
 2024,509,509003,RESTITUICAO OU DEVOLUCAO DO IMPOSTO DE RENDA,47004,47,restituicao_ir,44_rendas:12,,
@@ -53707,7 +53892,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,509,509015,INDENIZACAO DE SEGURO VOLUNTARIO DE AUTOMOVEIS/UTILITARIOS,44004,44,trabalho_nao_remunerado,44_rendas:34,,
 2024,509,509016,INDENIZACAO DE SEGURO OBRIGATORIO DE MOTO,47004,47,seguro_indenizacao,44_rendas:46,,
 2024,509,509017,INDENIZACAO DE SEGURO VOLUNTARIO DE MOTO,44004,44,trabalho_nao_remunerado,44_rendas:34,,
-2024,509,509018,RESTITUICAO DE PENSAO ALIMENTICIA,45005,45,restituicao_pensao_alimenticia,44_rendas:14,,
+2024,509,509018,RESTITUICAO DE PENSAO ALIMENTICIA,45004,45,restituicao_pensao_alimenticia,44_rendas:14,,
 2024,509,509019,RESTITUICAO OU DEVOLUCAO DE CONVENIO DE SAUDE,47004,47,restituicao_outra,44_rendas:51,,
 2024,509,509020,PENHORA (EMPRESTIMO),47002,47,emprestimo_recebido,44_rendas:62,,
 2024,509,509021,VENDA DE OUTROS BENS,47001,47,venda_bens,44_rendas:60,,
@@ -53725,8 +53910,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,509,509033,DEVOLUCAO DE SEGURO-HABITACAO,47004,47,restituicao_seguro_habitacao,44_rendas:45,,
 2024,509,509034,DEVOLUCAO DE TAXA DE CONSERVACAO DE IMOVEL,47004,47,restituicao_taxa_imovel,44_rendas:50,,
 2024,509,509035,DEVOLUCAO DE TAXA DE ESGOTO (CIA DE SANEAMENTO ESTADUAL),47004,47,restituicao_taxa_imovel,44_rendas:50,,
-2024,509,509036,AUXILIO-NATALIDADE,47004,47,auxilio_eventual,44_rendas:26,,
-2024,509,509037,AUXILIO-NATALIDADE (BENEFICIO EVENTUAL - LOAS),47004,47,auxilio_eventual,44_rendas:26,,
+2024,509,509036,AUXILIO-NATALIDADE,45005,45,auxilio_eventual,44_rendas:26,,
+2024,509,509037,AUXILIO-NATALIDADE (BENEFICIO EVENTUAL - LOAS),45005,45,auxilio_eventual,44_rendas:26,,
 2024,509,509038,PECULIO (RECEBIDO),45002,45,previdencia_privada,44_rendas:20,,
 2024,509,509039,DIVIDENDOS DE ACÕES (DINHEIRO),47003,47,acoes,44_rendas:64,,
 2024,509,509040,RESTITUICAO OU DEVOLUCAO JUDICIAL,47004,47,judicial,44_rendas:49,,
@@ -53735,12 +53920,28 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,509,509043,RESTITUICAO OU DEVOLUCAO DE MULTA DE TRANSITO,47004,47,restituicao_outra,44_rendas:51,,
 2024,509,509044,PRESENTE EM DINHEIRO (ESPORADICO),47004,47,presente_dinheiro,44_rendas:53,,
 2024,509,509045,AUXILIO-FUNERAL,45005,45,auxilio_eventual,44_rendas:26,,
-2024,509,509046,RESTITUICAO DE DINHEIRO NA COMPRA POR CARNE,45005,45,restituicao_outra,44_rendas:51,,
-2024,509,509047,CONSORCIO (RESGATE),47004,47,consorcio,44_rendas:56,,
+2024,509,509046,RESTITUICAO DE DINHEIRO NA COMPRA POR CARNE,47004,47,restituicao_outra,44_rendas:51,,
+2024,509,509047,CONSORCIO (RESGATE),47001,47,consorcio,44_rendas:56,,
 2024,509,509048,OUTROS RENDIMENTOS ANUAIS,47004,47,rendimento_outro,44_rendas:68,,
 2024,509,509049,OUTROS RENDIMENTOS ESPORADICOS OU IRREGULARES DE OUTRAS FONTES,47004,47,rendimento_outro,44_rendas:68,,
 2024,509,509050,RESTITUICAO OU DEVOLUCAO DE IMPOSTO ESTADUAL OU MUNICIPAL,47004,47,restituicao_outra,44_rendas:13,,
-2024,509,509051,SAQUE PE-DE-MEIA,47004,47,programa_social,44_rendas:27,,
+2024,509,509051,SAQUE PE-DE-MEIA,45005,45,programa_social,44_rendas:27,,
+2024,509,509501,EMPRESTIMO (TOMADO) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509502,EMPRESTIMO (RECEBIDO) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509503,RESTITUICAO OU DEVOLUCAO DO IMPOSTO DE RENDA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509504,HERANCA OU TRANSFERENCIAS PATRIMONIAIS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509505,INDENIZACAO JUDICIAL (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509506,VENDA DE IMOVEL (EXCETO TERRENO) (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509507,VENDA DE TERRENO (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509508,VENDA DE AUTOMOVEL (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509509,VENDA DE MOTOCICLETA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509510,VENDA DE ANIMAL (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509511,"PREMIO OU GANHO EM JOGOS (LOTERIA, MEGA, ETC.) (DEDUCAO)",41001,41,deducao_outra,44_rendas:9,,
+2024,509,509512,CAIXINHA (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509513,INDENIZACAO DE SEGURO PESSOAL (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509519,RESTITUICAO OU DEVOLUCAO DE CONVENIO DE SAUDE (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509521,VENDA DE OUTROS BENS (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
+2024,509,509549,OUTROS RENDIMENTOS ESPORADICOS OU IRREGULARES DE OUTRAS FONTES (DEDUCAO),41001,41,deducao_outra,44_rendas:9,,
 2024,510,510001,POUPANCA (DEPOSITO/APLICACAO),47003,47,poupanca,44_rendas:63,,
 2024,510,510002,APLICACAO FINANCEIRA EM TESOURO DIRETO,47003,47,ouro_moeda,44_rendas:66,,
 2024,510,510003,APLICACAO FINANCEIRA EM CDB,47003,47,aplicacao_financeira,44_rendas:67,,

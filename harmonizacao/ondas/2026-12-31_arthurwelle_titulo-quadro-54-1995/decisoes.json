@@ -1,0 +1,14 @@
+{
+  "onda": "2026-12-31_arthurwelle_titulo-quadro-54-1995",
+  "modo": "artifact",
+  "importado_em": "2027-01-01T02:19:14Z",
+  "decisoes": {
+    "p01": {
+      "veredito": "aceita",
+      "motivo": "Arthur, conversa de 2026-12-31: 'faça todas as pendências listadas acima' (inclui 1995:5400).",
+      "revisor": "arthur",
+      "ts": "2026-12-31T23:50:00Z",
+      "movimentos": null
+    }
+  }
+}

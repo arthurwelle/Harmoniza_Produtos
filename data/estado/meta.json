@@ -1,10 +1,10 @@
 {
   "gerado_em": "2026-12-31",
-  "commit": "cf5ca6c 2026-12-31 Merge ondas 2026-12-30 fila-m-consumo e fila-m-rendas (ADR 0020, 0021)",
-  "folhas": 345,
-  "produtos": 53758,
-  "celulas": 25683,
-  "decisoes_aplicadas": 8624,
+  "commit": "fd43bcb 2026-12-31 Onda 2026-12-31 deducoes: deduções da renda com código próprio (ADR 0024)",
+  "folhas": 348,
+  "produtos": 53959,
+  "celulas": 25884,
+  "decisoes_aplicadas": 8942,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -307,7 +307,22 @@
       "autor": "arthurwelle"
     },
     {
+      "onda": "2026-12-31_arthurwelle_deducoes",
+      "tipo": "global",
+      "autor": "arthurwelle"
+    },
+    {
       "onda": "2026-12-31_arthurwelle_fila-m-3",
+      "tipo": "global",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-31_arthurwelle_fila-m-4",
+      "tipo": "global",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-31_arthurwelle_titulo-quadro-54-1995",
       "tipo": "global",
       "autor": "arthurwelle"
     }

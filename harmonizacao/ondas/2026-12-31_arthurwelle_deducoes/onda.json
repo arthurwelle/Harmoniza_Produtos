@@ -1,0 +1,5552 @@
+{
+  "onda": "2026-12-31_arthurwelle_deducoes",
+  "autor_ia": "claude-opus-5-5",
+  "resumo": "Deduções da renda com código próprio: códigos novos de 2002, 2017 e 2024 nos grupos de imposto e contribuição; IR de 1987 e 1995 e deduções de 1995 ajustados (ADR 0024).",
+  "propostas": [
+    {
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "conflito": null,
+      "pendencias": [],
+      "id": "p01",
+      "tipo": "ATRIBUIR",
+      "titulo": "Deduções de previdência pública (códigos novos 2002, 2017, 2024) → Contribuições trabalhistas",
+      "movimentos": [
+        {
+          "celulas": [
+            "2002:53501",
+            "2002:53502",
+            "2002:53503",
+            "2002:53504",
+            "2002:53506",
+            "2002:53507",
+            "2017:53501",
+            "2017:53502",
+            "2017:53503",
+            "2017:53504",
+            "2017:53505",
+            "2017:53506",
+            "2024:502501",
+            "2024:502502",
+            "2024:502503",
+            "2024:502504",
+            "2024:502505",
+            "2024:502506"
+          ],
+          "para": "41002"
+        }
+      ],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R3",
+        "R6"
+      ],
+      "evidencia": "18 códigos criados pela ADR 0024 (renda +500), um por renda do trabalho com contribuição previdenciária descontada. Em 1995 (57xx) e 2008 (535xx) os códigos do cadastro do IBGE já estão em 41002.",
+      "motivo_ia": "Contribuição para a previdência pública descontada da renda é contribuição trabalhista, como a previdência paga por carnê (48xx) e as deduções de 1987 (5404) e 1995/2008.",
+      "impacto": "18 células para 41002.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2002:53501",
+          "ano": "2002",
+          "codigo": "53501",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO PRIVADO (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2002:53502",
+          "ano": "2002",
+          "codigo": "53502",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO PUBLICO (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2002:53503",
+          "ano": "2002",
+          "codigo": "53503",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DOMESTICO (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2002:53504",
+          "ano": "2002",
+          "codigo": "53504",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO TEMPORARIO NA AREA RURAL (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2002:53506",
+          "ano": "2002",
+          "codigo": "53506",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADOR (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2002:53507",
+          "ano": "2002",
+          "codigo": "53507",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "CONTA-PROPRIA (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2017:53501",
+          "ano": "2017",
+          "codigo": "53501",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "TRABALHADOR DOMESTICO (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2017:53502",
+          "ano": "2017",
+          "codigo": "53502",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "MILITAR DO EXERCITO, DA MARINHA, DA AERONAUTICA, DA POLICIA MILITAR OU DO CORPO DE BOMBEIROS MILITAR (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2017:53503",
+          "ano": "2017",
+          "codigo": "53503",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DO SETOR PRIVADO (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2017:53504",
+          "ano": "2017",
+          "codigo": "53504",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DO SETOR PUBLICO (INCLUSIVE EMPRESAS DE ECONOMIA MISTA) (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2017:53505",
+          "ano": "2017",
+          "codigo": "53505",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADOR (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2017:53506",
+          "ano": "2017",
+          "codigo": "53506",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "CONTA PROPRIA (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2024:502501",
+          "ano": "2024",
+          "codigo": "502501",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "TRABALHADOR DOMESTICO (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2024:502502",
+          "ano": "2024",
+          "codigo": "502502",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "MILITAR DO EXERCITO, DA MARINHA, DA AERONAUTICA, DA POLICIA MILITAR OU DO CORPO DE BOMBEIROS MILITAR (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2024:502503",
+          "ano": "2024",
+          "codigo": "502503",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DO SETOR PRIVADO (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2024:502504",
+          "ano": "2024",
+          "codigo": "502504",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DO SETOR PUBLICO (INCLUSIVE EMPRESAS DE ECONOMIA MISTA) (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2024:502505",
+          "ano": "2024",
+          "codigo": "502505",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADOR (PREVIDENCIA PUBLICA)"
+          ]
+        },
+        {
+          "cel": "2024:502506",
+          "ano": "2024",
+          "codigo": "502506",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "CONTA PROPRIA (PREVIDENCIA PUBLICA)"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "": [
+          0,
+          0,
+          34,
+          0,
+          76,
+          91
+        ],
+        "41002": [
+          4,
+          55,
+          35,
+          44,
+          3,
+          3
+        ]
+      },
+      "cobertura_depois": {
+        "": [
+          0,
+          0,
+          28,
+          0,
+          70,
+          85
+        ],
+        "41002": [
+          4,
+          55,
+          41,
+          44,
+          9,
+          9
+        ]
+      }
+    },
+    {
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "conflito": null,
+      "pendencias": [],
+      "id": "p02",
+      "tipo": "ATRIBUIR",
+      "titulo": "Deduções de IR, outras e de outros rendimentos (códigos novos 2002, 2017, 2024) → Impostos",
+      "movimentos": [
+        {
+          "celulas": [
+            "2002:53511",
+            "2002:53512",
+            "2002:53513",
+            "2002:53514",
+            "2002:53521",
+            "2002:53522",
+            "2002:53531",
+            "2002:53532",
+            "2002:53533",
+            "2002:53535",
+            "2002:53536",
+            "2002:53539",
+            "2002:53540",
+            "2002:53542",
+            "2002:53544",
+            "2002:53560",
+            "2002:53601",
+            "2002:53602",
+            "2002:53603",
+            "2002:53604",
+            "2002:53606",
+            "2002:53607",
+            "2002:53701",
+            "2002:53702",
+            "2002:53703",
+            "2002:53704",
+            "2002:53706",
+            "2002:53707",
+            "2017:53601",
+            "2017:53602",
+            "2017:53603",
+            "2017:53604",
+            "2017:53605",
+            "2017:53606",
+            "2017:53705",
+            "2017:53706",
+            "2017:54501",
+            "2017:54504",
+            "2017:54505",
+            "2017:54506",
+            "2017:54507",
+            "2017:54508",
+            "2017:54509",
+            "2017:54510",
+            "2017:54511",
+            "2017:54512",
+            "2017:54513",
+            "2017:54514",
+            "2017:54515",
+            "2017:54516",
+            "2017:54517",
+            "2017:54518",
+            "2017:54519",
+            "2017:54520",
+            "2017:54521",
+            "2017:54522",
+            "2017:54523",
+            "2017:54525",
+            "2017:54526",
+            "2017:54531",
+            "2017:55501",
+            "2017:55502",
+            "2017:55503",
+            "2017:55504",
+            "2017:55505",
+            "2017:55506",
+            "2017:55507",
+            "2017:55508",
+            "2017:55509",
+            "2017:55510",
+            "2017:55511",
+            "2017:55512",
+            "2017:55513",
+            "2017:55514",
+            "2017:55515",
+            "2017:55516",
+            "2017:55517",
+            "2017:55518",
+            "2017:55519",
+            "2017:55520",
+            "2017:55521",
+            "2017:55522",
+            "2017:55523",
+            "2017:55524",
+            "2017:55525",
+            "2017:55526",
+            "2017:55527",
+            "2017:55528",
+            "2017:55530",
+            "2017:55536",
+            "2017:55538",
+            "2017:55539",
+            "2017:55540",
+            "2017:55541",
+            "2017:55544",
+            "2017:55562",
+            "2017:55564",
+            "2017:55567",
+            "2024:502601",
+            "2024:502602",
+            "2024:502603",
+            "2024:502604",
+            "2024:502605",
+            "2024:502606",
+            "2024:502701",
+            "2024:502702",
+            "2024:502703",
+            "2024:502704",
+            "2024:502705",
+            "2024:502706",
+            "2024:503501",
+            "2024:503502",
+            "2024:503503",
+            "2024:503504",
+            "2024:503505",
+            "2024:503506",
+            "2024:503507",
+            "2024:503508",
+            "2024:503510",
+            "2024:503512",
+            "2024:504501",
+            "2024:504502",
+            "2024:504503",
+            "2024:504504",
+            "2024:504505",
+            "2024:504506",
+            "2024:504507",
+            "2024:504508",
+            "2024:504509",
+            "2024:504510",
+            "2024:504511",
+            "2024:504513",
+            "2024:504514",
+            "2024:504515",
+            "2024:504518",
+            "2024:504522",
+            "2024:506501",
+            "2024:506502",
+            "2024:506503",
+            "2024:506504",
+            "2024:506505",
+            "2024:506506",
+            "2024:506507",
+            "2024:506508",
+            "2024:506509",
+            "2024:506510",
+            "2024:506511",
+            "2024:506513",
+            "2024:506517",
+            "2024:507501",
+            "2024:507502",
+            "2024:507503",
+            "2024:507504",
+            "2024:507505",
+            "2024:507506",
+            "2024:507507",
+            "2024:507508",
+            "2024:507510",
+            "2024:508501",
+            "2024:508502",
+            "2024:508503",
+            "2024:508504",
+            "2024:508505",
+            "2024:508506",
+            "2024:508507",
+            "2024:508508",
+            "2024:508510",
+            "2024:509501",
+            "2024:509502",
+            "2024:509503",
+            "2024:509504",
+            "2024:509505",
+            "2024:509506",
+            "2024:509507",
+            "2024:509508",
+            "2024:509509",
+            "2024:509510",
+            "2024:509511",
+            "2024:509512",
+            "2024:509513",
+            "2024:509519",
+            "2024:509521",
+            "2024:509549"
+          ],
+          "para": "41001"
+        }
+      ],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R3",
+        "R6"
+      ],
+      "evidencia": "183 códigos criados pela ADR 0024: IR retido (+600), outras deduções (+700: contribuição sindical, ISS e parecidos) e dedução de outros rendimentos (+500, valor único sem separar IR e previdência). Em 2008 os códigos do cadastro 536xx, 537xx, 545xx e 555xx já estão em 41001.",
+      "motivo_ia": "IR retido é imposto. \"Outras\" e a dedução de outros rendimentos seguem 2008 e o pedido do Arthur (todas as outras em 41001).",
+      "impacto": "183 células para 41001.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "2002:53511",
+          "ano": "2002",
+          "codigo": "53511",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "APOSENTADORIA E PENSAO DO INSTITUTO DE PREVIDENCIA PUBLICA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53512",
+          "ano": "2002",
+          "codigo": "53512",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "APOSENTADORIA, COMPLEMENT. DE PREVIDENCIA PRIVADA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53513",
+          "ano": "2002",
+          "codigo": "53513",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "BOLSA DE ESTUDO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53514",
+          "ano": "2002",
+          "codigo": "53514",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "PENSAO ALIMENTICIA, MESADA E DOACAO DE NAO-MORADOR (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53521",
+          "ano": "2002",
+          "codigo": "53521",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ALUGUEL,USO OU EXPLORACAO DE BENS IMOVEIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53522",
+          "ano": "2002",
+          "codigo": "53522",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ALUGUEL,USO OU EXPLORACAO DE BENS MOVEIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53531",
+          "ano": "2002",
+          "codigo": "53531",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-ALIMENTACAO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53532",
+          "ano": "2002",
+          "codigo": "53532",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-TRANSPORTE (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53533",
+          "ano": "2002",
+          "codigo": "53533",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-COMBUSTIVEL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53535",
+          "ano": "2002",
+          "codigo": "53535",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-LEITE (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53536",
+          "ano": "2002",
+          "codigo": "53536",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "BOLSA ESCOLA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53539",
+          "ano": "2002",
+          "codigo": "53539",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-GAS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53540",
+          "ano": "2002",
+          "codigo": "53540",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO A PORTADORES DE DEFICIENCIA FISICA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53542",
+          "ano": "2002",
+          "codigo": "53542",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "SALARIO FAMILIA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53544",
+          "ano": "2002",
+          "codigo": "53544",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO - MEDICO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53560",
+          "ano": "2002",
+          "codigo": "53560",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "COMISSAO DE VENDAS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2002:53601",
+          "ano": "2002",
+          "codigo": "53601",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO PRIVADO (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2002:53602",
+          "ano": "2002",
+          "codigo": "53602",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO PUBLICO (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2002:53603",
+          "ano": "2002",
+          "codigo": "53603",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DOMESTICO (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2002:53604",
+          "ano": "2002",
+          "codigo": "53604",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO TEMPORARIO NA AREA RURAL (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2002:53606",
+          "ano": "2002",
+          "codigo": "53606",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADOR (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2002:53607",
+          "ano": "2002",
+          "codigo": "53607",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "CONTA-PROPRIA (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2002:53701",
+          "ano": "2002",
+          "codigo": "53701",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO PRIVADO (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2002:53702",
+          "ano": "2002",
+          "codigo": "53702",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO PUBLICO (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2002:53703",
+          "ano": "2002",
+          "codigo": "53703",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DOMESTICO (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2002:53704",
+          "ano": "2002",
+          "codigo": "53704",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO TEMPORARIO NA AREA RURAL (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2002:53706",
+          "ano": "2002",
+          "codigo": "53706",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADOR (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2002:53707",
+          "ano": "2002",
+          "codigo": "53707",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "CONTA-PROPRIA (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2017:53601",
+          "ano": "2017",
+          "codigo": "53601",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "TRABALHADOR DOMESTICO (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2017:53602",
+          "ano": "2017",
+          "codigo": "53602",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "MILITAR DO EXERCITO, DA MARINHA, DA AERONAUTICA, DA POLICIA MILITAR OU DO CORPO DE BOMBEIROS MILITAR (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2017:53603",
+          "ano": "2017",
+          "codigo": "53603",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DO SETOR PRIVADO (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2017:53604",
+          "ano": "2017",
+          "codigo": "53604",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DO SETOR PUBLICO (INCLUSIVE EMPRESAS DE ECONOMIA MISTA) (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2017:53605",
+          "ano": "2017",
+          "codigo": "53605",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADOR (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2017:53606",
+          "ano": "2017",
+          "codigo": "53606",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "CONTA PROPRIA (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2017:53705",
+          "ano": "2017",
+          "codigo": "53705",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADOR (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2017:53706",
+          "ano": "2017",
+          "codigo": "53706",
+          "quadro": "53",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "CONTA PROPRIA (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2017:54501",
+          "ano": "2017",
+          "codigo": "54501",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-GAS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54504",
+          "ano": "2017",
+          "codigo": "54504",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "APOSENTADORIA DO INSS (INSTITUTO NACIONAL DE SEGURIDADE SOCIAL) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54505",
+          "ano": "2017",
+          "codigo": "54505",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "PENSAO DO INSS (INSTITUTO NACIONAL DE SEGURIDADE SOCIAL) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54506",
+          "ano": "2017",
+          "codigo": "54506",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "APOSENTADORIA (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54507",
+          "ano": "2017",
+          "codigo": "54507",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "PENSAO (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54508",
+          "ano": "2017",
+          "codigo": "54508",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA (INCLUI COMPLEMENTOS E SUPLEMENTOS PRIVADOS) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54509",
+          "ano": "2017",
+          "codigo": "54509",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-DOENCA DA PREVIDENCIA PUBLICA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54510",
+          "ano": "2017",
+          "codigo": "54510",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "BOLSA DE ESTUDO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54511",
+          "ano": "2017",
+          "codigo": "54511",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "PENSAO ALIMENTICIA DE NAO MORADOR (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54512",
+          "ano": "2017",
+          "codigo": "54512",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "MESADA DE NAO MORADOR (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54513",
+          "ano": "2017",
+          "codigo": "54513",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "DOACAO DE NAO MORADOR (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54514",
+          "ano": "2017",
+          "codigo": "54514",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ALUGUEL, ARRENDAMENTO, USO OU EXPLORACAO DE BENS IMOVEIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54515",
+          "ano": "2017",
+          "codigo": "54515",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ALUGUEL, DIREITOS AUTORAIS OU PATENTES DE BENS MOVEIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54516",
+          "ano": "2017",
+          "codigo": "54516",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO/TIQUETE/CARTAO ALIMENTACAO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54517",
+          "ano": "2017",
+          "codigo": "54517",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO/VALE/CARTAO TRANSPORTE E COMBUSTIVEL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54518",
+          "ano": "2017",
+          "codigo": "54518",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "RENDIMENTO DE MORADOR AUSENTE (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54519",
+          "ano": "2017",
+          "codigo": "54519",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "RENDIMENTO DE MENORES DE DEZ ANOS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54520",
+          "ano": "2017",
+          "codigo": "54520",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO A QUALIFICACAO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54521",
+          "ano": "2017",
+          "codigo": "54521",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO PARA PLANO MEDICO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54522",
+          "ano": "2017",
+          "codigo": "54522",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-MORADIA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54523",
+          "ano": "2017",
+          "codigo": "54523",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "CESTA BASICA (EM DINHEIRO) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54525",
+          "ano": "2017",
+          "codigo": "54525",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-ATIVIDADE (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54526",
+          "ano": "2017",
+          "codigo": "54526",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ADICIONAL DE INSALUBRIDADE (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:54531",
+          "ano": "2017",
+          "codigo": "54531",
+          "quadro": "54",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "APOSENTADORIA PUBLICA DE OUTRO PAIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55501",
+          "ano": "2017",
+          "codigo": "55501",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ABONO PECUNIARIO DE FERIAS ( ' VENDA ' DE FERIAS) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55502",
+          "ano": "2017",
+          "codigo": "55502",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE TRABALHO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55503",
+          "ano": "2017",
+          "codigo": "55503",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE APOSENTADORIA DO INSS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55504",
+          "ano": "2017",
+          "codigo": "55504",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE PENSAO DO INSS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55505",
+          "ano": "2017",
+          "codigo": "55505",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE APOSENTADORIA (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55506",
+          "ano": "2017",
+          "codigo": "55506",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE PENSAO (MUNICIPAL, ESTADUAL, FEDERAL) DA PREVIDENCIA PUBLICA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55507",
+          "ano": "2017",
+          "codigo": "55507",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55508",
+          "ano": "2017",
+          "codigo": "55508",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "SAQUE DO PIS/PASEP (TOTAL) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55509",
+          "ano": "2017",
+          "codigo": "55509",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "RENDIMENTO E ABONO DO PIS/PASEP (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55510",
+          "ano": "2017",
+          "codigo": "55510",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "SAQUE DO FGTS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55511",
+          "ano": "2017",
+          "codigo": "55511",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "INDENIZACAO TRABALHISTA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55512",
+          "ano": "2017",
+          "codigo": "55512",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "PARTICIPACAO NOS LUCROS DE NEGOCIOS (EMPREGADOR) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55513",
+          "ano": "2017",
+          "codigo": "55513",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "PARTICIPACAO NOS LUCROS DE EMPRESA (EMPREGADO) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55514",
+          "ano": "2017",
+          "codigo": "55514",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "COMISSAO DE VENDA (ESPORADICA) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55515",
+          "ano": "2017",
+          "codigo": "55515",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "HORA EXTRA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55516",
+          "ano": "2017",
+          "codigo": "55516",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPRESTIMO (TOMADO/RECEBIDO) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55517",
+          "ano": "2017",
+          "codigo": "55517",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-DESEMPREGO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55518",
+          "ano": "2017",
+          "codigo": "55518",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "SEGURO DEFESO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55519",
+          "ano": "2017",
+          "codigo": "55519",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "RESTITUICAO OU DEVOLUCAO DO IMPOSTO DE RENDA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55520",
+          "ano": "2017",
+          "codigo": "55520",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "HERANCA OU TRANSFERENCIAS PATRIMONIAIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55521",
+          "ano": "2017",
+          "codigo": "55521",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "VENDA DE IMOVEL (EXCETO TERRENO) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55522",
+          "ano": "2017",
+          "codigo": "55522",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "VENDA DE TERRENO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55523",
+          "ano": "2017",
+          "codigo": "55523",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "VENDA DE AUTOMOVEL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55524",
+          "ano": "2017",
+          "codigo": "55524",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "VENDA DE MOTOCICLETA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55525",
+          "ano": "2017",
+          "codigo": "55525",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "VENDA DE ANIMAL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55526",
+          "ano": "2017",
+          "codigo": "55526",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "VENDA DE ANTENA PARABOLICA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55527",
+          "ano": "2017",
+          "codigo": "55527",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO PESSOAL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55528",
+          "ano": "2017",
+          "codigo": "55528",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO OBRIGATORIO DE AUTOMOVEIS/UTILITARIOS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55530",
+          "ano": "2017",
+          "codigo": "55530",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "INDENIZACAO, RESTITUICAO E PREMIO DE SEGURO OBRIGATORIO DE MOTO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55536",
+          "ano": "2017",
+          "codigo": "55536",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-NATALIDADE (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55538",
+          "ano": "2017",
+          "codigo": "55538",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ACAO JUDICIAL TRABALHISTA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55539",
+          "ano": "2017",
+          "codigo": "55539",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "BONIFICACAO RECEBIDA DA EMPRESA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55540",
+          "ano": "2017",
+          "codigo": "55540",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AVISO PREVIO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55541",
+          "ano": "2017",
+          "codigo": "55541",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "INDENIZACAO JUDICIAL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55544",
+          "ano": "2017",
+          "codigo": "55544",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "TITULO DE CAPITALIZACAO ( RESGATE ) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55562",
+          "ano": "2017",
+          "codigo": "55562",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. DE AUXILIOS E OUTROS BENEFICIOS DA PREVIDENCIA SOCIAL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55564",
+          "ano": "2017",
+          "codigo": "55564",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE APOSENTADORIA PUBLICA DE OUTRO PAIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2017:55567",
+          "ano": "2017",
+          "codigo": "55567",
+          "quadro": "55",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "OUTROS RENDIMENTOS ANUAIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:502601",
+          "ano": "2024",
+          "codigo": "502601",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "TRABALHADOR DOMESTICO (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2024:502602",
+          "ano": "2024",
+          "codigo": "502602",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "MILITAR DO EXERCITO, DA MARINHA, DA AERONAUTICA, DA POLICIA MILITAR OU DO CORPO DE BOMBEIROS MILITAR (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2024:502603",
+          "ano": "2024",
+          "codigo": "502603",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DO SETOR PRIVADO (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2024:502604",
+          "ano": "2024",
+          "codigo": "502604",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DO SETOR PUBLICO (INCLUSIVE EMPRESAS DE ECONOMIA MISTA) (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2024:502605",
+          "ano": "2024",
+          "codigo": "502605",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADOR (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2024:502606",
+          "ano": "2024",
+          "codigo": "502606",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "CONTA PROPRIA (IMPOSTO DE RENDA)"
+          ]
+        },
+        {
+          "cel": "2024:502701",
+          "ano": "2024",
+          "codigo": "502701",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "TRABALHADOR DOMESTICO (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2024:502702",
+          "ano": "2024",
+          "codigo": "502702",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "MILITAR DO EXERCITO, DA MARINHA, DA AERONAUTICA, DA POLICIA MILITAR OU DO CORPO DE BOMBEIROS MILITAR (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2024:502703",
+          "ano": "2024",
+          "codigo": "502703",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DO SETOR PRIVADO (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2024:502704",
+          "ano": "2024",
+          "codigo": "502704",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DO SETOR PUBLICO (INCLUSIVE EMPRESAS DE ECONOMIA MISTA) (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2024:502705",
+          "ano": "2024",
+          "codigo": "502705",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADOR (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2024:502706",
+          "ano": "2024",
+          "codigo": "502706",
+          "quadro": "502",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "CONTA PROPRIA (OUTRAS DEDUCOES)"
+          ]
+        },
+        {
+          "cel": "2024:503501",
+          "ano": "2024",
+          "codigo": "503501",
+          "quadro": "503",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO/TIQUETE/CARTAO (ALIMENTACAO) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:503502",
+          "ano": "2024",
+          "codigo": "503502",
+          "quadro": "503",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO/VALE/CARTAO (TRANSPORTE E/OU COMBUSTIVEL) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:503503",
+          "ano": "2024",
+          "codigo": "503503",
+          "quadro": "503",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ADICIONAL NOTURNO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:503504",
+          "ano": "2024",
+          "codigo": "503504",
+          "quadro": "503",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ADICIONAL DE INSALUBRIDADE (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:503505",
+          "ano": "2024",
+          "codigo": "503505",
+          "quadro": "503",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "SALARIO FAMILIA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:503506",
+          "ano": "2024",
+          "codigo": "503506",
+          "quadro": "503",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "COMISSAO DE VENDA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:503507",
+          "ano": "2024",
+          "codigo": "503507",
+          "quadro": "503",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "HORA EXTRA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:503508",
+          "ano": "2024",
+          "codigo": "503508",
+          "quadro": "503",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-CRECHE (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:503510",
+          "ano": "2024",
+          "codigo": "503510",
+          "quadro": "503",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO PARA PLANO MEDICO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:503512",
+          "ano": "2024",
+          "codigo": "503512",
+          "quadro": "503",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "CESTA BASICA (EM DINHEIRO) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504501",
+          "ano": "2024",
+          "codigo": "504501",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE TRABALHO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504502",
+          "ano": "2024",
+          "codigo": "504502",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "FERIAS (INCLUI ABONO E ADIANTAMENTO DE FERIAS) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504503",
+          "ano": "2024",
+          "codigo": "504503",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "SAQUE DO PIS/PASEP (TOTAL) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504504",
+          "ano": "2024",
+          "codigo": "504504",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "SAQUE DO FGTS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504505",
+          "ano": "2024",
+          "codigo": "504505",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "PARTICIPACAO NOS LUCROS DE NEGOCIOS (EMPREGADOR) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504506",
+          "ano": "2024",
+          "codigo": "504506",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "PARTICIPACAO NOS LUCROS DE EMPRESA (EMPREGADO) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504507",
+          "ano": "2024",
+          "codigo": "504507",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AVISO PREVIO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504508",
+          "ano": "2024",
+          "codigo": "504508",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ACAO JUDICIAL TRABALHISTA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504509",
+          "ano": "2024",
+          "codigo": "504509",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "INDENIZACAO TRABALHISTA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504510",
+          "ano": "2024",
+          "codigo": "504510",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "DIFERENCA SALARIAL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504511",
+          "ano": "2024",
+          "codigo": "504511",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO FARDAMENTO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504513",
+          "ano": "2024",
+          "codigo": "504513",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "GANHO COM VIAGEM A TRABALHO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504514",
+          "ano": "2024",
+          "codigo": "504514",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "REVISAO CONTRATUAL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504515",
+          "ano": "2024",
+          "codigo": "504515",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "RENDIMENTO E ABONO DO PIS/PASEP (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504518",
+          "ano": "2024",
+          "codigo": "504518",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "BONIFICACAO RECEBIDA DA EMPRESA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:504522",
+          "ano": "2024",
+          "codigo": "504522",
+          "quadro": "504",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "OUTROS RENDIMENTOS ESPORADICOS OU IRREGULARES DE TRABALHO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506501",
+          "ano": "2024",
+          "codigo": "506501",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "APOSENTADORIA DO INSS (INSTITUTO NACIONAL DE SEGURIDADE SOCIAL) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506502",
+          "ano": "2024",
+          "codigo": "506502",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "PENSAO DO INSS (INSTITUTO NACIONAL DE SEGURIDADE SOCIAL) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506503",
+          "ano": "2024",
+          "codigo": "506503",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "APOSENTADORIA DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506504",
+          "ano": "2024",
+          "codigo": "506504",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "PENSAO DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506505",
+          "ano": "2024",
+          "codigo": "506505",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA (INCLUI COMPLEMENTOS E SUPLEMENTOS PRIVADOS) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506506",
+          "ano": "2024",
+          "codigo": "506506",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "SEGURO-DESEMPREGO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506507",
+          "ano": "2024",
+          "codigo": "506507",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-ESTIAGEM (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506508",
+          "ano": "2024",
+          "codigo": "506508",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "SEGURO DEFESO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506509",
+          "ano": "2024",
+          "codigo": "506509",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "AUXILIO-DOENCA DA PREVIDENCIA PUBLICA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506510",
+          "ano": "2024",
+          "codigo": "506510",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "SALARIO-MATERNIDADE (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506511",
+          "ano": "2024",
+          "codigo": "506511",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ACIDENTE DE TRABALHO (PREVIDENCIA PUBLICA) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506513",
+          "ano": "2024",
+          "codigo": "506513",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "GARANTIA-SAFRA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:506517",
+          "ano": "2024",
+          "codigo": "506517",
+          "quadro": "506",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "APOSENTADORIA PUBLICA DE OUTRO PAIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:507501",
+          "ano": "2024",
+          "codigo": "507501",
+          "quadro": "507",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "PENSAO ALIMENTICIA DE NAO MORADOR (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:507502",
+          "ano": "2024",
+          "codigo": "507502",
+          "quadro": "507",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "MESADA DE NAO MORADOR (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:507503",
+          "ano": "2024",
+          "codigo": "507503",
+          "quadro": "507",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "DOACAO DE NAO MORADOR (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:507504",
+          "ano": "2024",
+          "codigo": "507504",
+          "quadro": "507",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ALUGUEL, ARRENDAMENTO, USO OU EXPLORACAO DE BENS IMOVEIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:507505",
+          "ano": "2024",
+          "codigo": "507505",
+          "quadro": "507",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ALUGUEL, DIREITOS AUTORAIS OU PATENTES DE BENS MOVEIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:507506",
+          "ano": "2024",
+          "codigo": "507506",
+          "quadro": "507",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "RENDIMENTO DE MORADOR AUSENTE (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:507507",
+          "ano": "2024",
+          "codigo": "507507",
+          "quadro": "507",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "RENDIMENTO DE MENORES DE DEZ ANOS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:507508",
+          "ano": "2024",
+          "codigo": "507508",
+          "quadro": "507",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "BOLSA DE ESTUDO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:507510",
+          "ano": "2024",
+          "codigo": "507510",
+          "quadro": "507",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "OUTROS RENDIMENTOS HABITUAIS MENSAIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:508501",
+          "ano": "2024",
+          "codigo": "508501",
+          "quadro": "508",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE APOSENTADORIA DO INSS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:508502",
+          "ano": "2024",
+          "codigo": "508502",
+          "quadro": "508",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE PENSAO DO INSS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:508503",
+          "ano": "2024",
+          "codigo": "508503",
+          "quadro": "508",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE APOSENTADORIA DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:508504",
+          "ano": "2024",
+          "codigo": "508504",
+          "quadro": "508",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE PENSAO DA PREVIDENCIA PUBLICA (MUNICIPAL, ESTADUAL, FEDERAL) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:508505",
+          "ano": "2024",
+          "codigo": "508505",
+          "quadro": "508",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE APOSENTADORIA/PENSAO DA PREVIDENCIA PRIVADA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:508506",
+          "ano": "2024",
+          "codigo": "508506",
+          "quadro": "508",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE PENSAO ALIMENTICIA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:508507",
+          "ano": "2024",
+          "codigo": "508507",
+          "quadro": "508",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. SALARIO DE APOSENTADORIA PUBLICA DE OUTRO PAIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:508508",
+          "ano": "2024",
+          "codigo": "508508",
+          "quadro": "508",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "ABONO NATALINO DO BOLSA FAMILIA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:508510",
+          "ano": "2024",
+          "codigo": "508510",
+          "quadro": "508",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "13°, 14°, ETC. DE AUXILIOS E OUTROS BENEFICIOS DA PREVIDENCIA SOCIAL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509501",
+          "ano": "2024",
+          "codigo": "509501",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPRESTIMO (TOMADO) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509502",
+          "ano": "2024",
+          "codigo": "509502",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "EMPRESTIMO (RECEBIDO) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509503",
+          "ano": "2024",
+          "codigo": "509503",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "RESTITUICAO OU DEVOLUCAO DO IMPOSTO DE RENDA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509504",
+          "ano": "2024",
+          "codigo": "509504",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "HERANCA OU TRANSFERENCIAS PATRIMONIAIS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509505",
+          "ano": "2024",
+          "codigo": "509505",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "INDENIZACAO JUDICIAL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509506",
+          "ano": "2024",
+          "codigo": "509506",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "VENDA DE IMOVEL (EXCETO TERRENO) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509507",
+          "ano": "2024",
+          "codigo": "509507",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "VENDA DE TERRENO (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509508",
+          "ano": "2024",
+          "codigo": "509508",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "VENDA DE AUTOMOVEL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509509",
+          "ano": "2024",
+          "codigo": "509509",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "VENDA DE MOTOCICLETA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509510",
+          "ano": "2024",
+          "codigo": "509510",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "VENDA DE ANIMAL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509511",
+          "ano": "2024",
+          "codigo": "509511",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "PREMIO OU GANHO EM JOGOS (LOTERIA, MEGA, ETC.) (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509512",
+          "ano": "2024",
+          "codigo": "509512",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "CAIXINHA (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509513",
+          "ano": "2024",
+          "codigo": "509513",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "INDENIZACAO DE SEGURO PESSOAL (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509519",
+          "ano": "2024",
+          "codigo": "509519",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "RESTITUICAO OU DEVOLUCAO DE CONVENIO DE SAUDE (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509521",
+          "ano": "2024",
+          "codigo": "509521",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "VENDA DE OUTROS BENS (DEDUCAO)"
+          ]
+        },
+        {
+          "cel": "2024:509549",
+          "ano": "2024",
+          "codigo": "509549",
+          "quadro": "509",
+          "grupo": "",
+          "n_itens": 1,
+          "itens": [
+            "OUTROS RENDIMENTOS ESPORADICOS OU IRREGULARES DE OUTRAS FONTES (DEDUCAO)"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "": [
+          0,
+          0,
+          34,
+          0,
+          76,
+          91
+        ],
+        "41001": [
+          9,
+          35,
+          13,
+          133,
+          18,
+          17
+        ]
+      },
+      "cobertura_depois": {
+        "": [
+          0,
+          0,
+          6,
+          0,
+          6,
+          6
+        ],
+        "41001": [
+          9,
+          35,
+          41,
+          133,
+          88,
+          102
+        ]
+      }
+    },
+    {
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "conflito": null,
+      "pendencias": [],
+      "id": "p03",
+      "tipo": "MOVER",
+      "titulo": "IR retido de 1987 (5401-5403, 5601, 5602): Outros renda → Impostos",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:5401",
+            "1987:5402",
+            "1987:5403",
+            "1987:5601",
+            "1987:5602"
+          ],
+          "para": "41001"
+        }
+      ],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R3",
+        "R6"
+      ],
+      "evidencia": "Quadros 54 e 56 de 1987 são deduções dos rendimentos. A previdência (5404) já está em 41002 e a contribuição sindical e o ISS (5405, 5406) em 41001; só o IR estava em 47004 Outros renda, que é grupo de renda.",
+      "motivo_ia": "IR retido na fonte, carnê-leão e complementação do IR são imposto pago, não renda recebida.",
+      "impacto": "5 células para 41001.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1987:5401",
+          "ano": "1987",
+          "codigo": "5401",
+          "quadro": "54",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "IMPOSTO DE RENDA RETIDO NA FONTE"
+          ]
+        },
+        {
+          "cel": "1987:5402",
+          "ano": "1987",
+          "codigo": "5402",
+          "quadro": "54",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "IMPOSTO DE RENDA ANTECIPADO (CARNET-LEÃO)"
+          ]
+        },
+        {
+          "cel": "1987:5403",
+          "ano": "1987",
+          "codigo": "5403",
+          "quadro": "54",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "COMPLEMENTAÇÃO DO IMPOSTO DE RENDA (ULTIMO EXERCICIO)"
+          ]
+        },
+        {
+          "cel": "1987:5601",
+          "ano": "1987",
+          "codigo": "5601",
+          "quadro": "56",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "IMPOSTO DE RENDA RETIDO NA FONTE E ANTECIPADO (CARNET-LEÃO)"
+          ]
+        },
+        {
+          "cel": "1987:5602",
+          "ano": "1987",
+          "codigo": "5602",
+          "quadro": "56",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "COMPLEMENTAÇÃO DO IMPOSTO DE RENDA (ULTIMO EXERCICIO)"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "41001": [
+          9,
+          35,
+          13,
+          133,
+          18,
+          17
+        ],
+        "47004": [
+          17,
+          19,
+          16,
+          19,
+          23,
+          36
+        ]
+      },
+      "cobertura_depois": {
+        "41001": [
+          14,
+          35,
+          13,
+          133,
+          18,
+          17
+        ],
+        "47004": [
+          12,
+          19,
+          16,
+          19,
+          23,
+          36
+        ]
+      }
+    },
+    {
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "conflito": null,
+      "pendencias": [],
+      "id": "p04",
+      "tipo": "MOVER",
+      "titulo": "1995:5490 IR retido na fonte e antecipado: Outros renda → Impostos",
+      "movimentos": [
+        {
+          "celulas": [
+            "1995:5490"
+          ],
+          "para": "41001"
+        }
+      ],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R3",
+        "R6"
+      ],
+      "evidencia": "Código do quadro 54 de 1995 com a descrição \"IMPOSTO DE RENDA RETIDO NA FONTE E ANTECIPADO (CARNE LEÃO)\". Par de 1987:5601, que vai para 41001.",
+      "motivo_ia": "Imposto pago, não renda.",
+      "impacto": "1 célula para 41001.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1995:5490",
+          "ano": "1995",
+          "codigo": "5490",
+          "quadro": "54",
+          "grupo": "47004",
+          "n_itens": 1,
+          "itens": [
+            "IMPOSTO DE RENDA RETIDO NA FONTE E ANTECIPADO (CARNE LEÃO)"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "41001": [
+          9,
+          35,
+          13,
+          133,
+          18,
+          17
+        ],
+        "47004": [
+          17,
+          19,
+          16,
+          19,
+          23,
+          36
+        ]
+      },
+      "cobertura_depois": {
+        "41001": [
+          9,
+          36,
+          13,
+          133,
+          18,
+          17
+        ],
+        "47004": [
+          17,
+          18,
+          16,
+          19,
+          23,
+          36
+        ]
+      }
+    },
+    {
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "conflito": null,
+      "pendencias": [],
+      "id": "p05",
+      "tipo": "MOVER",
+      "titulo": "1995: deduções do aluguel (5621, 5721, 5821): Aluguel → Impostos / Contribuições",
+      "movimentos": [
+        {
+          "celulas": [
+            "1995:5621",
+            "1995:5821"
+          ],
+          "para": "41001"
+        },
+        {
+          "celulas": [
+            "1995:5721"
+          ],
+          "para": "41002"
+        }
+      ],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R3",
+        "R6"
+      ],
+      "evidencia": "Códigos do cadastro de 1995 para IR (56xx), INSS (57xx) e outras deduções (58xx) do aluguel de imóveis (5321). As demais deduções de 1995 já estão em 41001/41002. Casos da Fila M (ADR 0017).",
+      "motivo_ia": "Dedução do aluguel é imposto ou contribuição pagos, não rendimento de aluguel. Decisão do Arthur em 2026-12-31.",
+      "impacto": "2 células para 41001, 1 para 41002.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1995:5621",
+          "ano": "1995",
+          "codigo": "5621",
+          "quadro": "56",
+          "grupo": "46001",
+          "n_itens": 1,
+          "itens": [
+            "ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMOVEIS"
+          ]
+        },
+        {
+          "cel": "1995:5821",
+          "ano": "1995",
+          "codigo": "5821",
+          "quadro": "58",
+          "grupo": "46001",
+          "n_itens": 1,
+          "itens": [
+            "ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMÓVEIS"
+          ]
+        },
+        {
+          "cel": "1995:5721",
+          "ano": "1995",
+          "codigo": "5721",
+          "quadro": "57",
+          "grupo": "46001",
+          "n_itens": 1,
+          "itens": [
+            "ALUGUEL, USO OU EXPLORAÇÃO DE BENS IMÓVEIS"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "41001": [
+          9,
+          35,
+          13,
+          133,
+          18,
+          17
+        ],
+        "41002": [
+          4,
+          55,
+          35,
+          44,
+          3,
+          3
+        ],
+        "46001": [
+          1,
+          4,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "cobertura_depois": {
+        "41001": [
+          9,
+          37,
+          13,
+          133,
+          18,
+          17
+        ],
+        "41002": [
+          4,
+          56,
+          35,
+          44,
+          3,
+          3
+        ],
+        "46001": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "conflito": null,
+      "pendencias": [],
+      "id": "p06",
+      "tipo": "MOVER",
+      "titulo": "1995: outras deduções do trabalho (5801-5806): Contribuições trabalhistas → Impostos",
+      "movimentos": [
+        {
+          "celulas": [
+            "1995:5801",
+            "1995:5802",
+            "1995:5803",
+            "1995:5804",
+            "1995:5805",
+            "1995:5806"
+          ],
+          "para": "41001"
+        }
+      ],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R3",
+        "R6"
+      ],
+      "evidencia": "As demais \"outras deduções\" de 1995 (5811-5833) e as de 1987 (5405 sindical, 5406 ISS) e 2008 (537xx) estão em 41001.",
+      "motivo_ia": "Contribuição sindical e ISS são mais tributo do que previdência. Decisão do Arthur em 2026-12-31: todas as outras deduções em 41001.",
+      "impacto": "6 células para 41001.",
+      "estrutural": false,
+      "contexto_celulas": [
+        {
+          "cel": "1995:5801",
+          "ano": "1995",
+          "codigo": "5801",
+          "quadro": "58",
+          "grupo": "41002",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO PRIVADO (OUTRAS)"
+          ]
+        },
+        {
+          "cel": "1995:5802",
+          "ano": "1995",
+          "codigo": "5802",
+          "quadro": "58",
+          "grupo": "41002",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO PÚBLICO (OUTRAS)"
+          ]
+        },
+        {
+          "cel": "1995:5803",
+          "ano": "1995",
+          "codigo": "5803",
+          "quadro": "58",
+          "grupo": "41002",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADO DOMÉSTICO (OUTRAS)"
+          ]
+        },
+        {
+          "cel": "1995:5804",
+          "ano": "1995",
+          "codigo": "5804",
+          "quadro": "58",
+          "grupo": "41002",
+          "n_itens": 1,
+          "itens": [
+            "EMPREGADOR (OUTRAS)"
+          ]
+        },
+        {
+          "cel": "1995:5805",
+          "ano": "1995",
+          "codigo": "5805",
+          "quadro": "58",
+          "grupo": "41002",
+          "n_itens": 1,
+          "itens": [
+            "CONTA PROPRIA PERMANENTE (OUTRAS)"
+          ]
+        },
+        {
+          "cel": "1995:5806",
+          "ano": "1995",
+          "codigo": "5806",
+          "quadro": "58",
+          "grupo": "41002",
+          "n_itens": 1,
+          "itens": [
+            "CONTA PROPRIA EVENTUAL (OUTRAS)"
+          ]
+        }
+      ],
+      "cobertura_antes": {
+        "41001": [
+          9,
+          35,
+          13,
+          133,
+          18,
+          17
+        ],
+        "41002": [
+          4,
+          55,
+          35,
+          44,
+          3,
+          3
+        ]
+      },
+      "cobertura_depois": {
+        "41001": [
+          9,
+          41,
+          13,
+          133,
+          18,
+          17
+        ],
+        "41002": [
+          4,
+          49,
+          35,
+          44,
+          3,
+          3
+        ]
+      }
+    }
+  ],
+  "gerado_em": "2027-01-01T01:16:23Z",
+  "anos": [
+    "1987",
+    "1995",
+    "2002",
+    "2008",
+    "2017",
+    "2024"
+  ],
+  "grupos": {
+    "01101": {
+      "nome": "Arroz",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01102": {
+      "nome": "Milho",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01103": {
+      "nome": "Aveia",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01104": {
+      "nome": "Cevada",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01105": {
+      "nome": "Trigo",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01199": {
+      "nome": "Outros cereais e amendoim",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.1 Cereais",
+      "status": "ativo"
+    },
+    "01201": {
+      "nome": "Feijão-fradinho",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01202": {
+      "nome": "Feijão-jalo",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01203": {
+      "nome": "Feijão-manteiga",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01204": {
+      "nome": "Feijão-mulatinho",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01205": {
+      "nome": "Feijão-preto",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01206": {
+      "nome": "Feijão-rajado",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01207": {
+      "nome": "Feijão-roxo",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01208": {
+      "nome": "Outros feijões",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01209": {
+      "nome": "Grão de bico",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01210": {
+      "nome": "Lentilha",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01211": {
+      "nome": "Tremolo",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01212": {
+      "nome": "Soja em grão",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01213": {
+      "nome": "Ervilha em grãos",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "01299": {
+      "nome": "Outras leguminosas",
+      "nivel1": "1. Cereais e leguminosas",
+      "nivel2": "1.2 Leguminosas",
+      "status": "ativo"
+    },
+    "02101": {
+      "nome": "Agrião",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02102": {
+      "nome": "Alface",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02103": {
+      "nome": "Cheiro-verde",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02104": {
+      "nome": "Couve e brócolis",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02105": {
+      "nome": "Couve-flor",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02106": {
+      "nome": "Repolho",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02107": {
+      "nome": "Outras hortaliças folhosas e florais",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.1 Hortaliças folhosas e florais",
+      "status": "ativo"
+    },
+    "02201": {
+      "nome": "Abóbora",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02202": {
+      "nome": "Abobrinha",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02203": {
+      "nome": "Berinjela",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02204": {
+      "nome": "Cebola",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02205": {
+      "nome": "Chuchu",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02206": {
+      "nome": "Jiló",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02207": {
+      "nome": "Pepino fresco",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02208": {
+      "nome": "Pimentão",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02209": {
+      "nome": "Quiabo",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02210": {
+      "nome": "Tomate",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02211": {
+      "nome": "Vagem",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02212": {
+      "nome": "Outras; Maxixe; Azeitona em conserva; Outros feijões",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.2 Hortaliças frutosas",
+      "status": "ativo"
+    },
+    "02301": {
+      "nome": "Alho",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02302": {
+      "nome": "Batata-doce",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02303": {
+      "nome": "Batata-inglesa",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02304": {
+      "nome": "Batata não especificada; Batata-baroa; Batata-aipo",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02305": {
+      "nome": "Beterraba",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02306": {
+      "nome": "Cenoura",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02307": {
+      "nome": "Inhame",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02308": {
+      "nome": "Mandioca",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "02309": {
+      "nome": "Outras hortaliças tuberosas",
+      "nivel1": "2. Hortaliças",
+      "nivel2": "2.3 Hortaliças tuberosas e outras",
+      "status": "ativo"
+    },
+    "03101": {
+      "nome": "Abacate",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03102": {
+      "nome": "Abacaxi",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03103": {
+      "nome": "Banana-d'água",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03104": {
+      "nome": "Banana-maçã",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03105": {
+      "nome": "Banana-prata",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03106": {
+      "nome": "Outras bananas",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03107": {
+      "nome": "Laranja-baía",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03108": {
+      "nome": "Laranja-lima",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03109": {
+      "nome": "Laranja-pêra",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03110": {
+      "nome": "Laranja-seleta",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03111": {
+      "nome": "Limão comum",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03112": {
+      "nome": "Mamão",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03113": {
+      "nome": "Manga",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03114": {
+      "nome": "Maracujá",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03115": {
+      "nome": "Melancia",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03116": {
+      "nome": "Melão",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03117": {
+      "nome": "Tangerina",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03118": {
+      "nome": "Outras frutas tropicais",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03119": {
+      "nome": "Outras laranjas",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.1 Frutas de clima tropical",
+      "status": "ativo"
+    },
+    "03201": {
+      "nome": "Caqui",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "03202": {
+      "nome": "Maçã",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "03203": {
+      "nome": "Pêra",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "03204": {
+      "nome": "Uva",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "03205": {
+      "nome": "Outras frutas de clima temperado",
+      "nivel1": "3. Frutas",
+      "nivel2": "3.2 Frutas de clima temperado",
+      "status": "ativo"
+    },
+    "04101": {
+      "nome": "Açaí",
+      "nivel1": "4. Cocos, castanhas e nozes",
+      "nivel2": "4.1 Cocos",
+      "status": "ativo"
+    },
+    "04103": {
+      "nome": "Coco-da-baía",
+      "nivel1": "4. Cocos, castanhas e nozes",
+      "nivel2": "4.1 Cocos",
+      "status": "ativo"
+    },
+    "04104": {
+      "nome": "Outros cocos, castanhas e nozes",
+      "nivel1": "4. Cocos, castanhas e nozes",
+      "nivel2": "4.1 Cocos",
+      "status": "ativo"
+    },
+    "05101": {
+      "nome": "Farinha de mandioca",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05102": {
+      "nome": "Farinha de rosca",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05103": {
+      "nome": "Farinha de trigo",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05104": {
+      "nome": "Farinha vitaminada",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05105": {
+      "nome": "Outras farinhas",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.1 Farinhas",
+      "status": "ativo"
+    },
+    "05201": {
+      "nome": "Amido de milho",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05202": {
+      "nome": "Fubá e creme de milho",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05203": {
+      "nome": "Fécula de mandioca",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05204": {
+      "nome": "Flocos de milho",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05206": {
+      "nome": "Flocos de cereais (arroz, aveia, mix)",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.2 Féculas",
+      "status": "ativo"
+    },
+    "05301": {
+      "nome": "Macarrão",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.3 Massas",
+      "status": "ativo"
+    },
+    "05302": {
+      "nome": "Massa de pastel",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.3 Massas",
+      "status": "ativo"
+    },
+    "05303": {
+      "nome": "Outras massas",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.3 Massas",
+      "status": "ativo"
+    },
+    "05304": {
+      "nome": "Cuscuz",
+      "nivel1": "5. Farinhas, féculas e massas",
+      "nivel2": "5.3 Massas",
+      "status": "ativo"
+    },
+    "06101": {
+      "nome": "Pão de forma industrializado",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.1 Pães",
+      "status": "ativo"
+    },
+    "06102": {
+      "nome": "Pão doce",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.1 Pães",
+      "status": "ativo"
+    },
+    "06103": {
+      "nome": "Pão francês",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.1 Pães",
+      "status": "ativo"
+    },
+    "06104": {
+      "nome": "Outros pães (exceto doces)",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.1 Pães",
+      "status": "ativo"
+    },
+    "06201": {
+      "nome": "Bolos",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.2 Bolos",
+      "status": "ativo"
+    },
+    "06202": {
+      "nome": "Tortas doces e salgadas",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.2 Bolos",
+      "status": "ativo"
+    },
+    "06301": {
+      "nome": "Biscoito doce",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.3 Biscoitos, roscas, etc.",
+      "status": "ativo"
+    },
+    "06302": {
+      "nome": "Biscoito salgado",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.3 Biscoitos, roscas, etc.",
+      "status": "ativo"
+    },
+    "06303": {
+      "nome": "Biscoitos e roscas",
+      "nivel1": "6. Panificados",
+      "nivel2": "6.3 Biscoitos, roscas, etc.",
+      "status": "ativo"
+    },
+    "07101": {
+      "nome": "Alcatra",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07102": {
+      "nome": "Carne moída",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07103": {
+      "nome": "Carne não especificada",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07104": {
+      "nome": "Chã-de-dentro",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07105": {
+      "nome": "Contrafilé",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07106": {
+      "nome": "Filé mignon",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07107": {
+      "nome": "Lagarto comum",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07108": {
+      "nome": "Lagarto redondo",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07109": {
+      "nome": "Patinho",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.1 Carnes bovinas de primeira",
+      "status": "ativo"
+    },
+    "07201": {
+      "nome": "Acém",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07203": {
+      "nome": "Carne moída",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07204": {
+      "nome": "Costela",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07205": {
+      "nome": "Músculo",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07206": {
+      "nome": "Pá",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07207": {
+      "nome": "Peito",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07208": {
+      "nome": "Outras carnes bovinas de segunda",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07209": {
+      "nome": "Cupim",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.2 Carnes bovinas de segunda",
+      "status": "ativo"
+    },
+    "07401": {
+      "nome": "Carré",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07402": {
+      "nome": "Costela",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07403": {
+      "nome": "Lombo",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07404": {
+      "nome": "Pernil",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07405": {
+      "nome": "Outras carnes suínas",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.4 Carnes suínas com osso e sem osso",
+      "status": "ativo"
+    },
+    "07501": {
+      "nome": "Mortadela",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07502": {
+      "nome": "Presunto",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07503": {
+      "nome": "Salsicha",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07504": {
+      "nome": "Toucinho",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07506": {
+      "nome": "Outras carnes suínas salgadas e embutidos",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07507": {
+      "nome": "Salame",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07508": {
+      "nome": "Patê de presunto",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.5 Carnes suínas outras",
+      "status": "ativo"
+    },
+    "07601": {
+      "nome": "Linguiça",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.6 Carnes de outros animais",
+      "status": "ativo"
+    },
+    "07602": {
+      "nome": "Carnes de outros animais",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.6 Carnes de outros animais",
+      "status": "ativo"
+    },
+    "08101": {
+      "nome": "Bovina Fígado",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.7 Vísceras",
+      "status": "ativo"
+    },
+    "08102": {
+      "nome": "Outras vísceras bovinas",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.7 Vísceras",
+      "status": "ativo"
+    },
+    "08103": {
+      "nome": "Vísceras suínas",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.7 Vísceras",
+      "status": "ativo"
+    },
+    "08104": {
+      "nome": "Outras vísceras",
+      "nivel1": "7. Carnes",
+      "nivel2": "7.7 Vísceras",
+      "status": "ativo"
+    },
+    "09101": {
+      "nome": "Bacalhau",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09102": {
+      "nome": "Camarão fresco",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09103": {
+      "nome": "Corvina fresca",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09104": {
+      "nome": "Pescada em filé fresco",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09107": {
+      "nome": "Sardinha em conserva",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09108": {
+      "nome": "Sardinha fresca",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09109": {
+      "nome": "Outros pescados de água salgada",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09110": {
+      "nome": "Sardinha salgada",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.1 Pescados de água salgada",
+      "status": "ativo"
+    },
+    "09201": {
+      "nome": "Pescados de água doce",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.2 Pescados de água doce e congelados",
+      "status": "ativo"
+    },
+    "09202": {
+      "nome": "Camarão de água doce",
+      "nivel1": "9. Pescados",
+      "nivel2": "9.2 Pescados de água doce e congelados",
+      "status": "ativo"
+    },
+    "10101": {
+      "nome": "Asa de frango (inclui coxa e asa juntas)",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10102": {
+      "nome": "Frango não especificado",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10103": {
+      "nome": "Coxa de frango",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10104": {
+      "nome": "Frango inteiro",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10105": {
+      "nome": "Frango vivo",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10106": {
+      "nome": "Peito de frango",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10107": {
+      "nome": "Outras aves e cortes de frango",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.1 Aves",
+      "status": "ativo"
+    },
+    "10201": {
+      "nome": "Ovo de galinha",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.2 Ovos",
+      "status": "ativo"
+    },
+    "10202": {
+      "nome": "Outros ovos",
+      "nivel1": "10. Aves e ovos",
+      "nivel2": "10.2 Ovos",
+      "status": "ativo"
+    },
+    "11101": {
+      "nome": "Creme de leite",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11102": {
+      "nome": "Leite condensado",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11103": {
+      "nome": "Leite de vaca fresco",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11104": {
+      "nome": "Leite de vaca pasteurizado",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11105": {
+      "nome": "Leite em pó",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11106": {
+      "nome": "Outros leites",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11107": {
+      "nome": "Leite com sabor e achocolatado",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.1 Leite e creme de leite",
+      "status": "ativo"
+    },
+    "11201": {
+      "nome": "Queijo minas",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11202": {
+      "nome": "Queijo mozarela",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11203": {
+      "nome": "Queijo prato",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11204": {
+      "nome": "Outros queijos",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11205": {
+      "nome": "Requeijão",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.2 Queijos e requeijão",
+      "status": "ativo"
+    },
+    "11301": {
+      "nome": "Iogurte",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.3 Outros laticínios",
+      "status": "ativo"
+    },
+    "11302": {
+      "nome": "Leite fermentado",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.3 Outros laticínios",
+      "status": "ativo"
+    },
+    "11303": {
+      "nome": "Manteiga",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.3 Outros laticínios",
+      "status": "ativo"
+    },
+    "11304": {
+      "nome": "Outros laticínios",
+      "nivel1": "11. Laticínios",
+      "nivel2": "11.3 Outros laticínios",
+      "status": "ativo"
+    },
+    "12101": {
+      "nome": "Açúcar cristal",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.1 Açúcares, doces e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12102": {
+      "nome": "Açúcar",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.1 Açúcares, doces e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12103": {
+      "nome": "Outros açúcares e adoçantes",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.1 Açúcares, doces e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12201": {
+      "nome": "Doce a base de leite",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12202": {
+      "nome": "Doce de fruta",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12203": {
+      "nome": "Sorvete",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12204": {
+      "nome": "Outros doces",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12205": {
+      "nome": "Pamonha",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.2 Doces e derivados",
+      "status": "ativo"
+    },
+    "12301": {
+      "nome": "Chocolate em pó",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12302": {
+      "nome": "Outros produtos de confeitaria",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12303": {
+      "nome": "Mel, própolis e geleia real",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12304": {
+      "nome": "Melado de cana",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "12305": {
+      "nome": "Gelatina",
+      "nivel1": "12. Açúcares e produtos de confeitaria",
+      "nivel2": "12.3 Outros açucares e produtos de confeitaria",
+      "status": "ativo"
+    },
+    "13101": {
+      "nome": "Sal grosso",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.1 Sais",
+      "status": "ativo"
+    },
+    "13102": {
+      "nome": "Sal refinado",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.1 Sais",
+      "status": "ativo"
+    },
+    "13103": {
+      "nome": "Outros sais",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.1 Sais",
+      "status": "ativo"
+    },
+    "13201": {
+      "nome": "Caldo de carne em tablete",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13202": {
+      "nome": "Caldo de galinha em tablete",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13203": {
+      "nome": "Fermento",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13204": {
+      "nome": "Maionese",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13205": {
+      "nome": "Massa de tomate",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13206": {
+      "nome": "Molho de tomate",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13207": {
+      "nome": "Tempero misto",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13208": {
+      "nome": "Vinagre de álcool",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13209": {
+      "nome": "Vinagre de vinho",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13210": {
+      "nome": "Outros condimentos",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "13211": {
+      "nome": "Outros vinagres",
+      "nivel1": "13. Sais e condimentos",
+      "nivel2": "13.2 Condimentos",
+      "status": "ativo"
+    },
+    "14101": {
+      "nome": "Azeite de oliva",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.1 Óleos",
+      "status": "ativo"
+    },
+    "14102": {
+      "nome": "Óleo de milho",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.1 Óleos",
+      "status": "ativo"
+    },
+    "14103": {
+      "nome": "Óleo de soja",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.1 Óleos",
+      "status": "ativo"
+    },
+    "14104": {
+      "nome": "Outros óleos",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.1 Óleos",
+      "status": "ativo"
+    },
+    "14201": {
+      "nome": "Margarina vegetal",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.2 Gorduras",
+      "status": "ativo"
+    },
+    "14202": {
+      "nome": "Banhas e gorduras",
+      "nivel1": "14. Óleos e gorduras",
+      "nivel2": "14.2 Gorduras",
+      "status": "ativo"
+    },
+    "15101": {
+      "nome": "Aguardentes",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.1 Bebidas alcoólicas",
+      "status": "ativo"
+    },
+    "15102": {
+      "nome": "Cerveja",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.1 Bebidas alcoólicas",
+      "status": "ativo"
+    },
+    "15103": {
+      "nome": "Vinho",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.1 Bebidas alcoólicas",
+      "status": "ativo"
+    },
+    "15104": {
+      "nome": "Outras bebidas alcoólicas",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.1 Bebidas alcoólicas",
+      "status": "ativo"
+    },
+    "15201": {
+      "nome": "Água mineral",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15202": {
+      "nome": "Refrigerante de cola",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15203": {
+      "nome": "Refrigerante de guaraná",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15204": {
+      "nome": "Refrigerante de laranja",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15205": {
+      "nome": "Refrigerante de limão",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15206": {
+      "nome": "Outros refrigerantes e bebidas energéticas",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15207": {
+      "nome": "Suco de fruta em pó",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15208": {
+      "nome": "Suco de fruta envasado",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15209": {
+      "nome": "Outras bebidas não alcoólicas",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15210": {
+      "nome": "Agua de coco",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15211": {
+      "nome": "Caldo de cana",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15212": {
+      "nome": "Chocolate engarrafado ou encartonado",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.2 Bebidas não alcoólicas",
+      "status": "ativo"
+    },
+    "15301": {
+      "nome": "Café moído",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.3 Cafés",
+      "status": "ativo"
+    },
+    "15302": {
+      "nome": "Café solúvel",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.3 Cafés",
+      "status": "ativo"
+    },
+    "15303": {
+      "nome": "Café de cevada",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.3 Cafés",
+      "status": "ativo"
+    },
+    "15304": {
+      "nome": "Café em grão",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.3 Cafés",
+      "status": "ativo"
+    },
+    "15401": {
+      "nome": "Chá-mate",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.4 Chás",
+      "status": "ativo"
+    },
+    "15402": {
+      "nome": "Chás, exceto mate",
+      "nivel1": "15. Bebidas e infusões",
+      "nivel2": "15.4 Chás",
+      "status": "ativo"
+    },
+    "16016": {
+      "nome": "Outros",
+      "nivel1": "",
+      "nivel2": "",
+      "status": "extinto"
+    },
+    "16101": {
+      "nome": "Frango assado ou defumado",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16102": {
+      "nome": "Massa preparada",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16103": {
+      "nome": "Outros produtos alimentícios",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16104": {
+      "nome": "Refeição pronta",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16105": {
+      "nome": "Salgadinho",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16106": {
+      "nome": "Misturas industriais de pães e bolos",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16107": {
+      "nome": "Aspargo em conserva",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16108": {
+      "nome": "Cenoura em conserva",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16109": {
+      "nome": "Repolho em conserva, cucrute",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16110": {
+      "nome": "Tomate em lata",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16111": {
+      "nome": "Palmito em conserva",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16112": {
+      "nome": "Cogumelo em conserva",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16113": {
+      "nome": "Carne vegetal e proteína de soja",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.1 Outros produtos",
+      "status": "ativo"
+    },
+    "16201": {
+      "nome": "Alimentação fora do domicílio",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.2 Alimentação fora do domicílio",
+      "status": "ativo"
+    },
+    "16202": {
+      "nome": "Alimentação escolar",
+      "nivel1": "16. Outros produtos",
+      "nivel2": "16.2 Alimentação fora do domicílio",
+      "status": "ativo"
+    },
+    "31001": {
+      "nome": "Aluguel",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31002": {
+      "nome": "Energia eletrica",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31003": {
+      "nome": "Telefonia e internet",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31005": {
+      "nome": "Gas domestico",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31006": {
+      "nome": "Agua e esgoto",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "31007": {
+      "nome": "Outros servicos etc",
+      "nivel1": "31. Servicos_e_taxas",
+      "nivel2": "Servicos_e_taxas",
+      "status": "ativo"
+    },
+    "32001": {
+      "nome": "Manutencao do lar, reparos e reforma",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "32002": {
+      "nome": "Artigos de limpeza",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "32003": {
+      "nome": "Mobiliarios e artigos do lar",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "32004": {
+      "nome": "Eletrodomesticos",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "32005": {
+      "nome": "Consertos de artigos do lar",
+      "nivel1": "32. Habitacao",
+      "nivel2": "Habitacao",
+      "status": "ativo"
+    },
+    "33001": {
+      "nome": "Roupa de homem",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33002": {
+      "nome": "Roupa de mulher",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33003": {
+      "nome": "Roupa de crianca",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33004": {
+      "nome": "Calcados e apetrechos",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33005": {
+      "nome": "Joias e bijuterias",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "33006": {
+      "nome": "Tecidos e armarinhos",
+      "nivel1": "33. Vestuario",
+      "nivel2": "Vestuario",
+      "status": "ativo"
+    },
+    "34001": {
+      "nome": "Urbano",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34002": {
+      "nome": "Gasolina para veiculo proprio",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34003": {
+      "nome": "Alcool para veiculo proprio",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34004": {
+      "nome": "Manutencao de veiculo proprio",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34005": {
+      "nome": "Aquisicao de veiculos",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34006": {
+      "nome": "Viagens",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "extinto"
+    },
+    "34007": {
+      "nome": "Outros transporte",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34008": {
+      "nome": "Bicicleta",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34009": {
+      "nome": "Estacionamento e vaga cativa de estacionamento",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34010": {
+      "nome": "Oleo diesel",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "34011": {
+      "nome": "Pedagio",
+      "nivel1": "34. Transporte",
+      "nivel2": "Transporte",
+      "status": "ativo"
+    },
+    "35001": {
+      "nome": "Perfume",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35002": {
+      "nome": "Produtos para cabelo",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35003": {
+      "nome": "Sabonete",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35004": {
+      "nome": "Produtos de uso pessoal",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35005": {
+      "nome": "Creme dental e fio dental",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "35006": {
+      "nome": "Fralda descartável infantil",
+      "nivel1": "35. Higiene_e_cuidados_pessoais",
+      "nivel2": "Higiene_e_cuidados_pessoais",
+      "status": "ativo"
+    },
+    "36001": {
+      "nome": "Remedios",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36002": {
+      "nome": "Plano Seguro saude",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36003": {
+      "nome": "Consulta e tratamento dentario",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36004": {
+      "nome": "Consulta medica",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36005": {
+      "nome": "Tratamento ambulatorial",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36006": {
+      "nome": "Servicos de cirurgia",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36007": {
+      "nome": "Hospitalizacao",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36008": {
+      "nome": "Exames diversos",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36009": {
+      "nome": "Material de tratamento",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36010": {
+      "nome": "Outras assistencia saude",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "36011": {
+      "nome": "Gel e produtos para massagem",
+      "nivel1": "36. Assistencia_a_saude",
+      "nivel2": "Assistencia_a_saude",
+      "status": "ativo"
+    },
+    "37001": {
+      "nome": "Cursos regulares",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37002": {
+      "nome": "Curso superior",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37003": {
+      "nome": "Outros cursos",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37004": {
+      "nome": "Livros e revistas tecnicas",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37005": {
+      "nome": "Artigos escolares",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37006": {
+      "nome": "Outras educacao",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "37007": {
+      "nome": "Aulas de esporte e atividade fisica",
+      "nivel1": "37. Educacao",
+      "nivel2": "Educacao",
+      "status": "ativo"
+    },
+    "38001": {
+      "nome": "Brinquedos e jogos",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38002": {
+      "nome": "Celular e acessorios",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38003": {
+      "nome": "Periodicos livros e revistas",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38004": {
+      "nome": "Diversoes e esportes",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "extinto"
+    },
+    "38005": {
+      "nome": "Outras recreações",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38006": {
+      "nome": "Gastos com viagens",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38007": {
+      "nome": "Instrumentos musicais",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38008": {
+      "nome": "Espetáculos, eventos e passeios",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38009": {
+      "nome": "Esporte e lazer ativo",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38010": {
+      "nome": "Mídia, streaming e jogos eletrônicos",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38011": {
+      "nome": "Academia",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "38012": {
+      "nome": "Armas de fogo, munição, porte e registro",
+      "nivel1": "38. Recreacao_e_cultura",
+      "nivel2": "Recreacao_e_cultura",
+      "status": "ativo"
+    },
+    "39001": {
+      "nome": "Fumo",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "39002": {
+      "nome": "Cabeleireiro",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "39003": {
+      "nome": "Manicuro e pedicuro",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "39004": {
+      "nome": "Consertos de artigos pessoais",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "39005": {
+      "nome": "Outras servicos pessoais",
+      "nivel1": "39. Servicos_pessoais",
+      "nivel2": "Servicos_pessoais",
+      "status": "ativo"
+    },
+    "40001": {
+      "nome": "Jogos e apostas",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40002": {
+      "nome": "Comunicacao",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40003": {
+      "nome": "Cerimonias e festas",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40004": {
+      "nome": "Servicos profissionais",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40005": {
+      "nome": "Imoveis de uso ocasional",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40006": {
+      "nome": "Outras despesas diversas",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "40007": {
+      "nome": "Apostas on-line (bets e jogos de azar on-line)",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "41001": {
+      "nome": "Impostos",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41002": {
+      "nome": "Contribuicoes trabalhistas",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41003": {
+      "nome": "Servicos bancarios",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41004": {
+      "nome": "Pensoes mesadas e doacoes",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41005": {
+      "nome": "Previdencia privada",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "41006": {
+      "nome": "Outras despesas",
+      "nivel1": "41. Outras_despesas_correntes",
+      "nivel2": "Outras_despesas_correntes",
+      "status": "ativo"
+    },
+    "42001": {
+      "nome": "Imovel aquisicao",
+      "nivel1": "42. Aumento_do_ativo",
+      "nivel2": "Aumento_do_ativo",
+      "status": "ativo"
+    },
+    "42002": {
+      "nome": "Jazigo e sepultura (construcao, reforma e aquisicao)",
+      "nivel1": "42. Aumento_do_ativo",
+      "nivel2": "Aumento_do_ativo",
+      "status": "ativo"
+    },
+    "42003": {
+      "nome": "Outros investimentos",
+      "nivel1": "42. Aumento_do_ativo",
+      "nivel2": "Aumento_do_ativo",
+      "status": "ativo"
+    },
+    "43001": {
+      "nome": "Emprestimo e carne",
+      "nivel1": "43. Diminuicao_do_passivo",
+      "nivel2": "Diminuicao_do_passivo",
+      "status": "ativo"
+    },
+    "43002": {
+      "nome": "Prestacao de imovel",
+      "nivel1": "43. Diminuicao_do_passivo",
+      "nivel2": "Diminuicao_do_passivo",
+      "status": "ativo"
+    },
+    "44001": {
+      "nome": "Empregado",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "44002": {
+      "nome": "Empregador",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "44003": {
+      "nome": "Conta propria",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "44004": {
+      "nome": "Trabalho Nao remunerado",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "44005": {
+      "nome": "Auxílios do empregador (alimentação, transporte, moradia e outros)",
+      "nivel1": "44. Rendimento_do_trabalho",
+      "nivel2": "Rendimento_do_trabalho",
+      "status": "ativo"
+    },
+    "45001": {
+      "nome": "Aposentadoria prev publica",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45002": {
+      "nome": "Aposentadoria prev privada",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45003": {
+      "nome": "Bolsa de estudo",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45004": {
+      "nome": "Pensao aliment mesada doacao",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45005": {
+      "nome": "Transferencias transitorias",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "45006": {
+      "nome": "Benefícios por doença, acidente e outros riscos",
+      "nivel1": "45. Transferencia",
+      "nivel2": "Transferencia",
+      "status": "ativo"
+    },
+    "46001": {
+      "nome": "Aluguel de bens imoveis",
+      "nivel1": "46. Rendimento_de_aluguel",
+      "nivel2": "Rendimento_de_aluguel",
+      "status": "ativo"
+    },
+    "46002": {
+      "nome": "Aluguel de bens moveis",
+      "nivel1": "46. Rendimento_de_aluguel",
+      "nivel2": "Rendimento_de_aluguel",
+      "status": "ativo"
+    },
+    "47001": {
+      "nome": "Vendas esporadicas",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "47002": {
+      "nome": "Emprestimos",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "47003": {
+      "nome": "Aplicacoes de capital",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "47004": {
+      "nome": "Outros renda",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "47005": {
+      "nome": "PIS/PASEP, abono, FGTS, rescisão e indenização",
+      "nivel1": "47. Outros_rendimentos",
+      "nivel2": "Outros_rendimentos",
+      "status": "ativo"
+    },
+    "48001": {
+      "nome": "Bens para animais",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "48002": {
+      "nome": "Serviços para animais",
+      "nivel1": "40. Despesas_diversas",
+      "nivel2": "Despesas_diversas",
+      "status": "ativo"
+    },
+    "88888": {
+      "nome": "Inventário",
+      "nivel1": "88. Inventário",
+      "nivel2": "Inventário",
+      "status": "ativo"
+    },
+    "89001": {
+      "nome": "Valor declarado do imovel adquirido (nao somar a aquisicao)",
+      "nivel1": "42. Aumento_do_ativo",
+      "nivel2": "Aumento_do_ativo",
+      "status": "ativo"
+    }
+  },
+  "regras_ativas": [
+    {
+      "id": "2026-09-11_arthurwelle_cirurgia#r1",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2002:42015 o item implante de cabelo não propaga a R1: a célula segue o conceito dominante (outros tratamentos) e o implante fica registrado como contaminação.",
+      "celulas": "2002:42015#implante_cabelo",
+      "grupos": "36005;36006",
+      "anos": "2002",
+      "evidencia": "2002:42015 reúne outros tratamentos, massagem, enfermagem, dietético, acupuntura, hidroterapia e implante de cabelo (4201509/4201510). Em 2008 o IBGE tirou o implante dali e o pôs na célula de cirurgia (4200507/4200508). Junção isolada num ano e desfeita depois.",
+      "autor": "IA+arthur",
+      "onda": "2026-09-11_arthurwelle_cirurgia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-09-11_arthurwelle_cirurgia#r2",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2002:42016 o item instrumentador cirúrgico não propaga a R1: a célula segue o conceito dominante (enfermagem) e o instrumentador fica registrado como contaminação.",
+      "celulas": "2002:42016#instrumentador",
+      "grupos": "36005;36006;36010",
+      "anos": "2002",
+      "evidencia": "2002:42016 tem ENFERMEIRA (4201601) e INSTRUMENTADOR CIRURGICO (4201602). Em 2008 (4200509) e em 2017 (4202606) o instrumentador está dentro da célula de cirurgia.",
+      "autor": "IA+arthur",
+      "onda": "2026-09-11_arthurwelle_cirurgia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-09-11_arthurwelle_cirurgia#r3",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2002:42046 o item consulta médica nutricionista não propaga a R1: a célula segue o conceito dominante (consulta médica) e o nutricionista fica registrado como contaminação.",
+      "celulas": "2002:42046#nutricionista",
+      "grupos": "36004;36005",
+      "anos": "2002",
+      "evidencia": "2002:42046 lista 15 especialidades médicas e inclui CONSULTA MEDICA NUTRICIONISTA. Em 1987 (4215, tratamento com dietista) e em 2008 (42028, nutricionista e tratamento dietético) o nutricionista está com os tratamentos, e em 2017 tem célula própria (42015).",
+      "autor": "IA+arthur",
+      "onda": "2026-09-11_arthurwelle_cirurgia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-09-11_arthurwelle_cirurgia#r4",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2002:42008 os itens de exame ginecológico/pré-natal/preventivo e de exame oftalmológico não propagam a R1: a célula segue o conceito dominante (exames de laboratório) e eles ficam registrados como contaminação.",
+      "celulas": "2002:42008#exame_ginecologico;2002:42008#exame_oftalmologico",
+      "grupos": "36004;36008",
+      "anos": "2002",
+      "evidencia": "2002:42008 junta exames de laboratório com EXAME GINECOLOGICO, EXAME PRE-NATAL e EXAME OFTALMOLOGICO. Em 2008 (42011) e 2017 (42008, 42010) esses exames estão dentro da célula da consulta com ginecologista/oftalmologista.",
+      "autor": "IA+arthur",
+      "onda": "2026-09-11_arthurwelle_cirurgia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-10-16_claude-v4_recreacao-e-telefonia#r1",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "A telefonia celular começa no Brasil em 1990; a POF 1987-1988 não tem o produto.",
+      "celulas": "",
+      "grupos": "38002",
+      "anos": "1987",
+      "evidencia": "A telefonia celular começa no Brasil em 1990; a POF 1987-1988 não tem o produto.",
+      "autor": "IA+claude-ia (ADR 0007)",
+      "onda": "2026-10-16_claude-v4_recreacao-e-telefonia",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-10-16_claude-v4_nao-consumo-e-alugueis#r1",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "O questionário de rendimentos de 1987 e 1995 não registra trabalho não remunerado; 44004 começa em 2002.",
+      "celulas": "",
+      "grupos": "44004",
+      "anos": "1987;1995",
+      "evidencia": "O questionário de rendimentos de 1987 e 1995 não registra trabalho não remunerado; 44004 começa em 2002.",
+      "autor": "IA+claude-ia (ADR 0007)",
+      "onda": "2026-10-16_claude-v4_nao-consumo-e-alugueis",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-10-16_claude-v4_nao-consumo-e-alugueis#r2",
+      "tipo": "convencao",
+      "enunciado": "Os gastos com viagens ficam em 38006 Gastos com viagens em todas as edições; 34006 Viagens (Transporte) nunca teve célula e é extinto.",
+      "celulas": "",
+      "grupos": "38006;34006",
+      "anos": "",
+      "evidencia": "Os gastos com viagens ficam em 38006 Gastos com viagens em todas as edições; 34006 Viagens (Transporte) nunca teve célula e é extinto.",
+      "autor": "IA+claude-ia (ADR 0007)",
+      "onda": "2026-10-16_claude-v4_nao-consumo-e-alugueis",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-21_arthurwelle_valor-imovel-2017#r1",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "A POF 2017-2018 não pergunta o valor total do imóvel adquirido; os quadros 12 e 47 só têm a aquisição paga (12001, 12002, 47001, 47002), que fica em 42001.",
+      "celulas": "",
+      "grupos": "89001",
+      "anos": "2017",
+      "evidencia": "De-para 2017, quadros 12 e 47: nenhum item 'VALOR DO IMOVEL ADQUIRIDO'; 1987-2008 têm (997, 4797, 1292-1295, 4794-4795, 12092-12095, 47094-47095, 48094-48095, 12026-12029).",
+      "autor": "IA+arthurwelle (delegado a claude-ia)",
+      "onda": "2026-11-21_arthurwelle_valor-imovel-2017",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r1",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "Apostas on-line não existiam ou não eram captadas pelo questionário antes de 2017; 40007 começa em 2017-2018.",
+      "celulas": "",
+      "grupos": "40007",
+      "anos": "1987;1995;2002;2008",
+      "evidencia": "Quadros de jogos e apostas de 1987-2008 só têm loterias, bicho, bolão, jogos presenciais; o primeiro item on-line é 2017:22029.",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r2",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2024:411005 o IBGE junta aluguel de roupa masculina, feminina e infantil; a célula fica em 33002 e não propaga a R1 para 33001/33003.",
+      "celulas": "2024:411005#aluguel_roupa_mfi",
+      "grupos": "33001;33002;33003",
+      "anos": "2024",
+      "evidencia": "Até 2017 são três células (34017→33001, 35020→33002, 36020→33003). Valor 2024: R$ 0,55/UC.",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r3",
+      "tipo": "excecao_r1",
+      "enunciado": "Em 2024:201005 o pacote de serviços inclui streaming junto com fixo, celular, internet e TV; a célula fica em 31003 (Telefonia) e não propaga a R1 para 38004.",
+      "celulas": "2024:201005#pacote_streaming",
+      "grupos": "31003;38004",
+      "anos": "2024",
+      "evidencia": "Até 2017 os pacotes (6008-6017) estão em 31003 e o streaming avulso (28xxx) em 38004; em 2024 o streaming avulso (407001) também vai para 38004.",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r4",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "A primeira divulgação dos microdados da POF 2024-2025 não traz o arquivo INVENTARIO.",
+      "celulas": "",
+      "grupos": "88888",
+      "anos": "2024",
+      "evidencia": "POF2024/DADOS: 8 arquivos, sem INVENTARIO.",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-11-27_arthurwelle_entrada-2024-estruturais#r5",
+      "tipo": "ausencia_estrutural",
+      "enunciado": "A POF 2024-2025 não traz o valor total do imóvel adquirido; os quadros 208 e 428 só têm a aquisição paga (208001, 208002, 428001, 428002 → 42001).",
+      "celulas": "",
+      "grupos": "89001",
+      "anos": "2024",
+      "evidencia": "Mesma situação de 2017 (regra 2026-11-21_arthurwelle_valor-imovel-2017#r1).",
+      "autor": "IA+arthurwelle",
+      "onda": "2026-11-27_arthurwelle_entrada-2024-estruturais",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-12-28_arthurwelle_fila-revisao#r1",
+      "tipo": "convencao",
+      "enunciado": "Linha telefônica (residencial, móvel, ramal, central, 'aparelho e linha') fica em 32004 Eletrodomésticos em todas as edições, embora o IBGE 2008 a trate como aumento do ativo. A documentação do grupo avisa o leitor.",
+      "celulas": "",
+      "grupos": "32004;42003",
+      "anos": "",
+      "evidencia": "Comentário do revisor no item p11 da onda pendencias-formulario.",
+      "autor": "IA+arthur",
+      "onda": "2026-12-28_arthurwelle_fila-revisao",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-12-28_arthurwelle_fila-revisao#r2",
+      "tipo": "convencao",
+      "enunciado": "Células AGREGADO (gasto não discriminado dentro do quadro) e códigos-cabeçalho de quadro não são forçados num produto específico: vão para o grupo residual ('Outros ...') do próprio quadro.",
+      "celulas": "",
+      "grupos": "",
+      "anos": "",
+      "evidencia": "Pendência 2026-11-21_arthurwelle#q6; a Cynthia (folhas 37 e 40006) pede o mesmo.",
+      "autor": "IA+arthur",
+      "onda": "2026-12-28_arthurwelle_fila-revisao",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-12-29_arthurwelle_cursos-e-esporte#r1",
+      "tipo": "excecao_r1",
+      "enunciado": "1987:4302 reúne cursos livres (auto-escola, datilografia, música, supletivo, motorista) e aulas de ginástica, balé e ioga. Fica em 37003 pelo conceito dominante (curso) e não propaga a R1 entre curso e esporte; as aulas de esporte de 1987 são contaminação documentada de 37003 e 37007 fica vazio em 1987.",
+      "celulas": "1987:4302",
+      "grupos": "37003;37007",
+      "anos": "1987",
+      "evidencia": "Itens da célula: AUTO-ESCOLA; CURSO DE BALE; CURSO DE DATILOGRAFIA; CURSO DE DIRECAO DE VEICULOS; CURSO DE GINASTICA; CURSO DE IOGA; CURSO DE MOTORISTA; CURSO DE MUSICA; CURSO SUPLETIVO; OUTROS CURSOS (SUPLETIVO, GINASTICA, DATILOGRAFIA, ETC.). 7 de 10 itens são curso. 89% do valor de 37003 em 1987.",
+      "autor": "IA+arthur",
+      "onda": "2026-12-29_arthurwelle_cursos-e-esporte",
+      "status": "ativa",
+      "revogada_por": ""
+    },
+    {
+      "id": "2026-12-29_arthurwelle_cursos-e-esporte#r2",
+      "tipo": "excecao_r1",
+      "enunciado": "2002:49040 reúne cursos livres, técnicos e profissionalizantes e escolinhas de esporte (futebol, vôlei, basquete, handebol, tênis, lutas) e curso de dança. Fica em 37003 pelo conceito dominante (curso) e não propaga a R1 entre curso e esporte; 37007 fica subestimado em 2002.",
+      "celulas": "2002:49040",
+      "grupos": "37003;37007",
+      "anos": "2002",
+      "evidencia": "26 itens: 17 de curso (auto-escola, cabeleireiro, capacitação, corte e costura, culinária, desenho, direção, eletricista, enfermagem, pintura, secretariado, teatro, vigilante, preparatório, profissionalizante, técnico, outros cursos) e 9 de esporte ou dança. 20,2% do valor de 37003 em 2002.",
+      "autor": "IA+arthur",
+      "onda": "2026-12-29_arthurwelle_cursos-e-esporte",
+      "status": "ativa",
+      "revogada_por": ""
+    }
+  ],
+  "escopo": {
+    "onda": "2026-12-31_arthurwelle_deducoes",
+    "autor": "arthurwelle",
+    "tipo": "global",
+    "grupos": [],
+    "celulas": [
+      "2002:53501",
+      "2002:53502",
+      "2002:53503",
+      "2002:53504",
+      "2002:53506",
+      "2002:53507",
+      "2002:53511",
+      "2002:53512",
+      "2002:53513",
+      "2002:53514",
+      "2002:53521",
+      "2002:53522",
+      "2002:53531",
+      "2002:53532",
+      "2002:53533",
+      "2002:53535",
+      "2002:53536",
+      "2002:53539",
+      "2002:53540",
+      "2002:53542",
+      "2002:53544",
+      "2002:53560",
+      "2002:53601",
+      "2002:53602",
+      "2002:53603",
+      "2002:53604",
+      "2002:53606",
+      "2002:53607",
+      "2002:53701",
+      "2002:53702",
+      "2002:53703",
+      "2002:53704",
+      "2002:53706",
+      "2002:53707",
+      "2017:53501",
+      "2017:53502",
+      "2017:53503",
+      "2017:53504",
+      "2017:53505",
+      "2017:53506",
+      "2017:53601",
+      "2017:53602",
+      "2017:53603",
+      "2017:53604",
+      "2017:53605",
+      "2017:53606",
+      "2017:53705",
+      "2017:53706",
+      "2017:54501",
+      "2017:54504",
+      "2017:54505",
+      "2017:54506",
+      "2017:54507",
+      "2017:54508",
+      "2017:54509",
+      "2017:54510",
+      "2017:54511",
+      "2017:54512",
+      "2017:54513",
+      "2017:54514",
+      "2017:54515",
+      "2017:54516",
+      "2017:54517",
+      "2017:54518",
+      "2017:54519",
+      "2017:54520",
+      "2017:54521",
+      "2017:54522",
+      "2017:54523",
+      "2017:54525",
+      "2017:54526",
+      "2017:54531",
+      "2017:55501",
+      "2017:55502",
+      "2017:55503",
+      "2017:55504",
+      "2017:55505",
+      "2017:55506",
+      "2017:55507",
+      "2017:55508",
+      "2017:55509",
+      "2017:55510",
+      "2017:55511",
+      "2017:55512",
+      "2017:55513",
+      "2017:55514",
+      "2017:55515",
+      "2017:55516",
+      "2017:55517",
+      "2017:55518",
+      "2017:55519",
+      "2017:55520",
+      "2017:55521",
+      "2017:55522",
+      "2017:55523",
+      "2017:55524",
+      "2017:55525",
+      "2017:55526",
+      "2017:55527",
+      "2017:55528",
+      "2017:55530",
+      "2017:55536",
+      "2017:55538",
+      "2017:55539",
+      "2017:55540",
+      "2017:55541",
+      "2017:55544",
+      "2017:55562",
+      "2017:55564",
+      "2017:55567",
+      "2024:502501",
+      "2024:502502",
+      "2024:502503",
+      "2024:502504",
+      "2024:502505",
+      "2024:502506",
+      "2024:502601",
+      "2024:502602",
+      "2024:502603",
+      "2024:502604",
+      "2024:502605",
+      "2024:502606",
+      "2024:502701",
+      "2024:502702",
+      "2024:502703",
+      "2024:502704",
+      "2024:502705",
+      "2024:502706",
+      "2024:503501",
+      "2024:503502",
+      "2024:503503",
+      "2024:503504",
+      "2024:503505",
+      "2024:503506",
+      "2024:503507",
+      "2024:503508",
+      "2024:503510",
+      "2024:503512",
+      "2024:504501",
+      "2024:504502",
+      "2024:504503",
+      "2024:504504",
+      "2024:504505",
+      "2024:504506",
+      "2024:504507",
+      "2024:504508",
+      "2024:504509",
+      "2024:504510",
+      "2024:504511",
+      "2024:504513",
+      "2024:504514",
+      "2024:504515",
+      "2024:504518",
+      "2024:504522",
+      "2024:506501",
+      "2024:506502",
+      "2024:506503",
+      "2024:506504",
+      "2024:506505",
+      "2024:506506",
+      "2024:506507",
+      "2024:506508",
+      "2024:506509",
+      "2024:506510",
+      "2024:506511",
+      "2024:506513",
+      "2024:506517",
+      "2024:507501",
+      "2024:507502",
+      "2024:507503",
+      "2024:507504",
+      "2024:507505",
+      "2024:507506",
+      "2024:507507",
+      "2024:507508",
+      "2024:507510",
+      "2024:508501",
+      "2024:508502",
+      "2024:508503",
+      "2024:508504",
+      "2024:508505",
+      "2024:508506",
+      "2024:508507",
+      "2024:508508",
+      "2024:508510",
+      "2024:509501",
+      "2024:509502",
+      "2024:509503",
+      "2024:509504",
+      "2024:509505",
+      "2024:509506",
+      "2024:509507",
+      "2024:509508",
+      "2024:509509",
+      "2024:509510",
+      "2024:509511",
+      "2024:509512",
+      "2024:509513",
+      "2024:509519",
+      "2024:509521",
+      "2024:509549",
+      "1987:5401",
+      "1987:5402",
+      "1987:5403",
+      "1987:5601",
+      "1987:5602",
+      "1995:5490",
+      "1995:5621",
+      "1995:5721",
+      "1995:5821",
+      "1995:5801",
+      "1995:5802",
+      "1995:5803",
+      "1995:5804",
+      "1995:5805",
+      "1995:5806"
+    ],
+    "pendencias": [],
+    "aberta_em": "2026-12-31"
+  }
+}
