@@ -1,10 +1,10 @@
 {
   "gerado_em": "2026-12-31",
-  "commit": "6247093 2026-12-31 Merge onda 2026-12-31 fila-m-3 (ADR 0022)",
+  "commit": "0268cfe 2026-12-31 docs: regenerate group documentation and composition tab after fila-m-4",
   "folhas": 348,
-  "produtos": 53758,
-  "celulas": 25683,
-  "decisoes_aplicadas": 8728,
+  "produtos": 53959,
+  "celulas": 25884,
+  "decisoes_aplicadas": 8941,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -304,6 +304,11 @@
     {
       "onda": "2026-12-30_arthurwelle_recreacao-assistir-praticar",
       "tipo": "taxonomia",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2026-12-31_arthurwelle_deducoes",
+      "tipo": "global",
       "autor": "arthurwelle"
     },
     {

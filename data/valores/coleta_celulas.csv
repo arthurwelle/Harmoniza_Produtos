@@ -19078,19 +19078,25 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,22029,40007,Individual,22,7 dias,no período,0,172,100
 2024,404001,40007,Individual,4,7 dias,no período,0,1184,55.2
 2024,404002,40007,Individual,4,7 dias,no período,0,831,44.8
-1987,5405,41001,Rendimento,54,6 meses,no período,0,4549,26.9
-1987,5004,41001,Individual,50,6 meses,no período,0,1485,24.7
-1987,5406,41001,Rendimento,54,6 meses,no período,0,277,16.8
-1987,4705,41001,Individual,47,6 meses,no período,0,795,15.3
-1987,814,41001,Coletivo,8,6 meses,no período,0,12162,10.6
-1987,5002,41001,Individual,50,6 meses,no período,0,345,3
-1987,4711,41001,Individual,47,6 meses,no período,0,86,2.7
-1995,1014,41001,Coletivo,10,6 meses,no período,0,3013,54.5
-1995,5004,41001,Individual,50,6 meses,no período,0,2063,35.2
-1995,4705,41001,Individual,47,6 meses,no período,0,362,4.7
-1995,5002,41001,Individual,50,6 meses,no período,0,430,2.2
-1995,4711,41001,Individual,47,6 meses,no período,0,105,2
-1995,4838,41001,Individual,48,6 meses,no período,0,29,1
+1987,5401,41001,Rendimento,54,6 meses,no período,0,4691,80.1
+1987,5402,41001,Rendimento,54,6 meses,no período,0,201,6.2
+1987,5403,41001,Rendimento,54,6 meses,no período,0,600,5
+1987,5405,41001,Rendimento,54,6 meses,no período,0,4549,1.9
+1987,5004,41001,Individual,50,6 meses,no período,0,1485,1.8
+1987,5601,41001,Rendimento,56,6 meses,no período,0,31,1.3
+1987,5406,41001,Rendimento,54,6 meses,no período,0,277,1.2
+1987,4705,41001,Individual,47,6 meses,no período,0,795,1.1
+1987,814,41001,Coletivo,8,6 meses,no período,0,12162,0.8
+1987,4711,41001,Individual,47,6 meses,no período,0,86,0.2
+1987,5002,41001,Individual,50,6 meses,no período,0,345,0.2
+1987,5602,41001,Rendimento,56,6 meses,no período,0,18,0.2
+1995,1014,41001,Coletivo,10,6 meses,no período,0,3013,51.5
+1995,5004,41001,Individual,50,6 meses,no período,0,2063,33.3
+1995,5490,41001,Rendimento,54,6 meses,no período,0,236,5.6
+1995,4705,41001,Individual,47,6 meses,no período,0,362,4.4
+1995,5002,41001,Individual,50,6 meses,no período,0,430,2.1
+1995,4711,41001,Individual,47,6 meses,no período,0,105,1.9
+1995,4838,41001,Individual,48,6 meses,no período,0,29,0.9
 1995,1020,41001,Coletivo,10,6 meses,no período,0,5,0.3
 1995,4846,41001,Individual,48,6 meses,no período,0,11,0.1
 1995,1022,41001,Coletivo,10,6 meses,no período,0,6,0
@@ -19492,48 +19498,48 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,207001,43002,Coletivo,7,12 meses,mensal,100,3495,100
 1987,5311,44001,Rendimento,53,6 meses,no período,0,97014,99
 1987,5510,44001,Rendimento,55,6 meses,no período,0,190,1
-1995,5301,44001,Rendimento,53,6 meses,no período,0,14960,64.8
-1995,5302,44001,Rendimento,53,6 meses,no período,0,3482,24.2
-1995,5445,44001,Rendimento,54,6 meses,no período,0,10255,9.4
-1995,5303,44001,Rendimento,53,6 meses,no período,0,1606,1.4
+1995,5301,44001,Rendimento,53,6 meses,no período,0,14960,64.4
+1995,5302,44001,Rendimento,53,6 meses,no período,0,3482,23.5
+1995,5445,44001,Rendimento,54,6 meses,no período,0,10255,10.5
+1995,5303,44001,Rendimento,53,6 meses,no período,0,1606,1.6
 1995,5410,44001,Rendimento,54,6 meses,no período,0,63,0.1
 1995,5447,44001,Rendimento,54,6 meses,no período,0,32,0
 2002,54045,44001,Rendimento,54,12 meses,no período,0,39872,93.7
 2002,54047,44001,Rendimento,54,12 meses,no período,0,119,3.4
 2002,53060,44001,Rendimento,53,12 meses,mensal,100,616,1.7
 2002,54010,44001,Rendimento,54,12 meses,no período,0,332,1.2
-2008,53001,44001,Rendimento,53,12 meses,mensal,99.5,40141,55.5
-2008,53002,44001,Rendimento,53,12 meses,mensal,99.8,11993,32
-2008,55037,44001,Rendimento,55,12 meses,no período,0,30997,5.4
-2008,53003,44001,Rendimento,53,12 meses,mensal,99.1,7604,3.2
-2008,55038,44001,Rendimento,55,12 meses,no período,0,20053,2.2
+2008,53001,44001,Rendimento,53,12 meses,mensal,99.5,40141,56.3
+2008,53002,44001,Rendimento,53,12 meses,mensal,99.8,11993,30.2
+2008,55037,44001,Rendimento,55,12 meses,no período,0,30997,5.7
+2008,53003,44001,Rendimento,53,12 meses,mensal,99.1,7604,3.6
+2008,55038,44001,Rendimento,55,12 meses,no período,0,20053,2.4
+2008,53004,44001,Rendimento,53,12 meses,mensal,98.1,2537,0.6
 2008,55041,44001,Rendimento,55,12 meses,no período,0,2717,0.6
-2008,53004,44001,Rendimento,53,12 meses,mensal,98.1,2537,0.5
 2008,55045,44001,Rendimento,55,12 meses,no período,0,633,0.5
 2008,54017,44001,Rendimento,54,12 meses,mensal,100,91,0
 2008,54036,44001,Rendimento,54,12 meses,mensal,100,14,0
 2008,55011,44001,Rendimento,55,12 meses,no período,0,26,0
 2008,55039,44001,Rendimento,55,12 meses,no período,0,47,0
-2017,53003,44001,Rendimento,53,12 meses,mensal,98.9,40596,53.1
-2017,53004,44001,Rendimento,53,12 meses,mensal,99.1,10927,30.5
-2017,55002,44001,Rendimento,55,12 meses,no período,0,33628,6
-2017,53002,44001,Rendimento,53,12 meses,mensal,99.7,645,3.4
-2017,53001,44001,Rendimento,53,12 meses,mensal,97.9,7425,3.3
-2017,55001,44001,Rendimento,55,12 meses,no período,0,29157,3
-2017,55013,44001,Rendimento,55,12 meses,no período,0,613,0.4
+2017,53003,44001,Rendimento,53,12 meses,mensal,98.9,40596,54.1
+2017,53004,44001,Rendimento,53,12 meses,mensal,99.1,10927,28.8
+2017,55002,44001,Rendimento,55,12 meses,no período,0,33628,6.3
+2017,53001,44001,Rendimento,53,12 meses,mensal,97.9,7425,3.6
+2017,53002,44001,Rendimento,53,12 meses,mensal,99.7,645,3.2
+2017,55001,44001,Rendimento,55,12 meses,no período,0,29157,3.2
+2017,55013,44001,Rendimento,55,12 meses,no período,0,613,0.5
 2017,55015,44001,Rendimento,55,12 meses,no período,0,1873,0.2
 2017,54026,44001,Rendimento,54,12 meses,mensal,100,135,0
 2017,55039,44001,Rendimento,55,12 meses,no período,0,91,0
 2017,55058,44001,Rendimento,55,12 meses,no período,0,18,0
-2024,502003,44001,Rendimento,2,12 meses,mensal,99.1,48745,55
-2024,502004,44001,Rendimento,2,12 meses,mensal,99.5,14460,26.9
-2024,504001,44001,Rendimento,4,12 meses,no período,0,39049,5.6
-2024,504002,44001,Rendimento,4,12 meses,no período,0,30154,3.5
-2024,502002,44001,Rendimento,2,12 meses,mensal,100,673,2.6
-2024,502001,44001,Rendimento,2,12 meses,mensal,97,8537,2.4
-2024,503006,44001,Rendimento,3,12 meses,mensal,100,2475,1.4
-2024,503007,44001,Rendimento,3,12 meses,mensal,100,7769,1.2
-2024,504006,44001,Rendimento,4,12 meses,no período,0,2150,0.7
+2024,502003,44001,Rendimento,2,12 meses,mensal,99.1,48745,55.7
+2024,502004,44001,Rendimento,2,12 meses,mensal,99.5,14460,25.1
+2024,504001,44001,Rendimento,4,12 meses,no período,0,39049,5.9
+2024,504002,44001,Rendimento,4,12 meses,no período,0,30154,3.8
+2024,502001,44001,Rendimento,2,12 meses,mensal,97,8537,2.6
+2024,502002,44001,Rendimento,2,12 meses,mensal,100,673,2.3
+2024,503006,44001,Rendimento,3,12 meses,mensal,100,2475,1.5
+2024,503007,44001,Rendimento,3,12 meses,mensal,100,7769,1.3
+2024,504006,44001,Rendimento,4,12 meses,no período,0,2150,0.8
 2024,503004,44001,Rendimento,3,12 meses,mensal,100,2520,0.5
 2024,503003,44001,Rendimento,3,12 meses,mensal,100,2011,0.3
 2024,503017,44001,Rendimento,3,12 meses,mensal,100,65,0
@@ -19544,23 +19550,23 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,504018,44001,Rendimento,4,12 meses,no período,0,147,0
 1987,5312,44002,Rendimento,53,6 meses,no período,0,5155,69.7
 1987,5503,44002,Rendimento,55,6 meses,no período,0,302,30.3
-1995,5304,44002,Rendimento,53,6 meses,no período,0,835,97.7
-1995,5403,44002,Rendimento,54,6 meses,no período,0,188,2.3
+1995,5304,44002,Rendimento,53,6 meses,no período,0,835,97.5
+1995,5403,44002,Rendimento,54,6 meses,no período,0,188,2.5
 2002,54003,44002,Rendimento,54,12 meses,no período,0,1031,100
-2008,53005,44002,Rendimento,53,12 meses,mensal,98.2,2584,92.1
-2008,55003,44002,Rendimento,55,12 meses,no período,0,187,7.9
-2017,53005,44002,Rendimento,53,12 meses,mensal,98.1,2884,93.2
-2017,55012,44002,Rendimento,55,12 meses,no período,0,220,6.8
-2024,502005,44002,Rendimento,2,12 meses,mensal,98.2,3197,94.7
-2024,504005,44002,Rendimento,4,12 meses,no período,0,485,5.3
+2008,53005,44002,Rendimento,53,12 meses,mensal,98.2,2584,92
+2008,55003,44002,Rendimento,55,12 meses,no período,0,187,8
+2017,53005,44002,Rendimento,53,12 meses,mensal,98.1,2884,93
+2017,55012,44002,Rendimento,55,12 meses,no período,0,220,7
+2024,502005,44002,Rendimento,2,12 meses,mensal,98.2,3197,94.4
+2024,504005,44002,Rendimento,4,12 meses,no período,0,485,5.6
 1987,5313,44003,Rendimento,53,6 meses,no período,0,41086,100
-1995,5305,44003,Rendimento,53,6 meses,no período,0,9276,92.3
-1995,5306,44003,Rendimento,53,6 meses,no período,0,2039,7.7
+1995,5305,44003,Rendimento,53,6 meses,no período,0,9276,92.4
+1995,5306,44003,Rendimento,53,6 meses,no período,0,2039,7.6
 2008,53006,44003,Rendimento,53,12 meses,mensal,96.8,28121,100
 2017,53006,44003,Rendimento,53,12 meses,mensal,96.3,30670,100
 2024,502006,44003,Rendimento,2,12 meses,mensal,97.5,37337,100
-2008,55057,44004,Rendimento,55,12 meses,no período,0,19,96.9
-2008,55059,44004,Rendimento,55,12 meses,no período,0,7,3.1
+2008,55057,44004,Rendimento,55,12 meses,no período,0,19,97.1
+2008,55059,44004,Rendimento,55,12 meses,no período,0,7,2.9
 2008,53007,44004,Rendimento,53,12 meses,no período,0,150,0
 2008,53008,44004,Rendimento,53,12 meses,no período,0,4139,0
 2008,53009,44004,Rendimento,53,12 meses,no período,0,3784,0
@@ -19571,24 +19577,24 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,509017,44004,Rendimento,9,12 meses,no período,0,3,1.7
 2024,509024,44004,Rendimento,9,12 meses,no período,0,1,1.6
 2024,502007,44004,Rendimento,2,12 meses,no período,0,3081,0
-1995,5331,44005,Rendimento,53,6 meses,no período,0,2957,55.5
-1995,5332,44005,Rendimento,53,6 meses,no período,0,6776,42.2
-1995,5333,44005,Rendimento,53,6 meses,no período,0,125,2.3
+1995,5331,44005,Rendimento,53,6 meses,no período,0,2957,57.7
+1995,5332,44005,Rendimento,53,6 meses,no período,0,6776,39.8
+1995,5333,44005,Rendimento,53,6 meses,no período,0,125,2.5
 1995,5455,44005,Rendimento,54,6 meses,no período,0,5,0
-2002,53031,44005,Rendimento,53,12 meses,mensal,100,3962,50
-2002,53032,44005,Rendimento,53,12 meses,mensal,100,5269,44.8
-2002,53033,44005,Rendimento,53,12 meses,mensal,100,351,4.9
+2002,53031,44005,Rendimento,53,12 meses,mensal,100,3962,51.6
+2002,53032,44005,Rendimento,53,12 meses,mensal,100,5269,42.8
+2002,53033,44005,Rendimento,53,12 meses,mensal,100,351,5.3
+2002,54055,44005,Rendimento,54,12 meses,no período,0,17,0.2
 2002,53046,44005,Rendimento,53,12 meses,mensal,100,55,0.1
-2002,54055,44005,Rendimento,54,12 meses,no período,0,17,0.1
-2008,54015,44005,Rendimento,54,12 meses,mensal,100,5317,53.4
-2008,54016,44005,Rendimento,54,12 meses,mensal,100,6109,45.9
+2008,54015,44005,Rendimento,54,12 meses,mensal,100,5317,54.8
+2008,54016,44005,Rendimento,54,12 meses,mensal,100,6109,44.5
 2008,54037,44005,Rendimento,54,12 meses,mensal,100,41,0.3
 2008,54038,44005,Rendimento,54,12 meses,mensal,100,19,0.2
+2008,55043,44005,Rendimento,55,12 meses,no período,0,10,0.2
 2008,54018,44005,Rendimento,54,12 meses,mensal,100,8,0.1
-2008,55043,44005,Rendimento,55,12 meses,no período,0,10,0.1
 2008,54020,44005,Rendimento,54,12 meses,mensal,100,2,0
-2017,54016,44005,Rendimento,54,12 meses,mensal,100,5336,63.9
-2017,54017,44005,Rendimento,54,12 meses,mensal,100,4568,30.9
+2017,54016,44005,Rendimento,54,12 meses,mensal,100,5336,64.7
+2017,54017,44005,Rendimento,54,12 meses,mensal,100,4568,30
 2017,54021,44005,Rendimento,54,12 meses,mensal,100,349,3.6
 2017,54022,44005,Rendimento,54,12 meses,mensal,100,67,1.3
 2017,54033,44005,Rendimento,54,12 meses,mensal,100,2,0.2
@@ -19597,9 +19603,9 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,54028,44005,Rendimento,54,12 meses,mensal,100,1,0
 2017,54034,44005,Rendimento,54,12 meses,mensal,100,1,0
 2017,55043,44005,Rendimento,55,12 meses,no período,0,2,0
-2024,503001,44005,Rendimento,3,12 meses,mensal,100,16870,75.8
-2024,503002,44005,Rendimento,3,12 meses,mensal,100,9676,19.9
-2024,503010,44005,Rendimento,3,12 meses,mensal,100,694,4
+2024,503001,44005,Rendimento,3,12 meses,mensal,100,16870,76.2
+2024,503002,44005,Rendimento,3,12 meses,mensal,100,9676,19.6
+2024,503010,44005,Rendimento,3,12 meses,mensal,100,694,3.8
 2024,503014,44005,Rendimento,3,12 meses,mensal,100,37,0.1
 2024,504011,44005,Rendimento,4,12 meses,no período,0,165,0.1
 2024,504012,44005,Rendimento,4,12 meses,no período,0,51,0.1
@@ -19614,51 +19620,51 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,53011,45001,Rendimento,53,12 meses,mensal,100,17263,100
 2002,54029,45001,Rendimento,54,12 meses,no período,0,10,0
 2002,54030,45001,Rendimento,54,12 meses,no período,0,3,0
-2008,54001,45001,Rendimento,54,12 meses,mensal,100,16253,49.9
-2008,54003,45001,Rendimento,54,12 meses,mensal,100,1785,24.2
-2008,54002,45001,Rendimento,54,12 meses,mensal,100,4565,12.5
-2008,54004,45001,Rendimento,54,12 meses,mensal,100,925,7.3
-2008,55064,45001,Rendimento,55,12 meses,no período,0,13871,3.9
-2008,55065,45001,Rendimento,55,12 meses,no período,0,1935,2.1
+2008,54001,45001,Rendimento,54,12 meses,mensal,100,16253,51.3
+2008,54003,45001,Rendimento,54,12 meses,mensal,100,1785,22.4
+2008,54002,45001,Rendimento,54,12 meses,mensal,100,4565,12.9
+2008,54004,45001,Rendimento,54,12 meses,mensal,100,925,7.2
+2008,55064,45001,Rendimento,55,12 meses,no período,0,13871,4
+2008,55065,45001,Rendimento,55,12 meses,no período,0,1935,2
 2008,55023,45001,Rendimento,55,12 meses,no período,0,13,0.1
 2008,55024,45001,Rendimento,55,12 meses,no período,0,6,0
-2017,54004,45001,Rendimento,54,12 meses,mensal,100,19220,49.5
-2017,54006,45001,Rendimento,54,12 meses,mensal,100,2482,26.5
-2017,54005,45001,Rendimento,54,12 meses,mensal,100,5188,12.3
+2017,54004,45001,Rendimento,54,12 meses,mensal,100,19220,50.8
+2017,54006,45001,Rendimento,54,12 meses,mensal,100,2482,24.9
+2017,54005,45001,Rendimento,54,12 meses,mensal,100,5188,12.6
 2017,54007,45001,Rendimento,54,12 meses,mensal,100,728,4.8
-2017,55003,45001,Rendimento,55,12 meses,no período,0,16076,3.8
-2017,55005,45001,Rendimento,55,12 meses,no período,0,2108,1.8
+2017,55003,45001,Rendimento,55,12 meses,no período,0,16076,3.9
+2017,55005,45001,Rendimento,55,12 meses,no período,0,2108,1.7
 2017,55004,45001,Rendimento,55,12 meses,no período,0,4562,1
 2017,55006,45001,Rendimento,55,12 meses,no período,0,734,0.4
 2017,55046,45001,Rendimento,55,12 meses,no período,0,3,0
 2017,55050,45001,Rendimento,55,12 meses,no período,0,1,0
-2024,506001,45001,Rendimento,6,12 meses,mensal,100,29594,54.5
-2024,506003,45001,Rendimento,6,12 meses,mensal,100,2916,22.1
-2024,506002,45001,Rendimento,6,12 meses,mensal,100,6039,10.9
+2024,506001,45001,Rendimento,6,12 meses,mensal,100,29594,55.3
+2024,506003,45001,Rendimento,6,12 meses,mensal,100,2916,21.1
+2024,506002,45001,Rendimento,6,12 meses,mensal,100,6039,11.2
 2024,508001,45001,Rendimento,8,12 meses,no período,0,26759,5
-2024,506004,45001,Rendimento,6,12 meses,mensal,100,787,4.3
-2024,508003,45001,Rendimento,8,12 meses,no período,0,2790,1.9
+2024,506004,45001,Rendimento,6,12 meses,mensal,100,787,4.2
+2024,508003,45001,Rendimento,8,12 meses,no período,0,2790,1.8
 2024,508002,45001,Rendimento,8,12 meses,no período,0,5372,1
-2024,508004,45001,Rendimento,8,12 meses,no período,0,751,0.4
+2024,508004,45001,Rendimento,8,12 meses,no período,0,751,0.3
 2024,509041,45001,Rendimento,9,12 meses,no período,0,9,0
 1987,5323,45002,Rendimento,53,6 meses,no período,0,1104,100
-1995,5311,45002,Rendimento,53,6 meses,no período,0,5903,86.3
-1995,5312,45002,Rendimento,53,6 meses,no período,0,631,13.7
+1995,5311,45002,Rendimento,53,6 meses,no período,0,5903,85.9
+1995,5312,45002,Rendimento,53,6 meses,no período,0,631,14
 1995,5457,45002,Rendimento,54,6 meses,no período,0,4,0.1
 1995,5440,45002,Rendimento,54,6 meses,no período,0,2,0
 2002,53012,45002,Rendimento,53,12 meses,mensal,100,328,99.8
+2002,54057,45002,Rendimento,54,12 meses,no período,0,9,0.2
 2002,54040,45002,Rendimento,54,12 meses,no período,0,6,0.1
-2002,54057,45002,Rendimento,54,12 meses,no período,0,9,0.1
-2008,54005,45002,Rendimento,54,12 meses,mensal,100,257,91.6
-2008,55066,45002,Rendimento,55,12 meses,no período,0,176,6.7
-2008,55033,45002,Rendimento,55,12 meses,no período,0,6,1.3
+2008,54005,45002,Rendimento,54,12 meses,mensal,100,257,91.3
+2008,55066,45002,Rendimento,55,12 meses,no período,0,176,6.9
+2008,55033,45002,Rendimento,55,12 meses,no período,0,6,1.4
 2008,55025,45002,Rendimento,55,12 meses,no período,0,12,0.4
-2017,54008,45002,Rendimento,54,12 meses,mensal,100,322,92.8
+2017,54008,45002,Rendimento,54,12 meses,mensal,100,322,92.6
 2017,55007,45002,Rendimento,55,12 meses,no período,0,240,5.6
-2017,55047,45002,Rendimento,55,12 meses,no período,0,4,1.6
+2017,55047,45002,Rendimento,55,12 meses,no período,0,4,1.7
 2017,55033,45002,Rendimento,55,12 meses,no período,0,2,0
 2024,506005,45002,Rendimento,6,12 meses,mensal,100,404,93.2
-2024,508005,45002,Rendimento,8,12 meses,no período,0,302,6.7
+2024,508005,45002,Rendimento,8,12 meses,no período,0,302,6.6
 2024,509028,45002,Rendimento,9,12 meses,no período,0,3,0.1
 2024,509038,45002,Rendimento,9,12 meses,no período,0,5,0
 1987,5324,45003,Rendimento,53,6 meses,no período,0,429,100
@@ -19670,9 +19676,9 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1987,5325,45004,Rendimento,53,6 meses,no período,0,9448,100
 1995,5314,45004,Rendimento,53,6 meses,no período,0,1841,100
 2002,53014,45004,Rendimento,53,12 meses,mensal,100,5374,100
-2008,54007,45004,Rendimento,54,12 meses,mensal,100,2477,37.5
-2008,54032,45004,Rendimento,54,12 meses,mensal,100,2016,36.8
-2008,54026,45004,Rendimento,54,12 meses,mensal,100,1531,25.7
+2008,54007,45004,Rendimento,54,12 meses,mensal,100,2477,37.2
+2008,54032,45004,Rendimento,54,12 meses,mensal,100,2016,37
+2008,54026,45004,Rendimento,54,12 meses,mensal,100,1531,25.8
 2008,55030,45004,Rendimento,55,12 meses,no período,0,5,0
 2017,54011,45004,Rendimento,54,12 meses,mensal,100,2781,47.8
 2017,54013,45004,Rendimento,54,12 meses,mensal,100,2343,30.7
@@ -19695,7 +19701,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 1995,5412,45005,Rendimento,54,6 meses,no período,0,5,0.2
 2002,53036,45005,Rendimento,53,12 meses,mensal,100,4838,40.5
 2002,54023,45005,Rendimento,54,12 meses,no período,0,776,29
-2002,53035,45005,Rendimento,53,12 meses,mensal,100,1472,17.4
+2002,53035,45005,Rendimento,53,12 meses,mensal,100,1472,17.3
 2002,53039,45005,Rendimento,53,12 meses,mensal,100,2581,5.8
 2002,54024,45005,Rendimento,54,12 meses,no período,0,123,2.7
 2002,53037,45005,Rendimento,53,12 meses,mensal,100,6,2.4
@@ -19706,11 +19712,11 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,53041,45005,Rendimento,53,12 meses,mensal,100,3,0
 2002,54036,45005,Rendimento,54,12 meses,no período,0,2,0
 2002,54038,45005,Rendimento,54,12 meses,no período,0,2,0
-2008,54010,45005,Rendimento,54,12 meses,mensal,100,9645,41.1
-2008,54011,45005,Rendimento,54,12 meses,mensal,100,1509,30.8
+2008,54010,45005,Rendimento,54,12 meses,mensal,100,9645,41.2
+2008,54011,45005,Rendimento,54,12 meses,mensal,100,1509,30.9
 2008,55017,45005,Rendimento,55,12 meses,no período,0,1945,21.2
-2008,54027,45005,Rendimento,54,12 meses,mensal,100,306,3.5
-2008,55018,45005,Rendimento,55,12 meses,no período,0,125,1.1
+2008,54027,45005,Rendimento,54,12 meses,mensal,100,306,3.4
+2008,55018,45005,Rendimento,55,12 meses,no período,0,125,1
 2008,54013,45005,Rendimento,54,12 meses,mensal,100,199,0.6
 2008,54014,45005,Rendimento,54,12 meses,mensal,100,84,0.5
 2008,54035,45005,Rendimento,54,12 meses,mensal,100,74,0.3
@@ -19733,7 +19739,7 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,54027,45005,Rendimento,54,12 meses,mensal,100,1,0
 2017,55065,45005,Rendimento,55,12 meses,no período,0,1,0
 2017,55066,45005,Rendimento,55,12 meses,no período,0,453,0
-2024,505001,45005,Rendimento,5,12 meses,mensal,100,17231,54
+2024,505001,45005,Rendimento,5,12 meses,mensal,100,17231,54.1
 2024,505002,45005,Rendimento,5,12 meses,mensal,100,5644,33.4
 2024,506006,45005,Rendimento,6,12 meses,mensal,100,1035,4.2
 2024,503005,45005,Rendimento,3,12 meses,mensal,100,2189,1.7
@@ -19772,8 +19778,8 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,55045,45006,Rendimento,55,12 meses,no período,0,24,1.1
 2017,54024,45006,Rendimento,54,12 meses,mensal,100,5,0.2
 2017,54029,45006,Rendimento,54,12 meses,mensal,100,4,0.1
-2024,506009,45006,Rendimento,6,12 meses,mensal,100,1284,86.6
-2024,506011,45006,Rendimento,6,12 meses,mensal,100,160,12.4
+2024,506009,45006,Rendimento,6,12 meses,mensal,100,1284,86.8
+2024,506011,45006,Rendimento,6,12 meses,mensal,100,160,12.2
 2024,506012,45006,Rendimento,6,12 meses,mensal,100,16,0.8
 2024,506016,45006,Rendimento,6,12 meses,mensal,100,3,0.2
 1987,5331,46001,Rendimento,53,6 meses,no período,0,8294,100
@@ -19811,10 +19817,10 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,54052,47001,Rendimento,54,12 meses,no período,0,16,0.1
 2002,54048,47001,Rendimento,54,12 meses,no período,0,5,0
 2002,54051,47001,Rendimento,54,12 meses,no período,0,4,0
-2008,55008,47001,Rendimento,55,12 meses,no período,0,383,45.3
-2008,55007,47001,Rendimento,55,12 meses,no período,0,1187,33.5
+2008,55008,47001,Rendimento,55,12 meses,no período,0,383,45.4
+2008,55007,47001,Rendimento,55,12 meses,no período,0,1187,33.7
 2008,55006,47001,Rendimento,55,12 meses,no período,0,172,8.3
-2008,55050,47001,Rendimento,55,12 meses,no período,0,713,5.3
+2008,55050,47001,Rendimento,55,12 meses,no período,0,713,5
 2008,55036,47001,Rendimento,55,12 meses,no período,0,679,2.9
 2008,55009,47001,Rendimento,55,12 meses,no período,0,389,2.5
 2008,55047,47001,Rendimento,55,12 meses,no período,0,569,2.1
@@ -19822,18 +19828,18 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,55046,47001,Rendimento,55,12 meses,no período,0,5,0
 2008,55048,47001,Rendimento,55,12 meses,no período,0,102,0
 2017,55021,47001,Rendimento,55,12 meses,no período,0,182,38.5
-2017,55023,47001,Rendimento,55,12 meses,no período,0,1227,33.1
+2017,55023,47001,Rendimento,55,12 meses,no período,0,1227,33.2
 2017,55022,47001,Rendimento,55,12 meses,no período,0,247,11.4
-2017,55025,47001,Rendimento,55,12 meses,no período,0,1366,6.1
+2017,55025,47001,Rendimento,55,12 meses,no período,0,1366,6
 2017,55026,47001,Rendimento,55,12 meses,no período,0,853,4.8
 2017,55014,47001,Rendimento,55,12 meses,no período,0,412,3
 2017,55024,47001,Rendimento,55,12 meses,no período,0,690,3
 2017,55061,47001,Rendimento,55,12 meses,no período,0,13,0.1
-2024,509006,47001,Rendimento,9,12 meses,no período,0,297,42.8
-2024,509007,47001,Rendimento,9,12 meses,no período,0,305,27.2
-2024,509008,47001,Rendimento,9,12 meses,no período,0,878,18.8
-2024,509010,47001,Rendimento,9,12 meses,no período,0,1351,5.8
-2024,509009,47001,Rendimento,9,12 meses,no período,0,605,2.8
+2024,509006,47001,Rendimento,9,12 meses,no período,0,297,41.7
+2024,509007,47001,Rendimento,9,12 meses,no período,0,305,27.8
+2024,509008,47001,Rendimento,9,12 meses,no período,0,878,19.2
+2024,509010,47001,Rendimento,9,12 meses,no período,0,1351,5.9
+2024,509009,47001,Rendimento,9,12 meses,no período,0,605,2.9
 2024,504022,47001,Rendimento,4,12 meses,no período,0,801,1.9
 2024,509021,47001,Rendimento,9,12 meses,no período,0,145,0.4
 2024,509047,47001,Rendimento,9,12 meses,no período,0,8,0.3
@@ -19918,32 +19924,26 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2024,511006,47003,Rendimento,11,12 meses,no período,0,93,0.1
 2024,511008,47003,Rendimento,11,12 meses,no período,0,10,0.1
 2024,509039,47003,Rendimento,9,12 meses,no período,0,4,0
-1987,5401,47004,Rendimento,54,6 meses,no período,0,4691,73.8
-1987,5402,47004,Rendimento,54,6 meses,no período,0,201,5.7
-1987,5403,47004,Rendimento,54,6 meses,no período,0,600,4.6
-1987,5507,47004,Rendimento,55,6 meses,no período,0,807,4.5
-1987,5505,47004,Rendimento,55,6 meses,no período,0,48,3.7
-1987,5504,47004,Rendimento,55,6 meses,no período,0,788,2.6
-1987,5506,47004,Rendimento,55,6 meses,no período,0,33,1.6
-1987,5533,47004,Rendimento,55,6 meses,no período,0,847,1.3
-1987,5601,47004,Rendimento,56,6 meses,no período,0,31,1.2
-1987,5534,47004,Rendimento,55,6 meses,no período,0,4,0.3
-1987,5598,47004,Rendimento,55,6 meses,no período,0,6,0.3
-1987,5602,47004,Rendimento,56,6 meses,no período,0,18,0.2
-1987,5532,47004,Rendimento,55,6 meses,no período,0,15,0.1
-1987,5535,47004,Rendimento,55,6 meses,no período,0,28,0.1
-1987,5537,47004,Rendimento,55,6 meses,no período,0,10,0
+1987,5507,47004,Rendimento,55,6 meses,no período,0,807,31.2
+1987,5505,47004,Rendimento,55,6 meses,no período,0,48,25.3
+1987,5504,47004,Rendimento,55,6 meses,no período,0,788,17.7
+1987,5506,47004,Rendimento,55,6 meses,no período,0,33,11.1
+1987,5533,47004,Rendimento,55,6 meses,no período,0,847,8.9
+1987,5598,47004,Rendimento,55,6 meses,no período,0,6,2.4
+1987,5534,47004,Rendimento,55,6 meses,no período,0,4,2
+1987,5535,47004,Rendimento,55,6 meses,no período,0,28,0.8
+1987,5532,47004,Rendimento,55,6 meses,no período,0,15,0.4
+1987,5537,47004,Rendimento,55,6 meses,no período,0,10,0.3
 1987,5539,47004,Rendimento,55,6 meses,no período,0,3,0
-1995,5405,47004,Rendimento,54,6 meses,no período,0,37,46.2
-1995,5406,47004,Rendimento,54,6 meses,no período,0,35,17.6
-1995,5404,47004,Rendimento,54,6 meses,no período,0,293,13.3
-1995,5490,47004,Rendimento,54,6 meses,no período,0,236,9.3
-1995,5407,47004,Rendimento,54,6 meses,no período,0,159,6
-1995,5434,47004,Rendimento,54,6 meses,no período,0,1,2.7
-1995,5435,47004,Rendimento,54,6 meses,no período,0,13,1.7
-1995,5456,47004,Rendimento,54,6 meses,no período,0,7,1.7
+1995,5405,47004,Rendimento,54,6 meses,no período,0,37,50.9
+1995,5406,47004,Rendimento,54,6 meses,no período,0,35,19.4
+1995,5404,47004,Rendimento,54,6 meses,no período,0,293,14.6
+1995,5407,47004,Rendimento,54,6 meses,no período,0,159,6.7
+1995,5434,47004,Rendimento,54,6 meses,no período,0,1,3
+1995,5435,47004,Rendimento,54,6 meses,no período,0,13,1.9
+1995,5456,47004,Rendimento,54,6 meses,no período,0,7,1.9
 1995,5432,47004,Rendimento,54,6 meses,no período,0,42,0.7
-1995,5497,47004,Rendimento,54,6 meses,no período,0,7,0.6
+1995,5497,47004,Rendimento,54,6 meses,no período,0,7,0.7
 1995,5453,47004,Rendimento,54,6 meses,no período,0,2,0.1
 1995,5426,47004,Rendimento,54,6 meses,no período,0,1,0
 1995,5441,47004,Rendimento,54,6 meses,no período,0,1,0
@@ -19963,12 +19963,12 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,54039,47004,Rendimento,54,12 meses,no período,0,9,0
 2002,54043,47004,Rendimento,54,12 meses,no período,0,1,0
 2002,54053,47004,Rendimento,54,12 meses,no período,0,2,0
-2008,55005,47004,Rendimento,55,12 meses,no período,0,219,56.8
-2008,55004,47004,Rendimento,55,12 meses,no período,0,1270,24.5
-2008,55027,47004,Rendimento,55,12 meses,no período,0,10,8.4
+2008,55005,47004,Rendimento,55,12 meses,no período,0,219,56.9
+2008,55004,47004,Rendimento,55,12 meses,no período,0,1270,24.6
+2008,55027,47004,Rendimento,55,12 meses,no período,0,10,8.2
 2008,55055,47004,Rendimento,55,12 meses,no período,0,41,3.9
 2008,55021,47004,Rendimento,55,12 meses,no período,0,23,2.7
-2008,55026,47004,Rendimento,55,12 meses,no período,0,27,0.8
+2008,55026,47004,Rendimento,55,12 meses,no período,0,27,0.7
 2008,55054,47004,Rendimento,55,12 meses,no período,0,92,0.7
 2008,55058,47004,Rendimento,55,12 meses,no período,0,10,0.7
 2008,55010,47004,Rendimento,55,12 meses,no período,0,45,0.4
@@ -19979,11 +19979,11 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2008,55051,47004,Rendimento,55,12 meses,no período,0,9,0.1
 2008,55012,47004,Rendimento,55,12 meses,no período,0,2,0
 2008,55032,47004,Rendimento,55,12 meses,no período,0,8,0
-2017,54018,47004,Rendimento,54,12 meses,mensal,100,1134,51.3
-2017,55020,47004,Rendimento,55,12 meses,no período,0,167,25.2
-2017,55019,47004,Rendimento,55,12 meses,no período,0,1392,6.8
+2017,54018,47004,Rendimento,54,12 meses,mensal,100,1134,50.7
+2017,55020,47004,Rendimento,55,12 meses,no período,0,167,25.6
+2017,55019,47004,Rendimento,55,12 meses,no período,0,1392,6.9
+2017,55027,47004,Rendimento,55,12 meses,no período,0,75,3.6
 2017,55067,47004,Rendimento,55,12 meses,no período,0,611,3.6
-2017,55027,47004,Rendimento,55,12 meses,no período,0,75,3.5
 2017,55041,47004,Rendimento,55,12 meses,no período,0,104,2.7
 2017,55062,47004,Rendimento,55,12 meses,no período,0,819,1.9
 2017,54020,47004,Rendimento,54,12 meses,mensal,100,177,1.6
@@ -20001,14 +20001,14 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2017,55052,47004,Rendimento,55,12 meses,no período,0,1,0
 2017,55054,47004,Rendimento,55,12 meses,no período,0,9,0
 2017,55064,47004,Rendimento,55,12 meses,no período,0,2,0
-2024,507006,47004,Rendimento,7,12 meses,mensal,100,1233,44.8
-2024,509004,47004,Rendimento,9,12 meses,no período,0,351,28.4
+2024,507006,47004,Rendimento,7,12 meses,mensal,100,1233,44.3
+2024,509004,47004,Rendimento,9,12 meses,no período,0,351,28.8
 2024,509005,47004,Rendimento,9,12 meses,no período,0,403,11
 2024,509003,47004,Rendimento,9,12 meses,no período,0,2995,8
 2024,503008,47004,Rendimento,3,12 meses,mensal,100,231,1.6
 2024,508010,47004,Rendimento,8,12 meses,no período,0,854,1.4
 2024,507007,47004,Rendimento,7,12 meses,mensal,100,141,1.2
-2024,507010,47004,Rendimento,7,12 meses,mensal,100,29,0.9
+2024,507010,47004,Rendimento,7,12 meses,mensal,100,29,0.8
 2024,509011,47004,Rendimento,9,12 meses,no período,0,373,0.8
 2024,509013,47004,Rendimento,9,12 meses,no período,0,30,0.6
 2024,509019,47004,Rendimento,9,12 meses,no período,0,73,0.4
@@ -20032,23 +20032,23 @@ ano,codigo,cod_harmo,questionario,quadro,periodo,registro,pct_mensal,registros,p
 2002,54002,47005,Rendimento,54,12 meses,no período,0,6142,97
 2002,54001,47005,Rendimento,54,12 meses,no período,0,2273,2.4
 2002,54058,47005,Rendimento,54,12 meses,no período,0,68,0.6
-2008,55062,47005,Rendimento,55,12 meses,no período,0,2069,51.6
-2008,55063,47005,Rendimento,55,12 meses,no período,0,2037,35.9
+2008,55062,47005,Rendimento,55,12 meses,no período,0,2069,52.1
+2008,55063,47005,Rendimento,55,12 meses,no período,0,2037,35.5
 2008,55002,47005,Rendimento,55,12 meses,no período,0,3055,6
 2008,55001,47005,Rendimento,55,12 meses,no período,0,2411,3.8
-2008,55020,47005,Rendimento,55,12 meses,no período,0,7,1.4
-2008,55040,47005,Rendimento,55,12 meses,no período,0,149,1.4
+2008,55040,47005,Rendimento,55,12 meses,no período,0,149,1.3
+2008,55020,47005,Rendimento,55,12 meses,no período,0,7,1.2
 2008,55042,47005,Rendimento,55,12 meses,no período,0,2,0
-2017,55010,47005,Rendimento,55,12 meses,no período,0,5862,61.4
-2017,55011,47005,Rendimento,55,12 meses,no período,0,1368,26.8
-2017,55008,47005,Rendimento,55,12 meses,no período,0,4487,7.9
+2017,55010,47005,Rendimento,55,12 meses,no período,0,5862,61.7
+2017,55011,47005,Rendimento,55,12 meses,no período,0,1368,26.5
+2017,55008,47005,Rendimento,55,12 meses,no período,0,4487,8
 2017,55009,47005,Rendimento,55,12 meses,no período,0,1468,2.5
 2017,55040,47005,Rendimento,55,12 meses,no período,0,183,1.2
 2017,55038,47005,Rendimento,55,12 meses,no período,0,5,0.1
-2024,504004,47005,Rendimento,4,12 meses,no período,0,3763,52.2
-2024,504009,47005,Rendimento,4,12 meses,no período,0,453,16.9
-2024,504015,47005,Rendimento,4,12 meses,no período,0,3324,10.4
-2024,504007,47005,Rendimento,4,12 meses,no período,0,653,7
+2024,504004,47005,Rendimento,4,12 meses,no período,0,3763,52.4
+2024,504009,47005,Rendimento,4,12 meses,no período,0,453,16.8
+2024,504015,47005,Rendimento,4,12 meses,no período,0,3324,10.5
+2024,504007,47005,Rendimento,4,12 meses,no período,0,653,6.9
 2024,504008,47005,Rendimento,4,12 meses,no período,0,107,5
 2024,504003,47005,Rendimento,4,12 meses,no período,0,796,4.7
 2024,504019,47005,Rendimento,4,12 meses,no período,0,114,2.5

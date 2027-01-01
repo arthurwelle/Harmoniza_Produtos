@@ -1871,18 +1871,18 @@ g:40007,g,40007 Apostas on-line (bets e jogos de azar on-line),2002,0.0,0.0,0.0,
 g:40007,g,40007 Apostas on-line (bets e jogos de azar on-line),2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
 g:40007,g,40007 Apostas on-line (bets e jogos de azar on-line),2017,0.001,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:40007,g,40007 Apostas on-line (bets e jogos de azar on-line),2024,0.1212,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:41001,g,41001 Impostos,1987,0.0,0.0,0.0,0.0,9.09,0.0,0.0,90.0,1,azul
-g:41001,g,41001 Impostos,1995,0.0,0.0,0.0,2.86,20.45,0.0,2.86,88.6,1,azul
-g:41001,g,41001 Impostos,2002,0.0,0.0,4.0,0.0,0.0,0.0,0.0,70.8,1,amarelo
+g:41001,g,41001 Impostos,1987,0.0,0.0,0.0,13.33,6.25,0.0,13.33,93.3,1,azul
+g:41001,g,41001 Impostos,1995,0.0,0.0,0.0,2.27,2.22,0.0,2.27,90.9,1,azul
+g:41001,g,41001 Impostos,2002,0.0,0.0,1.89,11.54,0.0,0.0,11.54,86.5,1,amarelo
 g:41001,g,41001 Impostos,2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,96.8,1,azul
-g:41001,g,41001 Impostos,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,66.7,1,azul
-g:41001,g,41001 Impostos,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,52.9,1,azul
+g:41001,g,41001 Impostos,2017,0.0,0.0,0.0,6.38,0.0,0.0,6.38,91.5,1,azul
+g:41001,g,41001 Impostos,2024,0.0,0.0,0.0,5.88,0.0,0.0,5.88,92.2,1,azul
 g:41002,g,41002 Contribuicoes trabalhistas,1987,0.0,0.0,0.0,9.09,15.38,0.0,9.09,27.3,1,azul
-g:41002,g,41002 Contribuicoes trabalhistas,1995,0.0,0.0,0.0,10.91,3.51,0.0,10.91,94.5,1,azul
-g:41002,g,41002 Contribuicoes trabalhistas,2002,0.0,0.0,0.0,0.0,5.66,0.0,0.0,80.0,1,azul
+g:41002,g,41002 Contribuicoes trabalhistas,1995,0.0,0.0,0.0,0.0,1.96,0.0,0.0,94.0,1,azul
+g:41002,g,41002 Contribuicoes trabalhistas,2002,0.0,0.0,0.0,10.71,5.08,0.0,10.71,82.1,1,azul
 g:41002,g,41002 Contribuicoes trabalhistas,2008,0.0,0.0,0.0,0.0,3.53,0.0,0.0,87.8,1,azul
-g:41002,g,41002 Contribuicoes trabalhistas,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14.3,1,azul
-g:41002,g,41002 Contribuicoes trabalhistas,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,33.3,1,azul
+g:41002,g,41002 Contribuicoes trabalhistas,2017,0.0,0.0,0.0,46.15,0.0,0.0,46.15,53.8,1,azul
+g:41002,g,41002 Contribuicoes trabalhistas,2024,0.0,0.0,0.0,66.67,0.0,0.0,66.67,77.8,1,azul
 g:41003,g,41003 Servicos bancarios,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:41003,g,41003 Servicos bancarios,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,77.8,1,azul
 g:41003,g,41003 Servicos bancarios,2002,0.0,0.0,4.0,0.0,0.0,0.0,0.0,95.8,1,amarelo
@@ -1939,22 +1939,22 @@ g:43002,g,43002 Prestacao de imovel,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azu
 g:43002,g,43002 Prestacao de imovel,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:44001,g,44001 Empregado,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:44001,g,44001 Empregado,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-g:44001,g,44001 Empregado,2002,0.0,45.45,0.0,0.0,0.0,45.45,0.0,100.0,1,vermelho
+g:44001,g,44001 Empregado,2002,0.0,45.45,0.0,0.0,26.67,45.45,0.0,100.0,1,vermelho
 g:44001,g,44001 Empregado,2008,0.0,26.09,0.0,4.35,0.0,26.09,4.35,100.0,1,vermelho
-g:44001,g,44001 Empregado,2017,0.0,31.58,0.0,0.0,0.0,31.58,0.0,100.0,1,vermelho
-g:44001,g,44001 Empregado,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
+g:44001,g,44001 Empregado,2017,0.0,31.58,0.0,0.0,29.63,31.58,0.0,100.0,1,vermelho
+g:44001,g,44001 Empregado,2024,0.0,0.0,0.0,0.0,32.0,0.0,0.0,100.0,1,azul
 g:44002,g,44002 Empregador,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:44002,g,44002 Empregador,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-g:44002,g,44002 Empregador,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
+g:44002,g,44002 Empregador,2002,0.0,0.0,0.0,0.0,50.0,0.0,0.0,100.0,1,azul
 g:44002,g,44002 Empregador,2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-g:44002,g,44002 Empregador,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-g:44002,g,44002 Empregador,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
+g:44002,g,44002 Empregador,2017,0.0,0.0,0.0,0.0,50.0,0.0,0.0,100.0,1,azul
+g:44002,g,44002 Empregador,2024,0.0,0.0,0.0,0.0,50.0,0.0,0.0,100.0,1,azul
 g:44003,g,44003 Conta propria,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:44003,g,44003 Conta propria,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-g:44003,g,44003 Conta propria,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
+g:44003,g,44003 Conta propria,2002,0.0,0.0,0.0,0.0,66.67,0.0,0.0,100.0,1,azul
 g:44003,g,44003 Conta propria,2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-g:44003,g,44003 Conta propria,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-g:44003,g,44003 Conta propria,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
+g:44003,g,44003 Conta propria,2017,0.0,0.0,0.0,0.0,66.67,0.0,0.0,100.0,1,azul
+g:44003,g,44003 Conta propria,2024,0.0,0.0,0.0,0.0,66.67,0.0,0.0,100.0,1,azul
 g:44004,g,44004 Trabalho Nao remunerado,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
 g:44004,g,44004 Trabalho Nao remunerado,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,cinza
 g:44004,g,44004 Trabalho Nao remunerado,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
@@ -2004,7 +2004,7 @@ g:45006,g,"45006 Benefícios por doença, acidente e outros riscos",2008,0.0,0.0
 g:45006,g,"45006 Benefícios por doença, acidente e outros riscos",2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:45006,g,"45006 Benefícios por doença, acidente e outros riscos",2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:46001,g,46001 Aluguel de bens imoveis,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-g:46001,g,46001 Aluguel de bens imoveis,1995,0.0,0.0,0.0,75.0,0.0,0.0,75.0,100.0,1,azul
+g:46001,g,46001 Aluguel de bens imoveis,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:46001,g,46001 Aluguel de bens imoveis,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:46001,g,46001 Aluguel de bens imoveis,2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:46001,g,46001 Aluguel de bens imoveis,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
@@ -2033,8 +2033,8 @@ g:47003,g,47003 Aplicacoes de capital,2002,0.0,20.83,0.0,0.0,0.0,20.83,0.0,100.0
 g:47003,g,47003 Aplicacoes de capital,2008,0.0,20.83,0.0,0.0,0.0,20.83,0.0,100.0,1,vermelho
 g:47003,g,47003 Aplicacoes de capital,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 g:47003,g,47003 Aplicacoes de capital,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-g:47004,g,47004 Outros renda,1987,0.0,11.11,0.0,0.0,0.0,11.11,0.0,100.0,1,vermelho
-g:47004,g,47004 Outros renda,1995,0.0,0.0,0.0,5.56,5.26,0.0,5.56,100.0,1,azul
+g:47004,g,47004 Outros renda,1987,0.0,15.38,0.0,0.0,13.33,15.38,0.0,100.0,1,vermelho
+g:47004,g,47004 Outros renda,1995,0.0,0.0,0.0,5.88,5.56,0.0,5.88,100.0,1,azul
 g:47004,g,47004 Outros renda,2002,0.0,13.51,9.76,2.7,0.0,13.51,2.7,100.0,1,vermelho
 g:47004,g,47004 Outros renda,2008,0.0,12.2,0.0,0.0,2.38,12.2,0.0,100.0,1,vermelho
 g:47004,g,47004 Outros renda,2017,0.0,21.62,0.0,0.0,0.0,21.62,0.0,100.0,1,vermelho
@@ -2195,12 +2195,12 @@ n1:40. Despesas_diversas,n1,40. Despesas_diversas,2002,3.3803,9.48,0.0,0.0,0.0,7
 n1:40. Despesas_diversas,n1,40. Despesas_diversas,2008,2.7176,0.0,0.0,0.01,0.0,0.0,0.34,2.0,0,azul
 n1:40. Despesas_diversas,n1,40. Despesas_diversas,2017,3.6101,1.46,0.0,0.01,0.0,4.86,2.08,2.8,0,amarelo
 n1:40. Despesas_diversas,n1,40. Despesas_diversas,2024,3.7765,0.0,0.0,0.1,0.0,0.0,4.41,5.9,0,azul
-n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,54.0,1,azul
-n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,1995,0.0,0.0,0.0,0.81,3.15,0.0,0.81,78.9,1,azul
-n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,2002,0.0,0.0,3.7,0.0,0.0,0.0,0.0,64.7,1,amarelo
+n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,1987,0.0,0.0,0.0,2.94,0.0,0.0,2.94,57.4,1,azul
+n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,1995,0.0,0.0,0.0,0.79,0.78,0.0,0.79,79.5,1,azul
+n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,2002,0.0,0.0,3.06,6.32,0.0,0.0,6.32,71.1,1,amarelo
 n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,2008,0.0,0.94,0.23,0.0,0.0,0.94,0.0,85.7,1,azul
-n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,2017,0.0,0.0,0.99,0.0,0.0,0.0,0.0,59.0,1,azul
-n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,54.1,1,azul
+n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,2017,0.0,0.0,0.56,6.82,0.0,0.0,6.82,76.7,1,azul
+n1:41. Outras_despesas_correntes,n1,41. Outras_despesas_correntes,2024,0.0,0.0,0.0,7.89,0.0,0.0,7.89,81.6,1,azul
 n1:42. Aumento_do_ativo,n1,42. Aumento_do_ativo,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,90.0,1,azul
 n1:42. Aumento_do_ativo,n1,42. Aumento_do_ativo,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,62.5,1,azul
 n1:42. Aumento_do_ativo,n1,42. Aumento_do_ativo,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,67.3,1,azul
@@ -2215,10 +2215,10 @@ n1:43. Diminuicao_do_passivo,n1,43. Diminuicao_do_passivo,2017,0.0,0.0,0.0,0.0,0
 n1:43. Diminuicao_do_passivo,n1,43. Diminuicao_do_passivo,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n1:44. Rendimento_do_trabalho,n1,44. Rendimento_do_trabalho,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n1:44. Rendimento_do_trabalho,n1,44. Rendimento_do_trabalho,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-n1:44. Rendimento_do_trabalho,n1,44. Rendimento_do_trabalho,2002,0.0,35.0,0.0,0.0,0.0,35.0,0.0,100.0,1,vermelho
+n1:44. Rendimento_do_trabalho,n1,44. Rendimento_do_trabalho,2002,0.0,35.0,0.0,0.0,23.08,35.0,0.0,100.0,1,vermelho
 n1:44. Rendimento_do_trabalho,n1,44. Rendimento_do_trabalho,2008,0.0,0.0,0.0,2.17,0.0,0.0,2.17,100.0,1,azul
-n1:44. Rendimento_do_trabalho,n1,44. Rendimento_do_trabalho,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-n1:44. Rendimento_do_trabalho,n1,44. Rendimento_do_trabalho,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
+n1:44. Rendimento_do_trabalho,n1,44. Rendimento_do_trabalho,2017,0.0,0.0,0.0,0.0,25.53,0.0,0.0,100.0,1,azul
+n1:44. Rendimento_do_trabalho,n1,44. Rendimento_do_trabalho,2024,0.0,0.0,0.0,0.0,25.53,0.0,0.0,100.0,1,azul
 n1:45. Transferencia,n1,45. Transferencia,1987,0.0,0.0,5.0,0.0,0.0,0.0,0.0,100.0,1,amarelo
 n1:45. Transferencia,n1,45. Transferencia,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n1:45. Transferencia,n1,45. Transferencia,2002,0.0,10.64,6.0,0.0,0.0,10.64,0.0,100.0,1,vermelho
@@ -2226,13 +2226,13 @@ n1:45. Transferencia,n1,45. Transferencia,2008,0.0,0.0,1.82,0.0,0.0,0.0,0.0,100.
 n1:45. Transferencia,n1,45. Transferencia,2017,0.0,0.0,3.08,0.0,0.0,0.0,0.0,100.0,1,amarelo
 n1:45. Transferencia,n1,45. Transferencia,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n1:46. Rendimento_de_aluguel,n1,46. Rendimento_de_aluguel,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-n1:46. Rendimento_de_aluguel,n1,46. Rendimento_de_aluguel,1995,0.0,0.0,0.0,60.0,0.0,0.0,60.0,100.0,1,azul
+n1:46. Rendimento_de_aluguel,n1,46. Rendimento_de_aluguel,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n1:46. Rendimento_de_aluguel,n1,46. Rendimento_de_aluguel,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n1:46. Rendimento_de_aluguel,n1,46. Rendimento_de_aluguel,2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n1:46. Rendimento_de_aluguel,n1,46. Rendimento_de_aluguel,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n1:46. Rendimento_de_aluguel,n1,46. Rendimento_de_aluguel,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,1987,0.0,5.71,0.0,0.0,0.0,5.71,0.0,100.0,1,vermelho
-n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,1995,0.0,0.0,0.0,2.27,2.22,0.0,2.27,100.0,1,azul
+n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,1987,0.0,6.67,0.0,0.0,6.25,6.67,0.0,100.0,1,vermelho
+n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,1995,0.0,0.0,0.0,2.33,2.27,0.0,2.33,100.0,1,azul
 n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,2002,0.0,4.1,4.69,0.0,0.0,4.1,0.0,100.0,1,amarelo
 n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,2008,0.0,3.79,0.0,0.0,0.75,3.79,0.0,100.0,1,amarelo
 n1:47. Outros_rendimentos,n1,47. Outros_rendimentos,2017,0.0,7.92,0.0,0.0,0.0,7.92,0.0,100.0,1,vermelho
@@ -2483,12 +2483,12 @@ n2:40. Despesas_diversas|Despesas_diversas,n2,Despesas_diversas,2002,3.3803,9.48
 n2:40. Despesas_diversas|Despesas_diversas,n2,Despesas_diversas,2008,2.7176,0.0,0.0,0.01,0.0,0.0,0.34,2.0,0,azul
 n2:40. Despesas_diversas|Despesas_diversas,n2,Despesas_diversas,2017,3.6101,1.46,0.0,0.01,0.0,4.86,2.08,2.8,0,amarelo
 n2:40. Despesas_diversas|Despesas_diversas,n2,Despesas_diversas,2024,3.7765,0.0,0.0,0.1,0.0,0.0,4.41,5.9,0,azul
-n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,54.0,1,azul
-n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,1995,0.0,0.0,0.0,0.81,3.15,0.0,0.81,78.9,1,azul
-n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,2002,0.0,0.0,3.7,0.0,0.0,0.0,0.0,64.7,1,amarelo
+n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,1987,0.0,0.0,0.0,2.94,0.0,0.0,2.94,57.4,1,azul
+n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,1995,0.0,0.0,0.0,0.79,0.78,0.0,0.79,79.5,1,azul
+n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,2002,0.0,0.0,3.06,6.32,0.0,0.0,6.32,71.1,1,amarelo
 n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,2008,0.0,0.94,0.23,0.0,0.0,0.94,0.0,85.7,1,azul
-n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,2017,0.0,0.0,0.99,0.0,0.0,0.0,0.0,59.0,1,azul
-n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,54.1,1,azul
+n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,2017,0.0,0.0,0.56,6.82,0.0,0.0,6.82,76.7,1,azul
+n2:41. Outras_despesas_correntes|Outras_despesas_correntes,n2,Outras_despesas_correntes,2024,0.0,0.0,0.0,7.89,0.0,0.0,7.89,81.6,1,azul
 n2:42. Aumento_do_ativo|Aumento_do_ativo,n2,Aumento_do_ativo,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,90.0,1,azul
 n2:42. Aumento_do_ativo|Aumento_do_ativo,n2,Aumento_do_ativo,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,62.5,1,azul
 n2:42. Aumento_do_ativo|Aumento_do_ativo,n2,Aumento_do_ativo,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,67.3,1,azul
@@ -2503,10 +2503,10 @@ n2:43. Diminuicao_do_passivo|Diminuicao_do_passivo,n2,Diminuicao_do_passivo,2017
 n2:43. Diminuicao_do_passivo|Diminuicao_do_passivo,n2,Diminuicao_do_passivo,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n2:44. Rendimento_do_trabalho|Rendimento_do_trabalho,n2,Rendimento_do_trabalho,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n2:44. Rendimento_do_trabalho|Rendimento_do_trabalho,n2,Rendimento_do_trabalho,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-n2:44. Rendimento_do_trabalho|Rendimento_do_trabalho,n2,Rendimento_do_trabalho,2002,0.0,35.0,0.0,0.0,0.0,35.0,0.0,100.0,1,vermelho
+n2:44. Rendimento_do_trabalho|Rendimento_do_trabalho,n2,Rendimento_do_trabalho,2002,0.0,35.0,0.0,0.0,23.08,35.0,0.0,100.0,1,vermelho
 n2:44. Rendimento_do_trabalho|Rendimento_do_trabalho,n2,Rendimento_do_trabalho,2008,0.0,0.0,0.0,2.17,0.0,0.0,2.17,100.0,1,azul
-n2:44. Rendimento_do_trabalho|Rendimento_do_trabalho,n2,Rendimento_do_trabalho,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-n2:44. Rendimento_do_trabalho|Rendimento_do_trabalho,n2,Rendimento_do_trabalho,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
+n2:44. Rendimento_do_trabalho|Rendimento_do_trabalho,n2,Rendimento_do_trabalho,2017,0.0,0.0,0.0,0.0,25.53,0.0,0.0,100.0,1,azul
+n2:44. Rendimento_do_trabalho|Rendimento_do_trabalho,n2,Rendimento_do_trabalho,2024,0.0,0.0,0.0,0.0,25.53,0.0,0.0,100.0,1,azul
 n2:45. Transferencia|Transferencia,n2,Transferencia,1987,0.0,0.0,5.0,0.0,0.0,0.0,0.0,100.0,1,amarelo
 n2:45. Transferencia|Transferencia,n2,Transferencia,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n2:45. Transferencia|Transferencia,n2,Transferencia,2002,0.0,10.64,6.0,0.0,0.0,10.64,0.0,100.0,1,vermelho
@@ -2514,13 +2514,13 @@ n2:45. Transferencia|Transferencia,n2,Transferencia,2008,0.0,0.0,1.82,0.0,0.0,0.
 n2:45. Transferencia|Transferencia,n2,Transferencia,2017,0.0,0.0,3.08,0.0,0.0,0.0,0.0,100.0,1,amarelo
 n2:45. Transferencia|Transferencia,n2,Transferencia,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n2:46. Rendimento_de_aluguel|Rendimento_de_aluguel,n2,Rendimento_de_aluguel,1987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-n2:46. Rendimento_de_aluguel|Rendimento_de_aluguel,n2,Rendimento_de_aluguel,1995,0.0,0.0,0.0,60.0,0.0,0.0,60.0,100.0,1,azul
+n2:46. Rendimento_de_aluguel|Rendimento_de_aluguel,n2,Rendimento_de_aluguel,1995,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n2:46. Rendimento_de_aluguel|Rendimento_de_aluguel,n2,Rendimento_de_aluguel,2002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n2:46. Rendimento_de_aluguel|Rendimento_de_aluguel,n2,Rendimento_de_aluguel,2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n2:46. Rendimento_de_aluguel|Rendimento_de_aluguel,n2,Rendimento_de_aluguel,2017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
 n2:46. Rendimento_de_aluguel|Rendimento_de_aluguel,n2,Rendimento_de_aluguel,2024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,1,azul
-n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,1987,0.0,5.71,0.0,0.0,0.0,5.71,0.0,100.0,1,vermelho
-n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,1995,0.0,0.0,0.0,2.27,2.22,0.0,2.27,100.0,1,azul
+n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,1987,0.0,6.67,0.0,0.0,6.25,6.67,0.0,100.0,1,vermelho
+n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,1995,0.0,0.0,0.0,2.33,2.27,0.0,2.33,100.0,1,azul
 n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,2002,0.0,4.1,4.69,0.0,0.0,4.1,0.0,100.0,1,amarelo
 n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,2008,0.0,3.79,0.0,0.0,0.75,3.79,0.0,100.0,1,amarelo
 n2:47. Outros_rendimentos|Outros_rendimentos,n2,Outros_rendimentos,2017,0.0,7.92,0.0,0.0,0.0,7.92,0.0,100.0,1,vermelho

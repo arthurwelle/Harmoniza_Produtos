@@ -314,8 +314,8 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 40005,40. Despesas_diversas,Despesas_diversas,Imoveis de uso ocasional,ativo,177,95,6,,,outros
 40006,40. Despesas_diversas,Despesas_diversas,Outras despesas diversas,ativo,91,77,6,,,outros
 40007,40. Despesas_diversas,Despesas_diversas,Apostas on-line (bets e jogos de azar on-line),ativo,3,3,2,1987;1995;2002;2008,2026-11-27_arthurwelle_entrada-2024-estruturais#r1 (ausencia_estrutural),outros
-41001,41. Outras_despesas_correntes,Outras_despesas_correntes,Impostos,ativo,361,225,6,,,outros
-41002,41. Outras_despesas_correntes,Outras_despesas_correntes,Contribuicoes trabalhistas,ativo,208,144,6,,,outros
+41001,41. Outras_despesas_correntes,Outras_despesas_correntes,Impostos,ativo,558,422,6,,,outros
+41002,41. Outras_despesas_correntes,Outras_despesas_correntes,Contribuicoes trabalhistas,ativo,221,157,6,,,outros
 41003,41. Outras_despesas_correntes,Outras_despesas_correntes,Servicos bancarios,ativo,115,79,6,,,outros
 41004,41. Outras_despesas_correntes,Outras_despesas_correntes,Pensoes mesadas e doacoes,ativo,130,63,6,,,outros
 41005,41. Outras_despesas_correntes,Outras_despesas_correntes,Previdencia privada,ativo,17,8,6,,,outros
@@ -336,12 +336,12 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 45004,45. Transferencia,Transferencia,Pensao aliment mesada doacao,ativo,22,17,6,,,outros
 45005,45. Transferencia,Transferencia,Transferencias transitorias,ativo,121,79,6,,,outros
 45006,45. Transferencia,Transferencia,"Benefícios por doença, acidente e outros riscos",ativo,26,25,6,,,outros
-46001,46. Rendimento_de_aluguel,Rendimento_de_aluguel,Aluguel de bens imoveis,ativo,11,9,6,,,outros
+46001,46. Rendimento_de_aluguel,Rendimento_de_aluguel,Aluguel de bens imoveis,ativo,8,6,6,,,outros
 46002,46. Rendimento_de_aluguel,Rendimento_de_aluguel,Aluguel de bens moveis,ativo,13,7,6,,,outros
 47001,47. Outros_rendimentos,Outros_rendimentos,Vendas esporadicas,ativo,160,50,6,,,outros
 47002,47. Outros_rendimentos,Outros_rendimentos,Emprestimos,ativo,25,19,6,,,outros
 47003,47. Outros_rendimentos,Outros_rendimentos,Aplicacoes de capital,ativo,93,65,6,,,outros
-47004,47. Outros_rendimentos,Outros_rendimentos,Outros renda,ativo,190,130,6,,,outros
+47004,47. Outros_rendimentos,Outros_rendimentos,Outros renda,ativo,184,124,6,,,outros
 47005,47. Outros_rendimentos,Outros_rendimentos,"PIS/PASEP, abono, FGTS, rescisão e indenização",ativo,43,31,6,,,outros
 48001,40. Despesas_diversas,Despesas_diversas,Bens para animais,ativo,233,68,6,,,outros
 48002,40. Despesas_diversas,Despesas_diversas,Serviços para animais,ativo,61,22,6,,,outros
