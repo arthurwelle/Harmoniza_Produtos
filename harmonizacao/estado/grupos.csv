@@ -345,5 +345,7 @@ Cod_harmo,nome,nivel1,nivel2,status,criado_em,extinto_em,substituido_por,nome_or
 47005,"PIS/PASEP, abono, FGTS, rescisão e indenização",47. Outros_rendimentos,Outros_rendimentos,ativo,2026-12-30_arthurwelle_fila-m-rendas,,,
 48001,Bens para animais,40. Despesas_diversas,Despesas_diversas,ativo,2026-11-19_claude-v4_animais-drive-cynthia,,,
 48002,Serviços para animais,40. Despesas_diversas,Despesas_diversas,ativo,2026-11-19_claude-v4_animais-drive-cynthia,,,
+49001,Rendimento nao monetario: aquisicoes,49. Rendimento_nao_monetario,Rendimento_nao_monetario,ativo,2027-01-01_arthurwelle_renda-nao-monetaria,,,
+49002,Rendimento nao monetario: aluguel estimado liquido,49. Rendimento_nao_monetario,Rendimento_nao_monetario,ativo,2027-01-01_arthurwelle_renda-nao-monetaria,,,
 88888,Inventário,88. Inventário,Inventário,ativo,base,,,Inventário
 89001,Valor declarado do imovel adquirido (nao somar a aquisicao),42. Aumento_do_ativo,Aumento_do_ativo,ativo,2026-11-21_arthurwelle_revisao-merge-v4,,,

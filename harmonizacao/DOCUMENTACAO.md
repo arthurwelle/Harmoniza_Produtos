@@ -70,6 +70,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2026-12-31_arthurwelle_fila-m-3 | global | 38 | 38 |  |
 | 2026-12-31_arthurwelle_fila-m-4 | global | 77 | 77 |  |
 | 2026-12-31_arthurwelle_titulo-quadro-54-1995 | global | 1 | 1 |  |
+| 2027-01-01_arthurwelle_renda-nao-monetaria | global | 2 | 2 |  |
 
 ## Regras ativas
 | id | tipo | enunciado | grupos | anos |
@@ -92,7 +93,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2026-12-29_arthurwelle_cursos-e-esporte#r1 | excecao_r1 | 1987:4302 reúne cursos livres (auto-escola, datilografia, música, supletivo, motorista) e aulas de ginástica, balé e ioga. Fica em 37003 pelo conceito dominante (curso) e não propaga a R1 entre curso e esporte; as aulas de esporte de 1987 são contaminação documentada de 37003 e 37007 fica vazio em 1987. | 37003;37007 | 1987 |
 | 2026-12-29_arthurwelle_cursos-e-esporte#r2 | excecao_r1 | 2002:49040 reúne cursos livres, técnicos e profissionalizantes e escolinhas de esporte (futebol, vôlei, basquete, handebol, tênis, lutas) e curso de dança. Fica em 37003 pelo conceito dominante (curso) e não propaga a R1 entre curso e esporte; 37007 fica subestimado em 2002. | 37003;37007 | 2002 |
 
-## Grupos (345 ativos, 3 extintos)
+## Grupos (347 ativos, 3 extintos)
 
 ### 1. Cereais e leguminosas
 
@@ -10192,6 +10193,18 @@ Células por ano: 1987: 2 · 1995: 3 · 2002: 3 · 2008: 7 · 2017: 7 · 2024: 9
 - Decisão 2026-12-24_cinthya-beneducci_despesas#p01 MOVER **aceita** (45005;47004 → 44001). IA: Empregado: o oficial classifica estes itens em Rendimento do Trabalho / Empregado em 2008 (cód. 55011 e 55040, '1.1.1 - Empregado') e em 2017 (cód. 55058 e 55040, Nivel_3 'Empregado'). Em 2008 já estão em 44001; em 2017, 1995, 2002 e 2024 estavam em 47004 ou 45005. A ação leva a série para 44001. Humano (cinthya beneducci): —
 - Decisão 2026-12-30_arthurwelle_fila-m-rendas#p01 CRIAR **aceita** (44001;45005;47004 → 47005). IA: Recebimento eventual ligado ao emprego; série própria evita a troca entre trabalho, transferência e outros. Humano (arthur): Arthur, Fila M (artefato) e conversa de 2026-12-30 (famílias: PIS/FGTS em 47, auxílios em 44, benefícios em 45 com nota).
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p72 MOVER **aceita** (44001 → 47005). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
+
+### 49. Rendimento_nao_monetario
+
+#### 49001 — Rendimento nao monetario: aquisicoes
+Rendimento_nao_monetario · status **ativo** · criado em 2027-01-01_arthurwelle_renda-nao-monetaria
+Células por ano: 1987: 0 · 1995: 0 · 2002: 1 · 2008: 1 · 2017: 2 · 2024: 1 (padrão 001111)
+- Decisão 2027-01-01_arthurwelle_renda-nao-monetaria#p01 CRIAR **aceita** ( → 49001). IA: Grupo próprio separa a renda não monetária da monetária em qualquer tabela por grupo. 2017:59003 (serviços dos registros SERVICO_NAO_MONETARIO, fora do total do IBGE) vai ao mesmo grupo porque em 2024 os mesmos serviços estão dentro de 590001; Tipo e in_total_IBGE os separam. Humano (arthur): Arthur, conversa de 2027-01-01: 'Pode fazer a versão completa nos quatro anos'.
+
+#### 49002 — Rendimento nao monetario: aluguel estimado liquido
+Rendimento_nao_monetario · status **ativo** · criado em 2027-01-01_arthurwelle_renda-nao-monetaria
+Células por ano: 1987: 0 · 1995: 0 · 2002: 1 · 2008: 1 · 2017: 1 · 2024: 1 (padrão 001111)
+- Decisão 2027-01-01_arthurwelle_renda-nao-monetaria#p02 CRIAR **aceita** ( → 49002). IA: O aluguel estimado líquido é a maior parte da renda não monetária e tem regra própria; grupo separado permite ver a renda não monetária sem ele, como nas séries de despesa sem aluguel estimado. Humano (arthur): Arthur, conversa de 2027-01-01: 'Pode fazer a versão completa nos quatro anos'.
 
 ### 88. Inventário
 

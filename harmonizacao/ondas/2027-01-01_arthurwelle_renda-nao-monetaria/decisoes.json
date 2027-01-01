@@ -1,0 +1,21 @@
+{
+  "onda": "2027-01-01_arthurwelle_renda-nao-monetaria",
+  "modo": "artifact",
+  "importado_em": "2027-01-01T03:27:56Z",
+  "decisoes": {
+    "p01": {
+      "veredito": "aceita",
+      "motivo": "Arthur, conversa de 2027-01-01: 'Pode fazer a versão completa nos quatro anos'.",
+      "revisor": "arthur",
+      "ts": "2027-01-01T01:00:00Z",
+      "movimentos": null
+    },
+    "p02": {
+      "veredito": "aceita",
+      "motivo": "Arthur, conversa de 2027-01-01: 'Pode fazer a versão completa nos quatro anos'.",
+      "revisor": "arthur",
+      "ts": "2027-01-01T01:00:00Z",
+      "movimentos": null
+    }
+  }
+}
