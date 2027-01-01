@@ -318,7 +318,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 40002,40. Despesas_diversas,Despesas_diversas,Comunicacao,ativo,85,30,6,,,outros
 40003,40. Despesas_diversas,Despesas_diversas,Cerimonias e festas,ativo,262,141,6,,,outros
 40004,40. Despesas_diversas,Despesas_diversas,Servicos profissionais,ativo,185,113,6,,,outros
-40005,40. Despesas_diversas,Despesas_diversas,Imoveis de uso ocasional,ativo,177,95,6,,,outros
+40005,40. Despesas_diversas,Despesas_diversas,Imoveis de uso ocasional,ativo,160,93,6,,2027-01-01_arthurwelle_outros-imoveis#r1 (excecao_r1),outros
 40006,40. Despesas_diversas,Despesas_diversas,Outras despesas diversas,ativo,92,78,6,,,outros
 40007,40. Despesas_diversas,Despesas_diversas,Apostas on-line (bets e jogos de azar on-line),ativo,3,3,2,1987;1995;2002;2008,2026-11-27_arthurwelle_entrada-2024-estruturais#r1 (ausencia_estrutural),outros
 41001,41. Outras_despesas_correntes,Outras_despesas_correntes,Impostos,ativo,559,423,6,,,outros
@@ -326,7 +326,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 41003,41. Outras_despesas_correntes,Outras_despesas_correntes,Servicos bancarios,ativo,114,78,6,,,outros
 41004,41. Outras_despesas_correntes,Outras_despesas_correntes,Pensoes mesadas e doacoes,ativo,130,63,6,,,outros
 41005,41. Outras_despesas_correntes,Outras_despesas_correntes,Previdencia privada,ativo,17,8,6,,,outros
-41006,41. Outras_despesas_correntes,Outras_despesas_correntes,Outras despesas,ativo,114,84,6,,,outros
+41006,41. Outras_despesas_correntes,Outras_despesas_correntes,Outras despesas,ativo,131,86,6,,2027-01-01_arthurwelle_outros-imoveis#r1 (excecao_r1),outros
 42001,42. Aumento_do_ativo,Aumento_do_ativo,Imovel aquisicao,ativo,55,28,6,,,outros
 42002,42. Aumento_do_ativo,Aumento_do_ativo,"Jazigo e sepultura (construcao, reforma e aquisicao)",ativo,26,23,6,,,outros
 42003,42. Aumento_do_ativo,Aumento_do_ativo,Outros investimentos,ativo,34,18,6,,2026-12-28_arthurwelle_fila-revisao#r1 (convencao),outros

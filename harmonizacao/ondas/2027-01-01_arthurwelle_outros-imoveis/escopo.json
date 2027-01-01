@@ -1,0 +1,18 @@
+{
+  "onda": "2027-01-01_arthurwelle_outros-imoveis",
+  "autor": "arthurwelle",
+  "tipo": "pendencia",
+  "grupos": [
+    "40005",
+    "41006"
+  ],
+  "celulas": [
+    "2002:48007",
+    "2002:48008"
+  ],
+  "pendencias": [
+    "2026-12-28_arthurwelle_incorpora-pr2-pr3#q3"
+  ],
+  "aberta_em": "2027-01-01",
+  "fechada_em": "2027-01-01T20:33:57Z"
+}

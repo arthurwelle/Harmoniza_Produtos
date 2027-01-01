@@ -75,6 +75,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2027-01-01_arthurwelle_fecha-pendencias-q8-q9 | pendencia | 2 | 2 |  |
 | 2027-01-01_arthurwelle_fecha-sugestoes-form | pendencia | 7 | 7 |  |
 | 2027-01-01_arthurwelle_limpa-outras-recreacoes | familia | 8 | 8 |  |
+| 2027-01-01_arthurwelle_outros-imoveis | pendencia | 3 | 3 |  |
 | 2027-01-01_arthurwelle_renda-nao-monetaria | global | 2 | 2 |  |
 | 2027-01-01_arthurwelle_retirada-liquida-2008 | global | 1 | 1 |  |
 
@@ -103,6 +104,7 @@ Método: `.claude/skills/harmoniza-pof/CONSTITUICAO.md`. Histórico completo: `d
 | 2027-01-01_arthurwelle_alimentacao-fora-subgrupos#r2 | excecao_r1 | Em 2002:24043 o item SOPA QUALQUER TIPO, ARROZ COM CARNE/FEIJAO/LEGUMES e ANGU A BAIANA não propaga a R1: a célula segue o conceito dominante (salgados) e o item fica registrado como contaminação. | 16201 | 2002 |
 | 2027-01-01_arthurwelle_alimentacao-fora-subgrupos#r3 | excecao_r1 | Em 2008:24096 o item TORTA SALGADA LIGHT não propaga a R1: a célula segue o conceito dominante (doces e bolos light) e o item fica registrado como contaminação. | 16201 | 2008 |
 | 2027-01-01_arthurwelle_alimentacao-fora-subgrupos#r4 | excecao_r1 | Em 2002:24003 o item PAO DE QUEIJO não propaga a R1: a célula segue o conceito dominante (pão) e o item fica registrado como contaminação. | 16201 | 2002 |
+| 2027-01-01_arthurwelle_outros-imoveis#r1 | excecao_r1 | Em 2002:48007 e 2002:48008 as descrições de outros imóveis (luz, água, gás, telefone, taxas) são cópias do cadastro do quadro 47 sem registros próprios e não propagam a R1; as células seguem o seguro (41006). | 41006;40005 | 2002 |
 
 ## Grupos (353 ativos, 4 extintos)
 
@@ -9570,7 +9572,8 @@ Células por ano: 1987: 16 · 1995: 19 · 2002: 19 · 2008: 20 · 2017: 17 · 20
 
 #### 40005 — Imoveis de uso ocasional
 Despesas_diversas · status **ativo** · criado em base
-Células por ano: 1987: 9 · 1995: 10 · 2002: 12 · 2008: 16 · 2017: 23 · 2024: 25 (padrão 111111)
+Células por ano: 1987: 9 · 1995: 10 · 2002: 10 · 2008: 16 · 2017: 23 · 2024: 25 (padrão 111111)
+- Regra 2027-01-01_arthurwelle_outros-imoveis#r1 (excecao_r1, ativa): Em 2002:48007 e 2002:48008 as descrições de outros imóveis (luz, água, gás, telefone, taxas) são cópias do cadastro do quadro 47 sem registros próprios e não propagam a R1; as células seguem o seguro (41006).
 - Decisão 2026-10-16_claude-v3_2017-quadros-deslocados#p08 REVISAR **aceita**. IA: Aluguel não é aquisição (deslocamento típico de 2017). Recomendação da IA: aluguel e garagem para 40005; impostos de outros imóveis para 41001 (como o IPTU do domicílio); clube conforme o IBGE. Só 2008 tem par, por isso fica para decisão humana. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_nao-consumo#p21 REVISAR **aceita**. IA: Os mesmos nomes de produto estão em 42002 nas outras edições, mas a célula está em 40005, de outro domínio (consumo, outras despesas, rendimentos ou inventário). Mesmo nome não garante mesma despesa (ex.: item de inventário de bens duráveis × compra; 'empregado' como rendimento × serviço doméstico). Sem confirmação do IBGE, a decisão é humana. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_nao-consumo#p26 REVISAR **aceita**. IA: Comprar imóvel é investimento (aumento do ativo), não consumo; o próprio repositório trata assim a compra do domicílio principal. Para outros imóveis o critério é consistente nas quatro edições, então não é deslize de um ano: é uma decisão de taxonomia (40005 'uso ocasional' incluiria a compra de casa de veraneio?). Recomendação da IA: 42001 para todas as células listadas, como o domicílio principal e o IBGE; manter em 40005 só aluguel, condomínio, IPTU e contas de outros imóveis. Humano (claude-ia (ADR 0005)): —
@@ -9612,6 +9615,7 @@ Células por ano: 1987: 9 · 1995: 10 · 2002: 12 · 2008: 16 · 2017: 23 · 202
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p043 MOVER **aceita** (40005 → 40006). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-30: Mover p/ nativo.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p70 MOVER **aceita** (40005 → 41001). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p77 MOVER **aceita** (40005 → 42003). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
+- Decisão 2027-01-01_arthurwelle_outros-imoveis#p02 MOVER **aceita** (40005 → 41006). IA: Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005. Humano (arthur): —
 
 #### 40006 — Outras despesas diversas
 Despesas_diversas · status **ativo** · criado em base
@@ -9948,7 +9952,8 @@ Células por ano: 1987: 1 · 1995: 1 · 2002: 3 · 2008: 1 · 2017: 1 · 2024: 1
 
 #### 41006 — Outras despesas
 Outras_despesas_correntes · status **ativo** · criado em base
-Células por ano: 1987: 9 · 1995: 14 · 2002: 15 · 2008: 19 · 2017: 13 · 2024: 14 (padrão 111111)
+Células por ano: 1987: 9 · 1995: 14 · 2002: 17 · 2008: 19 · 2017: 13 · 2024: 14 (padrão 111111)
+- Regra 2027-01-01_arthurwelle_outros-imoveis#r1 (excecao_r1, ativa): Em 2002:48007 e 2002:48008 as descrições de outros imóveis (luz, água, gás, telefone, taxas) são cópias do cadastro do quadro 47 sem registros próprios e não propagam a R1; as células seguem o seguro (41006).
 - Decisão 2026-10-16_claude-v3_educacao-despesas-diversas#p26 REVISAR **aceita**. IA: Os mesmos nomes de produto estão em 40006 nas outras edições, mas a célula está em 41006, de outro domínio (consumo, outras despesas, rendimentos ou inventário). Mesmo nome não garante mesma despesa (ex.: item de inventário de bens duráveis × compra; 'empregado' como rendimento × serviço doméstico). Sem confirmação do IBGE, a decisão é humana. Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_habitacao-servicos#p34 MOVER **aceita** (40006;41006 → 31007). IA: Quebra de série: o mesmo gasto (condomínio do domicílio principal) está em três grupos diferentes ao longo das edições, e em 2008/2017 cai fora do consumo. Estrutura dos códigos (célula do domicílio principal, mesmo quadro de aluguel e taxas), anos 1995/2002 e o tradutor do IBGE convergem: 31007. Duas fontes independentes ⇒ ALTA (ADR 0005). Humano (claude-ia (ADR 0005)): —
 - Decisão 2026-10-16_claude-v3_habitacao-servicos#p36 MOVER **aceita** (31007;40006;41006 → 31001). IA: Mesma despesa espalhada por três grupos; 2002/2008 e o IBGE concordam em Aluguel. Duas fontes ⇒ ALTA. Humano (claude-ia (ADR 0005)): —
@@ -9985,6 +9990,7 @@ Células por ano: 1987: 9 · 1995: 14 · 2002: 15 · 2008: 19 · 2017: 13 · 202
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5376 ATRIBUIR **aceita** ( → 41006). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 41006 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-11-27_arthurwelle_entrada-2024#a5378 ATRIBUIR **aceita** ( → 41006). IA: descrição idêntica à de 1 célula(s) 2017 do grupo 41006 Humano (arthurwelle (decisões da IA aceitas em bloco)): Arthur, 2026-11-27: 'Faça a harmonização de produtos' e, após o relatório, 'acato a proposta ... leve para a harmonização, rode, faça upload na ferramenta'.
 - Decisão 2026-12-28_arthurwelle_incorpora-pr2-pr3#p04 MOVER **aceita** (41006 → 41004). IA: Vem do p09 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada). Humano (arthur): Arthur aprovou a incorporação do que restava dos PRs #2 e #3 (conversa de 2026-12-28).
+- Decisão 2026-12-28_arthurwelle_incorpora-pr2-pr3#p11 REVISAR **aceita**. IA: Vem da pergunta q4 e do p08 do PR #2 (onda 2026-11-22_tales-claude_inspecao-geral, não incorporada). Decidir se 40005 é consumo de casa de veraneio ou despesa patrimonial. Em 2002, 48007 e 48008 juntam seguro de vida e de acidentes pessoais (41006 nas outras edições) com água, luz, gás e taxas de outros imóveis (40005); pela R1 a célula vai inteira, então o destino depende desta decisão. Humano (arthur): Arthur aprovou a incorporação do que restava dos PRs #2 e #3 (conversa de 2026-12-28).
 - Decisão 2026-12-30_arthurwelle_armas#p03 MANTER **aceita**. IA: Arma de caça em 38012 quebraria a série em 2017. A taxa fora do consumo segue o IBGE. Humano (arthur): Arthur, conversa de 2026-12-30 (perguntas da onda): 'Fica com caça e pesca' e 'Fica em 41006'.
 - Decisão 2026-12-30_arthurwelle_fila-m-consumo#p075 MOVER **aceita** (41006 → 41004). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Palpite fácil da IA aceito em bloco pelo Arthur em 2026-12-30 (conversa: 'confere e aceita o resto', após conferir 16 casos, 15 iguais).
 - Decisão 2026-12-30_arthurwelle_fila-m-rendas#p04 MOVER **aceita** (41006 → 41001). IA: Mesma natureza, mesmo grupo dentro de 2008. Humano (arthur): Arthur, Fila M (artefato) e conversa de 2026-12-30 (famílias: PIS/FGTS em 47, auxílios em 44, benefícios em 45 com nota).
@@ -9994,6 +10000,7 @@ Células por ano: 1987: 9 · 1995: 14 · 2002: 15 · 2008: 19 · 2017: 13 · 202
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p69 MOVER **aceita** (41006 → 37006). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2026-12-31_arthurwelle_fila-m-4#p75 MOVER **aceita** (41006 → 41003). IA: Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M). Humano (arthur): Arthur, Fila M (artefato), 2026-12-31: veredicto registrado no artefato; conversa: 'Feita analise manual, verifique e faça onda'.
 - Decisão 2027-01-01_arthurwelle_fecha-sugestoes-form#p01 MANTER **aceita**. IA: Nada a mudar; a pendência fica aberta só por não ter sido ligada à onda que a aplicou. Humano (arthur): —
+- Decisão 2027-01-01_arthurwelle_outros-imoveis#p02 MOVER **aceita** (40005 → 41006). IA: Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005. Humano (arthur): —
 
 ### 42. Aumento_do_ativo
 

@@ -14592,23 +14592,23 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,41005,Previdencia privada,PREVIDENCIA PRIVADA ABERTA E FECHADA,48006,48,,,,,,
 2002,41005,Previdencia privada,PREVIDENCIA PRIVADA ABERTA OU FECHADA,48006,48,,,,,,
 2002,41005,Previdencia privada,TAXA DE INGRESSO (JOIA) DE PREVIDENCIA PRIVADA,48006,48,,,,,,
-2002,40005,Imoveis de uso ocasional,AGUA E ESGOTO (OUTROS IMOVEIS),48007,48,,,,,,
-2002,40005,Imoveis de uso ocasional,"ENERGIA ELETRICA, GAS, ETC.",48007,48,,,,,,
-2002,40005,Imoveis de uso ocasional,GAS DE BUJAO (OUTROS IMOVEIS),48007,48,,,,,,
-2002,40005,Imoveis de uso ocasional,GAS ENCANADO (OUTROS IMOVEIS),48007,48,,,,,,
-2002,40005,Imoveis de uso ocasional,LENHA (OUTROS IMOVEIS),48007,48,,,,,,
-2002,40005,Imoveis de uso ocasional,LUZ (OUTROS IMOVEIS),48007,48,,,,,,
-2002,40005,Imoveis de uso ocasional,SEGURO DE ACIDENTES PESSOAIS,48007,48,,,,,,
-2002,40005,Imoveis de uso ocasional,TELEFONE RESIDENCIAL (OUTROS IMOVEIS),48007,48,,,,,,
-2002,40005,Imoveis de uso ocasional,COLETA DE LIXO (OUTROS IMOVEIS),48008,48,,,,,,
-2002,40005,Imoveis de uso ocasional,PREVENCAO E EXTINCAO DE INCENDIO (OUTROS IMOVEIS),48008,48,,,,,,
-2002,40005,Imoveis de uso ocasional,SEGURO DE VIDA,48008,48,,,,,,
-2002,40005,Imoveis de uso ocasional,"TAXA (INCENDIO, LIXO, ETC.)",48008,48,,,,,,
-2002,40005,Imoveis de uso ocasional,TAXA DE INSTALACAO DE HIDROMETRO (OUTROS IMOVEIS),48008,48,,,,,,
-2002,40005,Imoveis de uso ocasional,TAXA DE INSTALACAO DE RELOGIO DE AGUA (OUTROS IMOVEIS),48008,48,,,,,,
-2002,40005,Imoveis de uso ocasional,TAXA DE LIXO (OUTROS IMOVEIS),48008,48,,,,,,
-2002,40005,Imoveis de uso ocasional,TAXA DE MELHORAMENTOS (OUTROS IMOVEIS),48008,48,,,,,,
-2002,40005,Imoveis de uso ocasional,TAXA DE SEGURANCA (OUTROS IMOVEIS),48008,48,,,,,,
+2002,41006,Outras despesas,AGUA E ESGOTO (OUTROS IMOVEIS),48007,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,"ENERGIA ELETRICA, GAS, ETC.",48007,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,GAS DE BUJAO (OUTROS IMOVEIS),48007,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,GAS ENCANADO (OUTROS IMOVEIS),48007,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,LENHA (OUTROS IMOVEIS),48007,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,LUZ (OUTROS IMOVEIS),48007,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,SEGURO DE ACIDENTES PESSOAIS,48007,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,TELEFONE RESIDENCIAL (OUTROS IMOVEIS),48007,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,COLETA DE LIXO (OUTROS IMOVEIS),48008,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,PREVENCAO E EXTINCAO DE INCENDIO (OUTROS IMOVEIS),48008,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,SEGURO DE VIDA,48008,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,"TAXA (INCENDIO, LIXO, ETC.)",48008,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,TAXA DE INSTALACAO DE HIDROMETRO (OUTROS IMOVEIS),48008,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,TAXA DE INSTALACAO DE RELOGIO DE AGUA (OUTROS IMOVEIS),48008,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,TAXA DE LIXO (OUTROS IMOVEIS),48008,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,TAXA DE MELHORAMENTOS (OUTROS IMOVEIS),48008,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
+2002,41006,Outras despesas,TAXA DE SEGURANCA (OUTROS IMOVEIS),48008,48,2027-01-01_arthurwelle_outros-imoveis#p02,2027-01-01_arthurwelle_outros-imoveis,Seguro de vida e de acidentes pessoais estão em 41006 nas outras edições; em 2002 entravam no consumo como 40005.,MOVER,2027-01-01,40005
 2002,42003,Outros investimentos,AQUISICAO DE TITULO DE CLUBE,48010,48,2026-12-31_arthurwelle_fila-m-4#p77,2026-12-31_arthurwelle_fila-m-4,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,40005
 2002,42003,Outros investimentos,AQUISICAO DE TITULO DE CLUBE (OUTROS IMOVEIS),48010,48,2026-12-31_arthurwelle_fila-m-4#p77,2026-12-31_arthurwelle_fila-m-4,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,40005
 2002,42003,Outros investimentos,CADEIRA CATIVA (VALOR UNICO OU PARCELAS) (OUTROS IMOVEIS),48010,48,2026-12-31_arthurwelle_fila-m-4#p77,2026-12-31_arthurwelle_fila-m-4,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,40005
