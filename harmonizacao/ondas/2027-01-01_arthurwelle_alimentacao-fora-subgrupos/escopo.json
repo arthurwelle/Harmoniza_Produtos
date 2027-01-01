@@ -1,0 +1,15 @@
+{
+  "onda": "2027-01-01_arthurwelle_alimentacao-fora-subgrupos",
+  "autor": "arthurwelle",
+  "tipo": "balde",
+  "grupos": [
+    "16201",
+    "16202"
+  ],
+  "celulas": [],
+  "pendencias": [
+    "2026-11-21_arthurwelle#q1"
+  ],
+  "aberta_em": "2027-01-01",
+  "fechada_em": "2027-01-01T19:09:52Z"
+}
