@@ -14,7 +14,7 @@ Os códigos de 1995 e 2008 já estão no de-para. Este script acrescenta os de 2
 (tipo ATRIBUIR). Descri_Item = descrição da renda descontada + o tipo de dedução, no padrão do cadastro de 2008.
 
 Entrada: combinacoes_<ano>.csv (Codigo = renda descontada, Tipo, n linhas, v valor mensal sem peso, novo = código
-da dedução), extraídas de POF<ano>/GZ/Despesas_POF_<ano>.gz antes da recodificação. O script confere que nenhum código
+da dedução), extraídas de POF<ano>/GZ/Despesas_POF_<ano>.parquet antes da recodificação. O script confere que nenhum código
 novo existe no de-para. Recusa rodar se algum já existir.
 
 Rodar da raiz do repositório:  python harmonizacao/fonte/deducoes/entrada_deducoes.py

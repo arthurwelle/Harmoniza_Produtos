@@ -33,8 +33,8 @@ FORMA = {"2002": {5: "doação", 6: "retirada do negócio", 7: "troca", 8: "prod
 
 
 def achar(ano, tipo):
-    """Arranjo do site (POF{ano}/GZ/Despesas_POF_{ano}.gz) ou o de arquivos soltos (POF{ano}__GZ__Despesas_POF_{ano}.gz)."""
-    cands = {"desp": [POF / f"POF{ano}" / "GZ" / f"Despesas_POF_{ano}.gz", POF / f"POF{ano}__GZ__Despesas_POF_{ano}.gz",
+    """Arranjo do site (POF{ano}/GZ/Despesas_POF_{ano}.parquet ou .gz) ou o de arquivos soltos (POF{ano}__GZ__Despesas_POF_{ano}.gz)."""
+    cands = {"desp": [POF / f"POF{ano}" / "GZ" / f"Despesas_POF_{ano}.parquet", POF / f"POF{ano}" / "GZ" / f"Despesas_POF_{ano}.gz", POF / f"POF{ano}__GZ__Despesas_POF_{ano}.gz",
                       POF / "POF2024_2025_IBGE" / "harmonizado" / "Despesas_POF_2024.gz"],
              "mor": [POF / f"POF{ano}" / "RDS" / "MORADORES_H.RDS", POF / f"POF{ano}__RDS__MORADORES_H.RDS",
                      POF / "POF2024_2025_IBGE" / "harmonizado" / "MORADORES_H_2024.csv.gz"]}[tipo]
@@ -52,7 +52,8 @@ NOME = CONS.nome.to_dict(); N1 = CONS.nivel1.to_dict()
 L1, L2, L3 = [], [], {}
 for a in ANOS:
     mo = pd.read_csv(achar(a, "mor"), usecols=lambda c: c in ("id_uc", "PESO_FINAL"), low_memory=False).drop_duplicates("id_uc").set_index("id_uc").PESO_FINAL
-    d = pd.read_csv(achar(a, "desp"), usecols=["Codigo", "id_uc", "Tipo", "FormaAquis", "Valor_Mensal"], dtype={"Codigo": str})
+    fd, cd = achar(a, "desp"), ["Codigo", "id_uc", "Tipo", "FormaAquis", "Valor_Mensal"]
+    d = pd.read_parquet(fd, columns=cd).astype({"Codigo": str}) if fd.suffix == ".parquet" else pd.read_csv(fd, usecols=cd, dtype={"Codigo": str})
     d = d[~(d.Tipo.eq("INSS") | d.Tipo.fillna("").str.startswith("Deduc"))]
     d["c"] = d.Codigo.str.lstrip("0"); mp = dep[dep.Ano == a].drop_duplicates("c").set_index("c")
     d["g"] = d.c.map(mp.Cod_harmo); d["desc"] = d.c.map(mp.Descri_Item)

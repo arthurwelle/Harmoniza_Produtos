@@ -34,7 +34,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 POF = Path(sys.argv[1] if len(sys.argv) > 1 else "C:/Users/arthur/Desktop/POF")
 ANOS = ["1987", "1995", "2002", "2008", "2017", "2024"]
 EDICAO = {"1987": "1987-1988", "1995": "1995-1996", "2002": "2002-2003", "2008": "2008-2009", "2017": "2017-2018", "2024": "2024-2025"}
-DESPESAS = {a: POF / f"POF{a}" / "GZ" / f"Despesas_POF_{a}.gz" for a in ANOS}
+DESPESAS = {a: POF / f"POF{a}" / "GZ" / f"Despesas_POF_{a}.parquet" for a in ANOS}
 # IPCA (número-índice, dez/1993 = 100) do mês de referência de cada edição; fonte: IBGE, série 433
 # (mesmos meses de referência que pofanalise::pof_deflacionar). 1987 está em cruzados: sem deflator.
 # 2024-2025: referência maio de 2025 (mês em que o DEFLATOR dos microdados vale 1; IPCA mai/2025, SIDRA t.1737).
@@ -124,7 +124,8 @@ def main():
         u = ucs(a)
         cols = ["Codigo", "id_uc", "Valor_Mensal"] + (["Tipo"] if a != "1987" else []) + \
             (["FormaAquis"] if a in NAO_MON else [])
-        d = pd.read_csv(DESPESAS[a], usecols=cols, dtype={"Codigo": str})
+        d = pd.read_parquet(DESPESAS[a], columns=cols)
+        d["Codigo"] = d.Codigo.astype(str)
         d["g"] = d.Codigo.str.lstrip("0").map(mapa[a])
         d["mon"] = True
         if a in NAO_MON:

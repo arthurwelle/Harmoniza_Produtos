@@ -65,7 +65,7 @@ n_fam = pd.read_csv(P24 / "RDS/MORADORES_H.RDS", usecols=["V0306", "Peso"])
 n_fam = n_fam.loc[n_fam.V0306 == 1, "Peso"].sum()
 
 def resumo(arq, cols, tipo_col="Tipo"):
-    d = pd.read_csv(arq, usecols=cols, compression="gzip")
+    d = pd.read_parquet(arq, columns=cols)
     d["vp"] = d["Valor_Mensal"].fillna(0) * d["PESO_FINAL"]
     if tipo_col not in d:
         d[tipo_col] = "Renda"
@@ -75,9 +75,9 @@ def resumo(arq, cols, tipo_col="Tipo"):
     g["valor_uc"] /= n_fam
     return g
 
-dsp = resumo(P24 / "GZ/Despesas_POF_2024.gz",
+dsp = resumo(P24 / "GZ/Despesas_POF_2024.parquet",
              ["Codigo", "Tipo", "Valor_Mensal", "PESO_FINAL", "Quadro_POF"])
-rnd = resumo(P24 / "GZ/Rendas_POF_2024.gz",
+rnd = resumo(P24 / "GZ/Rendas_POF_2024.parquet",
              ["Codigo", "Valor_Mensal", "PESO_FINAL", "Quadro_POF"])
 rnd["tipos"] = "Renda"
 idx = dsp.index.union(rnd.index)
@@ -134,9 +134,9 @@ c17 = c17.join(t17)
 m17 = pd.read_csv(P17 / "RDS/MORADORES_H.RDS", usecols=["id_uc", "V0306", "PESO_FINAL"])
 peso17 = m17.drop_duplicates("id_uc").set_index("id_uc")["PESO_FINAL"]
 nf17 = m17.loc[m17.V0306 == 1, "PESO_FINAL"].sum()
-for arq, col in [("Despesas_POF_2017.gz", "valor_despesa17"), ("Rendas_POF_2017.gz", "valor_renda17")]:
+for arq, col in [("Despesas_POF_2017.parquet", "valor_despesa17"), ("Rendas_POF_2017.parquet", "valor_renda17")]:
     cols = ["Codigo", "Valor_Mensal"] + (["id_uc", "in_total_IBGE"] if arq.startswith("Desp") else ["id_pes", "Tipo"])
-    d = pd.read_csv(P17 / "GZ" / arq, usecols=cols, compression="gzip")
+    d = pd.read_parquet(P17 / "GZ" / arq, columns=cols)
     if "Tipo" in d:  # só as linhas antigas: sem renda não monetária (ADR 0025)
         d = d[d.pop("Tipo").isin(["Renda_Monetaria", "Fora_Rendimento"])]
     if "in_total_IBGE" in d:  # sem serviços não monetários (fora do total IBGE)
