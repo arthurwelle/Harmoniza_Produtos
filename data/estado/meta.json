@@ -1,10 +1,10 @@
 {
   "gerado_em": "2027-01-01",
-  "commit": "b027e97 2027-01-01 onda 2027-01-01_arthurwelle_alimentacao-fora-subgrupos: alimentação fora em seis subgrupos",
+  "commit": "c1fa929 2027-01-01 onda 2027-01-01_arthurwelle_outros-imoveis: seguros de 2002 fora do consumo",
   "folhas": 357,
   "produtos": 53969,
   "celulas": 25894,
-  "decisoes_aplicadas": 8993,
+  "decisoes_aplicadas": 8995,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -349,6 +349,11 @@
     {
       "onda": "2027-01-01_arthurwelle_limpa-outras-recreacoes",
       "tipo": "familia",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2027-01-01_arthurwelle_outros-imoveis",
+      "tipo": "pendencia",
       "autor": "arthurwelle"
     },
     {
