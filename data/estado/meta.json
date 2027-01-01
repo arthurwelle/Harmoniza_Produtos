@@ -1,7 +1,7 @@
 {
   "gerado_em": "2027-01-01",
-  "commit": "5ee864d 2027-01-01 valores: propagação da onda limpa-outras-recreacoes",
-  "folhas": 351,
+  "commit": "b027e97 2027-01-01 onda 2027-01-01_arthurwelle_alimentacao-fora-subgrupos: alimentação fora em seis subgrupos",
+  "folhas": 357,
   "produtos": 53969,
   "celulas": 25894,
   "decisoes_aplicadas": 8993,
@@ -329,6 +329,11 @@
     {
       "onda": "2027-01-01_arthurwelle_agregado-por-quadro",
       "tipo": "pendencia",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2027-01-01_arthurwelle_alimentacao-fora-subgrupos",
+      "tipo": "balde",
       "autor": "arthurwelle"
     },
     {

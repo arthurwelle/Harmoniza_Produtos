@@ -1,0 +1,16 @@
+padrao,conceito,nota
+^agregado,agregado,AGREGADO do quadro (ADR 0026)
+^despesas? (com|de) alimentacao,cabecalho,título do quadro
+taxa de entrega,entrega,serviço de entrega
+alimentacao (escolar|na escola)|merenda|da escola|em escola|lanche escolar|escolar,escolar,16202 Alimentação escolar
+"^lanche|cafe da (manha|tarde)|cafe tipo colonial|cafe com pao|^cafe e |^(acaraje|batata frita|bolacha|biscoito|bolo|porcao|salgado|sanduiche)[ ,].*\be (refrigerante|suco|cerveja|refresco|vitamina)|bebidas e aperitivo|cerveja e porcao",salgado,combo (IBGE 2.5 / 205)
+almoco|jantar|refeic|prato feito|marmit|quentinha|bandej|rodizio|buffet|churrasco e bebidas|^caldo (de carne|de feijao|de mocoto|de qualquer|de carur|carne)|^caldos|caldo verde|^sopa|tacaca|vatapa|\bangu\b|caruru|arroz com carne|massa light,refeicao,refeição (IBGE 2.1 / 201; caldo e sopa: 2008 2.4 e 2017 201)
+cervej|chop|vinho|cachac|aguardente|pinga|caipirinha|whisk|vodk|vodic|conhaque|licor|\brum\b|catuaba|quentao|champagne|batida|coquetel|gin tonica|alcoolic,alcoolica,bebida alcoólica (IBGE 2.6 / 206)
+torrada com queijo|pao de queijo|rosca salgada|pipoca salgada|tapioca salgada|salsichao|tuberculo|inhame|batata doce,salgado,petiscos que o IBGE põe em 2.3 (2008:24037)
+^pao|^torrada|^rosca|^broa|casarola|cacarola|^biscoito|^bolacha,outros,pão e panificado (IBGE 2.9 / 208)
+amendoi[mn] salgado$,salgado,
+algodao|doce|cocada|brigadeiro|\bbala\b|chiclete|pirulito|chocolate em barra|bombom|kinder|ovo de pascoa|sorvete|picole|sacole|dindim|geladinho|milk shake|pudim|gelatina|geleia|manjar|maria mole|bomba de|\bbolo\b|sonho|rapadura|pipoca|leite condensado|churro|canjica|curau|mungunza|mugunza|pamonha|mingau|tapioca|sucrilhos|barra de cereais?( doce| diet|$)|barra de proteina|adocante|sobremesa|salada de frutas|acai,outros,doces e sobremesas (IBGE 2.9 / 208)
+sanduich|hamburg|burguer|cachorro quente|misto|bauru|americano|chees|eggs|salgad|pastel|coxinha|esfi|empada|kibe|quibe|acaraje|abara|tira.gosto|porcao|pizza|bolinho|enroladinho|croquete|ri[sz]ole|churrasquinho|espetinho|caranguejo|siri|batata frita|queijo|requeijao|polenguinho|frios|salam|mortadela|milhopan|chips|ovo cozido|peixe|carne|castanha|crepe|lasanha|lazanha|caneloni|complemento alimentar|milho (assado|cozido)|espiga|cuzcuz salgado|batata doce,salgado,sanduíches e salgados (IBGE 2.3 / 203)
+cafezinho|^cafe|capuc+ino|expresso|cafe com|^leite$|^leite (de vaca|de cabra|organico)|leite de vaca|chocolate (diet |dietetico |light )?preparado|achocolatado|toddynho|chocolatado|^outro cafe|^outro leite|cafe c ,cafe_leite,café e leite (IBGE 2.2 / 202)
+refrigerante|coca|pepsi|guarana|guaravita|tubaina|fanta|sukita|crush|mirinda|soda|sprit|gasosa|tonica|agua|h2o|suco|refresco|vitamina|cajuina|caldo de cana|isotonic|gatorade|marathon|sportade|energetic|red bull|flash power|flying horse|taffman|\bcha\b|mate|chimarrao|terere|ice tea|shake|gemada|yakult|bebida|leite de soja|mamy|aloa|bidu|goianinha|\bjao\b|minuano|real light|xodo|grapette|\bpop\b|flatelly|paraguai|nibis,bebida_nao_alcoolica,bebida não alcoólica (IBGE 2.4 / 204)
+.,outros,frutas biscoitos laticínios e o resto (IBGE 2.9 / 208)

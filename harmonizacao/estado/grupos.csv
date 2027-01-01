@@ -236,8 +236,14 @@ Cod_harmo,nome,nivel1,nivel2,status,criado_em,extinto_em,substituido_por,nome_or
 16111,Palmito em conserva,16. Outros produtos,16.1 Outros produtos,ativo,base,,,Palmito em conserva
 16112,Cogumelo em conserva,16. Outros produtos,16.1 Outros produtos,ativo,base,,,Cogumelo em conserva
 16113,Carne vegetal e proteína de soja,16. Outros produtos,16.1 Outros produtos,ativo,2026-12-28_arthurwelle_fila-revisao,,,
-16201,Alimentação fora do domicílio,16. Outros produtos,16.2 Alimentação fora do domicílio,ativo,2026-10-16_claude-v4_comida-fora-de-casa,,,
+16201,Alimentação fora do domicílio,16. Outros produtos,16.2 Alimentação fora do domicílio,extinto,2026-10-16_claude-v4_comida-fora-de-casa,2027-01-01_arthurwelle_alimentacao-fora-subgrupos,16208,
 16202,Alimentação escolar,16. Outros produtos,16.2 Alimentação fora do domicílio,ativo,2026-12-29_arthurwelle_alimentacao-escolar,,,
+16203,"Refeições (almoço e jantar, caldos e sopas)",16. Outros produtos,16.2 Alimentação fora do domicílio,ativo,2027-01-01_arthurwelle_alimentacao-fora-subgrupos,,,
+16204,"Café, leite e chocolate",16. Outros produtos,16.2 Alimentação fora do domicílio,ativo,2027-01-01_arthurwelle_alimentacao-fora-subgrupos,,,
+16205,"Sanduíches, salgados e lanches",16. Outros produtos,16.2 Alimentação fora do domicílio,ativo,2027-01-01_arthurwelle_alimentacao-fora-subgrupos,,,
+16206,"Refrigerantes, sucos e outras bebidas não alcoólicas",16. Outros produtos,16.2 Alimentação fora do domicílio,ativo,2027-01-01_arthurwelle_alimentacao-fora-subgrupos,,,
+16207,"Cervejas, chopes e outras bebidas alcoólicas",16. Outros produtos,16.2 Alimentação fora do domicílio,ativo,2027-01-01_arthurwelle_alimentacao-fora-subgrupos,,,
+16208,"Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",16. Outros produtos,16.2 Alimentação fora do domicílio,ativo,2027-01-01_arthurwelle_alimentacao-fora-subgrupos,,,
 31001,Aluguel,31. Servicos_e_taxas,Servicos_e_taxas,ativo,base,,,Aluguel
 31002,Energia eletrica,31. Servicos_e_taxas,Servicos_e_taxas,ativo,base,,,Energia_eletrica
 31003,Telefonia e internet,31. Servicos_e_taxas,Servicos_e_taxas,ativo,base,,,Telefonia

@@ -1415,18 +1415,48 @@ g:16113,g,16113 Carne vegetal e proteína de soja,2002,0.0005,0.0,87.96,0.0,0.0,
 g:16113,g,16113 Carne vegetal e proteína de soja,2008,0.0034,31.23,0.0,0.0,0.0,23.08,0.0,0.0,0,vermelho
 g:16113,g,16113 Carne vegetal e proteína de soja,2017,0.0006,50.8,0.0,0.0,0.0,23.08,0.0,0.0,0,vermelho
 g:16113,g,16113 Carne vegetal e proteína de soja,2024,0.0039,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:16201,g,16201 Alimentação fora do domicílio,1987,4.2925,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:16201,g,16201 Alimentação fora do domicílio,1995,4.8964,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:16201,g,16201 Alimentação fora do domicílio,2002,5.3896,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:16201,g,16201 Alimentação fora do domicílio,2008,6.5003,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:16201,g,16201 Alimentação fora do domicílio,2017,4.8913,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-g:16201,g,16201 Alimentação fora do domicílio,2024,6.1628,0.0,0.0,0.0,0.02,0.0,0.54,0.0,0,azul
 g:16202,g,16202 Alimentação escolar,1987,0.0007,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16202,g,16202 Alimentação escolar,1995,0.0004,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16202,g,16202 Alimentação escolar,2002,0.0149,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16202,g,16202 Alimentação escolar,2008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,azul
 g:16202,g,16202 Alimentação escolar,2017,0.0085,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:16202,g,16202 Alimentação escolar,2024,0.0157,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16203,g,"16203 Refeições (almoço e jantar, caldos e sopas)",1987,1.8254,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16203,g,"16203 Refeições (almoço e jantar, caldos e sopas)",1995,2.5556,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16203,g,"16203 Refeições (almoço e jantar, caldos e sopas)",2002,2.9383,0.0,0.51,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16203,g,"16203 Refeições (almoço e jantar, caldos e sopas)",2008,4.4632,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16203,g,"16203 Refeições (almoço e jantar, caldos e sopas)",2017,3.46,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16203,g,"16203 Refeições (almoço e jantar, caldos e sopas)",2024,4.1857,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16204,g,"16204 Café, leite e chocolate",1987,0.1611,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16204,g,"16204 Café, leite e chocolate",1995,0.0969,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16204,g,"16204 Café, leite e chocolate",2002,0.1267,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16204,g,"16204 Café, leite e chocolate",2008,0.0921,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16204,g,"16204 Café, leite e chocolate",2017,0.0718,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16204,g,"16204 Café, leite e chocolate",2024,0.0823,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16205,g,"16205 Sanduíches, salgados e lanches",1987,0.7231,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16205,g,"16205 Sanduíches, salgados e lanches",1995,0.8987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16205,g,"16205 Sanduíches, salgados e lanches",2002,0.8028,39.6,0.91,0.0,0.0,50.6,0.0,0.0,0,vermelho
+g:16205,g,"16205 Sanduíches, salgados e lanches",2008,1.0417,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16205,g,"16205 Sanduíches, salgados e lanches",2017,0.7959,0.0,0.0,0.0,0.0,7.53,0.0,0.0,0,azul
+g:16205,g,"16205 Sanduíches, salgados e lanches",2024,1.1321,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",1987,0.4086,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",1995,0.3926,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",2002,0.5431,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",2008,0.314,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",2017,0.1464,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16206,g,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas",2024,0.214,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",1987,0.7538,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",1995,0.6631,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",2002,0.6288,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",2008,0.3763,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",2017,0.2437,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16207,g,"16207 Cervejas, chopes e outras bebidas alcoólicas",2024,0.2527,0.0,0.0,0.0,0.6,0.0,0.0,0.0,0,azul
+g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",1987,0.4159,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",1995,0.2968,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",2002,0.3568,8.22,9.59,0.0,0.0,6.45,0.0,0.0,0,vermelho
+g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",2008,0.2539,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",2017,0.1898,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+g:16208,g,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",2024,0.326,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 g:31001,g,31001 Aluguel,1987,3.2628,0.0,0.0,0.0,0.0,0.0,0.0,85.7,0,azul
 g:31001,g,31001 Aluguel,1995,5.3609,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0,azul
 g:31001,g,31001 Aluguel,2002,2.6357,0.0,0.0,0.0,0.0,0.0,0.0,94.4,0,azul
@@ -2129,12 +2159,12 @@ n1:15. Bebidas e infusões,n1,15. Bebidas e infusões,2002,1.3272,0.0,0.01,0.0,0
 n1:15. Bebidas e infusões,n1,15. Bebidas e infusões,2008,1.2917,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:15. Bebidas e infusões,n1,15. Bebidas e infusões,2017,1.351,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:15. Bebidas e infusões,n1,15. Bebidas e infusões,2024,1.7496,0.0,0.0,0.09,0.0,0.0,0.4,0.0,0,azul
-n1:16. Outros produtos,n1,16. Outros produtos,1987,4.9048,2.19,0.11,0.0,0.0,1.91,0.0,0.0,0,amarelo
-n1:16. Outros produtos,n1,16. Outros produtos,1995,5.4252,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n1:16. Outros produtos,n1,16. Outros produtos,2002,6.4761,0.3,0.12,0.0,0.0,3.33,0.0,0.0,0,azul
-n1:16. Outros produtos,n1,16. Outros produtos,2008,7.8366,0.08,0.0,0.0,0.0,1.44,0.0,0.0,0,azul
-n1:16. Outros produtos,n1,16. Outros produtos,2017,6.5896,0.09,0.0,0.0,0.0,1.56,0.0,0.0,0,azul
-n1:16. Outros produtos,n1,16. Outros produtos,2024,6.988,0.0,0.0,0.0,0.02,0.0,0.27,0.0,0,azul
+n1:16. Outros produtos,n1,16. Outros produtos,1987,4.9001,2.19,0.11,0.0,0.0,1.91,0.0,0.0,0,amarelo
+n1:16. Outros produtos,n1,16. Outros produtos,1995,5.4326,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n1:16. Outros produtos,n1,16. Outros produtos,2002,6.4831,0.3,0.12,0.0,0.0,3.33,0.0,0.0,0,azul
+n1:16. Outros produtos,n1,16. Outros produtos,2008,7.8775,0.08,0.0,0.0,0.0,1.44,0.0,0.0,0,azul
+n1:16. Outros produtos,n1,16. Outros produtos,2017,6.6057,0.09,0.0,0.0,0.0,1.56,0.0,0.0,0,azul
+n1:16. Outros produtos,n1,16. Outros produtos,2024,7.0179,0.0,0.0,0.0,0.02,0.0,0.0,0.0,0,azul
 n1:2. Hortaliças,n1,2. Hortaliças,1987,1.0141,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:2. Hortaliças,n1,2. Hortaliças,1995,0.8535,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n1:2. Hortaliças,n1,2. Hortaliças,2002,0.7246,0.53,0.0,0.0,0.0,1.26,0.0,0.0,0,azul
@@ -2405,12 +2435,12 @@ n2:16. Outros produtos|16.1 Outros produtos,n2,16.1 Outros produtos,2002,1.0717,
 n2:16. Outros produtos|16.1 Outros produtos,n2,16.1 Outros produtos,2008,1.3362,0.45,0.0,0.0,0.0,3.16,0.0,0.0,0,azul
 n2:16. Outros produtos|16.1 Outros produtos,n2,16.1 Outros produtos,2017,1.6897,0.37,0.0,0.0,0.0,2.84,0.0,0.0,0,azul
 n2:16. Outros produtos|16.1 Outros produtos,n2,16.1 Outros produtos,2024,0.8095,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,1987,4.2932,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,1995,4.8968,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2002,5.4045,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2008,6.5003,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2017,4.8998,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
-n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2024,6.1785,0.0,0.0,0.0,0.02,0.0,0.54,0.0,0,azul
+n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,1987,4.2886,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,1995,4.9042,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2002,5.4115,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2008,6.5412,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2017,4.916,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
+n2:16. Outros produtos|16.2 Alimentação fora do domicílio,n2,16.2 Alimentação fora do domicílio,2024,6.2084,0.0,0.0,0.0,0.02,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.1 Hortaliças folhosas e florais,n2,2.1 Hortaliças folhosas e florais,1987,0.1846,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.1 Hortaliças folhosas e florais,n2,2.1 Hortaliças folhosas e florais,1995,0.1608,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,azul
 n2:2. Hortaliças|2.1 Hortaliças folhosas e florais,n2,2.1 Hortaliças folhosas e florais,2002,0.1455,2.63,0.0,0.0,0.0,3.65,0.0,0.0,0,amarelo

@@ -53,6 +53,8 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2002:12015,31007,M,0.0,31005,gas,INSTALACAO DE CENTRAL DE GAS (TAXA) / TAXA DE INSTALACAO DE CENTRAL DE GAS / TAXA DE INSTALACAO DE MEDIDOR DE GAS
 2002:12017,31007,E,0.0,31006,taxa_agua;agua_esgoto,TAXA DE UTILIZACAO E MANUTENCAO DE BOMBA DE AGUA / UTILIZACAO E MANUTENCAO DE BOMBA DE AGUA (TAXA)
 2002:16049,32004,E,0.00956476,32003,~ar compressor;~cortador grama;~debulhador;~agricola maquina pequeno porte;~cana moenda;~motosserra;~picadeira;~agrotoxico pulverizador;~raladora;~animal tosadeira;~trituradora,COMPRESSOR DE AR / CORTADOR DE GRAMA / DEBULHADOR / MAQUINAS AGRICOLAS DE PEQUENO PORTE / MOENDA DE CANA / MOTOSSERRA / PICADEIRA / PULVERIZADOR DE AGROTOXICO /
+2002:24003,16208,E,0.029336560000000005,16205,~fora:manteiga pao;~fora:pao queijo;~fora:doce pao,PAO COM MANTEIGA / PAO COM OU SEM MANTEIGA / PAO DE QUEIJO / PAO DOCE
+2002:24043,16205,E,0.31790484,16203;16208,~fora:acaraje;~fora:algodao doce;~fora:angu baiana;~fora:arroz doce;~fora:arroz carne feijao legume outro;~fora:barra cereal;~fora:batata frita;~fora:bolinho camarao carne salgado;~fora:bolinho doce;~fora:caranguejo;~fora:carne porcao;~fora:caju castanha saquinho;~fora:churrasquinho espetinho;~fora:alimentar complemento;~fora:coxinha;~fora:crepe;~fora:croquete;~fora:empada;~fora:enroladinho;~fora:esfirra;~fora:carne espetinho;~fora:frio salgadinho;~fora:chip milhopan;~fora:cozido ovo;~fora:pastel;~fora:assado peixe;~fora:frito peixe;~fora:pedaco pizza;~fora:queijo;~fora:quibe;~fora:requeijao;~fora:rizole;~fora:salame;~fora:salaminho;~fora:salgadinho;~fora:milho salgadinho;~fora:pacote salgadinho;~fora:qualquer sopa;~fora:sucrilho;~fora:gosto tira;~fora:salgada torta,"ACARAJE / ALGODAO-DOCE / ANGU A BAIANA / ARROZ - DOCE / ARROZ COM CARNE/FEIJAO/LEGUMES/OUTROS / BARRA DE CEREAL / BATATA FRITA / BOLINHO SALGADO (CARNE,CAMARAO,"
 2002:28005,38009,E,0.16274103999999998,38010,clube_mensalidade;aluguel_midia,ASSOCIACAO RECREATIVA (MENSALIDADE E TAXA) / CLUBE ( MENSALIDADE E TAXA ) / CLUBE (MENSALIDADE E TAXA) / VIDEOCLUBE (TAXA)
 2002:28048,38010,M,0.00130185,38005,suprimento_informatica,DISQUETE PARA COMPUTADOR
 2002:29012,36001,E,0.06921045,36010,anticoncepcional;preservativo,ANTICONCEPCIONAL / PRESERVATIVO FEMININO
@@ -202,6 +204,7 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2017:12034,31007,M,0.0,31005,gas,TAXA DE INSTALACAO DE GAS
 2017:16017,32003,E,0.00339904,32004,~debulhador;~agricola maquina pequeno porte;~cana moenda;~picadeira;~agrotoxico pulverizador;~raladora;~trituradora,DEBULHADOR / MAQUINAS AGRICOLAS DE PEQUENO PORTE / MOENDA DE CANA / PICADEIRA / PULVERIZADOR DE AGROTOXICO / RALADORA / TRITURADORA
 2017:17042,32003,E,0.042488,38009,~colchao;camping_artigo;~colchonete,COLCHAO / COLCHAO INFLAVEL / COLCHONETE
+2017:24089,16205,E,0.0,16208,~fora:light pao queijo;~fora:fatia light pizza;~fora:light porcao queijo;~fora:light polenguinho queijo;~fora:light rosca salgada;~fora:gosto light salgado tira;~fora:light salgada torta,PAO DE QUEIJO LIGHT / PIZZA EM FATIA LIGHT / PORCAO DE QUEIJO LIGHT / QUEIJO POLENGUINHO LIGHT / ROSCA SALGADA LIGHT / SALGADO OU TIRA GOSTO LIGHT / TORTA SALGA
 2017:28037,38010,M,0.0,38005,suprimento_informatica,DISQUETE PARA COMPUTADOR
 2017:29031,36009,E,0.01704183,36011,apoio_terapeutico;massagem_estetica,BOLSA DE AGUA QUENTE / BOLSA TERMICA PARA COMPRESSA / BOMBA PARA HIGIENE NASAL / BOMBA PARA INALACAO / EQUIPAMENTO DE MASSAGEM / MATERIAL PARA APOIO TERAPEUTICO
 2017:29036,36010,E,0.0072734600000000016,36001,preservativo;anticoncepcional,CAMISINHA (PRESERVATIVO MASCULINO) / DIU / LUBRIFICANTE INTIMO / PRESERVATIVO E LUBRIFICANTE INTIMO / PRESERVATIVO FEMININO / PRESERVATIVO MASCULINO
@@ -254,8 +257,7 @@ cel,grupo,tipo,valor,outros,conceitos,itens
 2024:201009,31007,M,0.0,31002,energia_eletrica,AGREGADO (ENERGIA ELETRICA E AGUA E ESGOTO)
 2024:208014,31007,M,0.0,31005,gas,TAXA DE INSTALACAO DE GAS
 2024:380134,06104,M,0.00016230000000000001,06102,~manteiga pao,PAO COM MANTEIGA
-2024:389031,15104,M,0.00153681,16201,~16201:alcoolica bebida outra,OUTRA BEBIDA ALCOOLICA
-2024:402144,16201,M,0.0,15209,~16201:alcoolica bebida nao outra,OUTRA BEBIDA NAO ALCOOLICA
+2024:389031,15104,M,0.00153681,16207,~16208:alcoolica bebida outra,OUTRA BEBIDA ALCOOLICA
 2024:407095,38006,M,0.0,38008,evento_esportivo,TRIATLO (INGRESSO)
 2024:407096,38006,M,0.0,38008,evento_esportivo,HOQUEI (INGRESSO)
 2024:407098,38006,M,0.0,38008,evento_esportivo,GOLFE (INGRESSO)

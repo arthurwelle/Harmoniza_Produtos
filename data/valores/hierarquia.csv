@@ -235,8 +235,13 @@ Cod_harmo,nome,n1,h0,h1,h2,h3,h4,h5
 16111,Palmito em conserva,16,Despesas de consumo,Alimentação,No domicílio,Outros produtos,,16111 Palmito em conserva
 16112,Cogumelo em conserva,16,Despesas de consumo,Alimentação,No domicílio,Outros produtos,,16112 Cogumelo em conserva
 16113,Carne vegetal e proteína de soja,16,Despesas de consumo,Alimentação,No domicílio,Outros produtos,,16113 Carne vegetal e proteína de soja
-16201,Alimentação fora do domicílio,16,Despesas de consumo,Alimentação,Fora do domicílio,,,16201 Alimentação fora do domicílio
 16202,Alimentação escolar,16,Despesas de consumo,Alimentação,Fora do domicílio,,,16202 Alimentação escolar
+16203,"Refeições (almoço e jantar, caldos e sopas)",16,Despesas de consumo,Alimentação,Fora do domicílio,,,"16203 Refeições (almoço e jantar, caldos e sopas)"
+16204,"Café, leite e chocolate",16,Despesas de consumo,Alimentação,Fora do domicílio,,,"16204 Café, leite e chocolate"
+16205,"Sanduíches, salgados e lanches",16,Despesas de consumo,Alimentação,Fora do domicílio,,,"16205 Sanduíches, salgados e lanches"
+16206,"Refrigerantes, sucos e outras bebidas não alcoólicas",16,Despesas de consumo,Alimentação,Fora do domicílio,,,"16206 Refrigerantes, sucos e outras bebidas não alcoólicas"
+16207,"Cervejas, chopes e outras bebidas alcoólicas",16,Despesas de consumo,Alimentação,Fora do domicílio,,,"16207 Cervejas, chopes e outras bebidas alcoólicas"
+16208,"Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)",16,Despesas de consumo,Alimentação,Fora do domicílio,,,"16208 Outros alimentos fora do domicílio (doces, pães, frutas, biscoitos)"
 31001,Aluguel,31,Despesas de consumo,Habitação,,,,31001 Aluguel
 31002,Energia eletrica,31,Despesas de consumo,Habitação,,,,31002 Energia eletrica
 31003,Telefonia e internet,31,Despesas de consumo,Habitação,,,,31003 Telefonia e internet
