@@ -239,11 +239,11 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 16201,16. Outros produtos,16.2 Alimentação fora do domicílio,Alimentação fora do domicílio,ativo,1533,587,6,,,food
 16202,16. Outros produtos,16.2 Alimentação fora do domicílio,Alimentação escolar,ativo,27,16,6,,,food
 31001,31. Servicos_e_taxas,Servicos_e_taxas,Aluguel,ativo,57,34,6,,,outros
-31002,31. Servicos_e_taxas,Servicos_e_taxas,Energia eletrica,ativo,15,14,6,,,outros
+31002,31. Servicos_e_taxas,Servicos_e_taxas,Energia eletrica,ativo,13,12,6,,,outros
 31003,31. Servicos_e_taxas,Servicos_e_taxas,Telefonia e internet,ativo,76,53,6,,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
 31005,31. Servicos_e_taxas,Servicos_e_taxas,Gas domestico,ativo,23,16,6,,,outros
 31006,31. Servicos_e_taxas,Servicos_e_taxas,Agua e esgoto,ativo,15,11,6,,,outros
-31007,31. Servicos_e_taxas,Servicos_e_taxas,Outros servicos etc,ativo,244,156,6,,,outros
+31007,31. Servicos_e_taxas,Servicos_e_taxas,Outros servicos etc,ativo,246,158,6,,,outros
 32001,32. Habitacao,Habitacao,"Manutencao do lar, reparos e reforma",ativo,1837,1010,6,,,outros
 32002,32. Habitacao,Habitacao,Artigos de limpeza,ativo,785,321,6,,,outros
 32003,32. Habitacao,Habitacao,Mobiliarios e artigos do lar,ativo,3462,2138,6,,,outros
@@ -255,13 +255,13 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 33004,33. Vestuario,Vestuario,Calcados e apetrechos,ativo,435,341,6,,,outros
 33005,33. Vestuario,Vestuario,Joias e bijuterias,ativo,123,74,6,,,outros
 33006,33. Vestuario,Vestuario,Tecidos e armarinhos,ativo,212,96,6,,,outros
-34001,34. Transporte,Transporte,Urbano,ativo,202,121,6,,,outros
+34001,34. Transporte,Transporte,Urbano,ativo,205,124,6,,,outros
 34002,34. Transporte,Transporte,Gasolina para veiculo proprio,ativo,13,10,6,,,outros
 34003,34. Transporte,Transporte,Alcool para veiculo proprio,ativo,7,6,6,,,outros
-34004,34. Transporte,Transporte,Manutencao de veiculo proprio,ativo,466,268,6,,,outros
+34004,34. Transporte,Transporte,Manutencao de veiculo proprio,ativo,467,268,6,,,outros
 34005,34. Transporte,Transporte,Aquisicao de veiculos,ativo,154,136,6,,,outros
 34006,34. Transporte,Transporte,Viagens,extinto,0,0,0,1987;1995;2002;2008;2017;2024,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
-34007,34. Transporte,Transporte,Outros transporte,ativo,186,88,6,,,outros
+34007,34. Transporte,Transporte,Outros transporte,ativo,182,85,6,,,outros
 34008,34. Transporte,Transporte,Bicicleta,ativo,6,6,6,,,outros
 34009,34. Transporte,Transporte,Estacionamento e vaga cativa de estacionamento,ativo,26,16,6,,,outros
 34010,34. Transporte,Transporte,Oleo diesel,ativo,8,8,6,,,outros
@@ -272,7 +272,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 35004,35. Higiene_e_cuidados_pessoais,Higiene_e_cuidados_pessoais,Produtos de uso pessoal,ativo,535,212,6,,,outros
 35005,35. Higiene_e_cuidados_pessoais,Higiene_e_cuidados_pessoais,Creme dental e fio dental,ativo,24,8,6,,,outros
 35006,35. Higiene_e_cuidados_pessoais,Higiene_e_cuidados_pessoais,Fralda descartável infantil,ativo,7,6,6,,,outros
-36001,36. Assistencia_a_saude,Assistencia_a_saude,Remedios,ativo,876,333,6,,,outros
+36001,36. Assistencia_a_saude,Assistencia_a_saude,Remedios,ativo,878,335,6,,,outros
 36002,36. Assistencia_a_saude,Assistencia_a_saude,Plano Seguro saude,ativo,44,23,6,,,outros
 36003,36. Assistencia_a_saude,Assistencia_a_saude,Consulta e tratamento dentario,ativo,52,13,6,,,outros
 36004,36. Assistencia_a_saude,Assistencia_a_saude,Consulta medica,ativo,157,101,6,,2026-09-11_arthurwelle_cirurgia#r3 (excecao_r1);2026-09-11_arthurwelle_cirurgia#r4 (excecao_r1),outros
@@ -281,7 +281,7 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 36007,36. Assistencia_a_saude,Assistencia_a_saude,Hospitalizacao,ativo,18,6,6,,,outros
 36008,36. Assistencia_a_saude,Assistencia_a_saude,Exames diversos,ativo,157,73,6,,2026-09-11_arthurwelle_cirurgia#r4 (excecao_r1),outros
 36009,36. Assistencia_a_saude,Assistencia_a_saude,Material de tratamento,ativo,374,148,6,,,outros
-36010,36. Assistencia_a_saude,Assistencia_a_saude,Outras assistencia saude,ativo,143,76,6,,2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1),outros
+36010,36. Assistencia_a_saude,Assistencia_a_saude,Outras assistencia saude,ativo,141,74,6,,2026-09-11_arthurwelle_cirurgia#r2 (excecao_r1),outros
 36011,36. Assistencia_a_saude,Assistencia_a_saude,Gel e produtos para massagem,ativo,33,8,5,1987,,outros
 37001,37. Educacao,Educacao,Cursos regulares,ativo,59,40,6,,,outros
 37002,37. Educacao,Educacao,Curso superior,ativo,63,30,6,,,outros
@@ -290,11 +290,11 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 37005,37. Educacao,Educacao,Artigos escolares,ativo,416,214,6,,,outros
 37006,37. Educacao,Educacao,Outras educacao,ativo,214,114,6,,,outros
 37007,37. Educacao,Educacao,Aulas de esporte e atividade fisica,ativo,83,72,5,1987,2026-12-29_arthurwelle_cursos-e-esporte#r1 (excecao_r1);2026-12-29_arthurwelle_cursos-e-esporte#r2 (excecao_r1),outros
-38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,234,57,6,,,outros
+38001,38. Recreacao_e_cultura,Recreacao_e_cultura,Brinquedos e jogos,ativo,232,55,6,,,outros
 38002,38. Recreacao_e_cultura,Recreacao_e_cultura,Celular e acessorios,ativo,50,20,5,1987,2026-10-16_claude-v4_recreacao-e-telefonia#r1 (ausencia_estrutural),outros
-38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,148,103,6,,,outros
+38003,38. Recreacao_e_cultura,Recreacao_e_cultura,Periodicos livros e revistas,ativo,145,100,6,,,outros
 38004,38. Recreacao_e_cultura,Recreacao_e_cultura,Diversoes e esportes,extinto,0,0,0,1987;1995;2002;2008;2017;2024,2026-11-27_arthurwelle_entrada-2024-estruturais#r3 (excecao_r1),outros
-38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreações,ativo,243,180,6,,,outros
+38005,38. Recreacao_e_cultura,Recreacao_e_cultura,Outras recreações,ativo,248,185,6,,,outros
 38006,38. Recreacao_e_cultura,Recreacao_e_cultura,Gastos com viagens,ativo,399,300,6,,2026-10-16_claude-v4_nao-consumo-e-alugueis#r2 (convencao),outros
 38007,38. Recreacao_e_cultura,Recreacao_e_cultura,Instrumentos musicais,ativo,136,111,6,,,outros
 38008,38. Recreacao_e_cultura,Recreacao_e_cultura,"Espetáculos, eventos e passeios",ativo,194,136,6,,,outros
@@ -312,11 +312,11 @@ cod_final,n1,n2,nome,status,n_produtos,n_celulas,anos_cobertos,anos_ausentes,reg
 40003,40. Despesas_diversas,Despesas_diversas,Cerimonias e festas,ativo,262,141,6,,,outros
 40004,40. Despesas_diversas,Despesas_diversas,Servicos profissionais,ativo,185,113,6,,,outros
 40005,40. Despesas_diversas,Despesas_diversas,Imoveis de uso ocasional,ativo,177,95,6,,,outros
-40006,40. Despesas_diversas,Despesas_diversas,Outras despesas diversas,ativo,91,77,6,,,outros
+40006,40. Despesas_diversas,Despesas_diversas,Outras despesas diversas,ativo,92,78,6,,,outros
 40007,40. Despesas_diversas,Despesas_diversas,Apostas on-line (bets e jogos de azar on-line),ativo,3,3,2,1987;1995;2002;2008,2026-11-27_arthurwelle_entrada-2024-estruturais#r1 (ausencia_estrutural),outros
 41001,41. Outras_despesas_correntes,Outras_despesas_correntes,Impostos,ativo,559,423,6,,,outros
 41002,41. Outras_despesas_correntes,Outras_despesas_correntes,Contribuicoes trabalhistas,ativo,221,157,6,,,outros
-41003,41. Outras_despesas_correntes,Outras_despesas_correntes,Servicos bancarios,ativo,115,79,6,,,outros
+41003,41. Outras_despesas_correntes,Outras_despesas_correntes,Servicos bancarios,ativo,114,78,6,,,outros
 41004,41. Outras_despesas_correntes,Outras_despesas_correntes,Pensoes mesadas e doacoes,ativo,130,63,6,,,outros
 41005,41. Outras_despesas_correntes,Outras_despesas_correntes,Previdencia privada,ativo,17,8,6,,,outros
 41006,41. Outras_despesas_correntes,Outras_despesas_correntes,Outras despesas,ativo,114,84,6,,,outros

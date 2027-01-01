@@ -1,0 +1,28 @@
+{
+  "onda": "2027-01-01_arthurwelle_agregado-por-quadro",
+  "autor": "arthurwelle",
+  "tipo": "pendencia",
+  "grupos": [
+    "34001",
+    "34004",
+    "34007",
+    "36001",
+    "36010",
+    "38001",
+    "38003",
+    "38005",
+    "40006",
+    "41003",
+    "31002",
+    "31006",
+    "31007",
+    "31001"
+  ],
+  "celulas": [],
+  "pendencias": [
+    "2026-12-28_arthurwelle_fila-revisao#q1",
+    "2026-11-21_arthurwelle#q5"
+  ],
+  "aberta_em": "2027-01-01",
+  "fechada_em": "2027-01-01T12:40:07Z"
+}

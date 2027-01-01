@@ -1,0 +1,319 @@
+{
+  "onda": "2027-01-01_arthurwelle_agregado-por-quadro",
+  "autor_ia": "claude-opus-5-5",
+  "resumo": "280 células AGREGADO nos seis anos. A maioria já está no grupo do tema do quadro. Doze mudam para que o mesmo quadro leve o AGREGADO ao mesmo grupo em todas as edições, seguindo o tradutor do IBGE onde ele existe; dois casos ficam para decisão; a r2 é precisada; registra-se a ausência do aluguel estimado em 1995.",
+  "propostas": [
+    {
+      "id": "p01",
+      "tipo": "MOVER",
+      "titulo": "AGREGADO do quadro de transportes (23) em Urbano em 2008, 2017 e 2024",
+      "movimentos": [
+        {
+          "celulas": [
+            "2008:23999",
+            "2017:23999",
+            "2024:401999"
+          ],
+          "para": "34001"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6",
+        "R7",
+        "ADR 0013"
+      ],
+      "evidencia": "harmonizacao/fonte/ibge/tradutor_ibge.csv: 2008:23999 → Transporte 4.1 Urbano; 2017:23999 → 110401 Urbano. 1987:2398, 1995:2398 e 2002:23098 já estão em 34001. O quadro 23 (e o 401 de 2024) é de transporte coletivo: 34001 tem 16 a 51 células por ano, 34007 de 2 a 5.",
+      "motivo_ia": "O AGREGADO do quadro 23 fica em Urbano nas seis edições, como o IBGE faz em 2008 e 2017; hoje muda de grupo em 2008.",
+      "conflito": null,
+      "impacto": "34007 perde 3 células AGREGADO, 34001 ganha 3; nenhum vazio. Contraria o texto da r2 (residual do quadro); ver p13."
+    },
+    {
+      "id": "p02",
+      "tipo": "MOVER",
+      "titulo": "AGREGADO de acessórios e manutenção de veículos (quadro 43) em Manutenção de veículo em 1995 e 2002",
+      "movimentos": [
+        {
+          "celulas": [
+            "1995:4398",
+            "2002:43098"
+          ],
+          "para": "34004"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6",
+        "ADR 0013"
+      ],
+      "evidencia": "O quadro 43 de 1995 e 2002 é 'Acessórios e manutenção de veículos' (34004: 35 e 87 células; 34007: 1). harmonizacao/fonte/ibge/tradutor_ibge.csv: 2008:43999 → 4.4 Manutenção e acessórios; 2017:33999 → 110404. 1987:4998 (quadro 49), 2008:43999, 2017:33999 e 2024:413999 já estão em 34004.",
+      "motivo_ia": "Mesmo quadro, mesmo grupo nas seis edições; o residual 34007 não é o tema do quadro.",
+      "conflito": null,
+      "impacto": "34007 −2, 34004 +2."
+    },
+    {
+      "id": "p03",
+      "tipo": "MOVER",
+      "titulo": "AGREGADO de documentação e seguro de veículos (quadro 50) em Outros transporte em 1987 e 1995",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:5098",
+            "1995:5098"
+          ],
+          "para": "34007"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6",
+        "ADR 0013",
+        "r2"
+      ],
+      "evidencia": "O quadro 50 é 'Documentação, seguro e outros gastos com veículos': 34007 é o grupo dominante em todos os anos (7 a 49 células), 34004 tem 1. harmonizacao/fonte/ibge/tradutor_ibge.csv: 2008:50999 → 4.7 Outras; 2017:50999 → 110407 Outras. 2002:50098, 2008:50999, 2017:50999 e 2024:431999 já estão em 34007.",
+      "motivo_ia": "Coerência entre anos e com o IBGE; o AGREGADO de 1987 e 1995 estava em manutenção, que é o quadro 49/43.",
+      "conflito": null,
+      "impacto": "34004 −2, 34007 +2. 1987:5098 vale 0,026% da despesa de 1987."
+    },
+    {
+      "id": "p04",
+      "tipo": "MOVER",
+      "titulo": "AGREGADO de produtos farmacêuticos (quadro 29) em Remédios em 1987 e 1995",
+      "movimentos": [
+        {
+          "celulas": [
+            "1987:2998",
+            "1995:2998"
+          ],
+          "para": "36001"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "MEDIA",
+      "regras_ref": [
+        "R6",
+        "R7",
+        "ADR 0012",
+        "ADR 0013"
+      ],
+      "evidencia": "harmonizacao/fonte/ibge/tradutor_ibge.csv: 2008:29999 → 6.1 Remédios; 2017:29999 → 110601 Remédios. 2002:29098, 2008:29999 (decisão 2026-11-27_arthurwelle_entrada-2024-estruturais#p02), 2017:29999 e 2024:408999 estão em 36001. Em 1987 o quadro 29 tem mais células de material de tratamento (21) que de remédios (10), mas em 1995 remédios dominam (43 × 19).",
+      "motivo_ia": "O AGREGADO de farmacêuticos é remédio nas edições com tradutor oficial; 1987 e 1995 ficam iguais às demais. Confiança média porque 1987 e 1995 não têm tradutor e o quadro de 1987 mistura material de tratamento.",
+      "conflito": null,
+      "impacto": "36010 −2, 36001 +2."
+    },
+    {
+      "id": "p05",
+      "tipo": "MOVER",
+      "titulo": "AGREGADO de brinquedos e jogos em Outras recreações em 2017 e 2024",
+      "movimentos": [
+        {
+          "celulas": [
+            "2017:43999",
+            "2024:424999"
+          ],
+          "para": "38005"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6",
+        "ADR 0013",
+        "r2"
+      ],
+      "evidencia": "harmonizacao/fonte/ibge/tradutor_ibge.csv: 2017:43999 → 110805 Recreação e cultura, Outras. O quadro 43 de 2017 (424 em 2024) junta brinquedos, instrumentos musicais, esporte e caça; 38005 está no quadro nos dois anos. Nos anos anteriores o AGREGADO dos quadros equivalentes está em 38005.",
+      "motivo_ia": "O AGREGADO de um quadro com quatro temas não é brinquedo; vai para o residual do mesmo nível 1, como o IBGE faz em 2017.",
+      "conflito": null,
+      "impacto": "38001 −2, 38005 +2."
+    },
+    {
+      "id": "p06",
+      "tipo": "MOVER",
+      "titulo": "AGREGADO de serviços bancários e profissionais de 2008 em Outras despesas diversas",
+      "movimentos": [
+        {
+          "celulas": [
+            "2008:44999"
+          ],
+          "para": "40006"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6",
+        "ADR 0013",
+        "r2"
+      ],
+      "evidencia": "harmonizacao/fonte/ibge/tradutor_ibge.csv: 2008:44999 → Despesas diversas 11.6 Outras. O quadro 44 de 2008 junta serviços profissionais (40004, 41 células) e bancários (41003, 28). 2017:26999 é de um quadro só de bancos (juros e taxas de cartão) e fica em 41003, como no tradutor (1203 Serviços bancários). 2002:44061 é tarifa bancária nomeada, não AGREGADO de quadro: fica.",
+      "motivo_ia": "Segue a linha oficial; o AGREGADO de um quadro misto não é serviço bancário.",
+      "conflito": null,
+      "impacto": "41003 −1, 40006 +1."
+    },
+    {
+      "id": "p07",
+      "tipo": "MANTER",
+      "titulo": "AGREGADO que já está no grupo do tema do quadro",
+      "movimentos": [],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R8",
+        "r2"
+      ],
+      "evidencia": "98 células já estão no residual do quadro, 76 em quadros que alimentam um grupo só e 59 no grupo dominante e amplo de um quadro sem residual do mesmo nível 1 (ex.: 1987:5198 em Aquisição de veículos, 2017:11999 em Manutenção do lar). Remédios 2002-2024 em 36001 é a linha oficial. 2002:44061 (tarifas bancárias) e 2008:49085 (kit e material escolar) têm 'AGREGADO' no nome, mas são itens nomeados.",
+      "motivo_ia": "Mover essas células para um residual de outro tema ou para um grupo novo não aumenta a comparabilidade (R8).",
+      "conflito": null,
+      "impacto": "Nenhum.",
+      "celulas_analisadas": [
+        "2002:29098",
+        "2008:29999",
+        "2017:29999",
+        "2024:408999",
+        "1987:4998",
+        "2002:44061",
+        "2008:49085",
+        "2017:26999",
+        "2024:405999",
+        "1987:5198"
+      ]
+    },
+    {
+      "id": "p08",
+      "tipo": "MOVER",
+      "titulo": "AGREGADO de leitura (quadro 27): o IBGE diverge entre 2008 e 2017",
+      "movimentos": [
+        {
+          "celulas": [
+            "2008:27999",
+            "2017:27999",
+            "2024:406999"
+          ],
+          "para": "38005"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "MEDIA",
+      "regras_ref": [
+        "R6",
+        "R8",
+        "ADR 0013"
+      ],
+      "evidencia": "harmonizacao/fonte/ibge/tradutor_ibge.csv: 2008:27999 → 8.5 Outras (recreação); 2017:27999 → 110803 Periódicos, livros e revistas. Hoje 1987, 1995 e 2002 estão em 38005; 2008, 2017 e 2024 em 38003. Valor ínfimo (0,001% da despesa).",
+      "motivo_ia": "As duas linhas oficiais discordam. Opções: seguir cada tradutor (2008 → 38005, 2017 fica), pôr tudo em 38005 (r2) ou tudo em 38003 (tema do quadro). Apresentado ao dono como escolha entre as opções; o movimento é o escolhido por ele (tudo em 38005, como em 1987-2002 e na linha de 2008).",
+      "conflito": null,
+      "impacto": "38003 −3, 38005 +3; a série de leitura fica igual nas seis edições e não segue a linha de 2017 (Periódicos)."
+    },
+    {
+      "id": "p09",
+      "tipo": "MOVER",
+      "titulo": "AGREGADO de energia elétrica e água (2017:6018, 2024:201009)",
+      "movimentos": [
+        {
+          "celulas": [
+            "2017:6018",
+            "2024:201009"
+          ],
+          "para": "31007"
+        }
+      ],
+      "novos_grupos": {},
+      "regra_nova": null,
+      "revoga": [],
+      "confianca": "MEDIA",
+      "regras_ref": [
+        "R1",
+        "R6",
+        "ADR 0013",
+        "r2"
+      ],
+      "evidencia": "Descrição: 'AGREGADO (ENERGIA ELETRICA E AGUA E ESGOTO)'; hoje em 31002 Energia elétrica. harmonizacao/fonte/ibge/tradutor_ibge.csv: 2017:06018 → 1102036 Água e esgoto. A célula junta dois serviços; tomada como junção, a R1 ligaria 31002 e 31006.",
+      "motivo_ia": "Opções: 31007 Outros serviços (r2: não forçar num produto), 31006 (linha oficial) ou manter. Recomendação: 31007, que não força a junção de energia e água nem escolhe um dos dois. Apresentado ao dono como escolha; movimento = a recomendação, aceita por ele.",
+      "conflito": null,
+      "impacto": "31002 −2, 31007 +2."
+    },
+    {
+      "id": "p10",
+      "tipo": "REGRA",
+      "titulo": "Aluguel estimado não coletado em 1995-1996",
+      "movimentos": [],
+      "novos_grupos": {},
+      "regra_nova": {
+        "tipo": "ausencia_estrutural",
+        "enunciado": "O aluguel estimado não foi coletado em 1995-1996: em 1995 o grupo 31001 contém só o aluguel pago. Séries com aluguel estimado começam em 2002-2003 (1987-1988 tem o item, mas o valor não é comparável; seção 5.3 do relatório).",
+        "celulas": "",
+        "grupos": "31001",
+        "anos": "1995",
+        "evidencia": "Manual do entrevistador e questionário POF 2 de 1995-1996 (OCR), dicionário e layout dos 12 registros, cadastro de produtos; relatório seção 5.3."
+      },
+      "revoga": [],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R4",
+        "R5"
+      ],
+      "evidencia": "Manual do entrevistador de 1995-1996 (OCR): o quadro de outras despesas de habitação lista o valor do imóvel em primeira locação, mas não a estimativa de aluguel que o manual de 1987-1988 trazia ao lado dele. Questionário POF 2 (OCR do quadro 12): mesmos itens. Dicionário dos 12 registros: nenhuma variável de valor locativo; o layout cobre todos os bytes de cada registro. Todos os códigos dos microdados estão no cadastro e nenhum é aluguel estimado. 31001 vai de 4,4% da despesa em 1995 a 12,8% em 2002 por isso.",
+      "motivo_ia": "Registra a ausência como estrutural (R5) e fecha a pendência 2026-11-21_arthurwelle#q5: o 31001 de 1995 só tem aluguel pago.",
+      "conflito": null,
+      "impacto": "Nenhuma célula muda.",
+      "pendencias": [
+        "2026-11-21_arthurwelle#q5"
+      ]
+    },
+    {
+      "id": "p11",
+      "tipo": "REGRA",
+      "titulo": "Destino do AGREGADO: tema do quadro, com a linha oficial primeiro",
+      "movimentos": [],
+      "novos_grupos": {},
+      "regra_nova": {
+        "tipo": "convencao",
+        "enunciado": "Células AGREGADO (gasto não discriminado dentro do quadro) e códigos-cabeçalho vão, nesta ordem: (1) para o grupo da linha oficial do IBGE, quando o tradutor a nomeia; (2) para o grupo do tema do quadro quando o quadro é de um tema só; (3) para o residual 'Outros ...' do mesmo nível 1 quando o quadro mistura temas. O mesmo quadro leva o AGREGADO ao mesmo grupo em todas as edições. Nunca para residual de outro nível 1.",
+        "celulas": "",
+        "grupos": "",
+        "anos": "",
+        "evidencia": "Onda 2027-01-01_arthurwelle_agregado-por-quadro; tradutor do IBGE 2008 e 2017."
+      },
+      "revoga": [
+        "2026-12-28_arthurwelle_fila-revisao#r2"
+      ],
+      "confianca": "ALTA",
+      "regras_ref": [
+        "R6",
+        "R7",
+        "R8",
+        "ADR 0013"
+      ],
+      "evidencia": "A r2 manda o AGREGADO para o residual 'Outros ...' do quadro. Em muitos quadros o único residual é de outro nível 1 (ex.: quadro 15 de 2002, eletrodomésticos, só tem 38005 Outras recreações), e em 2008 e 2017 o tradutor do IBGE nomeia a linha do AGREGADO (urbano, manutenção, remédios), que nem sempre é o residual.",
+      "motivo_ia": "Precisa a r2 para que as decisões desta onda e das próximas sigam um critério só.",
+      "conflito": {
+        "decisao_anterior": "2026-12-28_arthurwelle_fila-revisao#r2",
+        "nova_evidencia": "Residual de outro tema em muitos quadros; tradutor oficial nomeia a linha em 2008/2017",
+        "solucao": "Nova convenção em três passos que revoga a r2"
+      },
+      "impacto": "Substitui a r2; nenhuma célula além das de p01-p06.",
+      "pendencias": [
+        "2026-12-28_arthurwelle_fila-revisao#q1"
+      ]
+    }
+  ]
+}

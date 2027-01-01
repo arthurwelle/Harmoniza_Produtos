@@ -1,10 +1,10 @@
 {
   "gerado_em": "2027-01-01",
-  "commit": "f3bfb57 2027-01-01 leitura dos microdados harmonizados em Parquet",
+  "commit": "f8d10e8 2027-01-01 valores: aluguel estimado de 1987 sem a divisão por 12",
   "folhas": 350,
   "produtos": 53969,
   "celulas": 25894,
-  "decisoes_aplicadas": 8952,
+  "decisoes_aplicadas": 8965,
   "ondas": [
     {
       "onda": "2026-09-11_arthurwelle_base",
@@ -324,6 +324,11 @@
     {
       "onda": "2026-12-31_arthurwelle_titulo-quadro-54-1995",
       "tipo": "global",
+      "autor": "arthurwelle"
+    },
+    {
+      "onda": "2027-01-01_arthurwelle_agregado-por-quadro",
+      "tipo": "pendencia",
       "autor": "arthurwelle"
     },
     {
