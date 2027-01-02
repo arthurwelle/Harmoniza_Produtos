@@ -3918,7 +3918,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,69,6908,LOMBO DE BOI,07201,07,,,,~boi lombo
 1987,69,6909,CRUZ MACHADO,07206,07,,,,~cruz machado
 1987,69,6909,MIOLO DA PA,07206,07,,,,~miolo pa
-1987,69,6909,PA,07206,07,,,,~08102:pa
+1987,69,6909,PA,07206,07,,,,~08103:pa
 1987,69,6909,PALETA,07206,07,,,,~paleta
 1987,69,6909,PONTA DA PA,07206,07,,,,~pa ponta
 1987,69,6909,POSTA GORDA,07206,07,,,,~gorda posta
@@ -3981,8 +3981,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,69,6934,PERNIL DE PORCO,07404,07,,,,~pernil porco
 1987,69,6935,COSTELA DE PORCO,07402,07,,,,~costela porco
 1987,69,6935,COSTELINHA DE PORCO,07402,07,,,,~costelinha porco
-1987,69,6936,"ARRASTO DE PORCO (VISCERAS, MIUDOS, FRISSURAS)",08103,07,,,,~arrasto frissura miudo porco viscera
-1987,69,6936,CARNE DE PORCO COM OSSO (NÃO ESPECIFICADA),08103,07,,,,~carne especificada nao osso porco
+1987,69,6936,"ARRASTO DE PORCO (VISCERAS, MIUDOS, FRISSURAS)",07405,07,,,,~arrasto frissura miudo porco viscera
+1987,69,6936,CARNE DE PORCO COM OSSO (NÃO ESPECIFICADA),07405,07,,,,~carne especificada nao osso porco
 1987,69,6937,CARNE DE PORCO SEM OSSO,07403,07,,,,~carne osso porco
 1987,69,6937,LOMBINHO DE PORCO,07403,07,,,,~lombinho porco
 1987,69,6937,LOMBO DE PORCO,07403,07,,,,~lombo porco
@@ -4040,8 +4040,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,69,6968,MARICA DE BOI,07205,07,,,,~boi marica
 1987,69,6969,BAÇO DE BOI,07208,07,,,,~baco boi
 1987,69,6969,PASSARINHA DE BOI,07208,07,,,,~boi passarinha
-1987,69,6970,BAÇO DE PORCO,07506,07,,,,~baco porco
-1987,69,6970,PASSARINHA DE PORCO,07506,07,,,,~passarinha porco
+1987,69,6970,BAÇO DE PORCO,08103,07,,,,~baco porco
+1987,69,6970,PASSARINHA DE PORCO,08103,07,,,,~passarinha porco
 1987,69,6971,BRAJOLA,07208,07,,,,~brajola
 1987,69,6972,BUCHADA DE CARNEIRO,08104,07,,,,~buchada carneiro
 1987,69,6972,BUCHO DE CARNEIRO,08104,07,,,,~bucho carneiro
@@ -4050,9 +4050,9 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,69,6973,GORDURA DE BOI (MUXIBA),08102,07,,,,~boi gordura muxiba
 1987,69,6973,LIMPEZA (CARNE DE BOI),08102,07,,,,~boi carne limpeza
 1987,69,6973,MUXIBA,08102,07,,,,~muxiba
-1987,69,6974,JOELHO DE PORCO,07506,07,,,,~joelho porco
-1987,69,6975,ASSUÃ DE PORCO,07506,07,,,,~assua porco
-1987,69,6975,SUÃ DE PORCO,07506,07,,,,~porco sua
+1987,69,6974,JOELHO DE PORCO,08103,07,,,,~joelho porco
+1987,69,6975,ASSUÃ DE PORCO,08103,07,,,,~assua porco
+1987,69,6975,SUÃ DE PORCO,08103,07,,,,~porco sua
 1987,69,6976,CARNE DE CAVALO,07602,07,,,,~carne cavalo
 1987,69,6977,ALCATRINHA COM OSSO (DIANTEIRO-SEGUNDA),07208,07,,,,~alcatrinha dianteiro osso segunda
 1987,69,6978,CASCO DE BOI (FRONTAL DA CABEÇA),07208,07,,,,~boi cabeca casco frontal
@@ -4071,8 +4071,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1987,69,6983,PE DE PORCO FRESCO,08103,07,,,,~fresco pe porco
 1987,69,6984,LEITÃO MORTO (EVISCERADO),07405,07,,,,~eviscerado leitao morto
 1987,69,6984,PORCO OU LEITÃO MORTO (EVISCERADO),07405,07,,,,~eviscerado leitao morto porco
-1987,69,6985,APARA (CARNE DE PORCO),08103,07,,,,~apara carne porco
-1987,69,6985,LIMPEZA (CARNE DE PORCO),08103,07,,,,~carne limpeza porco
+1987,69,6985,APARA (CARNE DE PORCO),07405,07,,,,~apara carne porco
+1987,69,6985,LIMPEZA (CARNE DE PORCO),07405,07,,,,~carne limpeza porco
 1987,70,7000,PESCADOS MARINHOS FRESCOS E INDUSTRIALIZADOS,09109,09,,,,~fresco industrializado marinho pescado
 1987,70,7001,PEIXE INTEIRO DE MAR (NÃO ESPECIFICADO),09109,09,,,,~especificado inteiro mar nao peixe
 1987,70,7002,PEIXE EM POSTAS DE MAR (NÃO ESPECIFICADO),09109,09,,,,~especificado mar nao peixe posta
@@ -9376,7 +9376,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,69,6933,CARRÉ DE PORCO,07401,07,,,,~carre porco
 1995,69,6934,PERNIL DE PORCO,07404,07,,,,~pernil porco
 1995,69,6935,COSTELA DE PORCO,07402,07,,,,~costela porco
-1995,69,6936,CARNE DE PORCO COM OSSO (NÃO ESPECIFICADA),08103,07,,,,~carne especificada nao osso porco
+1995,69,6936,CARNE DE PORCO COM OSSO (NÃO ESPECIFICADA),07405,07,,,,~carne especificada nao osso porco
 1995,69,6937,LOMBO DE PORCO,07403,07,,,,~lombo porco
 1995,69,6938,TOUCINHO,07504,07,,,,~toucinho
 1995,69,6939,VÍSCERAS DE PORCO (NÃO ESPECIFICADAS),08103,07,,,,~especificada nao porco viscera
@@ -9400,20 +9400,20 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 1995,69,6957,CARNEIRO VIVO,07602,07,,,,~carneiro vivo
 1995,69,6967,OUTROS ANIMAIS VIVOS,07602,07,,,,~animal outro vivo
 1995,69,6969,PASSARINHA DE BOI,07208,07,,,,~boi passarinha
-1995,69,6970,PASSARINHA DE PORCO,07506,07,,,,~passarinha porco
+1995,69,6970,PASSARINHA DE PORCO,08103,07,,,,~passarinha porco
 1995,69,6971,BRAJOLA,07208,07,,,,~brajola
 1995,69,6972,BUCHO DE CARNEIRO,08104,07,,,,~bucho carneiro
 1995,69,6973,LIMPEZA (CARNE DE BOI),08102,07,,,,~boi carne limpeza
-1995,69,6974,JOELHO DE PORCO,07506,07,,,,~joelho porco
-1995,69,6975,SUA DE PORCO,07506,07,,,,~porco sua
+1995,69,6974,JOELHO DE PORCO,08103,07,,,,~joelho porco
+1995,69,6975,SUA DE PORCO,08103,07,,,,~porco sua
 1995,69,6976,CARNE DE OUTROS ANIMAIS,07602,07,,,,~animal carne outro
 1995,69,6979,KIT DE CARNE DE CHURRASCO,07103,07,,,,~carne churrasco kit
 1995,69,6981,VÍSCERAS DE CARNEIRO,08104,07,,,,~carneiro viscera
 1995,69,6982,NARIZ DE PORCO,08103,07,,,,~nariz porco
 1995,69,6983,PÉ DE PORCO FRESCO,08103,07,,,,~fresco pe porco
 1995,69,6984,PORCO OU LEITÃO MORTO (EVISCERADO),07405,07,,,,~eviscerado leitao morto porco
-1995,69,6985,APARA (CARNE DE PORCO),08103,07,,,,~apara carne porco
-1995,69,6986,GARGANTA DE BOI,08103,07,,,,~boi garganta
+1995,69,6985,APARA (CARNE DE PORCO),07405,07,,,,~apara carne porco
+1995,69,6986,GARGANTA DE BOI,08102,07,,,,~boi garganta
 1995,69,6988,CARNE DE TERNEIRO NÃO NASCIDO,08102,07,,,,~carne nao nascido terneiro
 1995,70,7001,PEIXE INTEIRO DE MAR (NÃO ESPECIFICADO),09109,09,,,,~especificado inteiro mar nao peixe
 1995,70,7002,PEIXE EM POSTAS DE MAR (NÃO ESPECIFICADO),09109,09,,,,~especificado mar nao peixe posta
@@ -17292,8 +17292,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,69,69034,QUARTO DE PORCO,07404,07,,,,~porco quarto
 2002,69,69035,COSTELA DE PORCO,07402,07,,,,~costela porco
 2002,69,69035,COSTELINHA DE PORCO,07402,07,,,,~costelinha porco
-2002,69,69036,"ARRASTO DE PORCO (VISCERAS,MIUDOS,FRISSURAS)",08103,07,,,,~arrasto frissura miudo porco viscera
-2002,69,69036,CARNE DE PORCO COM OSSO (NAO ESPECIFICADA),08103,07,,,,~carne especificada nao osso porco
+2002,69,69036,"ARRASTO DE PORCO (VISCERAS,MIUDOS,FRISSURAS)",07405,07,,,,~arrasto frissura miudo porco viscera
+2002,69,69036,CARNE DE PORCO COM OSSO (NAO ESPECIFICADA),07405,07,,,,~carne especificada nao osso porco
 2002,69,69037,CARNE DE PORCO DE PRIMEIRA (NAO ESPECIFICADA),07403,07,,,,~carne especificada nao porco primeira
 2002,69,69037,CARNE DE PORCO SEM OSSO (NAO ESPECIFICADA),07403,07,,,,~carne especificada nao osso porco
 2002,69,69037,LOMBINHO DE PORCO,07403,07,,,,~lombinho porco
@@ -17311,7 +17311,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,69,69039,"SARAPATEL (VISCERAS,MIUDOS,FRISSURAS FRESCAS DE PORCO)",08103,07,,,,~fresca frissura miudo porco sarapatel viscera
 2002,69,69039,VISCERAS DE PORCO (NAO ESPECIFICADAS),08103,07,,,,~especificada nao porco viscera
 2002,69,69040,CORACAO DE PORCO,08103,07,,,,~coracao porco
-2002,69,69041,CARNE DE PORCO NAO ESPECIFICADA,07506,07,,,,~carne especificada nao porco
+2002,69,69041,CARNE DE PORCO NAO ESPECIFICADA,07405,07,,,,~carne especificada nao porco
 2002,69,69042,BOFE DE PORCO,08103,07,,,,~bofe porco
 2002,69,69042,PULMAO DE PORCO,08103,07,,,,~porco pulmao
 2002,69,69043,CARNE MOIDA NAO ESPECIFICADA,07602,07,,,,~carne especificada moida nao
@@ -17355,8 +17355,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,69,69067,VEADO VIVO,07602,07,,,,~veado vivo
 2002,69,69069,BACO DE BOI,07208,07,,,,~baco boi
 2002,69,69069,PASSARINHA DE BOI,07208,07,,,,~boi passarinha
-2002,69,69070,BACO DE PORCO,07506,07,,,,~baco porco
-2002,69,69070,PASSARINHA DE PORCO,07506,07,,,,~passarinha porco
+2002,69,69070,BACO DE PORCO,08103,07,,,,~baco porco
+2002,69,69070,PASSARINHA DE PORCO,08103,07,,,,~passarinha porco
 2002,69,69071,BIFE ROLE (CRU COM INGREDIENTES),07208,07,,,,~bife cru ingrediente role
 2002,69,69071,BRACHOLA,07208,07,,,,~brachola
 2002,69,69071,BRAJOLA,07208,07,,,,~brajola
@@ -17373,8 +17373,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,69,69073,XAXADO DE BOI,08102,07,,,,~boi xaxado
 2002,69,69074,BUCHADA (NAO ESPECIFICADA),08104,07,,,,~buchada especificada nao
 2002,69,69074,BUCHO,08104,07,,,,~bucho
-2002,69,69075,ASSUA DE PORCO,07506,07,,,,~assua porco
-2002,69,69075,SUA DE PORCO,07506,07,,,,~porco sua
+2002,69,69075,ASSUA DE PORCO,08103,07,,,,~assua porco
+2002,69,69075,SUA DE PORCO,08103,07,,,,~porco sua
 2002,69,69076,CARNE DE ANTA,07602,07,,,,~anta carne
 2002,69,69076,CARNE DE CAPIVARA,07602,07,,,,~capivara carne
 2002,69,69076,CARNE DE CAVALO,07602,07,,,,~carne cavalo
@@ -17406,9 +17406,9 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,69,69083,PE DE PORCO FRESCO,08103,07,,,,~fresco pe porco
 2002,69,69084,LEITAO MORTO (EVISCERADO),07405,07,,,,~eviscerado leitao morto
 2002,69,69084,PORCO OU LEITAO MORTO (EVISCERADO),07405,07,,,,~eviscerado leitao morto porco
-2002,69,69085,APARA (CARNE DE PORCO),08103,07,,,,~apara carne porco
-2002,69,69085,LIMPEZA (CARNE DE PORCO),08103,07,,,,~carne limpeza porco
-2002,69,69086,GARGANTA DE BOI,08103,07,,,,~boi garganta
+2002,69,69085,APARA (CARNE DE PORCO),07405,07,,,,~apara carne porco
+2002,69,69085,LIMPEZA (CARNE DE PORCO),07405,07,,,,~carne limpeza porco
+2002,69,69086,GARGANTA DE BOI,08102,07,,,,~boi garganta
 2002,69,69087,CABECA DE BODE,08104,07,,,,~bode cabeca
 2002,69,69087,CABECA DE CARNEIRO,08104,07,,,,~cabeca carneiro
 2002,69,69088,CARNE DE TERNEIRO NAO NASCIDO,08102,07,,,,~carne nao nascido terneiro
@@ -17424,7 +17424,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,69,69094,BODE ABATIDO,07602,07,,,,~abatido bode
 2002,69,69095,BOFE (NAO ESPECIFICADO),07602,07,,,,~bofe especificado nao
 2002,69,69096,COSTELA NAO ESPECIFICADA,07402,07,,,,~costela especificada nao
-2002,69,69097,JOELHO DE PORCO,07506,07,,,,~joelho porco
+2002,69,69097,JOELHO DE PORCO,08103,07,,,,~joelho porco
 2002,69,69098,BOFE DE CAPRINOS,07602,07,,,,~bofe caprino
 2002,69,69099,CHULETA NAO ESPECIFICADA,07103,07,,,,~chuleta especificada nao
 2002,69,69100,CARNE EM BIFE,07208,07,,,,~bife carne
@@ -17452,7 +17452,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2002,69,69121,SANGUE DE CARNEIRO,08104,07,,,,~carneiro sangue
 2002,69,69122,TANAJURA,07602,07,,,,~tanajura
 2002,69,69123,CARCACA DE PORCO,08103,07,,,,~carcaca porco
-2002,69,69124,CARNE DE PORCO EM BIFE,08103,07,,,,~bife carne porco
+2002,69,69124,CARNE DE PORCO EM BIFE,07405,07,,,,~bife carne porco
 2002,69,69125,ALCATRA DE PORCO,07405,07,,,,~alcatra porco
 2002,69,69126,LAGARTO DE BOI NAO ESPECIFICADO,07208,07,,,,~boi especificado lagarto nao
 2002,69,69127,CARNE DE CAPRINO,07602,07,,,,~caprino carne
@@ -29466,8 +29466,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,71,71039,SARAPATEL SUINO FRESCO,08103,07,,,,~fresco sarapatel suino
 2008,71,71039,VISCERA SUINA NAO-ESPECIFICADA,08103,07,,,,~especificada nao suina viscera
 2008,71,71040,CORACAO SUINO,08103,07,,,,~coracao suino
-2008,71,71041,CARNE DE PORCO NAO ESPECIFICADA,07506,07,,,,~carne especificada nao porco
-2008,71,71041,CARNE SUINA NAO-ESPECIFICADA,07506,07,,,,~carne especificada nao suina
+2008,71,71041,CARNE DE PORCO NAO ESPECIFICADA,07405,07,,,,~carne especificada nao porco
+2008,71,71041,CARNE SUINA NAO-ESPECIFICADA,07405,07,,,,~carne especificada nao suina
 2008,71,71042,BOFE SUINO,08103,07,,,,~bofe suino
 2008,71,71042,PULMAO SUINO,08103,07,,,,~pulmao suino
 2008,71,71043,CARNE MOIDA NAO-ESPECIFICADA,07602,07,,,,~carne especificada moida nao
@@ -29533,8 +29533,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,71,71068,CARNE SUINA SEM OSSO NAO-ESPECIFICADA,07405,07,,,,~carne especificada nao osso suina
 2008,71,71069,BACO BOVINO,07208,07,,,,~baco bovino
 2008,71,71069,PASSARINHA BOVINA,07208,07,,,,~bovina passarinha
-2008,71,71070,BACO SUINO,07405,07,,,,~baco suino
-2008,71,71070,PASSARINHA SUINA,07405,07,,,,~passarinha suina
+2008,71,71070,BACO SUINO,08103,07,,,,~baco suino
+2008,71,71070,PASSARINHA SUINA,08103,07,,,,~passarinha suina
 2008,71,71071,BIFE ROLE CRU,07208,07,,,,~bife cru role
 2008,71,71071,BRACHOLA,07208,07,,,,~brachola
 2008,71,71071,BRAJOLA,07208,07,,,,~brajola
@@ -29551,8 +29551,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,71,71073,XAXADO BOVINO,07208,07,,,,~bovino xaxado
 2008,71,71074,BUCHADA NAO-ESPECIFICADA,08104,07,,,,~buchada especificada nao
 2008,71,71074,BUCHO NAO-ESPECIFICADO,08104,07,,,,~bucho especificado nao
-2008,71,71075,ASSUA SUINA,07506,07,,,,~assua suina
-2008,71,71075,SUA SUINA,07506,07,,,,~sua suina
+2008,71,71075,ASSUA SUINA,08103,07,,,,~assua suina
+2008,71,71075,SUA SUINA,08103,07,,,,~sua suina
 2008,71,71076,CARNE DE ANTA,07602,07,,,,~anta carne
 2008,71,71076,CARNE DE CAPIVARA,07602,07,,,,~capivara carne
 2008,71,71076,CARNE DE CAVALO,07602,07,,,,~carne cavalo
@@ -29595,14 +29595,14 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,71,71081,MIUDO DE CARNEIRO,08104,07,,,,~carneiro miudo
 2008,71,71081,VISCERA DE CARNEIRO,08104,07,,,,~carneiro viscera
 2008,71,71082,NARIZ SUINO,08103,07,,,,~nariz suino
-2008,71,71083,JOELHO SUINO,07506,07,,,,~joelho suino
-2008,71,71083,PE SUINO FRESCO,07506,07,,,,~fresco pe suino
+2008,71,71083,JOELHO SUINO,08103,07,,,,~joelho suino
+2008,71,71083,PE SUINO FRESCO,08103,07,,,,~fresco pe suino
 2008,71,71084,LEITAO MORTO EVISCERADO,07405,07,,,,~eviscerado leitao morto
 2008,71,71084,PORCO ABATIDO,07405,07,,,,~abatido porco
 2008,71,71084,PORCO OU LEITAO MORTO EVISCERADO,07405,07,,,,~eviscerado leitao morto porco
 2008,71,71084,SUINO MORTO EVISCERADO,07405,07,,,,~eviscerado morto suino
-2008,71,71085,APARA DE CARNE SUINA,07506,07,,,,~apara carne suina
-2008,71,71085,LIMPEZA DE CARNE SUINA,07506,07,,,,~carne limpeza suina
+2008,71,71085,APARA DE CARNE SUINA,07405,07,,,,~apara carne suina
+2008,71,71085,LIMPEZA DE CARNE SUINA,07405,07,,,,~carne limpeza suina
 2008,71,71086,GARGANTA BOVINA,08102,07,,,,~bovina garganta
 2008,71,71087,CABECA CAPRINA,08104,07,,,,~cabeca caprina
 2008,71,71087,CABECA DE BODE,08104,07,,,,~bode cabeca
@@ -33315,18 +33315,18 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2008,81,81049,MINI CHICKEN EMPANADO,10107,10,,,,~chicken empanado mini
 2008,81,81049,NUGGET DE FRANGO EMPANADO,10107,10,,,,~empanado frango nugget
 2008,81,81049,TEKITOS (CARNE DE FRANGO EMPANADA),10107,10,,,,~carne empanada frango tekito
-2008,81,81050,MORTADELA BOLONHESA LIGHT,07506,07,,,,~bolonhesa light mortadela
-2008,81,81050,MORTADELA BOVINA LIGHT,07506,07,,,,~bovina light mortadela
-2008,81,81050,MORTADELA DE CHESTER LIGHT,07506,07,,,,~chester light mortadela
-2008,81,81050,MORTADELA DE FRANGO LIGHT,07506,07,,,,~frango light mortadela
-2008,81,81050,MORTADELA DE GALINHA LIGHT,07506,07,,,,~galinha light mortadela
-2008,81,81050,MORTADELA DE PERU LIGHT,07506,07,,,,~light mortadela peru
-2008,81,81050,MORTADELA DEFUMADA LIGHT,07506,07,,,,~defumada light mortadela
-2008,81,81050,MORTADELA FATIADA NAO-ESPECIFICADA LIGHT,07506,07,,,,~especificada fatiada light mortadela nao
-2008,81,81050,MORTADELA LIGHT,07506,07,,,,~light mortadela
-2008,81,81050,MORTADELA MISTA LIGHT,07506,07,,,,~light mista mortadela
-2008,81,81050,MORTADELA SUINA LIGHT,07506,07,,,,~light mortadela suina
-2008,81,81050,RETALHO DE MORTADELA LIGHT,07506,07,,,,~light mortadela retalho
+2008,81,81050,MORTADELA BOLONHESA LIGHT,07501,07,,,,~bolonhesa light mortadela
+2008,81,81050,MORTADELA BOVINA LIGHT,07501,07,,,,~bovina light mortadela
+2008,81,81050,MORTADELA DE CHESTER LIGHT,07501,07,,,,~chester light mortadela
+2008,81,81050,MORTADELA DE FRANGO LIGHT,07501,07,,,,~frango light mortadela
+2008,81,81050,MORTADELA DE GALINHA LIGHT,07501,07,,,,~galinha light mortadela
+2008,81,81050,MORTADELA DE PERU LIGHT,07501,07,,,,~light mortadela peru
+2008,81,81050,MORTADELA DEFUMADA LIGHT,07501,07,,,,~defumada light mortadela
+2008,81,81050,MORTADELA FATIADA NAO-ESPECIFICADA LIGHT,07501,07,,,,~especificada fatiada light mortadela nao
+2008,81,81050,MORTADELA LIGHT,07501,07,,,,~light mortadela
+2008,81,81050,MORTADELA MISTA LIGHT,07501,07,,,,~light mista mortadela
+2008,81,81050,MORTADELA SUINA LIGHT,07501,07,,,,~light mortadela suina
+2008,81,81050,RETALHO DE MORTADELA LIGHT,07501,07,,,,~light mortadela retalho
 2008,81,81051,CARNE DE FRANGO DE HAMBURGUER LIGHT,10107,10,,,,~carne frango hamburguer light
 2008,81,81051,HAMBURGUER DE FRANGO LIGHT,10107,10,,,,~frango hamburguer light
 2008,81,81052,SALSICHA EM PACOTE LIGHT,07503,07,,,,~light pacote salsicha
@@ -42353,8 +42353,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,69,69148,CASQUINHA DE SORVETE,12203,12,,,,~casquinha sorvete
 2017,69,69149,ACUCAR DE COCO,12203,12,,,,~acucar coco
 2017,69,69150,ACUCAR DIET,12203,12,,,,~acucar diet
-2017,69,69151,DOCE DE LEITE SEM LACTOSE,12203,12,,,,~doce lactose leite
-2017,69,69151,DOCE DE LEITE ZERO LACTOSE,12203,12,,,,~doce lactose leite zero
+2017,69,69151,DOCE DE LEITE SEM LACTOSE,12201,12,,,,~doce lactose leite
+2017,69,69151,DOCE DE LEITE ZERO LACTOSE,12201,12,,,,~doce lactose leite zero
 2017,69,69152,SORVETE SEM LACTOSE,12203,12,,,,~lactose sorvete
 2017,69,69153,DOCE DE FRUTAS NAO ESPECIFICADO,12201,12,,,,~doce especificado fruta nao
 2017,69,69154,DOCE DE CANELA,12204,12,,,,~canela doce
@@ -42871,8 +42871,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,71,71039,SARAPATEL SUINO FRESCO,08103,07,,,,~fresco sarapatel suino
 2017,71,71039,VISCERA SUINA NAO-ESPECIFICADA,08103,07,,,,~especificada nao suina viscera
 2017,71,71040,CORACAO SUINO,08103,07,,,,~coracao suino
-2017,71,71041,CARNE DE PORCO NAO ESPECIFICADA,07506,07,,,,~carne especificada nao porco
-2017,71,71041,CARNE SUINA NAO-ESPECIFICADA,07506,07,,,,~carne especificada nao suina
+2017,71,71041,CARNE DE PORCO NAO ESPECIFICADA,07405,07,,,,~carne especificada nao porco
+2017,71,71041,CARNE SUINA NAO-ESPECIFICADA,07405,07,,,,~carne especificada nao suina
 2017,71,71042,BOFE SUINO,08103,07,,,,~bofe suino
 2017,71,71042,PULMAO SUINO,08103,07,,,,~pulmao suino
 2017,71,71043,CARNE MOIDA NAO-ESPECIFICADA,07602,07,,,,~carne especificada moida nao
@@ -42938,8 +42938,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,71,71068,CARNE SUINA SEM OSSO NAO-ESPECIFICADA,07405,07,,,,~carne especificada nao osso suina
 2017,71,71069,BACO BOVINO,07208,07,,,,~baco bovino
 2017,71,71069,PASSARINHA BOVINA,07208,07,,,,~bovina passarinha
-2017,71,71070,BACO SUINO,07405,07,,,,~baco suino
-2017,71,71070,PASSARINHA SUINA,07405,07,,,,~passarinha suina
+2017,71,71070,BACO SUINO,08103,07,,,,~baco suino
+2017,71,71070,PASSARINHA SUINA,08103,07,,,,~passarinha suina
 2017,71,71071,BIFE ROLE CRU,07208,07,,,,~bife cru role
 2017,71,71071,BRACHOLA,07208,07,,,,~brachola
 2017,71,71071,BRAJOLA,07208,07,,,,~brajola
@@ -42956,8 +42956,8 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,71,71073,XAXADO BOVINO,07208,07,,,,~bovino xaxado
 2017,71,71074,BUCHADA NAO-ESPECIFICADA,08104,07,,,,~buchada especificada nao
 2017,71,71074,BUCHO NAO-ESPECIFICADO,08104,07,,,,~bucho especificado nao
-2017,71,71075,ASSUA SUINA,07506,07,,,,~assua suina
-2017,71,71075,SUA SUINA,07506,07,,,,~sua suina
+2017,71,71075,ASSUA SUINA,08103,07,,,,~assua suina
+2017,71,71075,SUA SUINA,08103,07,,,,~sua suina
 2017,71,71076,CARNE DE ANTA,07602,07,,,,~anta carne
 2017,71,71076,CARNE DE CAPIVARA,07602,07,,,,~capivara carne
 2017,71,71076,CARNE DE CAVALO,07602,07,,,,~carne cavalo
@@ -43000,15 +43000,15 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,71,71081,MIUDO DE CARNEIRO,08104,07,,,,~carneiro miudo
 2017,71,71081,VISCERA DE CARNEIRO,08104,07,,,,~carneiro viscera
 2017,71,71082,NARIZ SUINO,08103,07,,,,~nariz suino
-2017,71,71083,JOELHO SUINO,07506,07,,,,~joelho suino
-2017,71,71083,PE DE PORCO FRESCO,07506,07,,,,~fresco pe porco
-2017,71,71083,PE SUINO FRESCO,07506,07,,,,~fresco pe suino
+2017,71,71083,JOELHO SUINO,08103,07,,,,~joelho suino
+2017,71,71083,PE DE PORCO FRESCO,08103,07,,,,~fresco pe porco
+2017,71,71083,PE SUINO FRESCO,08103,07,,,,~fresco pe suino
 2017,71,71084,LEITAO MORTO EVISCERADO,07405,07,,,,~eviscerado leitao morto
 2017,71,71084,PORCO ABATIDO,07405,07,,,,~abatido porco
 2017,71,71084,PORCO OU LEITAO MORTO EVISCERADO,07405,07,,,,~eviscerado leitao morto porco
 2017,71,71084,SUINO MORTO EVISCERADO,07405,07,,,,~eviscerado morto suino
-2017,71,71085,APARA DE CARNE SUINA,07506,07,,,,~apara carne suina
-2017,71,71085,LIMPEZA DE CARNE SUINA,07506,07,,,,~carne limpeza suina
+2017,71,71085,APARA DE CARNE SUINA,07405,07,,,,~apara carne suina
+2017,71,71085,LIMPEZA DE CARNE SUINA,07405,07,,,,~carne limpeza suina
 2017,71,71086,GARGANTA BOVINA,08102,07,,,,~bovina garganta
 2017,71,71087,CABECA CAPRINA,08104,07,,,,~cabeca caprina
 2017,71,71087,CABECA DE BODE,08104,07,,,,~bode cabeca
@@ -43101,11 +43101,11 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,71,71130,PICANHA SUINA,07405,07,,,,~picanha suina
 2017,71,71131,PELE BOVINA FRESCA,08102,07,,,,~bovina fresca pele
 2017,71,71132,FIGADO NAO ESPECIFICADO,08101,07,,,,~especificado figado nao
-2017,71,71133,MEDALHAO BOVINO,07403,07,,,,~bovino medalhao
+2017,71,71133,MEDALHAO BOVINO,07106,07,,,,~bovino medalhao
 2017,71,71134,MEDALHAO SUINO,07405,07,,,,~medalhao suino
 2017,71,71135,RETALHO DE CARNE BOVINA,07208,07,,,,~bovina carne retalho
 2017,71,71136,BARRIGA DE PORCO,07405,07,,,,~barriga porco
-2017,71,71137,KAFTA NAO ESPECIFICADA,07506,07,,,,~especificada kafta nao
+2017,71,71137,KAFTA NAO ESPECIFICADA,07103,07,,,,~especificada kafta nao
 2017,71,71138,FRALDINHA SUINA,07405,07,,,,~fraldinha suina
 2017,71,71139,PATINHO SUINO,07405,07,,,,~patinho suino
 2017,71,71140,BOI ABATIDO,07208,07,,,,~abatido boi
@@ -43113,9 +43113,9 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,71,71142,CARNE MOIDA ORGANICA,07208,07,,,,~carne moida organica
 2017,71,71143,CARNE DE JAVALI,07602,07,,,,~carne javali
 2017,71,71144,COSTELA E LOMBO SUINO,07402,07,,,,~costela lombo suino
-2017,71,71145,PE E ORELHA SUINA,07506,07,,,,~orelha pe suina
+2017,71,71145,PE E ORELHA SUINA,08103,07,,,,~orelha pe suina
 2017,71,71146,RETALHO DE PORCO,07405,07,,,,~porco retalho
-2017,71,71147,PE E RABO NAO ESPECIFICADOS,07506,07,,,,~especificado nao pe rabo
+2017,71,71147,PE E RABO NAO ESPECIFICADOS,08103,07,,,,~especificado nao pe rabo
 2017,71,71148,RETALHO DE PERNIL,07404,07,,,,~pernil retalho
 2017,71,71149,RETALHO DE COSTELA,07402,07,,,,~costela retalho
 2017,71,71150,MOCOTO NAO ESPECIFICADO,07208,07,,,,~especificado mocoto nao
@@ -45833,7 +45833,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,79,79101,QUEIJO DE CABRA,11204,11,,,,~cabra queijo
 2017,79,79102,QUEIJO DE OVELHA,11204,11,,,,~ovelha queijo
 2017,79,79103,CREME DE LEITE SEM LACTOSE,11101,11,,,,~creme lactose leite
-2017,79,79104,BEBIDA LACTEA SEM LACTOSE,11304,11,,,,~bebida lactea lactose
+2017,79,79104,BEBIDA LACTEA SEM LACTOSE,11302,11,,,,~bebida lactea lactose
 2017,79,79105,LEITE CONDENSADO SEM LACTOSE,11102,11,,,,~condensado lactose leite
 2017,79,79105,LEITE CONDENSADO ZERO LACTOSE,11102,11,,,,~condensado lactose leite zero
 2017,79,79106,QUEIJO CABACINHA,11204,11,,,,~cabacinha queijo
@@ -46861,18 +46861,18 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,81,81049,MINI CHICKEN EMPANADO,10107,10,,,,~chicken empanado mini
 2017,81,81049,NUGGET DE FRANGO EMPANADO,10107,10,,,,~empanado frango nugget
 2017,81,81049,TEKITOS (CARNE DE FRANGO EMPANADA),10107,10,,,,~carne empanada frango tekito
-2017,81,81050,MORTADELA BOLONHESA LIGHT,07506,07,,,,~bolonhesa light mortadela
-2017,81,81050,MORTADELA BOVINA LIGHT,07506,07,,,,~bovina light mortadela
-2017,81,81050,MORTADELA DE CHESTER LIGHT,07506,07,,,,~chester light mortadela
-2017,81,81050,MORTADELA DE FRANGO LIGHT,07506,07,,,,~frango light mortadela
-2017,81,81050,MORTADELA DE GALINHA LIGHT,07506,07,,,,~galinha light mortadela
-2017,81,81050,MORTADELA DE PERU LIGHT,07506,07,,,,~light mortadela peru
-2017,81,81050,MORTADELA DEFUMADA LIGHT,07506,07,,,,~defumada light mortadela
-2017,81,81050,MORTADELA FATIADA NAO-ESPECIFICADA LIGHT,07506,07,,,,~especificada fatiada light mortadela nao
-2017,81,81050,MORTADELA LIGHT,07506,07,,,,~light mortadela
-2017,81,81050,MORTADELA MISTA LIGHT,07506,07,,,,~light mista mortadela
-2017,81,81050,MORTADELA SUINA LIGHT,07506,07,,,,~light mortadela suina
-2017,81,81050,RETALHO DE MORTADELA LIGHT,07506,07,,,,~light mortadela retalho
+2017,81,81050,MORTADELA BOLONHESA LIGHT,07501,07,,,,~bolonhesa light mortadela
+2017,81,81050,MORTADELA BOVINA LIGHT,07501,07,,,,~bovina light mortadela
+2017,81,81050,MORTADELA DE CHESTER LIGHT,07501,07,,,,~chester light mortadela
+2017,81,81050,MORTADELA DE FRANGO LIGHT,07501,07,,,,~frango light mortadela
+2017,81,81050,MORTADELA DE GALINHA LIGHT,07501,07,,,,~galinha light mortadela
+2017,81,81050,MORTADELA DE PERU LIGHT,07501,07,,,,~light mortadela peru
+2017,81,81050,MORTADELA DEFUMADA LIGHT,07501,07,,,,~defumada light mortadela
+2017,81,81050,MORTADELA FATIADA NAO-ESPECIFICADA LIGHT,07501,07,,,,~especificada fatiada light mortadela nao
+2017,81,81050,MORTADELA LIGHT,07501,07,,,,~light mortadela
+2017,81,81050,MORTADELA MISTA LIGHT,07501,07,,,,~light mista mortadela
+2017,81,81050,MORTADELA SUINA LIGHT,07501,07,,,,~light mortadela suina
+2017,81,81050,RETALHO DE MORTADELA LIGHT,07501,07,,,,~light mortadela retalho
 2017,81,81051,CARNE DE FRANGO DE HAMBURGUER LIGHT,10107,10,,,,~carne frango hamburguer light
 2017,81,81051,HAMBURGUER DE FRANGO LIGHT,10107,10,,,,~frango hamburguer light
 2017,81,81052,SALSICHA EM PACOTE LIGHT,07503,07,,,,~light pacote salsicha
@@ -46928,7 +46928,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2017,81,81081,FRANGO A PARMEGIANA SEMIPRONTO,10107,10,,,,~frango parmegiana semipronto
 2017,81,81081,PEITO DE FRANGO A MILANESA SEMIPRONTO,10107,10,,,,~frango milanesa peito semipronto
 2017,81,81082,GELEIA SUINA,07506,07,,,,~geleia suina
-2017,81,81083,EMPANADO NAO ESPECIFICADO SEMIPRONTO,07506,07,,,,~empanado especificado nao semipronto
+2017,81,81083,EMPANADO NAO ESPECIFICADO SEMIPRONTO,16103,16,,,,~empanado especificado nao semipronto
 2017,81,81084,PAELLA,16104,16,,,,~paella
 2017,82,82001,COCA COLA,15202,15,,,,~coca cola
 2017,82,82001,PEPSI,15202,15,,,,~pepsi
@@ -49825,7 +49825,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,369,369148,CASQUINHA DE SORVETE,12203,12,,,,~casquinha sorvete
 2024,369,369149,ACUCAR DE COCO,12203,12,,,,~acucar coco
 2024,369,369150,ACUCAR DIET,12203,12,,,,~acucar diet
-2024,369,369151,DOCE DE LEITE SEM LACTOSE,12203,12,,,,~doce lactose leite
+2024,369,369151,DOCE DE LEITE SEM LACTOSE,12201,12,,,,~doce lactose leite
 2024,369,369152,SORVETE SEM LACTOSE,12203,12,,,,~lactose sorvete
 2024,369,369153,DOCE DE FRUTAS NAO ESPECIFICADO,12201,12,,,,~doce especificado fruta nao
 2024,369,369154,DOCE DE CANELA,12204,12,,,,~canela doce
@@ -50043,7 +50043,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,371,371038,TOUCINHO,07504,07,,,,~toucinho
 2024,371,371039,VISCERA SUINA NAO-ESPECIFICADA,08103,07,,,,~especificada nao suina viscera
 2024,371,371040,CORACAO SUINO,08103,07,,,,~coracao suino
-2024,371,371041,CARNE SUINA NAO-ESPECIFICADA,07506,07,,,,~carne especificada nao suina
+2024,371,371041,CARNE SUINA NAO-ESPECIFICADA,07405,07,,,,~carne especificada nao suina
 2024,371,371042,BOFE SUINO,08103,07,,,,~bofe suino
 2024,371,371043,CARNE MOIDA NAO-ESPECIFICADA,07602,07,,,,~carne especificada moida nao
 2024,371,371044,BUCHO SUINO,08103,07,,,,~bucho suino
@@ -50072,12 +50072,12 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,371,371067,OUTROS ANIMAIS VIVOS,07602,07,,,,~animal outro vivo
 2024,371,371068,CARNE SUINA SEM OSSO NAO-ESPECIFICADA,07405,07,,,,~carne especificada nao osso suina
 2024,371,371069,PASSARINHA BOVINA,07208,07,,,,~bovina passarinha
-2024,371,371070,PASSARINHA SUINA,07405,07,,,,~passarinha suina
+2024,371,371070,PASSARINHA SUINA,08103,07,,,,~passarinha suina
 2024,371,371071,BRAJOLA,07208,07,,,,~brajola
 2024,371,371072,BUCHO DE CARNEIRO,08104,07,,,,~bucho carneiro
 2024,371,371073,LIMPEZA DE CARNE BOVINA,07208,07,,,,~bovina carne limpeza
 2024,371,371074,BUCHO NAO-ESPECIFICADO,08104,07,,,,~bucho especificado nao
-2024,371,371075,SUA SUINA,07506,07,,,,~sua suina
+2024,371,371075,SUA SUINA,08103,07,,,,~sua suina
 2024,371,371076,CARNE DE OUTROS ANIMAIS,07602,07,,,,~animal carne outro
 2024,371,371077,CARNE DE BUFALO,07602,07,,,,~bufalo carne
 2024,371,371078,CARNE DE PRIMEIRA NAO-ESPECIFICADA,07103,07,,,,~carne especificada nao primeira
@@ -50085,9 +50085,9 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,371,371080,ESTOMAGO NAO-ESPECIFICADO,08104,07,,,,~especificado estomago nao
 2024,371,371081,VISCERA DE CARNEIRO,08104,07,,,,~carneiro viscera
 2024,371,371082,NARIZ SUINO,08103,07,,,,~nariz suino
-2024,371,371083,PE SUINO FRESCO,07506,07,,,,~fresco pe suino
+2024,371,371083,PE SUINO FRESCO,08103,07,,,,~fresco pe suino
 2024,371,371084,PORCO OU LEITAO MORTO EVISCERADO,07405,07,,,,~eviscerado leitao morto porco
-2024,371,371085,APARA DE CARNE SUINA,07506,07,,,,~apara carne suina
+2024,371,371085,APARA DE CARNE SUINA,07405,07,,,,~apara carne suina
 2024,371,371086,GARGANTA BOVINA,08102,07,,,,~bovina garganta
 2024,371,371087,CABECA DE BODE,08104,07,,,,~bode cabeca
 2024,371,371088,CARNE DE TERNEIRO NAO-NASCIDO,08102,07,,,,~carne nao nascido terneiro
@@ -50135,11 +50135,11 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,371,371130,PICANHA SUINA,07405,07,,,,~picanha suina
 2024,371,371131,PELE BOVINA FRESCA,08102,07,,,,~bovina fresca pele
 2024,371,371132,FIGADO NAO ESPECIFICADO,08101,07,,,,~especificado figado nao
-2024,371,371133,MEDALHAO BOVINO,07403,07,,,,~bovino medalhao
+2024,371,371133,MEDALHAO BOVINO,07106,07,,,,~bovino medalhao
 2024,371,371134,MEDALHAO SUINO,07405,07,,,,~medalhao suino
 2024,371,371135,RETALHO DE CARNE BOVINA,07208,07,,,,~bovina carne retalho
 2024,371,371136,BARRIGA DE PORCO,07405,07,,,,~barriga porco
-2024,371,371137,KAFTA NAO ESPECIFICADA,07506,07,,,,~especificada kafta nao
+2024,371,371137,KAFTA NAO ESPECIFICADA,07103,07,,,,~especificada kafta nao
 2024,371,371138,FRALDINHA SUINA,07405,07,,,,~fraldinha suina
 2024,371,371139,PATINHO SUINO,07405,07,,,,~patinho suino
 2024,371,371140,BOI ABATIDO,07208,07,,,,~abatido boi
@@ -50147,9 +50147,9 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,371,371142,CARNE MOIDA ORGANICA,07208,07,,,,~carne moida organica
 2024,371,371143,CARNE DE JAVALI,07602,07,,,,~carne javali
 2024,371,371144,COSTELA E LOMBO SUINO,07402,07,,,,~costela lombo suino
-2024,371,371145,PE E ORELHA SUINA,07506,07,,,,~orelha pe suina
+2024,371,371145,PE E ORELHA SUINA,08103,07,,,,~orelha pe suina
 2024,371,371146,RETALHO DE PORCO,07405,07,,,,~porco retalho
-2024,371,371147,PE E RABO NAO ESPECIFICADOS,07506,07,,,,~especificado nao pe rabo
+2024,371,371147,PE E RABO NAO ESPECIFICADOS,08103,07,,,,~especificado nao pe rabo
 2024,371,371148,RETALHO DE PERNIL,07404,07,,,,~pernil retalho
 2024,371,371149,RETALHO DE COSTELA,07402,07,,,,~costela retalho
 2024,371,371150,MOCOTO NAO ESPECIFICADO,07208,07,,,,~especificado mocoto nao
@@ -51073,7 +51073,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,379,379101,QUEIJO DE CABRA,11204,11,,,,~cabra queijo
 2024,379,379102,QUEIJO DE OVELHA,11204,11,,,,~ovelha queijo
 2024,379,379103,CREME DE LEITE SEM LACTOSE,11101,11,,,,~creme lactose leite
-2024,379,379104,BEBIDA LACTEA SEM LACTOSE,11304,11,,,,~bebida lactea lactose
+2024,379,379104,BEBIDA LACTEA SEM LACTOSE,11302,11,,,,~bebida lactea lactose
 2024,379,379105,LEITE CONDENSADO SEM LACTOSE,11102,11,,,,~condensado lactose leite
 2024,379,379106,QUEIJO CABACINHA,11204,11,,,,~cabacinha queijo
 2024,379,379107,IOGURTE SEM LACTOSE DIET,11301,11,,,,~diet iogurte lactose
@@ -51297,7 +51297,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,381,381047,ROSBIFE E BIFE A MILANEZA INDUSTRIALIZADO SEMIPRONTO,07208,07,,,,~bife industrializado milaneza rosbife semipronto
 2024,381,381048,CARNE SALGADA DE OUTROS ANIMAIS,07602,07,,,,~animal carne outro salgada
 2024,381,381049,FRANGO EMPANADO,10107,10,,,,~empanado frango
-2024,381,381050,MORTADELA LIGHT,07506,07,,,,~light mortadela
+2024,381,381050,MORTADELA LIGHT,07501,07,,,,~light mortadela
 2024,381,381051,HAMBURGUER DE FRANGO LIGHT,10107,10,,,,~frango hamburguer light
 2024,381,381052,SALSICHA NO VAREJO LIGHT,07503,07,,,,~light salsicha varejo
 2024,381,381053,LINGUICA NO VAREJO LIGHT,07601,07,,,,~light linguica varejo
@@ -51330,7 +51330,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,381,381080,CAMARAO EMPANADO SEMIPRONTO,09102,09,,,,~camarao empanado semipronto
 2024,381,381081,FRANGO A PARMEGIANA SEMIPRONTO,10107,10,,,,~frango parmegiana semipronto
 2024,381,381082,GELEIA SUINA,07506,07,,,,~geleia suina
-2024,381,381083,EMPANADO NAO ESPECIFICADO SEMIPRONTO,07506,07,,,,~empanado especificado nao semipronto
+2024,381,381083,EMPANADO NAO ESPECIFICADO SEMIPRONTO,16103,16,,,,~empanado especificado nao semipronto
 2024,381,381084,PAELLA,16104,16,,,,~paella
 2024,382,382001,REFRIGERANTE DE COLA,15202,15,,,,~cola refrigerante
 2024,382,382002,REFRIGERANTE DE LARANJA,15204,15,,,,~laranja refrigerante
@@ -51639,7 +51639,7 @@ Ano,Quadro_H,Codigo,Descri_Item,Cod_harmo,familia_grupo,conceito,arquivo_regra,c
 2024,385,385014,MILHO VERDE COZIDO PARA VIAGEM / DELIVERY,16104,16,,,,~cozido delivery milho verde viagem
 2024,385,385015,BATATA FRITA PARA VIAGEM / DELIVERY,16104,16,,,,~batata delivery frita viagem
 2024,385,385016,BOLINHO DOCE DE AMENDOIM PARA VIAGEM / DELIVERY,16104,16,,,,~amendoim bolinho delivery doce viagem
-2024,385,385017,PERNIL SUINO ASSADO PARA VIAGEM / DELIVERY,07506,07,,,,~assado delivery pernil suino viagem
+2024,385,385017,PERNIL SUINO ASSADO PARA VIAGEM / DELIVERY,16104,16,,,,~assado delivery pernil suino viagem
 2024,385,385018,PEIXE FRITO PARA VIAGEM / DELIVERY,16104,16,,,,~delivery frito peixe viagem
 2024,385,385019,MUNGUZA PARA VIAGEM / DELIVERY,16104,16,,,,~delivery munguza viagem
 2024,385,385020,BOLINHO NAO-ESPECIFICADO PARA VIAGEM / DELIVERY,16104,16,,,,~bolinho delivery especificado nao viagem
