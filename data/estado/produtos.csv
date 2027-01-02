@@ -3981,8 +3981,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,07404,Pernil,PERNIL DE PORCO,6934,69,,,,,,
 1987,07402,Costela,COSTELA DE PORCO,6935,69,,,,,,
 1987,07402,Costela,COSTELINHA DE PORCO,6935,69,,,,,,
-1987,08103,Vísceras suínas,"ARRASTO DE PORCO (VISCERAS, MIUDOS, FRISSURAS)",6936,69,,,,,,
-1987,08103,Vísceras suínas,CARNE DE PORCO COM OSSO (NÃO ESPECIFICADA),6936,69,,,,,,
+1987,07405,Outras carnes suínas,"ARRASTO DE PORCO (VISCERAS, MIUDOS, FRISSURAS)",6936,69,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,08103
+1987,07405,Outras carnes suínas,CARNE DE PORCO COM OSSO (NÃO ESPECIFICADA),6936,69,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,08103
 1987,07403,Lombo,CARNE DE PORCO SEM OSSO,6937,69,,,,,,
 1987,07403,Lombo,LOMBINHO DE PORCO,6937,69,,,,,,
 1987,07403,Lombo,LOMBO DE PORCO,6937,69,,,,,,
@@ -4040,8 +4040,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,07205,Músculo,MARICA DE BOI,6968,69,2026-12-31_arthurwelle_fila-m-3#p07,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07208
 1987,07208,Outras carnes bovinas de segunda,BAÇO DE BOI,6969,69,,,,,,
 1987,07208,Outras carnes bovinas de segunda,PASSARINHA DE BOI,6969,69,,,,,,
-1987,07506,Outras carnes suínas salgadas e embutidos,BAÇO DE PORCO,6970,69,,,,,,
-1987,07506,Outras carnes suínas salgadas e embutidos,PASSARINHA DE PORCO,6970,69,,,,,,
+1987,08103,Vísceras suínas,BAÇO DE PORCO,6970,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
+1987,08103,Vísceras suínas,PASSARINHA DE PORCO,6970,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 1987,07208,Outras carnes bovinas de segunda,BRAJOLA,6971,69,2026-12-30_arthurwelle_fila-m-consumo#p103,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,07602
 1987,08104,Outras vísceras,BUCHADA DE CARNEIRO,6972,69,2026-12-30_arthurwelle_fila-m-consumo#p105,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,07602
 1987,08104,Outras vísceras,BUCHO DE CARNEIRO,6972,69,2026-12-30_arthurwelle_fila-m-consumo#p105,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,07602
@@ -4050,9 +4050,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,08102,Outras vísceras bovinas,GORDURA DE BOI (MUXIBA),6973,69,,,,,,
 1987,08102,Outras vísceras bovinas,LIMPEZA (CARNE DE BOI),6973,69,,,,,,
 1987,08102,Outras vísceras bovinas,MUXIBA,6973,69,,,,,,
-1987,07506,Outras carnes suínas salgadas e embutidos,JOELHO DE PORCO,6974,69,,,,,,
-1987,07506,Outras carnes suínas salgadas e embutidos,ASSUÃ DE PORCO,6975,69,,,,,,
-1987,07506,Outras carnes suínas salgadas e embutidos,SUÃ DE PORCO,6975,69,,,,,,
+1987,08103,Vísceras suínas,JOELHO DE PORCO,6974,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
+1987,08103,Vísceras suínas,ASSUÃ DE PORCO,6975,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
+1987,08103,Vísceras suínas,SUÃ DE PORCO,6975,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 1987,07602,Carnes de outros animais,CARNE DE CAVALO,6976,69,2026-10-16_claude-v3_alimentos-cocos-farinhas-panif-carnes#p06,2026-10-16_claude-v3_alimentos-cocos-farinhas-panif-carnes,"Outlier pontual: os mesmos produtos estão em 07602 em todas as outras edições em que aparecem (pelo menos 3); só em 1987 a célula está em 07506, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 07602) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005.",MOVER,2026-10-16,07506
 1987,07208,Outras carnes bovinas de segunda,ALCATRINHA COM OSSO (DIANTEIRO-SEGUNDA),6977,69,2026-12-30_arthurwelle_fila-m-consumo#p071,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,07506
 1987,07208,Outras carnes bovinas de segunda,CASCO DE BOI (FRONTAL DA CABEÇA),6978,69,,,,,,
@@ -4071,8 +4071,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1987,08103,Vísceras suínas,PE DE PORCO FRESCO,6983,69,,,,,,
 1987,07405,Outras carnes suínas,LEITÃO MORTO (EVISCERADO),6984,69,,,,,,
 1987,07405,Outras carnes suínas,PORCO OU LEITÃO MORTO (EVISCERADO),6984,69,,,,,,
-1987,08103,Vísceras suínas,APARA (CARNE DE PORCO),6985,69,,,,,,
-1987,08103,Vísceras suínas,LIMPEZA (CARNE DE PORCO),6985,69,,,,,,
+1987,07405,Outras carnes suínas,APARA (CARNE DE PORCO),6985,69,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,08103
+1987,07405,Outras carnes suínas,LIMPEZA (CARNE DE PORCO),6985,69,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,08103
 1987,09109,Outros pescados de água salgada,PESCADOS MARINHOS FRESCOS E INDUSTRIALIZADOS,7000,70,,,,,,
 1987,09109,Outros pescados de água salgada,PEIXE INTEIRO DE MAR (NÃO ESPECIFICADO),7001,70,,,,,,
 1987,09109,Outros pescados de água salgada,PEIXE EM POSTAS DE MAR (NÃO ESPECIFICADO),7002,70,,,,,,
@@ -9376,7 +9376,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,07401,Carré,CARRÉ DE PORCO,6933,69,,,,,,
 1995,07404,Pernil,PERNIL DE PORCO,6934,69,,,,,,
 1995,07402,Costela,COSTELA DE PORCO,6935,69,,,,,,
-1995,08103,Vísceras suínas,CARNE DE PORCO COM OSSO (NÃO ESPECIFICADA),6936,69,,,,,,
+1995,07405,Outras carnes suínas,CARNE DE PORCO COM OSSO (NÃO ESPECIFICADA),6936,69,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,08103
 1995,07403,Lombo,LOMBO DE PORCO,6937,69,,,,,,
 1995,07504,Toucinho,TOUCINHO,6938,69,,,,,,
 1995,08103,Vísceras suínas,VÍSCERAS DE PORCO (NÃO ESPECIFICADAS),6939,69,,,,,,
@@ -9400,20 +9400,20 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 1995,07602,Carnes de outros animais,CARNEIRO VIVO,6957,69,,,,,,
 1995,07602,Carnes de outros animais,OUTROS ANIMAIS VIVOS,6967,69,,,,,,
 1995,07208,Outras carnes bovinas de segunda,PASSARINHA DE BOI,6969,69,,,,,,
-1995,07506,Outras carnes suínas salgadas e embutidos,PASSARINHA DE PORCO,6970,69,,,,,,
+1995,08103,Vísceras suínas,PASSARINHA DE PORCO,6970,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 1995,07208,Outras carnes bovinas de segunda,BRAJOLA,6971,69,2026-12-30_arthurwelle_fila-m-consumo#p103,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,07602
 1995,08104,Outras vísceras,BUCHO DE CARNEIRO,6972,69,2026-12-30_arthurwelle_fila-m-consumo#p106,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,07602
 1995,08102,Outras vísceras bovinas,LIMPEZA (CARNE DE BOI),6973,69,,,,,,
-1995,07506,Outras carnes suínas salgadas e embutidos,JOELHO DE PORCO,6974,69,,,,,,
-1995,07506,Outras carnes suínas salgadas e embutidos,SUA DE PORCO,6975,69,,,,,,
+1995,08103,Vísceras suínas,JOELHO DE PORCO,6974,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
+1995,08103,Vísceras suínas,SUA DE PORCO,6975,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 1995,07602,Carnes de outros animais,CARNE DE OUTROS ANIMAIS,6976,69,2026-10-16_claude-v3_alimentos-cocos-farinhas-panif-carnes#p10,2026-10-16_claude-v3_alimentos-cocos-farinhas-panif-carnes,"Outlier pontual: os mesmos produtos estão em 07602 em todas as outras edições em que aparecem (pelo menos 3); só em 1995 a célula está em 07506, sem nenhum item desse grupo em outro ano. Mover a célula inteira respeita a R1 (todos os itens com histórico apontam para 07602) e recompõe a série do grupo (R4/R6). Critério de óbvio da ADR 0005.",MOVER,2026-10-16,07506
 1995,07103,Carne não especificada,KIT DE CARNE DE CHURRASCO,6979,69,2026-12-31_arthurwelle_fila-m-4#p62,2026-12-31_arthurwelle_fila-m-4,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07208
 1995,08104,Outras vísceras,VÍSCERAS DE CARNEIRO,6981,69,,,,,,
 1995,08103,Vísceras suínas,NARIZ DE PORCO,6982,69,,,,,,
 1995,08103,Vísceras suínas,PÉ DE PORCO FRESCO,6983,69,,,,,,
 1995,07405,Outras carnes suínas,PORCO OU LEITÃO MORTO (EVISCERADO),6984,69,,,,,,
-1995,08103,Vísceras suínas,APARA (CARNE DE PORCO),6985,69,,,,,,
-1995,08103,Vísceras suínas,GARGANTA DE BOI,6986,69,,,,,,
+1995,07405,Outras carnes suínas,APARA (CARNE DE PORCO),6985,69,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,08103
+1995,08102,Outras vísceras bovinas,GARGANTA DE BOI,6986,69,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,08103
 1995,08102,Outras vísceras bovinas,CARNE DE TERNEIRO NÃO NASCIDO,6988,69,2026-12-30_arthurwelle_fila-m-consumo#p118,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,08103
 1995,09109,Outros pescados de água salgada,PEIXE INTEIRO DE MAR (NÃO ESPECIFICADO),7001,70,,,,,,
 1995,09109,Outros pescados de água salgada,PEIXE EM POSTAS DE MAR (NÃO ESPECIFICADO),7002,70,,,,,,
@@ -17292,8 +17292,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,07404,Pernil,QUARTO DE PORCO,69034,69,,,,,,
 2002,07402,Costela,COSTELA DE PORCO,69035,69,,,,,,
 2002,07402,Costela,COSTELINHA DE PORCO,69035,69,,,,,,
-2002,08103,Vísceras suínas,"ARRASTO DE PORCO (VISCERAS,MIUDOS,FRISSURAS)",69036,69,,,,,,
-2002,08103,Vísceras suínas,CARNE DE PORCO COM OSSO (NAO ESPECIFICADA),69036,69,,,,,,
+2002,07405,Outras carnes suínas,"ARRASTO DE PORCO (VISCERAS,MIUDOS,FRISSURAS)",69036,69,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,08103
+2002,07405,Outras carnes suínas,CARNE DE PORCO COM OSSO (NAO ESPECIFICADA),69036,69,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,08103
 2002,07403,Lombo,CARNE DE PORCO DE PRIMEIRA (NAO ESPECIFICADA),69037,69,,,,,,
 2002,07403,Lombo,CARNE DE PORCO SEM OSSO (NAO ESPECIFICADA),69037,69,,,,,,
 2002,07403,Lombo,LOMBINHO DE PORCO,69037,69,,,,,,
@@ -17311,7 +17311,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,08103,Vísceras suínas,"SARAPATEL (VISCERAS,MIUDOS,FRISSURAS FRESCAS DE PORCO)",69039,69,,,,,,
 2002,08103,Vísceras suínas,VISCERAS DE PORCO (NAO ESPECIFICADAS),69039,69,,,,,,
 2002,08103,Vísceras suínas,CORACAO DE PORCO,69040,69,,,,,,
-2002,07506,Outras carnes suínas salgadas e embutidos,CARNE DE PORCO NAO ESPECIFICADA,69041,69,,,,,,
+2002,07405,Outras carnes suínas,CARNE DE PORCO NAO ESPECIFICADA,69041,69,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,07506
 2002,08103,Vísceras suínas,BOFE DE PORCO,69042,69,,,,,,
 2002,08103,Vísceras suínas,PULMAO DE PORCO,69042,69,,,,,,
 2002,07602,Carnes de outros animais,CARNE MOIDA NAO ESPECIFICADA,69043,69,2026-10-16_claude-v4_alimentos-series#p17,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 07602, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,07506
@@ -17355,8 +17355,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,07602,Carnes de outros animais,VEADO VIVO,69067,69,,,,,,
 2002,07208,Outras carnes bovinas de segunda,BACO DE BOI,69069,69,,,,,,
 2002,07208,Outras carnes bovinas de segunda,PASSARINHA DE BOI,69069,69,,,,,,
-2002,07506,Outras carnes suínas salgadas e embutidos,BACO DE PORCO,69070,69,2026-10-16_claude-v4_alimentos-series#p16,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 07506, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,07208
-2002,07506,Outras carnes suínas salgadas e embutidos,PASSARINHA DE PORCO,69070,69,2026-10-16_claude-v4_alimentos-series#p16,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 07506, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,07208
+2002,08103,Vísceras suínas,BACO DE PORCO,69070,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
+2002,08103,Vísceras suínas,PASSARINHA DE PORCO,69070,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2002,07208,Outras carnes bovinas de segunda,BIFE ROLE (CRU COM INGREDIENTES),69071,69,,,,,,
 2002,07208,Outras carnes bovinas de segunda,BRACHOLA,69071,69,,,,,,
 2002,07208,Outras carnes bovinas de segunda,BRAJOLA,69071,69,,,,,,
@@ -17373,8 +17373,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,08102,Outras vísceras bovinas,XAXADO DE BOI,69073,69,2026-10-16_claude-v4_alimentos-series#p31,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 08102, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,08104
 2002,08104,Outras vísceras,BUCHADA (NAO ESPECIFICADA),69074,69,,,,,,
 2002,08104,Outras vísceras,BUCHO,69074,69,,,,,,
-2002,07506,Outras carnes suínas salgadas e embutidos,ASSUA DE PORCO,69075,69,2026-10-16_claude-v4_alimentos-series#p23,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 07506, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,08104
-2002,07506,Outras carnes suínas salgadas e embutidos,SUA DE PORCO,69075,69,2026-10-16_claude-v4_alimentos-series#p23,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 07506, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,08104
+2002,08103,Vísceras suínas,ASSUA DE PORCO,69075,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
+2002,08103,Vísceras suínas,SUA DE PORCO,69075,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2002,07602,Carnes de outros animais,CARNE DE ANTA,69076,69,,,,,,
 2002,07602,Carnes de outros animais,CARNE DE CAPIVARA,69076,69,,,,,,
 2002,07602,Carnes de outros animais,CARNE DE CAVALO,69076,69,,,,,,
@@ -17406,9 +17406,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,08103,Vísceras suínas,PE DE PORCO FRESCO,69083,69,2026-12-30_arthurwelle_fila-m-consumo#p178,2026-12-30_arthurwelle_fila-m-consumo,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-30,07506
 2002,07405,Outras carnes suínas,LEITAO MORTO (EVISCERADO),69084,69,,,,,,
 2002,07405,Outras carnes suínas,PORCO OU LEITAO MORTO (EVISCERADO),69084,69,,,,,,
-2002,08103,Vísceras suínas,APARA (CARNE DE PORCO),69085,69,,,,,,
-2002,08103,Vísceras suínas,LIMPEZA (CARNE DE PORCO),69085,69,,,,,,
-2002,08103,Vísceras suínas,GARGANTA DE BOI,69086,69,,,,,,
+2002,07405,Outras carnes suínas,APARA (CARNE DE PORCO),69085,69,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,08103
+2002,07405,Outras carnes suínas,LIMPEZA (CARNE DE PORCO),69085,69,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,08103
+2002,08102,Outras vísceras bovinas,GARGANTA DE BOI,69086,69,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,08103
 2002,08104,Outras vísceras,CABECA DE BODE,69087,69,,,,,,
 2002,08104,Outras vísceras,CABECA DE CARNEIRO,69087,69,,,,,,
 2002,08102,Outras vísceras bovinas,CARNE DE TERNEIRO NAO NASCIDO,69088,69,2026-12-31_arthurwelle_fila-m-3#p13,2026-12-31_arthurwelle_fila-m-3,Produto vai para o grupo cujo nome o descreve (padrão das decisões do Arthur na Fila M).,MOVER,2026-12-31,07103
@@ -17424,7 +17424,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,07602,Carnes de outros animais,BODE ABATIDO,69094,69,,,,,,
 2002,07602,Carnes de outros animais,BOFE (NAO ESPECIFICADO),69095,69,,,,,,
 2002,07402,Costela,COSTELA NAO ESPECIFICADA,69096,69,2026-10-16_claude-v4_alimentos-series#p18,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 07402, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,07602
-2002,07506,Outras carnes suínas salgadas e embutidos,JOELHO DE PORCO,69097,69,2026-10-16_claude-v4_alimentos-series#p22,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 07506, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,08103
+2002,08103,Vísceras suínas,JOELHO DE PORCO,69097,69,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2002,07602,Carnes de outros animais,BOFE DE CAPRINOS,69098,69,2026-12-24_cinthya-beneducci_alimentacao#p02,2026-12-24_cinthya-beneducci_alimentacao,"Outras (Carnes de outros animais): bofe de caprino é víscera de outro animal que não boi, porco ou frango, como carneiro e bode, que estão em 07602. 2008 e 2017 já o têm nesse grupo. A célula de 2002 estava em 08103 (vísceras suínas).",MOVER,2026-12-24,08103
 2002,07103,Carne não especificada,CHULETA NAO ESPECIFICADA,69099,69,2026-10-16_claude-v4_alimentos-series#p21,2026-10-16_claude-v4_alimentos-series,"As outras edições põem os mesmos produtos em 07103, no quadro de mesmo conceito. Pela ADR 0007 a série coerente prevalece (R6); a v3 não aplicou só porque faltava segunda fonte.",MOVER,2026-10-16,08103
 2002,07208,Outras carnes bovinas de segunda,CARNE EM BIFE,69100,69,,,,,,
@@ -17452,7 +17452,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2002,08104,Outras vísceras,SANGUE DE CARNEIRO,69121,69,,,,,,
 2002,07602,Carnes de outros animais,TANAJURA,69122,69,,,,,,
 2002,08103,Vísceras suínas,CARCACA DE PORCO,69123,69,,,,,,
-2002,08103,Vísceras suínas,CARNE DE PORCO EM BIFE,69124,69,,,,,,
+2002,07405,Outras carnes suínas,CARNE DE PORCO EM BIFE,69124,69,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,08103
 2002,07405,Outras carnes suínas,ALCATRA DE PORCO,69125,69,2026-12-28_arthurwelle_fila-revisao#p33,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,07208
 2002,07208,Outras carnes bovinas de segunda,LAGARTO DE BOI NAO ESPECIFICADO,69126,69,,,,,,
 2002,07602,Carnes de outros animais,CARNE DE CAPRINO,69127,69,,,,,,
@@ -29466,8 +29466,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,08103,Vísceras suínas,SARAPATEL SUINO FRESCO,71039,71,,,,,,
 2008,08103,Vísceras suínas,VISCERA SUINA NAO-ESPECIFICADA,71039,71,,,,,,
 2008,08103,Vísceras suínas,CORACAO SUINO,71040,71,2026-12-28_arthurwelle_fila-revisao#p37,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,07506
-2008,07506,Outras carnes suínas salgadas e embutidos,CARNE DE PORCO NAO ESPECIFICADA,71041,71,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,CARNE SUINA NAO-ESPECIFICADA,71041,71,,,,,,
+2008,07405,Outras carnes suínas,CARNE DE PORCO NAO ESPECIFICADA,71041,71,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,07506
+2008,07405,Outras carnes suínas,CARNE SUINA NAO-ESPECIFICADA,71041,71,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,07506
 2008,08103,Vísceras suínas,BOFE SUINO,71042,71,2026-12-28_arthurwelle_fila-revisao#p37,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,07506
 2008,08103,Vísceras suínas,PULMAO SUINO,71042,71,2026-12-28_arthurwelle_fila-revisao#p37,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,07506
 2008,07602,Carnes de outros animais,CARNE MOIDA NAO-ESPECIFICADA,71043,71,,,,,,
@@ -29533,8 +29533,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,07405,Outras carnes suínas,CARNE SUINA SEM OSSO NAO-ESPECIFICADA,71068,71,2026-12-28_arthurwelle_fila-revisao#p36,2026-12-28_arthurwelle_fila-revisao,"Carne suína de primeira, bife, panceta, picanha, barriga, fraldinha e patinho são carne fresca do quadro 71. A revisão do resto da família suína (suã, pé, apara, 'carne de porco não especificada') fica para pendência.",MOVER,2026-12-28,07506
 2008,07208,Outras carnes bovinas de segunda,BACO BOVINO,71069,71,,,,,,
 2008,07208,Outras carnes bovinas de segunda,PASSARINHA BOVINA,71069,71,,,,,,
-2008,07405,Outras carnes suínas,BACO SUINO,71070,71,,,,,,
-2008,07405,Outras carnes suínas,PASSARINHA SUINA,71070,71,,,,,,
+2008,08103,Vísceras suínas,BACO SUINO,71070,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07405
+2008,08103,Vísceras suínas,PASSARINHA SUINA,71070,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07405
 2008,07208,Outras carnes bovinas de segunda,BIFE ROLE CRU,71071,71,,,,,,
 2008,07208,Outras carnes bovinas de segunda,BRACHOLA,71071,71,,,,,,
 2008,07208,Outras carnes bovinas de segunda,BRAJOLA,71071,71,,,,,,
@@ -29551,8 +29551,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,07208,Outras carnes bovinas de segunda,XAXADO BOVINO,71073,71,,,,,,
 2008,08104,Outras vísceras,BUCHADA NAO-ESPECIFICADA,71074,71,,,,,,
 2008,08104,Outras vísceras,BUCHO NAO-ESPECIFICADO,71074,71,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,ASSUA SUINA,71075,71,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,SUA SUINA,71075,71,,,,,,
+2008,08103,Vísceras suínas,ASSUA SUINA,71075,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
+2008,08103,Vísceras suínas,SUA SUINA,71075,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2008,07602,Carnes de outros animais,CARNE DE ANTA,71076,71,,,,,,
 2008,07602,Carnes de outros animais,CARNE DE CAPIVARA,71076,71,,,,,,
 2008,07602,Carnes de outros animais,CARNE DE CAVALO,71076,71,,,,,,
@@ -29595,14 +29595,14 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,08104,Outras vísceras,MIUDO DE CARNEIRO,71081,71,,,,,,
 2008,08104,Outras vísceras,VISCERA DE CARNEIRO,71081,71,,,,,,
 2008,08103,Vísceras suínas,NARIZ SUINO,71082,71,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,JOELHO SUINO,71083,71,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,PE SUINO FRESCO,71083,71,,,,,,
+2008,08103,Vísceras suínas,JOELHO SUINO,71083,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
+2008,08103,Vísceras suínas,PE SUINO FRESCO,71083,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2008,07405,Outras carnes suínas,LEITAO MORTO EVISCERADO,71084,71,,,,,,
 2008,07405,Outras carnes suínas,PORCO ABATIDO,71084,71,,,,,,
 2008,07405,Outras carnes suínas,PORCO OU LEITAO MORTO EVISCERADO,71084,71,,,,,,
 2008,07405,Outras carnes suínas,SUINO MORTO EVISCERADO,71084,71,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,APARA DE CARNE SUINA,71085,71,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,LIMPEZA DE CARNE SUINA,71085,71,,,,,,
+2008,07405,Outras carnes suínas,APARA DE CARNE SUINA,71085,71,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,07506
+2008,07405,Outras carnes suínas,LIMPEZA DE CARNE SUINA,71085,71,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,07506
 2008,08102,Outras vísceras bovinas,GARGANTA BOVINA,71086,71,,,,,,
 2008,08104,Outras vísceras,CABECA CAPRINA,71087,71,,,,,,
 2008,08104,Outras vísceras,CABECA DE BODE,71087,71,,,,,,
@@ -33315,18 +33315,18 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2008,10107,Outras aves e cortes de frango,MINI CHICKEN EMPANADO,81049,81,,,,,,
 2008,10107,Outras aves e cortes de frango,NUGGET DE FRANGO EMPANADO,81049,81,,,,,,
 2008,10107,Outras aves e cortes de frango,TEKITOS (CARNE DE FRANGO EMPANADA),81049,81,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,MORTADELA BOLONHESA LIGHT,81050,81,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,MORTADELA BOVINA LIGHT,81050,81,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,MORTADELA DE CHESTER LIGHT,81050,81,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,MORTADELA DE FRANGO LIGHT,81050,81,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,MORTADELA DE GALINHA LIGHT,81050,81,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,MORTADELA DE PERU LIGHT,81050,81,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,MORTADELA DEFUMADA LIGHT,81050,81,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,MORTADELA FATIADA NAO-ESPECIFICADA LIGHT,81050,81,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,MORTADELA LIGHT,81050,81,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,MORTADELA MISTA LIGHT,81050,81,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,MORTADELA SUINA LIGHT,81050,81,,,,,,
-2008,07506,Outras carnes suínas salgadas e embutidos,RETALHO DE MORTADELA LIGHT,81050,81,,,,,,
+2008,07501,Mortadela,MORTADELA BOLONHESA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2008,07501,Mortadela,MORTADELA BOVINA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2008,07501,Mortadela,MORTADELA DE CHESTER LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2008,07501,Mortadela,MORTADELA DE FRANGO LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2008,07501,Mortadela,MORTADELA DE GALINHA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2008,07501,Mortadela,MORTADELA DE PERU LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2008,07501,Mortadela,MORTADELA DEFUMADA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2008,07501,Mortadela,MORTADELA FATIADA NAO-ESPECIFICADA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2008,07501,Mortadela,MORTADELA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2008,07501,Mortadela,MORTADELA MISTA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2008,07501,Mortadela,MORTADELA SUINA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2008,07501,Mortadela,RETALHO DE MORTADELA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
 2008,10107,Outras aves e cortes de frango,CARNE DE FRANGO DE HAMBURGUER LIGHT,81051,81,,,,,,
 2008,10107,Outras aves e cortes de frango,HAMBURGUER DE FRANGO LIGHT,81051,81,,,,,,
 2008,07503,Salsicha,SALSICHA EM PACOTE LIGHT,81052,81,,,,,,
@@ -42353,8 +42353,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,12203,Sorvete,CASQUINHA DE SORVETE,69148,69,,,,,,
 2017,12203,Sorvete,ACUCAR DE COCO,69149,69,,,,,,
 2017,12203,Sorvete,ACUCAR DIET,69150,69,,,,,,
-2017,12203,Sorvete,DOCE DE LEITE SEM LACTOSE,69151,69,,,,,,
-2017,12203,Sorvete,DOCE DE LEITE ZERO LACTOSE,69151,69,,,,,,
+2017,12201,Doce a base de leite,DOCE DE LEITE SEM LACTOSE,69151,69,2027-01-01_arthurwelle_pendencias-finais#p05,2027-01-01_arthurwelle_pendencias-finais,"Sem lactose segue o produto, como no resto do quadro.",MOVER,2027-01-01,12203
+2017,12201,Doce a base de leite,DOCE DE LEITE ZERO LACTOSE,69151,69,2027-01-01_arthurwelle_pendencias-finais#p05,2027-01-01_arthurwelle_pendencias-finais,"Sem lactose segue o produto, como no resto do quadro.",MOVER,2027-01-01,12203
 2017,12203,Sorvete,SORVETE SEM LACTOSE,69152,69,,,,,,
 2017,12201,Doce a base de leite,DOCE DE FRUTAS NAO ESPECIFICADO,69153,69,,,,,,
 2017,12204,Outros doces,DOCE DE CANELA,69154,69,,,,,,
@@ -42871,8 +42871,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,08103,Vísceras suínas,SARAPATEL SUINO FRESCO,71039,71,,,,,,
 2017,08103,Vísceras suínas,VISCERA SUINA NAO-ESPECIFICADA,71039,71,,,,,,
 2017,08103,Vísceras suínas,CORACAO SUINO,71040,71,2026-12-28_arthurwelle_fila-revisao#p37,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,07506
-2017,07506,Outras carnes suínas salgadas e embutidos,CARNE DE PORCO NAO ESPECIFICADA,71041,71,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,CARNE SUINA NAO-ESPECIFICADA,71041,71,,,,,,
+2017,07405,Outras carnes suínas,CARNE DE PORCO NAO ESPECIFICADA,71041,71,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,07506
+2017,07405,Outras carnes suínas,CARNE SUINA NAO-ESPECIFICADA,71041,71,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,07506
 2017,08103,Vísceras suínas,BOFE SUINO,71042,71,2026-12-28_arthurwelle_fila-revisao#p37,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,07506
 2017,08103,Vísceras suínas,PULMAO SUINO,71042,71,2026-12-28_arthurwelle_fila-revisao#p37,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,07506
 2017,07602,Carnes de outros animais,CARNE MOIDA NAO-ESPECIFICADA,71043,71,,,,,,
@@ -42938,8 +42938,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,07405,Outras carnes suínas,CARNE SUINA SEM OSSO NAO-ESPECIFICADA,71068,71,2026-12-28_arthurwelle_fila-revisao#p36,2026-12-28_arthurwelle_fila-revisao,"Carne suína de primeira, bife, panceta, picanha, barriga, fraldinha e patinho são carne fresca do quadro 71. A revisão do resto da família suína (suã, pé, apara, 'carne de porco não especificada') fica para pendência.",MOVER,2026-12-28,07506
 2017,07208,Outras carnes bovinas de segunda,BACO BOVINO,71069,71,,,,,,
 2017,07208,Outras carnes bovinas de segunda,PASSARINHA BOVINA,71069,71,,,,,,
-2017,07405,Outras carnes suínas,BACO SUINO,71070,71,,,,,,
-2017,07405,Outras carnes suínas,PASSARINHA SUINA,71070,71,,,,,,
+2017,08103,Vísceras suínas,BACO SUINO,71070,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07405
+2017,08103,Vísceras suínas,PASSARINHA SUINA,71070,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07405
 2017,07208,Outras carnes bovinas de segunda,BIFE ROLE CRU,71071,71,,,,,,
 2017,07208,Outras carnes bovinas de segunda,BRACHOLA,71071,71,,,,,,
 2017,07208,Outras carnes bovinas de segunda,BRAJOLA,71071,71,,,,,,
@@ -42956,8 +42956,8 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,07208,Outras carnes bovinas de segunda,XAXADO BOVINO,71073,71,,,,,,
 2017,08104,Outras vísceras,BUCHADA NAO-ESPECIFICADA,71074,71,,,,,,
 2017,08104,Outras vísceras,BUCHO NAO-ESPECIFICADO,71074,71,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,ASSUA SUINA,71075,71,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,SUA SUINA,71075,71,,,,,,
+2017,08103,Vísceras suínas,ASSUA SUINA,71075,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
+2017,08103,Vísceras suínas,SUA SUINA,71075,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2017,07602,Carnes de outros animais,CARNE DE ANTA,71076,71,,,,,,
 2017,07602,Carnes de outros animais,CARNE DE CAPIVARA,71076,71,,,,,,
 2017,07602,Carnes de outros animais,CARNE DE CAVALO,71076,71,,,,,,
@@ -43000,15 +43000,15 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,08104,Outras vísceras,MIUDO DE CARNEIRO,71081,71,,,,,,
 2017,08104,Outras vísceras,VISCERA DE CARNEIRO,71081,71,,,,,,
 2017,08103,Vísceras suínas,NARIZ SUINO,71082,71,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,JOELHO SUINO,71083,71,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,PE DE PORCO FRESCO,71083,71,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,PE SUINO FRESCO,71083,71,,,,,,
+2017,08103,Vísceras suínas,JOELHO SUINO,71083,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
+2017,08103,Vísceras suínas,PE DE PORCO FRESCO,71083,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
+2017,08103,Vísceras suínas,PE SUINO FRESCO,71083,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2017,07405,Outras carnes suínas,LEITAO MORTO EVISCERADO,71084,71,,,,,,
 2017,07405,Outras carnes suínas,PORCO ABATIDO,71084,71,,,,,,
 2017,07405,Outras carnes suínas,PORCO OU LEITAO MORTO EVISCERADO,71084,71,,,,,,
 2017,07405,Outras carnes suínas,SUINO MORTO EVISCERADO,71084,71,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,APARA DE CARNE SUINA,71085,71,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,LIMPEZA DE CARNE SUINA,71085,71,,,,,,
+2017,07405,Outras carnes suínas,APARA DE CARNE SUINA,71085,71,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,07506
+2017,07405,Outras carnes suínas,LIMPEZA DE CARNE SUINA,71085,71,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,07506
 2017,08102,Outras vísceras bovinas,GARGANTA BOVINA,71086,71,,,,,,
 2017,08104,Outras vísceras,CABECA CAPRINA,71087,71,,,,,,
 2017,08104,Outras vísceras,CABECA DE BODE,71087,71,,,,,,
@@ -43101,11 +43101,11 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,07405,Outras carnes suínas,PICANHA SUINA,71130,71,2026-12-28_arthurwelle_fila-revisao#p36,2026-12-28_arthurwelle_fila-revisao,"Carne suína de primeira, bife, panceta, picanha, barriga, fraldinha e patinho são carne fresca do quadro 71. A revisão do resto da família suína (suã, pé, apara, 'carne de porco não especificada') fica para pendência.",MOVER,2026-12-28,07506
 2017,08102,Outras vísceras bovinas,PELE BOVINA FRESCA,71131,71,,,,,,
 2017,08101,Bovina Fígado,FIGADO NAO ESPECIFICADO,71132,71,,,,,,
-2017,07403,Lombo,MEDALHAO BOVINO,71133,71,,,,,,
+2017,07106,Filé mignon,MEDALHAO BOVINO,71133,71,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07403
 2017,07405,Outras carnes suínas,MEDALHAO SUINO,71134,71,,,,,,
 2017,07208,Outras carnes bovinas de segunda,RETALHO DE CARNE BOVINA,71135,71,,,,,,
 2017,07405,Outras carnes suínas,BARRIGA DE PORCO,71136,71,2026-12-28_arthurwelle_fila-revisao#p36,2026-12-28_arthurwelle_fila-revisao,"Carne suína de primeira, bife, panceta, picanha, barriga, fraldinha e patinho são carne fresca do quadro 71. A revisão do resto da família suína (suã, pé, apara, 'carne de porco não especificada') fica para pendência.",MOVER,2026-12-28,07506
-2017,07506,Outras carnes suínas salgadas e embutidos,KAFTA NAO ESPECIFICADA,71137,71,,,,,,
+2017,07103,Carne não especificada,KAFTA NAO ESPECIFICADA,71137,71,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
 2017,07405,Outras carnes suínas,FRALDINHA SUINA,71138,71,2026-12-28_arthurwelle_fila-revisao#p36,2026-12-28_arthurwelle_fila-revisao,"Carne suína de primeira, bife, panceta, picanha, barriga, fraldinha e patinho são carne fresca do quadro 71. A revisão do resto da família suína (suã, pé, apara, 'carne de porco não especificada') fica para pendência.",MOVER,2026-12-28,07506
 2017,07405,Outras carnes suínas,PATINHO SUINO,71139,71,2026-12-28_arthurwelle_fila-revisao#p36,2026-12-28_arthurwelle_fila-revisao,"Carne suína de primeira, bife, panceta, picanha, barriga, fraldinha e patinho são carne fresca do quadro 71. A revisão do resto da família suína (suã, pé, apara, 'carne de porco não especificada') fica para pendência.",MOVER,2026-12-28,07506
 2017,07208,Outras carnes bovinas de segunda,BOI ABATIDO,71140,71,,,,,,
@@ -43113,9 +43113,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,07208,Outras carnes bovinas de segunda,CARNE MOIDA ORGANICA,71142,71,,,,,,
 2017,07602,Carnes de outros animais,CARNE DE JAVALI,71143,71,,,,,,
 2017,07402,Costela,COSTELA E LOMBO SUINO,71144,71,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,PE E ORELHA SUINA,71145,71,,,,,,
+2017,08103,Vísceras suínas,PE E ORELHA SUINA,71145,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2017,07405,Outras carnes suínas,RETALHO DE PORCO,71146,71,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,PE E RABO NAO ESPECIFICADOS,71147,71,,,,,,
+2017,08103,Vísceras suínas,PE E RABO NAO ESPECIFICADOS,71147,71,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2017,07404,Pernil,RETALHO DE PERNIL,71148,71,,,,,,
 2017,07402,Costela,RETALHO DE COSTELA,71149,71,,,,,,
 2017,07208,Outras carnes bovinas de segunda,MOCOTO NAO ESPECIFICADO,71150,71,,,,,,
@@ -45833,7 +45833,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,11204,Outros queijos,QUEIJO DE CABRA,79101,79,,,,,,
 2017,11204,Outros queijos,QUEIJO DE OVELHA,79102,79,,,,,,
 2017,11101,Creme de leite,CREME DE LEITE SEM LACTOSE,79103,79,,,,,,
-2017,11304,Outros laticínios,BEBIDA LACTEA SEM LACTOSE,79104,79,,,,,,
+2017,11302,Leite fermentado,BEBIDA LACTEA SEM LACTOSE,79104,79,2027-01-01_arthurwelle_pendencias-finais#p05,2027-01-01_arthurwelle_pendencias-finais,"Sem lactose segue o produto, como no resto do quadro.",MOVER,2027-01-01,11304
 2017,11102,Leite condensado,LEITE CONDENSADO SEM LACTOSE,79105,79,,,,,,
 2017,11102,Leite condensado,LEITE CONDENSADO ZERO LACTOSE,79105,79,,,,,,
 2017,11204,Outros queijos,QUEIJO CABACINHA,79106,79,,,,,,
@@ -46861,18 +46861,18 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,10107,Outras aves e cortes de frango,MINI CHICKEN EMPANADO,81049,81,,,,,,
 2017,10107,Outras aves e cortes de frango,NUGGET DE FRANGO EMPANADO,81049,81,,,,,,
 2017,10107,Outras aves e cortes de frango,TEKITOS (CARNE DE FRANGO EMPANADA),81049,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,MORTADELA BOLONHESA LIGHT,81050,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,MORTADELA BOVINA LIGHT,81050,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,MORTADELA DE CHESTER LIGHT,81050,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,MORTADELA DE FRANGO LIGHT,81050,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,MORTADELA DE GALINHA LIGHT,81050,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,MORTADELA DE PERU LIGHT,81050,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,MORTADELA DEFUMADA LIGHT,81050,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,MORTADELA FATIADA NAO-ESPECIFICADA LIGHT,81050,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,MORTADELA LIGHT,81050,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,MORTADELA MISTA LIGHT,81050,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,MORTADELA SUINA LIGHT,81050,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,RETALHO DE MORTADELA LIGHT,81050,81,,,,,,
+2017,07501,Mortadela,MORTADELA BOLONHESA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2017,07501,Mortadela,MORTADELA BOVINA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2017,07501,Mortadela,MORTADELA DE CHESTER LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2017,07501,Mortadela,MORTADELA DE FRANGO LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2017,07501,Mortadela,MORTADELA DE GALINHA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2017,07501,Mortadela,MORTADELA DE PERU LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2017,07501,Mortadela,MORTADELA DEFUMADA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2017,07501,Mortadela,MORTADELA FATIADA NAO-ESPECIFICADA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2017,07501,Mortadela,MORTADELA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2017,07501,Mortadela,MORTADELA MISTA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2017,07501,Mortadela,MORTADELA SUINA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
+2017,07501,Mortadela,RETALHO DE MORTADELA LIGHT,81050,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
 2017,10107,Outras aves e cortes de frango,CARNE DE FRANGO DE HAMBURGUER LIGHT,81051,81,,,,,,
 2017,10107,Outras aves e cortes de frango,HAMBURGUER DE FRANGO LIGHT,81051,81,,,,,,
 2017,07503,Salsicha,SALSICHA EM PACOTE LIGHT,81052,81,,,,,,
@@ -46928,7 +46928,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2017,10107,Outras aves e cortes de frango,FRANGO A PARMEGIANA SEMIPRONTO,81081,81,,,,,,
 2017,10107,Outras aves e cortes de frango,PEITO DE FRANGO A MILANESA SEMIPRONTO,81081,81,,,,,,
 2017,07506,Outras carnes suínas salgadas e embutidos,GELEIA SUINA,81082,81,,,,,,
-2017,07506,Outras carnes suínas salgadas e embutidos,EMPANADO NAO ESPECIFICADO SEMIPRONTO,81083,81,,,,,,
+2017,16103,Outros produtos alimentícios,EMPANADO NAO ESPECIFICADO SEMIPRONTO,81083,81,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
 2017,16104,Refeição pronta,PAELLA,81084,81,,,,,,
 2017,15202,Refrigerante de cola,COCA COLA,82001,82,,,,,,
 2017,15202,Refrigerante de cola,PEPSI,82001,82,,,,,,
@@ -49825,7 +49825,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,12203,Sorvete,CASQUINHA DE SORVETE,369148,369,2026-11-27_arthurwelle_entrada-2024#a1486,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12203,ATRIBUIR,2026-11-27,
 2024,12203,Sorvete,ACUCAR DE COCO,369149,369,2026-11-27_arthurwelle_entrada-2024#a1487,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12203,ATRIBUIR,2026-11-27,
 2024,12203,Sorvete,ACUCAR DIET,369150,369,2026-11-27_arthurwelle_entrada-2024#a1488,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12203,ATRIBUIR,2026-11-27,
-2024,12203,Sorvete,DOCE DE LEITE SEM LACTOSE,369151,369,2026-11-27_arthurwelle_entrada-2024#a1489,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12203,ATRIBUIR,2026-11-27,
+2024,12201,Doce a base de leite,DOCE DE LEITE SEM LACTOSE,369151,369,2027-01-01_arthurwelle_pendencias-finais#p05,2027-01-01_arthurwelle_pendencias-finais,"Sem lactose segue o produto, como no resto do quadro.",MOVER,2027-01-01,12203
 2024,12203,Sorvete,SORVETE SEM LACTOSE,369152,369,2026-11-27_arthurwelle_entrada-2024#a1490,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12203,ATRIBUIR,2026-11-27,
 2024,12201,Doce a base de leite,DOCE DE FRUTAS NAO ESPECIFICADO,369153,369,2026-11-27_arthurwelle_entrada-2024#a1491,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12201,ATRIBUIR,2026-11-27,
 2024,12204,Outros doces,DOCE DE CANELA,369154,369,2026-11-27_arthurwelle_entrada-2024#a1492,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 12204,ATRIBUIR,2026-11-27,
@@ -50043,7 +50043,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,07504,Toucinho,TOUCINHO,371038,371,2026-11-27_arthurwelle_entrada-2024#a1704,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07504,ATRIBUIR,2026-11-27,
 2024,08103,Vísceras suínas,VISCERA SUINA NAO-ESPECIFICADA,371039,371,2026-11-27_arthurwelle_entrada-2024#a1705,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08103,ATRIBUIR,2026-11-27,
 2024,08103,Vísceras suínas,CORACAO SUINO,371040,371,2026-12-28_arthurwelle_fila-revisao#p37,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,07506
-2024,07506,Outras carnes suínas salgadas e embutidos,CARNE SUINA NAO-ESPECIFICADA,371041,371,2026-11-27_arthurwelle_entrada-2024#a1707,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07506,ATRIBUIR,2026-11-27,
+2024,07405,Outras carnes suínas,CARNE SUINA NAO-ESPECIFICADA,371041,371,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,07506
 2024,08103,Vísceras suínas,BOFE SUINO,371042,371,2026-12-28_arthurwelle_fila-revisao#p37,2026-12-28_arthurwelle_fila-revisao,Pedido do revisor nos comentários da fila; o mesmo produto passa a ter um grupo só ao longo das edições.,MOVER,2026-12-28,07506
 2024,07602,Carnes de outros animais,CARNE MOIDA NAO-ESPECIFICADA,371043,371,2026-11-27_arthurwelle_entrada-2024#a1709,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07602,ATRIBUIR,2026-11-27,
 2024,08103,Vísceras suínas,BUCHO SUINO,371044,371,2026-11-27_arthurwelle_entrada-2024#a1710,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08103,ATRIBUIR,2026-11-27,
@@ -50072,12 +50072,12 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,07602,Carnes de outros animais,OUTROS ANIMAIS VIVOS,371067,371,2026-11-27_arthurwelle_entrada-2024#a1733,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07602,ATRIBUIR,2026-11-27,
 2024,07405,Outras carnes suínas,CARNE SUINA SEM OSSO NAO-ESPECIFICADA,371068,371,2026-12-28_arthurwelle_fila-revisao#p36,2026-12-28_arthurwelle_fila-revisao,"Carne suína de primeira, bife, panceta, picanha, barriga, fraldinha e patinho são carne fresca do quadro 71. A revisão do resto da família suína (suã, pé, apara, 'carne de porco não especificada') fica para pendência.",MOVER,2026-12-28,07506
 2024,07208,Outras carnes bovinas de segunda,PASSARINHA BOVINA,371069,371,2026-11-27_arthurwelle_entrada-2024#a1735,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07208,ATRIBUIR,2026-11-27,
-2024,07405,Outras carnes suínas,PASSARINHA SUINA,371070,371,2026-11-27_arthurwelle_entrada-2024#a1736,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07405,ATRIBUIR,2026-11-27,
+2024,08103,Vísceras suínas,PASSARINHA SUINA,371070,371,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07405
 2024,07208,Outras carnes bovinas de segunda,BRAJOLA,371071,371,2026-11-27_arthurwelle_entrada-2024#a1737,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07208,ATRIBUIR,2026-11-27,
 2024,08104,Outras vísceras,BUCHO DE CARNEIRO,371072,371,2026-11-27_arthurwelle_entrada-2024#a1738,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08104,ATRIBUIR,2026-11-27,
 2024,07208,Outras carnes bovinas de segunda,LIMPEZA DE CARNE BOVINA,371073,371,2026-11-27_arthurwelle_entrada-2024#a1739,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07208,ATRIBUIR,2026-11-27,
 2024,08104,Outras vísceras,BUCHO NAO-ESPECIFICADO,371074,371,2026-11-27_arthurwelle_entrada-2024#a1740,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08104,ATRIBUIR,2026-11-27,
-2024,07506,Outras carnes suínas salgadas e embutidos,SUA SUINA,371075,371,2026-11-27_arthurwelle_entrada-2024#a1741,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07506,ATRIBUIR,2026-11-27,
+2024,08103,Vísceras suínas,SUA SUINA,371075,371,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2024,07602,Carnes de outros animais,CARNE DE OUTROS ANIMAIS,371076,371,2026-11-27_arthurwelle_entrada-2024#a1742,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07602,ATRIBUIR,2026-11-27,
 2024,07602,Carnes de outros animais,CARNE DE BUFALO,371077,371,2026-11-27_arthurwelle_entrada-2024#a1743,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07602,ATRIBUIR,2026-11-27,
 2024,07103,Carne não especificada,CARNE DE PRIMEIRA NAO-ESPECIFICADA,371078,371,2026-11-27_arthurwelle_entrada-2024#a1744,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07103,ATRIBUIR,2026-11-27,
@@ -50085,9 +50085,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,08104,Outras vísceras,ESTOMAGO NAO-ESPECIFICADO,371080,371,2026-11-27_arthurwelle_entrada-2024#a1746,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08104,ATRIBUIR,2026-11-27,
 2024,08104,Outras vísceras,VISCERA DE CARNEIRO,371081,371,2026-11-27_arthurwelle_entrada-2024#a1747,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08104,ATRIBUIR,2026-11-27,
 2024,08103,Vísceras suínas,NARIZ SUINO,371082,371,2026-11-27_arthurwelle_entrada-2024#a1748,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08103,ATRIBUIR,2026-11-27,
-2024,07506,Outras carnes suínas salgadas e embutidos,PE SUINO FRESCO,371083,371,2026-11-27_arthurwelle_entrada-2024#a1749,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07506,ATRIBUIR,2026-11-27,
+2024,08103,Vísceras suínas,PE SUINO FRESCO,371083,371,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2024,07405,Outras carnes suínas,PORCO OU LEITAO MORTO EVISCERADO,371084,371,2026-11-27_arthurwelle_entrada-2024#a1750,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07405,ATRIBUIR,2026-11-27,
-2024,07506,Outras carnes suínas salgadas e embutidos,APARA DE CARNE SUINA,371085,371,2026-11-27_arthurwelle_entrada-2024#a1751,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07506,ATRIBUIR,2026-11-27,
+2024,07405,Outras carnes suínas,APARA DE CARNE SUINA,371085,371,2027-01-01_arthurwelle_pendencias-finais#p02,2027-01-01_arthurwelle_pendencias-finais,Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.,MOVER,2027-01-01,07506
 2024,08102,Outras vísceras bovinas,GARGANTA BOVINA,371086,371,2026-11-27_arthurwelle_entrada-2024#a1752,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08102,ATRIBUIR,2026-11-27,
 2024,08104,Outras vísceras,CABECA DE BODE,371087,371,2026-11-27_arthurwelle_entrada-2024#a1753,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08104,ATRIBUIR,2026-11-27,
 2024,08102,Outras vísceras bovinas,CARNE DE TERNEIRO NAO-NASCIDO,371088,371,2026-11-27_arthurwelle_entrada-2024#a1754,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08102,ATRIBUIR,2026-11-27,
@@ -50135,11 +50135,11 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,07405,Outras carnes suínas,PICANHA SUINA,371130,371,2026-12-28_arthurwelle_fila-revisao#p36,2026-12-28_arthurwelle_fila-revisao,"Carne suína de primeira, bife, panceta, picanha, barriga, fraldinha e patinho são carne fresca do quadro 71. A revisão do resto da família suína (suã, pé, apara, 'carne de porco não especificada') fica para pendência.",MOVER,2026-12-28,07506
 2024,08102,Outras vísceras bovinas,PELE BOVINA FRESCA,371131,371,2026-11-27_arthurwelle_entrada-2024#a1797,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08102,ATRIBUIR,2026-11-27,
 2024,08101,Bovina Fígado,FIGADO NAO ESPECIFICADO,371132,371,2026-11-27_arthurwelle_entrada-2024#a1798,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 08101,ATRIBUIR,2026-11-27,
-2024,07403,Lombo,MEDALHAO BOVINO,371133,371,2026-11-27_arthurwelle_entrada-2024#a1799,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07403,ATRIBUIR,2026-11-27,
+2024,07106,Filé mignon,MEDALHAO BOVINO,371133,371,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07403
 2024,07405,Outras carnes suínas,MEDALHAO SUINO,371134,371,2026-11-27_arthurwelle_entrada-2024#a1800,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07405,ATRIBUIR,2026-11-27,
 2024,07208,Outras carnes bovinas de segunda,RETALHO DE CARNE BOVINA,371135,371,2026-11-27_arthurwelle_entrada-2024#a1801,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07208,ATRIBUIR,2026-11-27,
 2024,07405,Outras carnes suínas,BARRIGA DE PORCO,371136,371,2026-12-28_arthurwelle_fila-revisao#p36,2026-12-28_arthurwelle_fila-revisao,"Carne suína de primeira, bife, panceta, picanha, barriga, fraldinha e patinho são carne fresca do quadro 71. A revisão do resto da família suína (suã, pé, apara, 'carne de porco não especificada') fica para pendência.",MOVER,2026-12-28,07506
-2024,07506,Outras carnes suínas salgadas e embutidos,KAFTA NAO ESPECIFICADA,371137,371,2026-11-27_arthurwelle_entrada-2024#a1803,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07506,ATRIBUIR,2026-11-27,
+2024,07103,Carne não especificada,KAFTA NAO ESPECIFICADA,371137,371,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
 2024,07405,Outras carnes suínas,FRALDINHA SUINA,371138,371,2026-12-28_arthurwelle_fila-revisao#p36,2026-12-28_arthurwelle_fila-revisao,"Carne suína de primeira, bife, panceta, picanha, barriga, fraldinha e patinho são carne fresca do quadro 71. A revisão do resto da família suína (suã, pé, apara, 'carne de porco não especificada') fica para pendência.",MOVER,2026-12-28,07506
 2024,07405,Outras carnes suínas,PATINHO SUINO,371139,371,2026-12-28_arthurwelle_fila-revisao#p36,2026-12-28_arthurwelle_fila-revisao,"Carne suína de primeira, bife, panceta, picanha, barriga, fraldinha e patinho são carne fresca do quadro 71. A revisão do resto da família suína (suã, pé, apara, 'carne de porco não especificada') fica para pendência.",MOVER,2026-12-28,07506
 2024,07208,Outras carnes bovinas de segunda,BOI ABATIDO,371140,371,2026-11-27_arthurwelle_entrada-2024#a1806,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07208,ATRIBUIR,2026-11-27,
@@ -50147,9 +50147,9 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,07208,Outras carnes bovinas de segunda,CARNE MOIDA ORGANICA,371142,371,2026-11-27_arthurwelle_entrada-2024#a1808,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07208,ATRIBUIR,2026-11-27,
 2024,07602,Carnes de outros animais,CARNE DE JAVALI,371143,371,2026-11-27_arthurwelle_entrada-2024#a1809,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07602,ATRIBUIR,2026-11-27,
 2024,07402,Costela,COSTELA E LOMBO SUINO,371144,371,2026-11-27_arthurwelle_entrada-2024#a1810,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07402,ATRIBUIR,2026-11-27,
-2024,07506,Outras carnes suínas salgadas e embutidos,PE E ORELHA SUINA,371145,371,2026-11-27_arthurwelle_entrada-2024#a1811,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07506,ATRIBUIR,2026-11-27,
+2024,08103,Vísceras suínas,PE E ORELHA SUINA,371145,371,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2024,07405,Outras carnes suínas,RETALHO DE PORCO,371146,371,2026-11-27_arthurwelle_entrada-2024#a1812,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07405,ATRIBUIR,2026-11-27,
-2024,07506,Outras carnes suínas salgadas e embutidos,PE E RABO NAO ESPECIFICADOS,371147,371,2026-11-27_arthurwelle_entrada-2024#a1813,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07506,ATRIBUIR,2026-11-27,
+2024,08103,Vísceras suínas,PE E RABO NAO ESPECIFICADOS,371147,371,2027-01-01_arthurwelle_pendencias-finais#p01,2027-01-01_arthurwelle_pendencias-finais,"Cada conceito num grupo só, nas seis edições.",MOVER,2027-01-01,07506
 2024,07404,Pernil,RETALHO DE PERNIL,371148,371,2026-11-27_arthurwelle_entrada-2024#a1814,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07404,ATRIBUIR,2026-11-27,
 2024,07402,Costela,RETALHO DE COSTELA,371149,371,2026-11-27_arthurwelle_entrada-2024#a1815,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07402,ATRIBUIR,2026-11-27,
 2024,07208,Outras carnes bovinas de segunda,MOCOTO NAO ESPECIFICADO,371150,371,2026-11-27_arthurwelle_entrada-2024#a1816,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07208,ATRIBUIR,2026-11-27,
@@ -51073,7 +51073,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,11204,Outros queijos,QUEIJO DE CABRA,379101,379,2026-11-27_arthurwelle_entrada-2024#a2734,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 11204,ATRIBUIR,2026-11-27,
 2024,11204,Outros queijos,QUEIJO DE OVELHA,379102,379,2026-11-27_arthurwelle_entrada-2024#a2735,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 11204,ATRIBUIR,2026-11-27,
 2024,11101,Creme de leite,CREME DE LEITE SEM LACTOSE,379103,379,2026-11-27_arthurwelle_entrada-2024#a2736,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 11101,ATRIBUIR,2026-11-27,
-2024,11304,Outros laticínios,BEBIDA LACTEA SEM LACTOSE,379104,379,2026-11-27_arthurwelle_entrada-2024#a2737,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 11304,ATRIBUIR,2026-11-27,
+2024,11302,Leite fermentado,BEBIDA LACTEA SEM LACTOSE,379104,379,2027-01-01_arthurwelle_pendencias-finais#p05,2027-01-01_arthurwelle_pendencias-finais,"Sem lactose segue o produto, como no resto do quadro.",MOVER,2027-01-01,11304
 2024,11102,Leite condensado,LEITE CONDENSADO SEM LACTOSE,379105,379,2026-11-27_arthurwelle_entrada-2024#a2738,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 11102,ATRIBUIR,2026-11-27,
 2024,11204,Outros queijos,QUEIJO CABACINHA,379106,379,2026-11-27_arthurwelle_entrada-2024#a2739,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 11204,ATRIBUIR,2026-11-27,
 2024,11301,Iogurte,IOGURTE SEM LACTOSE DIET,379107,379,2026-11-27_arthurwelle_entrada-2024#a2740,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 11301,ATRIBUIR,2026-11-27,
@@ -51297,7 +51297,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,07208,Outras carnes bovinas de segunda,ROSBIFE E BIFE A MILANEZA INDUSTRIALIZADO SEMIPRONTO,381047,381,2026-11-27_arthurwelle_entrada-2024#a2958,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07208,ATRIBUIR,2026-11-27,
 2024,07602,Carnes de outros animais,CARNE SALGADA DE OUTROS ANIMAIS,381048,381,2026-11-27_arthurwelle_entrada-2024#a2959,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07602,ATRIBUIR,2026-11-27,
 2024,10107,Outras aves e cortes de frango,FRANGO EMPANADO,381049,381,2026-11-27_arthurwelle_entrada-2024#a2960,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 10107,ATRIBUIR,2026-11-27,
-2024,07506,Outras carnes suínas salgadas e embutidos,MORTADELA LIGHT,381050,381,2026-11-27_arthurwelle_entrada-2024#a2961,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07506,ATRIBUIR,2026-11-27,
+2024,07501,Mortadela,MORTADELA LIGHT,381050,381,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
 2024,10107,Outras aves e cortes de frango,HAMBURGUER DE FRANGO LIGHT,381051,381,2026-11-27_arthurwelle_entrada-2024#a2962,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 10107,ATRIBUIR,2026-11-27,
 2024,07503,Salsicha,SALSICHA NO VAREJO LIGHT,381052,381,2026-11-27_arthurwelle_entrada-2024#a2963,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07503,ATRIBUIR,2026-11-27,
 2024,07601,Linguiça,LINGUICA NO VAREJO LIGHT,381053,381,2026-12-07_arthurwelle_correcoes-2008-alimentos#p02,2026-12-07_arthurwelle_correcoes-2008-alimentos,Variante light do mesmo produto; salsicha é outro produto (R1).,MOVER,2026-12-07,07503
@@ -51330,7 +51330,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,09102,Camarão fresco,CAMARAO EMPANADO SEMIPRONTO,381080,381,2026-11-27_arthurwelle_entrada-2024#a2991,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 09102,ATRIBUIR,2026-11-27,
 2024,10107,Outras aves e cortes de frango,FRANGO A PARMEGIANA SEMIPRONTO,381081,381,2026-11-27_arthurwelle_entrada-2024#a2992,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 10107,ATRIBUIR,2026-11-27,
 2024,07506,Outras carnes suínas salgadas e embutidos,GELEIA SUINA,381082,381,2026-11-27_arthurwelle_entrada-2024#a2993,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07506,ATRIBUIR,2026-11-27,
-2024,07506,Outras carnes suínas salgadas e embutidos,EMPANADO NAO ESPECIFICADO SEMIPRONTO,381083,381,2026-11-27_arthurwelle_entrada-2024#a2994,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 07506,ATRIBUIR,2026-11-27,
+2024,16103,Outros produtos alimentícios,EMPANADO NAO ESPECIFICADO SEMIPRONTO,381083,381,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
 2024,16104,Refeição pronta,PAELLA,381084,381,2026-11-27_arthurwelle_entrada-2024#a2995,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 16104,ATRIBUIR,2026-11-27,
 2024,15202,Refrigerante de cola,REFRIGERANTE DE COLA,382001,382,2026-11-27_arthurwelle_entrada-2024#a2996,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15202,ATRIBUIR,2026-11-27,
 2024,15204,Refrigerante de laranja,REFRIGERANTE DE LARANJA,382002,382,2026-11-27_arthurwelle_entrada-2024#a2997,2026-11-27_arthurwelle_entrada-2024,descrição idêntica à de 1 célula(s) 2017 do grupo 15204,ATRIBUIR,2026-11-27,
@@ -51639,7 +51639,7 @@ ano,cod_final,nome_final,descri_item,codigo,quadro,decisao,onda,motivo,tipo,data
 2024,16104,Refeição pronta,MILHO VERDE COZIDO PARA VIAGEM / DELIVERY,385014,385,2026-11-27_arthurwelle_entrada-2024#a3300,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'MILHO VERDE COZIDO PARA VIAGEM' (2017:85014, score 0.90), mesmo quadro e mesmo nível 3 IBGE",ATRIBUIR,2026-11-27,
 2024,16104,Refeição pronta,BATATA FRITA PARA VIAGEM / DELIVERY,385015,385,2026-11-27_arthurwelle_entrada-2024#a3301,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'BATATA FRITA PARA VIAGEM' (2017:85015, score 0.90), mesmo quadro e mesmo nível 3 IBGE",ATRIBUIR,2026-11-27,
 2024,16104,Refeição pronta,BOLINHO DOCE DE AMENDOIM PARA VIAGEM / DELIVERY,385016,385,2026-11-27_arthurwelle_entrada-2024#a3302,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (candidatos próximos em grupos diferentes),ATRIBUIR,2026-11-27,
-2024,07506,Outras carnes suínas salgadas e embutidos,PERNIL SUINO ASSADO PARA VIAGEM / DELIVERY,385017,385,2026-11-27_arthurwelle_entrada-2024#a3303,2026-11-27_arthurwelle_entrada-2024,[sugestão aceita] aceita a sugestão do passo 2 (candidatos próximos em grupos diferentes),ATRIBUIR,2026-11-27,
+2024,16104,Refeição pronta,PERNIL SUINO ASSADO PARA VIAGEM / DELIVERY,385017,385,2027-01-01_arthurwelle_pendencias-finais#p04,2027-01-01_arthurwelle_pendencias-finais,Cada item no grupo do seu produto.,MOVER,2027-01-01,07506
 2024,16104,Refeição pronta,PEIXE FRITO PARA VIAGEM / DELIVERY,385018,385,2026-11-27_arthurwelle_entrada-2024#a3304,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'PEIXE FRITO PARA VIAGEM' (2017:85018, score 0.90), mesmo quadro e mesmo nível 3 IBGE",ATRIBUIR,2026-11-27,
 2024,16104,Refeição pronta,MUNGUZA PARA VIAGEM / DELIVERY,385019,385,2026-11-27_arthurwelle_entrada-2024#a3305,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'MUNGUZA PARA VIAGEM' (2017:85019, score 0.90), mesmo quadro e mesmo nível 3 IBGE",ATRIBUIR,2026-11-27,
 2024,16104,Refeição pronta,BOLINHO NAO-ESPECIFICADO PARA VIAGEM / DELIVERY,385020,385,2026-11-27_arthurwelle_entrada-2024#a3306,2026-11-27_arthurwelle_entrada-2024,"descrição quase igual a 'BOLINHO NAO-ESPECIFICADO PARA VIAGEM' (2017:85020, score 0.90), mesmo quadro e mesmo nível 3 IBGE",ATRIBUIR,2026-11-27,

@@ -1,0 +1,333 @@
+{
+ "onda": "2027-01-01_arthurwelle_pendencias-finais",
+ "autor_ia": "claude-opus-5-5",
+ "resumo": "Arruma a família suína pelo conceito, tira itens de outras carnes dela, corrige dois itens sem lactose e fecha quatro pendências de coleta sem mudança.",
+ "propostas": [
+  {
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [
+    "2026-12-28_arthurwelle_fila-revisao#q2"
+   ],
+   "id": "p01",
+   "tipo": "MOVER",
+   "titulo": "Família suína: baço, joelho, pé, suã, orelha e rabo em 08103 Vísceras suínas",
+   "movimentos": [
+    {
+     "celulas": [
+      "1987:6970",
+      "1995:6970",
+      "2002:69070",
+      "2008:71070",
+      "2017:71070",
+      "2024:371070",
+      "1987:6974",
+      "1995:6974",
+      "2002:69097",
+      "2008:71083",
+      "2017:71083",
+      "2024:371083",
+      "1987:6975",
+      "1995:6975",
+      "2002:69075",
+      "2008:71075",
+      "2017:71075",
+      "2024:371075",
+      "2017:71145",
+      "2017:71147",
+      "2024:371145",
+      "2024:371147"
+     ],
+     "para": "08103"
+    }
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1",
+    "R2"
+   ],
+   "evidencia": "Pé fresco (1987:6983, 2002:69083), orelha e pé (2002:69132), orelha fresca, rabo, osso, cabeça e miúdos já estão em 08103 nas seis edições. 2008:71083 junta joelho e pé fresco, e 2017:71145 e 71147 juntam pé com orelha e rabo; pela R1 joelho, pé, orelha e rabo ficam juntos, e o grupo certo é o dos miúdos. Baço e passarinha estavam em 07506 até 2002 e em 07405 de 2008 em diante; são vísceras. Suã (espinhaço com osso) estava em 07506, grupo de carnes salgadas e embutidos, nas seis edições, embora seja fresca.",
+   "motivo_ia": "Cada conceito num grupo só, nas seis edições.",
+   "impacto": "22 células de 07506 e 07405 para 08103."
+  },
+  {
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [],
+   "id": "p02",
+   "tipo": "MOVER",
+   "titulo": "Família suína: carne não especificada, carne com osso, bife e apara em 07405 Outras carnes suínas",
+   "movimentos": [
+    {
+     "celulas": [
+      "2002:69041",
+      "2008:71041",
+      "2017:71041",
+      "2024:371041",
+      "1987:6936",
+      "1995:6936",
+      "2002:69036",
+      "2002:69124",
+      "1987:6985",
+      "1995:6985",
+      "2002:69085",
+      "2008:71085",
+      "2017:71085",
+      "2024:371085"
+     ],
+     "para": "07405"
+    }
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1",
+    "R2"
+   ],
+   "evidencia": "Carne suína com osso não especificada está em 07405 em 2008-2024 (71036) e em 08103 em 1987-2002 (6936, 69036); carne em bife está em 07405 em 2008-2017 (71068) e em 08103 em 2002 (69124); carne não especificada está em 07506 (69041, 71041); apara está em 08103 até 2002 e em 07506 depois, enquanto o retalho de porco está em 07405 (71146). São carnes frescas; 07506 é de carnes salgadas e embutidos, e 08103 de vísceras.",
+   "motivo_ia": "Carnes frescas sem corte definido vão para o grupo de outras carnes suínas.",
+   "impacto": "14 células de 07506 e 08103 para 07405."
+  },
+  {
+   "novos_grupos": {},
+   "regra_nova": {
+    "tipo": "excecao_r1",
+    "enunciado": "Em 1987:6936 e 2002:69036 (carne de porco com osso não especificada) a descrição ARRASTO DE PORCO repete a da célula de vísceras (6939, 69039) e não propaga a R1; a célula segue a carne (07405).",
+    "celulas": [
+     "1987:6936#visceras",
+     "2002:69036#visceras"
+    ],
+    "grupos": [
+     "07405",
+     "08103"
+    ],
+    "anos": [
+     "1987",
+     "2002"
+    ],
+    "evidencia": "ARRASTO DE PORCO aparece em 6936 e em 6939 (1987) e em 69036 e 69039 (2002); em 1995 a célula 6936 só tem CARNE DE PORCO COM OSSO; em 2008 o arrasto está só em 71039 (vísceras)."
+   },
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [],
+   "id": "p03",
+   "tipo": "REGRA",
+   "titulo": "Exceção à R1: ARRASTO DE PORCO em 1987:6936 e 2002:69036",
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R1",
+    "ADR 0003"
+   ],
+   "evidencia": "ARRASTO DE PORCO aparece em 6936 e em 6939 (1987) e em 69036 e 69039 (2002); em 1995 a célula 6936 só tem CARNE DE PORCO COM OSSO; em 2008 o arrasto está só em 71039 (vísceras).",
+   "motivo_ia": "Sem a exceção, a R1 levaria as vísceras para 07405.",
+   "impacto": "nenhuma célula muda; permite a p02."
+  },
+  {
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [],
+   "id": "p04",
+   "tipo": "MOVER",
+   "titulo": "Itens que não são de porco saem da família suína",
+   "movimentos": [
+    {
+     "celulas": [
+      "1995:6986",
+      "2002:69086"
+     ],
+     "para": "08102"
+    },
+    {
+     "celulas": [
+      "2017:71133",
+      "2024:371133"
+     ],
+     "para": "07106"
+    },
+    {
+     "celulas": [
+      "2008:81050",
+      "2017:81050",
+      "2024:381050"
+     ],
+     "para": "07501"
+    },
+    {
+     "celulas": [
+      "2017:71137",
+      "2024:371137"
+     ],
+     "para": "07103"
+    },
+    {
+     "celulas": [
+      "2017:81083",
+      "2024:381083"
+     ],
+     "para": "16103"
+    },
+    {
+     "celulas": [
+      "2024:385017"
+     ],
+     "para": "16104"
+    }
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2"
+   ],
+   "evidencia": "GARGANTA DE BOI (1995:6986, 2002:69086) estava em vísceras suínas; MEDALHAO BOVINO (2017:71133, 2024:371133) em lombo suíno; MORTADELA LIGHT de todos os tipos (81050, 381050) em 07506 enquanto a mortadela está em 07501; KAFTA NAO ESPECIFICADA (71137, 371137) e EMPANADO NAO ESPECIFICADO SEMIPRONTO (81083, 381083) em 07506; PERNIL SUINO ASSADO PARA VIAGEM / DELIVERY (2024:385017) em 07506, enquanto o resto do quadro 385 está em 16104 Refeição pronta. Destinos: 08102 Outras vísceras bovinas, 07106 Filé mignon, 07501 Mortadela, 07103 Carne não especificada, 16103 Outros produtos alimentícios, 16104 Refeição pronta.",
+   "motivo_ia": "Cada item no grupo do seu produto.",
+   "impacto": "12 células saem de 07403, 07506 e 08103."
+  },
+  {
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [],
+   "id": "p05",
+   "tipo": "MOVER",
+   "titulo": "Sem lactose: bebida láctea em 11302 e doce de leite em 12201",
+   "movimentos": [
+    {
+     "celulas": [
+      "2017:79104",
+      "2024:379104"
+     ],
+     "para": "11302"
+    },
+    {
+     "celulas": [
+      "2017:69151",
+      "2024:369151"
+     ],
+     "para": "12201"
+    }
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2"
+   ],
+   "evidencia": "BEBIDA LACTEA e BEBIDA LACTEA LIGHT estão em 11302 Leite fermentado (79013, 79086); a versão sem lactose (79104, 379104) estava em 11304. DOCE DE LEITE SEM LACTOSE (69151, 369151) estava em 12203 Sorvete; o doce de leite está em 12201 Doce a base de leite. Os outros itens sem lactose de 2017 e 2024 seguem o produto (iogurte, requeijão, queijos, creme de leite, leite condensado).",
+   "motivo_ia": "Sem lactose segue o produto, como no resto do quadro.",
+   "impacto": "4 células."
+  },
+  {
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [
+    "2026-12-28_arthurwelle_fila-revisao#q3"
+   ],
+   "id": "p06",
+   "tipo": "MANTER",
+   "titulo": "Nata sem lactose e recheio para pizza ficam em 11304 Outros laticínios",
+   "movimentos": [],
+   "celulas_analisadas": [
+    "2024:379097",
+    "2024:379125"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R2"
+   ],
+   "evidencia": "As natas (79032, 79087, 379032) estão em 11304; RECHEIO PARA PIZZA é item do quadro de laticínios (79125, 379125) sem grupo mais específico.",
+   "motivo_ia": "Já seguem o produto.",
+   "impacto": "nenhuma mudança."
+  },
+  {
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [
+    "2026-12-28_arthurwelle_incorpora-pr2-pr3#q4"
+   ],
+   "id": "p07",
+   "tipo": "MANTER",
+   "titulo": "Condomínio de 1987 sem mudança",
+   "movimentos": [],
+   "celulas_analisadas": [
+    "1987:812"
+   ],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "O número da pendência (0,17 p.p.) é de antes da correção do quadro 8 de 1987 (dividia por 6 duas vezes, corrigido em 2027-01-01). Hoje o condomínio (812) é 0,57% da despesa total; 13,8% das UCs o declaram (15,1% em 1995), com seis linhas mensais por UC, como o aluguel. Entre as UCs pagantes, o condomínio é 1,9% da despesa em 1987, 4,3% em 1995 e 2,9% em 2002. Nenhuma UC declara condomínio e aluguel juntos em 1987.",
+   "motivo_ia": "A coleta é comparável; a diferença restante não vem da classificação.",
+   "impacto": "nenhuma mudança."
+  },
+  {
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [
+    "2026-12-28_arthurwelle_incorpora-pr2-pr3#q5"
+   ],
+   "id": "p08",
+   "tipo": "MANTER",
+   "titulo": "Refeições recebidas sem pagar ficam nos grupos de alimentação fora",
+   "movimentos": [],
+   "celulas_analisadas": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Parte não monetária da alimentação fora (16203-16208): 7,5% em 2002 (formas 5-9), 15,4% em 2008 (7-8), 30,8% em 2017 (7-8) e 19,9% em 2024 (7-11). O IBGE conta a aquisição não monetária na despesa; a harmonização classifica pelo produto, e a forma de aquisição fica no registro (FormaAquis; marca Monetaria do pacote) para quem quiser separar.",
+   "motivo_ia": "Separar por forma de aquisição é um recorte da análise, não um grupo de produto.",
+   "impacto": "nenhuma mudança."
+  },
+  {
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [
+    "2026-12-28_arthurwelle_incorpora-pr2-pr3#q6"
+   ],
+   "id": "p09",
+   "tipo": "MANTER",
+   "titulo": "Plano de saúde pago por outros: diferença de coleta, não de classificação",
+   "movimentos": [],
+   "celulas_analisadas": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "Parte não monetária de 36002: 2002 e 2008 sem registro no arquivo de despesa; 2017 16,5% no arquivo de serviços não monetários (Tipo Servico_Nao_Monetario, fora do total do IBGE); 2024 17,2% na forma 08 do arquivo de despesa. Em 2002, o registro especial de saúde (tipo 14) tem plano pago pela empresa (quadro 42, forma 9, origem 3), fora do arquivo principal.",
+   "motivo_ia": "A quebra vem de onde cada edição guarda o registro.",
+   "impacto": "nenhuma mudança."
+  },
+  {
+   "novos_grupos": {},
+   "regra_nova": null,
+   "revoga": [],
+   "conflito": null,
+   "pendencias": [
+    "2026-12-28_arthurwelle_incorpora-pr2-pr3#q7"
+   ],
+   "id": "p10",
+   "tipo": "MANTER",
+   "titulo": "Remédios recebidos de graça em 2002: estão no registro especial de saúde",
+   "movimentos": [],
+   "celulas_analisadas": [],
+   "confianca": "ALTA",
+   "regras_ref": [
+    "R6"
+   ],
+   "evidencia": "O arquivo principal de 2002 (DESPESAS_INDIVIDUAIS) só traz as formas 1 a 4 dos quadros 29 e 42. O registro tipo 14 (DESPESAS_INDIVIDUAIS_ESP) repete esses registros e acrescenta as formas 0 e 5 a 9: em remédios, R$ 388 milhões por mês nas formas 5-9 contra R$ 1.922 milhões monetários (+20%; 21% em 2008); em serviços de saúde, R$ 1.770 milhões nas formas 5-9 (25 mil registros de origem pública). A base harmonizada usa só o arquivo principal.",
+   "motivo_ia": "A classificação está certa; incluir esses registros é decisão de construção da base de 2002.",
+   "impacto": "nenhuma mudança de classificação."
+  }
+ ]
+}

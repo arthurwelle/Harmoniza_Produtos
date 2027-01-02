@@ -97,10 +97,10 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 6.3 Biscoitos, roscas, etc. | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 7.1 Carnes bovinas de primeira | az 0/0/0 | az 0/0/0 | am 3/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 7.2 Carnes bovinas de segunda | az 0/0/0 | az 0/0/0 | am 2/3/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 7.4 Carnes suínas com osso e sem osso | az 0/0/0 | az 0/0/0 | ve 24/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 7.4 Carnes suínas com osso e sem osso | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 7.5 Carnes suínas outras | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 7.6 Carnes de outros animais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 7.7 Vísceras | az 0/0/0 | az 0/0/0 | ve 0/7/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 7.7 Vísceras | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | Inventário | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | — 0/0/0 | 0 |
 | 9.1 Pescados de água salgada | az 0/0/0 | az 0/0/0 | az 1/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 9.2 Pescados de água doce e congelados | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -228,19 +228,19 @@ Cortes: azul E < 1.0%, amarelo até 5.0%, vermelho acima. Valor: despesa monetá
 | 07402 Costela | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07403 Lombo | az 0/0/0 | az 0/0/0 | ve 97/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07404 Pernil | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 07405 Outras carnes suínas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 07501 Mortadela | az 0/0/0 | az 0/0/0 | ve 100/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 07405 Outras carnes suínas | az 0/0/0 | az 0/0/0 | ve 0/29/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
+| 07501 Mortadela | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07502 Presunto | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07503 Salsicha | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07504 Toucinho | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 07506 Outras carnes suínas salgadas e embutid | am 2/0/0 | az 0/0/0 | ve 0/16/0 | az 0/0/0 | am 2/0/0 | az 0/0/0 | 0 |
+| 07506 Outras carnes suínas salgadas e embutid | am 2/0/0 | az 0/0/0 | am 0/1/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07507 Salame | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07508 Patê de presunto | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07601 Linguiça | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 07602 Carnes de outros animais | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 08101 Bovina Fígado | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 08102 Outras vísceras bovinas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
-| 08103 Vísceras suínas | az 0/0/0 | az 0/0/0 | ve 0/38/0 | az 0/0/0 | ve 0/5/0 | az 0/0/0 | 0 |
+| 08103 Vísceras suínas | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 08104 Outras vísceras | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 09101 Bacalhau | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
 | 09102 Camarão fresco | az 0/0/0 | az 0/0/0 | ve 10/0/0 | az 0/0/0 | az 0/0/0 | az 0/0/0 | 0 |
@@ -498,7 +498,6 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 2002:29012 [36001] outros=36010 val=0.069 · anticoncepcional;preservativo · ANTICONCEPCIONAL / PRESERVATIVO FEMININO
 - **E** 2017:80002 [06102] outros=06301 val=0.069 · ~bisnaguinha;~bisnaguinha integral;~chineque;~chineque farofa;~chisbag;~chocotone;~colomba pascoa;~croissant;~doce forrozinho pao;~doce massinha pao;~panetone;~alemao pao;~almofadinha pao;~amanteigado doce pao;~australiano doce pao;~bisnaguinha pao;~bolachao pao;~cabritinho pao;~careca doce pao;~carteira doce pao;~chocolate pao;~coco pao;~lanche pao;~doce leite pao;~mel pao;~doce pao;~coco doce pao;~creme doce pao;~doce mel pao;~doce ovo pao;~doce pao recheio;~comum doce pao;~doce pao trigo;~doce especial pao;~folhado pao;~madrilenho pao;~mandi pao;~mandim pao;~mandinho pao;~manteiga pao;~doce pao recheado;~fofo pao super;~farofa pao tranca;~doce pao vita;~xisbag · BISNAGUINHA / BISNAGUINHA INTEGRAL / CHINEQUE / CHINEQUE COM FAROFA / CHISBAG / CHOCOTONE / COLOMBA DE PASCOA / CROISSANT / FORROZINHO (PAO DOCE) / MASSINHA DOC
 - **E** 2002:94001 [14101] outros=14103;14104 val=0.059 · ~azeite;~azeite babacu coco;~azeite girassol;~azeite macauba;~azeite mamona;~azeite oliva;~azeite soja;~azeite doce;~azeite importado oliva;~azeite misto oliva soja · AZEITE / AZEITE DE COCO BABACU / AZEITE DE GIRASSOL / AZEITE DE MACAUBA / AZEITE DE MAMONA / AZEITE DE OLIVA / AZEITE DE SOJA / AZEITE DOCE / AZEITE IMPORTADO (
-- **E** 2002:92076 [07501] outros=07506 val=0.057 · ~mortadela;~bolonhesa mortadela;~boi mortadela;~chester mortadela;~frango mortadela;~galinha mortadela;~mortadela peru;~mortadela porco;~defumada mortadela;~especificada fatiada mortadela nao;~light mortadela;~mista mortadela;~mortadela retalho · MORTADELA / MORTADELA BOLONHESA / MORTADELA DE BOI / MORTADELA DE CHESTER / MORTADELA DE FRANGO / MORTADELA DE GALINHA / MORTADELA DE PERU / MORTADELA DE PORCO 
 - **E** 2002:91059 [11102] outros=12201 val=0.054 · ~beijinho;~condensado leite;~leite moca;~festa moca · BEIJINHO / LEITE CONDENSADO / LEITE MOCA / MOCA FESTA
 - **E** 2002:93024 [15207] outros=15208 val=0.053 · ~concentrado po refresco;~po refresco;~q refresko;~q suco;~adocyl po refresco;~encartonado fruta refresco;~artificial fruta po refresco;~artificial fruta po suco vegetal · CONCENTRADO DE REFRESCO (EM PO) / PO DE REFRESCO / Q-REFRESKO / Q-SUCO / REFRESCO ADOCYL (EM PO) / REFRESCO DE FRUTAS (ENCARTONADO) / REFRESCO DE FRUTAS ARTIFIC
 - **E** 2017:45014 [40003] outros=41004 val=0.053 · ~caixao;~coroa flor;~cremacao;~exumacao;~artigo funeral relacionado servico;~gaveta jazigo;~gravacao jazigo;~jazigo lapide;~jazigo placa;~cemiterio manuntencao taxa;~condominio jazigo taxa;~funeraria taxa;~jazigo manutencao taxa;~funeraria urna · CAIXAO / COROA DE FLORES / CREMACAO / EXUMACAO / FUNERAL (SERVICOS E ARTIGOS RELACIONADOS) / GAVETA DE JAZIGO / GRAVACAO EM JAZIGO / LAPIDE DE JAZIGO / PLACA DE
@@ -514,7 +513,7 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 2002:12004 [40006] outros=31007 val=0.035 · mudanca;~mudanca · MUDANCA / MUDANCA (DOMICILIO PRINCIPAL)
 - **E** 2002:67007 [12204] outros=12302 val=0.033 · ~barra chocolate;~bis chocolate tablete;~chocolate tablete;~chocolate confeito · BARRA DE CHOCOLATE / CHOCOLATE BISS (TABLETE) / CHOCOLATE EM BARRA / CHOCOLATE EM TABLETE / CONFEITO DE CHOCOLATE / TABLETE DE CHOCOLATE
 - **E** 2002:33002 [38009] outros=38001 val=0.032 · brinquedo;equip_esportivo · BALDINHO DE PRAIA / BOIA DE BRACO / BOLA (EXCETO DE CRIANCA) / BOLA DE PINGUE-PONGUE / BOLA DE SINUCA / BOLA DE TENIS / CANELEIRA / CHUTEIRA / EQUIPAMENTOS DE E
-- **E** 2002:69037 [07403] outros=08103 val=0.032 · ~carne especificada nao porco primeira;~carne especificada nao osso porco;~lombinho porco;~lombo porco;~lombo porco recheado temperado · CARNE DE PORCO DE PRIMEIRA (NAO ESPECIFICADA) / CARNE DE PORCO SEM OSSO (NAO ESPECIFICADA) / LOMBINHO DE PORCO / LOMBO DE PORCO / LOMBO DE PORCO RECHEADO E TEMP
+- **E** 2002:69037 [07403] outros=07405 val=0.032 · ~carne especificada nao porco primeira;~carne especificada nao osso porco;~lombinho porco;~lombo porco;~lombo porco recheado temperado · CARNE DE PORCO DE PRIMEIRA (NAO ESPECIFICADA) / CARNE DE PORCO SEM OSSO (NAO ESPECIFICADA) / LOMBINHO DE PORCO / LOMBO DE PORCO / LOMBO DE PORCO RECHEADO E TEMP
 - **E** 2002:91088 [11107] outros=11105 val=0.031 · ~achocolatado leite;~achocolatada bebida;~aromatizado leite;~leite sabor;~leite po sabor;~leite longa sabor vida;~leite vitaminado;~leite toddynho vitaminado;~superlac;~achocolatado leite toddynho · ACHOCOLATADO (LEITE) / BEBIDA ACHOCOLATADA / LEITE ACHOCOLATADO / LEITE AROMATIZADO / LEITE COM SABOR / LEITE EM PO COM SABOR / LEITE LONGA VIDA COM SABOR / LEI
 - **E** 2002:63007 [01102] outros=01199 val=0.031 · ~canjica grao milho;~canjiquinha grao milho;~grao milho;~alho milho;~amarelo grao milho;~branco grao milho;~canjiquinha milho;~canjica milho;~milho munguza;~milho pipoca;~microonda milho pipoca;~milho seco;~arroz industrializada pipoca;~industrializada milho pipoca;~milho quirera;~milho xerem · CANJICA (MILHO EM GRAO) / CANJIQUINHA (MILHO EM GRAO) / MILHO (EM GRAO) / MILHO ALHO / MILHO AMARELO (EM GRAO) / MILHO BRANCO (EM GRAO) / MILHO CANJIQUINHA / MI
 - **E** 2002:24003 [16208] outros=16205 val=0.029 · ~fora:manteiga pao;~fora:pao queijo;~fora:doce pao · PAO COM MANTEIGA / PAO COM OU SEM MANTEIGA / PAO DE QUEIJO / PAO DOCE
@@ -599,7 +598,6 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 2008:45014 [38008] outros=37005 val=0.001 · festa_baile;carnaval_artigo · ABADA / BAILE DE CARNAVAL / CARNAVAL (INGRESSO) / DESFILE DE ESCOLA DE SAMBA / PRODUTOS DE CARNAVAL
 - **E** 1987:6725 [12204] outros=12302 val=0.001 · ~doce infanti marca pote qualquer sabor;~infanti marca qualquer sabor sobremesa · DOCES INFANTIS EM POTE DE QUALQUER MARCA E SABOR / SOBREMESAS INFANTIS DE QUALQUER MARCA E SABOR
 - **E** 2002:91086 [16103] outros=11204 val=0.001 · ~otofu queijo soja;~feijao queijo soja;~queijo soja;~queijo soja tofu · OTOFU (QUEIJO DE SOJA) / QUEIJO DE FEIJAO SOJA / QUEIJO DE SOJA / TOFU (QUEIJO DE SOJA)
-- **E** 2017:71083 [07506] outros=08103 val=0.001 · ~joelho suino;~fresco pe porco;~fresco pe suino · JOELHO SUINO / PE DE PORCO FRESCO / PE SUINO FRESCO
 - **E** 1987:6536 [02201] outros=02202 val=0.000 · ~abobora agua d;~abobora praia;~abobora verde · ABOBORA D'AGUA / ABOBORA DA PRAIA / ABOBORA VERDE
 - **E** 1987:9289 [07506] outros=16104 val=0.000 · ~pele porco preparada;~pururuca · PELE DE PORCO PREPARADA / PURURUCA
 - **E** 2002:95038 [33006] outros=32003 val=0.000 · ~corda roupa;~corda varal · CORDA DE ROUPA / CORDA DE VARAL
@@ -617,3 +615,5 @@ Célula: cor (az, am, ve, — cinza) E/F/(M+F_aloc) em %.
 - **E** 1987:1104 [32001] outros=40003 val=0.000 · ~exumacao;~osso transferencia · EXUMAÇÃO / TRANSFERENCIA DE OSSOS
 - **E** 1987:3012 [35004] outros=35002 val=0.000 · uso_pessoal;cabelo_produto · LOÇÃO TONICA OU TONIFICANTE / OLEO PARA CABELO / USO DIORF (PRODUTOS PARA CABELO - USO PESSOAL)
 - **E** 1987:4812 [43001] outros=37006 val=0.000 · financiamento_educacao;emprestimo_pagamento · CREDITO EDUCATIVO (PAGAMENTO) / EMPRESTIMO (PAGAMENTO) / PAGAMENTO DE CREDITO EDUCATIVO / PAGAMENTO DE EMPRESTIMO
+- **E** 1987:5533 [47004] outros=45005 val=0.000 · rendimento_outro;programa_social · CARNET PNL (LEITE) / PNL (CARNET) (LEITE)
+- **E** 1987:9509 [32003] outros=32002 val=0.000 · ~balde lixo;~cesto lixo;~lata lixo;~lixeira;~lixo recipiente;~lata lixo suporte · BALDE PARA LIXO / CESTO PARA LIXO / LATA DE LIXO / LIXEIRA / RECIPIENTE PARA LIXO / SUPORTE PARA LATA DE LIXO
